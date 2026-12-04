@@ -4,7 +4,7 @@
 
 German law restricts legal services. The Rechtsdienstleistungsgesetz (RDG) prohibits legal services without authorisation, meaning a legal assessment of a specific individual case. General legal information is allowed because it is not advice on an individual case. Legal commentators largely agree that a disclaimer saying "this is not legal advice" changes nothing if the tool actually gives case-specific advice.
 
-So "AI lawyer" is the wrong product. Student Rights Check is a **legal information and red-flag tool** that sends people to those who are allowed to advise them.
+So "AI lawyer" is the wrong product. Student Rights Check is a legal information and red-flag tool that sends people to those who are allowed to advise them.
 
 ## Design rules
 

@@ -2,47 +2,47 @@
 
 [![tests](https://github.com/shahidkhn23/student-rights-check/actions/workflows/tests.yml/badge.svg)](https://github.com/shahidkhn23/student-rights-check/actions/workflows/tests.yml)
 
-**Know your rights as a student in Germany, before someone takes advantage of them.**
+Know your rights as a student in Germany before someone takes advantage of them.
 
-**Try it in your browser: [shahidkhn23.github.io/student-rights-check](https://shahidkhn23.github.io/student-rights-check/)** – no install, no account. The page runs the same Python code inside your browser (Pyodide), so your question or contract never leaves your device.
+You can try it in your browser: [shahidkhn23.github.io/student-rights-check](https://shahidkhn23.github.io/student-rights-check/). No install and no account. The page runs the same Python code inside your browser (with Pyodide), so your question or contract never leaves your device.
 
-Student Rights Check does two things:
+It does two things:
 
-1. **Check a document.** Give it a contract or letter (WG lease, Werkstudent or Minijob contract, internship contract, gym contract, Abmahnung) and it points out clauses that commonly trap students.
-2. **Answer a question.** Ask *"I was sick on my exam day, what now?"* or *"My landlord came into my room without asking"* and it answers from a hand-checked knowledge base of student rights.
+1. Checks a document. You give it a contract or letter (WG lease, Werkstudent or Minijob contract, internship contract, gym contract, Abmahnung) and it points out clauses that often trip students up.
+2. Answers a question. For example *"I was sick on my exam day, what now?"* or *"My landlord came into my room without asking"*. The answer comes from a knowledge base that I checked by hand.
 
 ![Demo: checking a WG lease, asking a question, and a question the tool refuses to guess on](docs/demo.gif)
 
-*Real output of the tool, rendered as a terminal recording (23 s, long outputs cut off): a WG lease with a deposit that is too high, a question about a landlord entering the room, and an unrelated question it refuses to answer.*
+*Real output of the tool as a terminal recording (23 s, long outputs cut off): a WG lease with a deposit that is too high, a question about a landlord entering the room, and an unrelated question that it refuses to answer.*
 
-Every answer shows what the law generally says, the exact paragraph, a link to the source, and where to get free help. If the tool doesn't have a verified rule for your question, it says so instead of guessing.
+Every answer shows what the law generally says, the exact paragraph, a link to the source and where you can get free help. If there's no verified rule for your question, it tells you that instead of guessing.
 
 ---
 
 ## Why I built this
 
-Around me as a student in Germany, the same stories keep coming up: someone pays a deposit that was never legal, works below minimum wage because "that's what Werkstudenten get", misses an exam and loses the attempt because they didn't know the rules, or is stuck in a gym contract for another year. People usually find out what their rights are after the damage is done.
+As a student in Germany I keep hearing the same stories. Someone pays a deposit that was never legal. Someone works below minimum wage because "that's what Werkstudenten get". Someone misses an exam and loses the attempt because they didn't know the rules, or is stuck in a gym contract for another year. Most people only find out what their rights were after the damage is done.
 
-Lawyers are expensive, and free advice exists (Mieterverein, Verbraucherzentrale, student council), but most students don't know that or don't know when they need it. This tool is the first step: it tells you **that** something is wrong, **what** the law says, and **who** can help you for free.
+Lawyers are expensive. Free advice exists (Mieterverein, Verbraucherzentrale, the student council), but a lot of students don't know about it or don't know when to use it. So this tool is meant as a first step: it tells you that something looks wrong, what the law says and who can help you for free.
 
 ## What it covers
 
-1,200 verified rules across 10 areas of student life (`python -m rightscheck topics` lists them all):
+There are 1,200 verified rules across 10 areas of student life. `python -m rightscheck topics` lists them all.
 
 | Area | Examples |
 |---|---|
-| **Studies & exams** (Bavaria) | Sick on exam day, objecting to a grade, seeing your marked exam, Nachteilsausgleich, maternity protection |
-| **Werkstudent, Minijob, internships** | Minimum wage, unpaid internships, 20-hour rule, Minijob limit, holiday jobs, equal pay for Minijobbers, working hours and breaks, sick pay, holiday, notice periods, termination by e-mail, payslip and reference, forbidden interview questions, written contract terms, fixed-term contracts, the 3-week deadline after a dismissal, public-holiday pay, calling in sick, tips, overtime clauses, Minijob pension |
-| **International students** | 140/280 working days rule, 18-month job search after the degree, proof of funds for the visa, applying to extend your permit in time |
-| **Housing & WG** | Deposit limit and return, notice periods (yours and the landlord's), fixed-term leases, Mietpreisbremse and rent increase cap in Munich, utility bills, painting when moving out, rent reduction for mould/pests, landlord entering your room, subletting, flat applications, address registration |
-| **Money** | BAföG, Wohngeld, Kindergeld, Rundfunkbeitrag exemption, getting tax back, right to a bank account |
-| **Health insurance** | Family insurance until 25, student rate until 30 |
-| **Contracts** | 14-day withdrawal for online purchases, gym contracts, phone contracts (max. 24 months), online cancel button, unordered goods |
-| **Data protection** | Asking any company what data it has about you |
-| **Discrimination** | Being rejected for a flat or a job because of your origin, religion, age and so on (with the 2-month deadline) |
-| **Abmahnung** | Capped lawyer fees, don't sign before checking |
+| Studies & exams (Bavaria) | Sick on exam day, objecting to a grade, seeing your marked exam, Nachteilsausgleich, maternity protection |
+| Werkstudent, Minijob, internships | Minimum wage, unpaid internships, 20-hour rule, Minijob limit, holiday jobs, equal pay for Minijobbers, working hours and breaks, sick pay, holiday, notice periods, termination by e-mail, payslip and reference, forbidden interview questions, written contract terms, fixed-term contracts, the 3-week deadline after a dismissal, public-holiday pay, calling in sick, tips, overtime clauses, Minijob pension |
+| International students | 140/280 working days rule, 18-month job search after the degree, proof of funds for the visa, applying to extend your permit in time |
+| Housing & WG | Deposit limit and return, notice periods (yours and the landlord's), fixed-term leases, Mietpreisbremse and rent increase cap in Munich, utility bills, painting when moving out, rent reduction for mould/pests, landlord entering your room, subletting, flat applications, address registration |
+| Money | BAföG, Wohngeld, Kindergeld, Rundfunkbeitrag exemption, getting tax back, right to a bank account |
+| Health insurance | Family insurance until 25, student rate until 30 |
+| Contracts | 14-day withdrawal for online purchases, gym contracts, phone contracts (max. 24 months), online cancel button, unordered goods |
+| Data protection | Asking any company what data it has about you |
+| Discrimination | Being rejected for a flat or a job because of your origin, religion, age and so on (with the 2-month deadline) |
+| Abmahnung | Capped lawyer fees, don't sign before checking |
 
-### Contract checks (red flags it finds automatically)
+### Contract checks (red flags it finds on its own)
 
 | Document | Flags |
 |---|---|
@@ -97,22 +97,22 @@ flowchart LR
     O --> L[Optional LLM<br/>plain language, any language<br/>only from verified facts]
 ```
 
-**The key design decision: the AI never invents the law.**
+The main design decision is that the AI never makes up the law.
 
-A wrong answer here costs a student real money or an exam attempt. So the work is split:
+A wrong answer here can cost a student real money or an exam attempt, so I split the work like this:
 
-1. **Knowledge base (`knowledge_base/laws.json`)**: every legal statement the tool can make, checked by hand against the law text or an official source, with a link and a verification date. Values that change (minimum wage, Minijob limit) are stored per year and switch automatically.
-2. **Rule engine (`rules.py`)**: deterministic. Finds the clause, pulls out the numbers (rent, deposit, wage, hours, days) and does the maths.
-3. **Retrieval (`ask.py`)**: a small BM25 search over the rules with English and German keywords, so students can ask in either language. Below a confidence threshold it refuses to answer and points to free advice.
-4. **LLM layer (`llm.py`)**: optional. It only gets the verified rules and turns them into simple language in the student's own language. The system prompt forbids new laws, numbers or case-specific advice.
+1. Knowledge base (`knowledge_base/laws.json`). Every legal statement the tool can make is in here. I checked each one by hand against the law text or an official source, and each has a link and a verification date. Values that change, like the minimum wage or the Minijob limit, are stored per year and switch automatically.
+2. Rule engine (`rules.py`). This part is deterministic. It finds the clause, pulls out the numbers (rent, deposit, wage, hours, days) and does the maths.
+3. Retrieval (`ask.py`). A small BM25 search over the rules with English and German keywords, so you can ask in either language. If the best match is below a confidence threshold, it refuses to answer and points to free advice.
+4. LLM layer (`llm.py`). Optional. The model only gets the verified rules and rewrites them in plain language, in the student's own language. The system prompt forbids new laws, new numbers and advice on the specific case.
 
 ## AI agent mode
 
 `python -m rightscheck agent "<message>" [--file contract.pdf] [--trace]`
 
-Here the model decides what to do. It has two tools, both backed by the tested code above: `check_document` (red-flag checks on the attached document) and `search_rights` (the 1,200 verified rules). It can combine them, e.g. check a lease, look up a related right, and draft a polite message to the landlord.
+In this mode the model decides what to do. It has two tools, both backed by the tested code above: `check_document` (red-flag checks on the attached document) and `search_rights` (the 1,200 verified rules). It can use both, for example check a lease, look up a related right and write a polite message to the landlord.
 
-Real run on 14 Nov 2026 (an open-weight 120B model through an chat-completions compatible API, started from the "live run" workflow in GitHub Actions), shortened:
+This is a real run from 14 Nov 2026, shortened. I used an open-weight 120B model through a chat-completions API and started it from the "live run" workflow in GitHub Actions:
 
 ```
 $ python -m rightscheck agent "Is this okay? Write my landlord a short message." --file samples/wg_mietvertrag.txt --trace
@@ -131,33 +131,33 @@ Kostenlose Hilfe: Mieterverein in Ihrer Stadt ... / Rechtsberatung bei vielen St
 Allgemeine rechtliche Informationen, keine Rechtsberatung für Ihren Einzelfall.
 ```
 
-**What the first live run taught me.** The very first run came back with `[grounded] False`: the grounding check rejected an answer whose citations were correct, and the agent fell back to the raw verified results. The check compared text too literally. It now compares normalised references (so `§ 551` with a non-breaking space still matches), no longer lets `§ 5` pass because `§ 551` was returned, and accepts the contract's own section numbers. The trace also prints which references were rejected. The offline tests had not caught this; the real model did.
+What the first live run taught me: it came back with `[grounded] False`. The grounding check had rejected an answer even though the citations were correct, and the agent fell back to the raw verified results. My check compared the text too literally. Now it compares normalised references, so `§ 551` with a non-breaking space still matches. It also no longer lets `§ 5` pass just because `§ 551` was returned, and it accepts the contract's own section numbers. The trace prints which references were rejected. My offline tests hadn't caught any of this. The real model did.
 
-The safety rule is enforced in code, not only in the prompt: every law reference (`§ …`, `Art. …`) in the answer must appear in a tool result. If the model cites something no tool returned, it gets one chance to fix it; after that the agent shows the verified tool results instead. There is also a step limit, and unknown tool names are rejected.
+The safety rule is in the code and not only in the prompt. Every law reference (`§ …`, `Art. …`) in the answer has to appear in a tool result. If the model cites something that no tool returned, it gets one chance to fix it, and after that the agent shows the verified tool results instead. There's also a step limit, and unknown tool names get rejected.
 
-The agent tests (`tests/test_agent.py`) use a scripted fake model, so they run offline: tool use, the retry on an invented paragraph, the fallback, missing document, unknown tool and the step limit. The live agent works with any chat-completions compatible API: set `LLM_API_KEY`, `LLM_BASE_URL` and `LLM_MODEL`. No key is needed for `check` and `ask`.
+The agent tests (`tests/test_agent.py`) use a scripted fake model, so they run offline. They cover tool use, the retry after an invented paragraph, the fallback, a missing document, an unknown tool and the step limit. The live agent works with any chat-completions API: set `LLM_API_KEY`, `LLM_BASE_URL` and `LLM_MODEL`. You don't need a key for `check` and `ask`.
 
 ## Staying legal: information, not legal advice
 
-In Germany, legal advice on an individual case is regulated by the Rechtsdienstleistungsgesetz (RDG). General legal information is allowed. A disclaimer alone doesn't make advice legal, so the tool is **built** to stay on the information side:
+In Germany, legal advice on an individual case is regulated by the Rechtsdienstleistungsgesetz (RDG). General legal information is allowed. A disclaimer alone doesn't turn advice into information, so I built the tool to stay on the information side:
 
-- It says what the law **generally** says and mentions common exceptions. It never says "you will win" or "do X".
-- "Red flag" only where a clause clearly conflicts with a rule. Everything that depends on details is "get it checked".
-- Every answer ends with free services that **are** allowed to advise (Mieterverein, Verbraucherzentrale, student council legal advice, international office).
+- It says what the law generally says and mentions common exceptions. It never says "you will win" or "do X".
+- It only says "red flag" where a clause clearly conflicts with a rule. Anything that depends on details is marked "get it checked".
+- Every answer ends with free services that are allowed to give advice (Mieterverein, Verbraucherzentrale, student council legal advice, international office).
 - Documents and questions are processed in memory and not stored (GDPR).
 
 More detail in [docs/LEGAL.md](docs/LEGAL.md).
 
 ## How the rules are verified
 
-Every rule in `knowledge_base/laws.json` has a source link (law text, a court or ministry page, a consumer or tenant association, a university or city page). A rule is added only after I read that source and wrote the summary from it, and each rule gets a test question that must find it. When a source did not back a detail, I removed or softened the detail instead of keeping it: a recent review of 15 new rules changed the wording of 11 of them (for example a fee cap that the page did not state, and a court ruling that was only first instance). The file header records the last review date.
+Every rule in `knowledge_base/laws.json` has a source link: the law text, a court or ministry page, a consumer or tenant association, or a university or city page. I only add a rule after I've read that source and written the summary from it, and each rule gets a test question that has to find it. If a source didn't back up a detail, I took the detail out or softened it. In a recent review of 15 new rules I changed the wording of 11 of them, for example a fee cap that the page never stated and a court ruling that was only first instance. The file header has the date of the last review.
 
 ## Limits
 
-- **Information, not advice.** It describes what the law generally says. It cannot judge your individual case.
-- **Laws change.** Amounts and rules (minimum wage, ID card fees, consumer credit rules from 20 November 2026) are dated; check the source link before relying on them.
-- **Bavaria for exams.** University rules are verified for Bavaria only; housing values marked Munich are Munich-specific.
-- **Keyword search, not understanding.** Retrieval is BM25 over the rules, so unusual wording can miss. When nothing scores high enough, the tool says it has no verified answer.
+- It gives information, not advice. It describes what the law generally says and can't judge your own case.
+- Laws change. Amounts and rules (minimum wage, ID card fees, consumer credit rules from 20 November 2026) are dated, so check the source link before you rely on them.
+- The exam rules are verified for Bavaria only, and housing values marked Munich only apply to Munich.
+- Search is by keywords and doesn't understand the question. Retrieval is BM25 over the rules, so unusual wording can miss. When nothing scores high enough, the tool says it has no verified answer.
 
 ## Run it
 
@@ -178,9 +178,9 @@ pytest                                                              # run the te
 
 ## Quality
 
-- **1,208 tests**: every sample contract, number parsing, 1,172 real student questions in English and German, the minimum wage switch on 1 Jan 2027.
-- **Precision test:** a fair contract (`samples/fairer_vertrag.txt`) must produce zero warnings, and an unrelated question must get no answer. A tool that warns about everything or answers everything is useless.
-- **Integrity tests:** every rule has an area, a source link and keywords; every answer only contains text from the verified knowledge base.
+- 1,208 tests: every sample contract, number parsing, 1,172 real student questions in English and German, and the minimum wage switch on 1 Jan 2027.
+- A precision test: a fair contract (`samples/fairer_vertrag.txt`) must produce zero warnings, and an unrelated question must get no answer. A tool that warns about everything or answers everything is useless.
+- Integrity tests: every rule has an area, a source link and keywords, and every answer only contains text from the verified knowledge base.
 
 ## Roadmap
 
@@ -188,7 +188,7 @@ pytest                                                              # run the te
 - [x] v0.2: all student-rights areas, "Ask about your rights" mode, Bavarian exam law
 - [x] v0.3: 50 verified rules, 27 automatic contract checks
 - [x] v0.4: AI agent mode with tool calling and a code-enforced grounding check
-- [x] Grew the knowledge base to 1,200 rules in verified batches (each rule is checked against its official source and gets a test question)
+- [x] Grew the knowledge base to 1,200 rules in batches (each rule checked against its official source, each with a test question)
 - [ ] OCR so students can upload a photo of a letter
 - [ ] n8n workflow: upload → check → deadline into Google Calendar → reminder e-mail
 - [ ] Zapier version: forward a letter by e-mail, get the explanation back
@@ -200,7 +200,7 @@ pytest                                                              # run the te
 
 ## Author
 
-Shahid Saleem · B.Sc. Artificial Intelligence, TH Rosenheim · [github.com/shahidkhn23](https://github.com/shahidkhn23)
+Shahid Saleem, student of Informatik (AI specialisation) at TH Rosenheim · [github.com/shahidkhn23](https://github.com/shahidkhn23)
 
 _Disclaimer: Student Rights Check provides general legal information, not legal advice. It does not replace a lawyer or an advice service._
 
