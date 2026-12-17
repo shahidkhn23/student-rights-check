@@ -1794,7 +1794,7 @@
   },
   "probation_fixed_term": {
    "area": "work",
-   "law": "§ 622 Abs. 3 BGB; § 15 Abs. 4 TzBfG",
+   "law": "§ 622 Abs. 3 BGB; § 15 Abs. 3 und 4 TzBfG",
    "title": "Fixed-term job: a probation as long as the contract doesn't give short notice",
    "summary": "Even in a fixed-term job you can only end the contract early by ordinary notice if the contract says so. A probation period with the short two-week notice must be in proportion to the length of the contract. The Federal Labour Court held that a probation covering the whole fixed term is disproportionate, so the normal notice of four weeks to the 15th or the end of a month applies instead. The dismissal is still valid, only the notice period changes.",
    "keywords": [
@@ -7676,7 +7676,7 @@
   },
   "fixed_term_continued_work": {
    "area": "work",
-   "law": "§ 15 Abs. 5 TzBfG",
+   "law": "§ 15 Abs. 6 TzBfG",
    "title": "Fixed term ended but you keep working: the job becomes permanent",
    "summary": "If you keep working after a fixed-term contract expires and the employer knows it and does not object right away, the contract is treated as open-ended.",
    "keywords": [
@@ -28423,6 +28423,633 @@
     "claims under other laws discrimination"
    ],
    "source": "https://www.gesetze-im-internet.de/agg/__15.html"
+  },
+  "fixed_term_purpose_ends_two_weeks_after_written_notice": {
+   "area": "work",
+   "law": "§ 15 Abs. 2 TzBfG",
+   "title": "A job fixed to a purpose (not a date) ends at the earliest two weeks after the employer tells you in writing that the purpose is reached",
+   "summary": "If your contract is limited to a purpose, for example a specific project, rather than to a calendar date, it ends when the purpose is reached, but no earlier than two weeks after you receive the employer's written notice that the purpose has been reached.",
+   "keywords": [
+    "zweckbefristung",
+    "befristet bis projektende",
+    "fixed-term until project ends",
+    "contract ends when purpose reached",
+    "zweckbefristeter arbeitsvertrag zwei wochen",
+    "15 abs 2 tzbfg",
+    "zweckbefristet",
+    "mein vertrag ist zweckbefristet"
+   ],
+   "source": "https://www.gesetze-im-internet.de/tzbfg/__15.html"
+  },
+  "fixed_term_calendar_contract_ends_without_notice": {
+   "area": "work",
+   "law": "§ 15 Abs. 1 TzBfG",
+   "title": "A fixed-term job with an end date ends automatically on that date without any dismissal",
+   "summary": "A fixed-term employment contract with a calendar end date ends when the agreed period expires. Neither side has to give notice for it to end.",
+   "keywords": [
+    "befristeter arbeitsvertrag endet automatisch",
+    "fixed-term contract ends on end date",
+    "kalenderbefristung ende",
+    "do i need notice fixed-term contract expires",
+    "vertragsende befristung ohne kündigung",
+    "15 abs 1 tzbfg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/tzbfg/__15.html"
+  },
+  "fixed_term_over_five_years_employee_can_quit_after_five_with_six_months": {
+   "area": "work",
+   "law": "§ 624 BGB; § 15 Abs. 5 TzBfG",
+   "title": "If a contract is for life or longer than five years, the person doing the work can end it after five years with six months' notice",
+   "summary": "A service or employment relationship entered into for a person's lifetime or for longer than five years can be terminated by the person who has to do the work once five years have passed. The notice period is six months.",
+   "keywords": [
+    "contract longer than five years can quit",
+    "624 bgb",
+    "contract longer than five years",
+    "vertrag auf lebenszeit kündigen sechs monate"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__624.html"
+  },
+  "fixed_term_needs_objective_reason_list": {
+   "area": "work",
+   "law": "§ 14 Abs. 1 TzBfG",
+   "title": "A fixed-term job is valid if there is an objective reason, such as temporary need, replacing someone, or a probationary period",
+   "summary": "A fixed-term contract is lawful if an objective reason (sachlicher Grund) justifies it. The law lists examples: only temporary business need, follow-up to training or study, replacing another employee, the nature of the work, probation, reasons in the person of the employee, budget funds for fixed-term posts, and a court settlement. The list is not exhaustive.",
+   "keywords": [
+    "befristung sachgrund",
+    "fixed-term contract objective reason",
+    "befristung mit sachgrund",
+    "vertretung befristung erlaubt",
+    "fixed-term replacement parental leave contract",
+    "14 abs 1 tzbfg",
+    "objective reason for a fixed-term contract",
+    "sachgrund für eine befristung"
+   ],
+   "source": "https://www.gesetze-im-internet.de/tzbfg/__14.html"
+  },
+  "fixed_term_after_studies_objective_reason_transition": {
+   "area": "work",
+   "law": "§ 14 Abs. 1 Satz 2 Nr. 2 TzBfG",
+   "title": "A fixed-term job right after your studies or training can be justified to ease your move into a follow-on job",
+   "summary": "The law names as an objective reason for a fixed term that the contract follows a training or a study course and is meant to ease the transition into a follow-on job. Such a fixed term therefore does not depend on the two-year no-reason limit.",
+   "keywords": [
+    "befristung im anschluss an studium",
+    "fixed-term job after graduation",
+    "anschlussbeschäftigung erleichtern befristung",
+    "befristet nach ausbildung",
+    "14 abs 1 nr 2 tzbfg",
+    "graduate fixed-term contract reason"
+   ],
+   "source": "https://www.gesetze-im-internet.de/tzbfg/__14.html"
+  },
+  "fixed_term_to_replace_another_employee_allowed": {
+   "area": "work",
+   "law": "§ 14 Abs. 1 Satz 2 Nr. 3 TzBfG",
+   "title": "An employer may hire you fixed-term to stand in for another employee",
+   "summary": "One of the objective reasons listed in the law for a fixed-term contract is that the employee is hired to replace another employee, for example someone on leave.",
+   "keywords": [
+    "vertretung befristung",
+    "fixed-term cover for employee on leave",
+    "elternzeitvertretung befristet",
+    "stand-in contract fixed term",
+    "krankheitsvertretung befristeter vertrag",
+    "14 abs 1 nr 3 tzbfg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/tzbfg/__14.html"
+  },
+  "new_company_fixed_term_up_to_four_years_without_reason": {
+   "area": "work",
+   "law": "§ 14 Abs. 2a TzBfG",
+   "title": "In a company less than four years old, fixed-term contracts without a reason can run up to four years",
+   "summary": "In the first four years after a company is founded, a calendar-based fixed term without an objective reason is allowed for up to four years, with several extensions within that period. As with the two-year rule, it is not allowed if you previously had an employment relationship with the same employer, and a collective agreement can set different rules on extensions and duration. This does not apply to new companies created by restructuring existing companies or groups. The founding date is when business activity begins as reported to the municipality or tax office.",
+   "keywords": [
+    "start-up fixed-term contract four years",
+    "befristung neugegründetes unternehmen",
+    "fixed-term new company without reason",
+    "existenzgründer befristung vier jahre",
+    "14 abs 2a tzbfg",
+    "neu gegründetes unternehmen",
+    "sachgrundlos befristen"
+   ],
+   "source": "https://www.gesetze-im-internet.de/tzbfg/__14.html"
+  },
+  "fixed_term_age_52_up_to_five_years_after_unemployment": {
+   "area": "work",
+   "law": "§ 14 Abs. 3 TzBfG",
+   "title": "If you are 52 or older and were unemployed for four months, a fixed term without a reason can run up to five years",
+   "summary": "A calendar-based fixed term without an objective reason is allowed for up to five years if the employee is at least 52 years old when the contract starts and was directly before unemployed for at least four months (or received transfer short-time allowance or took part in a publicly funded employment measure). Several extensions are allowed within the five years.",
+   "keywords": [
+    "befristung ab 52 jahren",
+    "fixed-term contract older worker five years",
+    "sachgrundlose befristung älterer arbeitnehmer",
+    "unemployed four months fixed term",
+    "14 abs 3 tzbfg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/tzbfg/__14.html"
+  },
+  "no_disadvantage_for_using_part_time_and_fixed_term_rights": {
+   "area": "work",
+   "law": "§ 5 TzBfG",
+   "title": "Your employer may not punish you for using your rights under the part-time and fixed-term law",
+   "summary": "The employer must not disadvantage an employee because the employee exercised rights under the Teilzeit- und Befristungsgesetz, for example by asking to work fewer hours.",
+   "keywords": [
+    "benachteiligungsverbot teilzeit",
+    "punished for part-time request",
+    "nachteile wegen teilzeitantrag",
+    "maßregelungsverbot tzbfg",
+    "5 tzbfg",
+    "employer retaliation part-time request",
+    "disadvantage me for asking",
+    "weil ich teilzeit beantragt",
+    "rights under the part-time law",
+    "disadvantage me for using"
+   ],
+   "source": "https://www.gesetze-im-internet.de/tzbfg/__5.html"
+  },
+  "dismissal_for_refusing_switch_between_full_and_part_time_is_invalid": {
+   "area": "work",
+   "law": "§ 11 TzBfG",
+   "title": "A dismissal because you refuse to switch from full-time to part-time (or the reverse) is invalid",
+   "summary": "A dismissal that is based on the employee's refusal to change from full-time to part-time work, or from part-time to full-time, is invalid. The employer can still dismiss for other reasons.",
+   "keywords": [
+    "kündigung weil ich teilzeit ablehne",
+    "fired for refusing part-time",
+    "kündigung wegen weigerung vollzeit",
+    "unwirksame kündigung teilzeit vollzeit",
+    "11 tzbfg",
+    "refuse to reduce hours dismissal",
+    "nicht auf teilzeit wechseln",
+    "gekündigt werden weil ich nicht"
+   ],
+   "source": "https://www.gesetze-im-internet.de/tzbfg/__11.html"
+  },
+  "part_time_staff_entitled_to_training_like_others": {
+   "area": "work",
+   "law": "§ 10 TzBfG",
+   "title": "Your employer must make sure you can join career training even if you work part-time, unless urgent operational reasons or other employees' training wishes stand in the way",
+   "summary": "The employer must ensure that part-time employees can take part in training and further education that supports career development and mobility. Exceptions are urgent operational reasons or conflicting training wishes of other employees.",
+   "keywords": [
+    "weiterbildung teilzeit anspruch",
+    "part-time employee training entitlement",
+    "fortbildung für teilzeitbeschäftigte",
+    "teilzeitkraft schulung ausgeschlossen",
+    "10 tzbfg",
+    "werkstudent weiterbildung teilzeit",
+    "teilzeitbeschäftigte von fortbildungen",
+    "fortbildung teilzeit"
+   ],
+   "source": "https://www.gesetze-im-internet.de/tzbfg/__10.html"
+  },
+  "job_ads_must_offer_part_time_if_suitable": {
+   "area": "work",
+   "law": "§ 7 Abs. 1 TzBfG",
+   "title": "If a job is suitable for part-time work, the employer must also advertise it as part-time",
+   "summary": "When an employer advertises a job publicly or within the company, it must also advertise it as a part-time position if the job is suitable for part-time work.",
+   "keywords": [
+    "stellenausschreibung teilzeit",
+    "job advertised full-time only part-time possible",
+    "ausschreibung als teilzeitstelle",
+    "part-time job advert duty",
+    "7 abs 1 tzbfg",
+    "teilzeit stelle ausschreiben pflicht"
+   ],
+   "source": "https://www.gesetze-im-internet.de/tzbfg/__7.html"
+  },
+  "employer_must_discuss_wish_to_change_working_hours": {
+   "area": "work",
+   "law": "§ 7 Abs. 2 TzBfG",
+   "title": "Your employer must tell you about suitable vacancies when you ask to change your working hours",
+   "summary": "If you tell the employer that you want the length or the timing of your working time changed, it must talk the request through with you and inform you about suitable vacancies in the establishment or company. This applies whatever your number of hours, and you may bring a works council member to help.",
+   "keywords": [
+    "inform about vacancies employee",
+    "freie stellen informieren arbeitnehmer",
+    "stellenangebote im betrieb mitteilen",
+    "open positions in the company other hours",
+    "7 abs 2 tzbfg",
+    "arbeitnehmervertretung zum gespräch hinzuziehen"
+   ],
+   "source": "https://www.gesetze-im-internet.de/tzbfg/__7.html"
+  },
+  "part_time_law_cannot_be_waived_to_employee_disadvantage": {
+   "area": "work",
+   "law": "§ 22 Abs. 1 TzBfG",
+   "title": "A contract cannot take away your rights under the part-time and fixed-term law",
+   "summary": "The provisions of the Teilzeit- und Befristungsgesetz cannot be deviated from to the employee's disadvantage. Only a few listed provisions, such as certain rules in collective agreements, can be varied.",
+   "keywords": [
+    "abweichende vereinbarung tzbfg",
+    "waive part-time rights contract clause",
+    "teilzeitrechte vertraglich ausschließen",
+    "clause overrides part-time law",
+    "22 tzbfg",
+    "verzicht tzbfg unwirksam"
+   ],
+   "source": "https://www.gesetze-im-internet.de/tzbfg/__22.html"
+  },
+  "employer_safety_duties_cannot_be_waived_in_advance": {
+   "area": "work",
+   "law": "§ 619 BGB",
+   "title": "Your employer's duties to cover care costs and protect your health cannot be excluded in the contract in advance",
+   "summary": "The employer's duties under § 617 (care in case of illness for live-in staff) and § 618 (protecting life and health at work) cannot be cancelled or limited in advance by contract.",
+   "keywords": [
+    "arbeitsschutz verzicht vertrag",
+    "waive employer safety duty contract",
+    "fürsorgepflicht arbeitgeber ausschluss",
+    "employer duty protect health cannot be excluded",
+    "619 bgb",
+    "haftungsausschluss arbeitsschutz arbeitsvertrag",
+    "employer is not responsible for my safety"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__619.html"
+  },
+  "employee_must_work_in_person_no_substitute": {
+   "area": "work",
+   "law": "§ 613 BGB",
+   "title": "If in doubt you must do the work yourself, and your employer cannot pass your claim on to someone else",
+   "summary": "A person who owes services must, in case of doubt, perform them personally. The right to receive the services is, in case of doubt, not transferable to someone else.",
+   "keywords": [
+    "persönliche arbeitspflicht",
+    "must work personally employee substitute",
+    "vertreter schicken arbeit",
+    "send someone else to work",
+    "613 bgb",
+    "anspruch auf dienste nicht übertragbar"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__613.html"
+  },
+  "dismissal_protection_after_six_months_in_same_business": {
+   "area": "work",
+   "law": "§ 1 Abs. 1 KSchG",
+   "title": "The general dismissal protection law applies once you have worked more than six months without interruption",
+   "summary": "Under the Kündigungsschutzgesetz, an employee whose employment in the same business or company has lasted more than six months without interruption is protected: a dismissal that is socially unjustified is legally ineffective. (The law applies only to businesses above the size threshold in § 23.)",
+   "keywords": [
+    "kündigungsschutz nach sechs monaten",
+    "dismissal protection after six months",
+    "wartezeit kündigungsschutzgesetz",
+    "six month waiting period dismissal",
+    "1 abs 1 kschg",
+    "socially unjustified dismissal ineffective"
+   ],
+   "source": "https://www.gesetze-im-internet.de/kschg/__1.html"
+  },
+  "dismissal_only_justified_for_person_conduct_or_operational_reasons": {
+   "area": "work",
+   "law": "§ 1 Abs. 2 Satz 1 KSchG",
+   "title": "Where dismissal protection applies, the employer needs a reason in your person, your conduct or urgent business needs",
+   "summary": "Where the Kündigungsschutzgesetz applies, a dismissal is socially unjustified unless it rests on reasons relating to the employee's person, the employee's conduct, or urgent operational requirements that prevent continued employment in that business.",
+   "keywords": [
+    "personenbedingte kündigung",
+    "verhaltensbedingte kündigung",
+    "betriebsbedingte kündigung",
+    "three grounds for dismissal",
+    "valid reasons for dismissal germany",
+    "1 abs 2 kschg",
+    "valid reasons for dismissal"
+   ],
+   "source": "https://www.gesetze-im-internet.de/kschg/__1.html"
+  },
+  "employer_must_prove_facts_justifying_dismissal": {
+   "area": "work",
+   "law": "§ 1 Abs. 2 Satz 4, Abs. 3 Satz 3 KSchG",
+   "title": "In a dismissal protection case the employer has to prove the facts that justify the dismissal",
+   "summary": "Under the Kündigungsschutzgesetz, the employer must prove the facts that justify the dismissal. For the social selection in a dismissal for operational reasons, the employee must prove the facts that make the selection socially unjustified.",
+   "keywords": [
+    "beweislast kündigung arbeitgeber",
+    "burden of proof dismissal employer",
+    "kündigungsgrund beweisen",
+    "who must prove dismissal reason",
+    "1 abs 2 satz 4 kschg",
+    "employer proves reason dismissal"
+   ],
+   "source": "https://www.gesetze-im-internet.de/kschg/__1.html"
+  },
+  "change_dismissal_accept_new_terms_under_reservation": {
+   "area": "work",
+   "law": "§ 2 KSchG",
+   "title": "If the employer dismisses you but offers a job on changed terms, you can accept the new terms under reservation within three weeks",
+   "summary": "When an employer gives notice and offers to continue the job on changed working conditions, the employee can accept the offer subject to a reservation that the change is not socially unjustified. The reservation must be declared to the employer within the notice period, and at the latest within three weeks after receiving the notice.",
+   "keywords": [
+    "änderungskündigung",
+    "annahme unter vorbehalt",
+    "change of terms dismissal",
+    "accept new terms under reservation",
+    "vorbehalt änderung arbeitsbedingungen drei wochen",
+    "2 kschg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/kschg/__2.html"
+  },
+  "change_dismissal_void_from_start_if_court_finds_change_unjustified": {
+   "area": "work",
+   "law": "§ 8 KSchG",
+   "title": "If a court finds the changed working conditions socially unjustified, the change dismissal is treated as void from the start",
+   "summary": "If the court finds in a case under § 2 KSchG that the change of working conditions is socially unjustified, the dismissal with changed terms is deemed invalid from the beginning.",
+   "keywords": [
+    "änderungskündigung unwirksam",
+    "change dismissal court unjustified",
+    "änderungsschutzklage",
+    "altes arbeitsverhältnis bleibt bestehen",
+    "8 kschg",
+    "changed terms socially unjustified court",
+    "die änderung für sozial ungerechtfertigt hält"
+   ],
+   "source": "https://www.gesetze-im-internet.de/kschg/__8.html"
+  },
+  "object_to_dismissal_at_works_council_within_one_week": {
+   "area": "work",
+   "law": "§ 3 KSchG",
+   "title": "If you think a dismissal is socially unjustified, you can complain to the works council within one week",
+   "summary": "An employee who believes a dismissal is socially unjustified can file an objection with the works council within one week of the dismissal. If the works council finds the objection justified, it must try to reach an understanding with the employer, and on request it must give its written view to both sides. The objection does not extend the three-week deadline for filing a lawsuit at the labour court (§ 4 KSchG).",
+   "keywords": [
+    "einspruch betriebsrat kündigung",
+    "works council objection dismissal one week",
+    "einspruch gegen kündigung betriebsrat eine woche",
+    "complain to works council dismissal",
+    "3 kschg",
+    "betriebsrat kündigung beschweren",
+    "objection with the works council"
+   ],
+   "source": "https://www.gesetze-im-internet.de/kschg/__3.html"
+  },
+  "extraordinary_dismissal_unfounded_court_can_end_job_with_severance": {
+   "area": "work",
+   "law": "§ 13 Abs. 1 KSchG",
+   "title": "If an extraordinary dismissal was unjustified but you cannot reasonably keep working, the court can end the job and award severance",
+   "summary": "If a court finds an extraordinary (immediate) dismissal unfounded, but the employee cannot reasonably be expected to continue working, the court must, on the employee's request, dissolve the employment and order the employer to pay appropriate severance. The dissolution is set at the time the extraordinary dismissal was issued.",
+   "keywords": [
+    "fristlose kündigung unwirksam abfindung",
+    "extraordinary dismissal severance court",
+    "auflösungsantrag arbeitnehmer fristlose kündigung",
+    "unjustified immediate dismissal compensation",
+    "13 abs 1 kschg",
+    "fristlose kündigung gericht auflösung"
+   ],
+   "source": "https://www.gesetze-im-internet.de/kschg/__13.html"
+  },
+  "managing_directors_and_authorised_managers_limited_dismissal_protection": {
+   "area": "work",
+   "law": "§ 14 KSchG",
+   "title": "Company directors have no general dismissal protection, and senior managers with hiring and firing power have only limited protection",
+   "summary": "The general dismissal protection chapter does not apply to members of the body that legally represents a company (such as the managing directors of a GmbH) or to persons authorised to represent a partnership (Abs. 1). For managers such as Geschaeftsfuehrer, Betriebsleiter and similar senior employees who may independently hire or fire staff, the chapter applies except for § 3, but if a dismissal is found socially unjustified the employer's application to dissolve the employment (§ 9 Abs. 1 Satz 2) needs no reasons (Abs. 2).",
+   "keywords": [
+    "geschäftsführer kündigungsschutz",
+    "director no dismissal protection",
+    "leitender angestellter kündigungsschutz",
+    "senior manager dismissal protection",
+    "14 kschg",
+    "leitende angestellte auflösungsantrag ohne begründung",
+    "kündigungsschutzgesetz für leitende angestellte"
+   ],
+   "source": "https://www.gesetze-im-internet.de/kschg/__14.html"
+  },
+  "works_council_members_protected_from_ordinary_dismissal": {
+   "area": "work",
+   "law": "§ 15 Abs. 1 KSchG",
+   "title": "Works council members can only be dismissed for good cause with the works council's consent, and are protected for one year after their term",
+   "summary": "The dismissal of a works council or youth and trainee representation member is inadmissible unless there are facts justifying an extraordinary dismissal without notice and the consent required under § 103 BetrVG is given or replaced by a court. After the term ends, dismissal remains inadmissible for one year (six months for a Bordvertretung), unless facts justify dismissal for good cause. This post-term protection does not apply if the membership ended by a court decision.",
+   "keywords": [
+    "betriebsrat kündigungsschutz",
+    "works council member dismissal protection",
+    "jugend und auszubildendenvertretung kündigung",
+    "betriebsratsmitglied kündigen zustimmung",
+    "15 abs 1 kschg",
+    "protected for one year after works council term",
+    "dismiss me because i am a works council member",
+    "kündigungsschutz für betriebsratsmitglieder"
+   ],
+   "source": "https://www.gesetze-im-internet.de/kschg/__15.html"
+  },
+  "works_council_election_candidates_protected_from_dismissal": {
+   "area": "work",
+   "law": "§ 15 Abs. 3 KSchG",
+   "title": "Works council election candidates are protected from dismissal during the election and six months after",
+   "summary": "Dismissing a member of an election committee is inadmissible from the appointment until the result is announced, and dismissing a candidate is inadmissible from the time the nomination list is drawn up until the result. Afterwards there is a further six months' protection (not for election committee members whose committee was replaced by court decision). Dismissal for good cause with the required consent stays possible.",
+   "keywords": [
+    "wahlbewerber kündigungsschutz",
+    "works council candidate dismissal protection",
+    "kandidat betriebsratswahl kündigung",
+    "election committee member dismissal",
+    "15 abs 3 kschg",
+    "sechs monate nach wahl kündigung"
+   ],
+   "source": "https://www.gesetze-im-internet.de/kschg/__15.html"
+  },
+  "mass_dismissal_notification_thresholds_to_job_agency": {
+   "area": "work",
+   "law": "§ 17 Abs. 1 KSchG",
+   "title": "Large-scale dismissals within 30 days must be reported to the employment agency before they happen",
+   "summary": "An employer must notify the Agentur für Arbeit before dismissing, within 30 calendar days, more than 5 employees in a business with usually more than 20 and fewer than 60 employees; 10 percent or more than 25 in a business with 60 to under 500; or at least 30 in a business with 500 or more. Other terminations initiated by the employer count as dismissals.",
+   "keywords": [
+    "massenentlassung anzeige agentur für arbeit",
+    "mass dismissal notification",
+    "massenentlassungsanzeige schwellenwerte",
+    "collective redundancy threshold",
+    "17 abs 1 kschg",
+    "30 kalendertage entlassungen"
+   ],
+   "source": "https://www.gesetze-im-internet.de/kschg/__17.html"
+  },
+  "payslip_must_show_pay_period_and_breakdown": {
+   "area": "work",
+   "law": "§ 108 Abs. 1 GewO",
+   "title": "When you are paid, your employer must give you a payslip in text form showing the pay period and how the pay is made up",
+   "summary": "When wages are paid, the employer must give the employee a statement in text form (Textform, e.g. paper or email, no signature needed). It must at least show the pay period and the composition of the pay, including the type and amount of surcharges, allowances, other payments, deductions, advance payments and advances. The duty lapses if the details have not changed since the last proper statement (Abs. 2).",
+   "keywords": [
+    "lohnabrechnung pflicht",
+    "employer must give payslip",
+    "gehaltsabrechnung schriftlich",
+    "payslip contents deductions",
+    "108 abs 1 gewo",
+    "entgeltabrechnung arbeitgeber muss aushändigen",
+    "never gives me a payslip",
+    "lohnabrechnung geben"
+   ],
+   "source": "https://www.gesetze-im-internet.de/gewo/__108.html"
+  },
+  "temp_agency_cannot_forbid_you_joining_client_company": {
+   "area": "work",
+   "law": "§ 9 Abs. 1 Nr. 4 AÜG",
+   "title": "A clause stopping a temp agency worker from taking a job with the client company after the agency job ends is void",
+   "summary": "Agreements that forbid the temporary agency worker from entering an employment relationship with the client company (Entleiher) once the employment with the agency has ended are void.",
+   "keywords": [
+    "zeitarbeit übernahme verbot",
+    "temp agency clause forbids joining client",
+    "leiharbeit klausel wechsel zum entleiher",
+    "agency worker take job at client company",
+    "9 abs 1 nr 4 aüg",
+    "übernahmeverbot leiharbeitnehmer unwirksam",
+    "bans me from working for the client company",
+    "beim kundenunternehmen zu arbeiten",
+    "zeitarbeitsfirma verbieten"
+   ],
+   "source": "https://www.gesetze-im-internet.de/a_g/__9.html"
+  },
+  "temp_agency_cannot_charge_worker_placement_fee": {
+   "area": "work",
+   "law": "§ 9 Abs. 1 Nr. 5 AÜG",
+   "title": "A temp agency cannot make you pay a placement fee",
+   "summary": "Agreements under which the temporary agency worker has to pay the agency (Verleiher) a fee for placement are void.",
+   "keywords": [
+    "vermittlungsgebühr zeitarbeit arbeitnehmer",
+    "temp agency placement fee worker",
+    "zeitarbeitsfirma verlangt vermittlungsprovision",
+    "agency charges me fee for job",
+    "9 abs 1 nr 5 aüg",
+    "leiharbeit gebühr unwirksam"
+   ],
+   "source": "https://www.gesetze-im-internet.de/a_g/__9.html"
+  },
+  "temp_agency_without_permit_contract_void_declaration_within_one_month": {
+   "area": "work",
+   "law": "§ 9 Abs. 1 Nr. 1, Abs. 2 AÜG",
+   "title": "If your temp agency has no permit, the contract with it is void unless you declare in writing within one month that you keep it",
+   "summary": "Contracts between the agency and the worker are void if the agency lacks the required permit. The worker can keep the agency contract by a written declaration made within one month of the planned start. It is only valid if the worker presents it in person at an Agentur für Arbeit first, which dates it and notes the identity check, and it reaches the agency or client no later than the third day after.",
+   "keywords": [
+    "zeitarbeit ohne erlaubnis",
+    "temp agency without permit",
+    "festhaltenserklärung",
+    "leiharbeit illegal erlaubnis fehlt",
+    "9 abs 1 nr 1 aüg",
+    "agency has no licence contract void"
+   ],
+   "source": "https://www.gesetze-im-internet.de/a_g/__9.html"
+  },
+  "temp_worker_deemed_employed_by_client_if_agency_contract_void": {
+   "area": "work",
+   "law": "§ 10 Abs. 1 AÜG",
+   "title": "If the agency contract is void, you are treated as employed directly by the client company",
+   "summary": "If the contract between the temp agency and the worker is void under § 9 AÜG, an employment relationship is deemed to exist between the client company (Entleiher) and the worker, from the planned start (or from when the invalidity arises). The agreed working hours apply, the rest follows the client's rules, and the worker is entitled to at least the pay agreed with the agency.",
+   "keywords": [
+    "fiktives arbeitsverhältnis entleiher",
+    "deemed employment client company temp",
+    "leiharbeitnehmer wird arbeitnehmer des kunden",
+    "agency contract invalid employed by client",
+    "10 abs 1 aüg",
+    "entleiher arbeitsverhältnis unwirksamer vertrag"
+   ],
+   "source": "https://www.gesetze-im-internet.de/a_g/__10.html"
+  },
+  "temp_worker_can_ask_client_for_pay_and_conditions_of_comparable_staff": {
+   "area": "work",
+   "law": "§ 13 AÜG",
+   "title": "As a temp agency worker you can ask the client company about the main working conditions, including pay, of comparable staff",
+   "summary": "A temporary agency worker can ask the client company (Entleiher) for information about the essential working conditions, including pay, that apply in its business to a comparable employee. This does not apply where the exception in § 8 Abs. 2 and § 8 Abs. 4 Satz 2 AÜG is met.",
+   "keywords": [
+    "auskunftsanspruch leiharbeitnehmer",
+    "temp worker ask client pay information",
+    "vergleichbarer arbeitnehmer entgelt auskunft",
+    "leiharbeit gehalt stammbelegschaft erfragen",
+    "13 aüg",
+    "equal pay information agency worker",
+    "comparable staff at the client company"
+   ],
+   "source": "https://www.gesetze-im-internet.de/a_g/__13.html"
+  },
+  "equal_or_equivalent_work_may_not_be_paid_less_because_of_sex": {
+   "area": "work",
+   "law": "§ 7 EntgTranspG",
+   "title": "For equal or equivalent work, you may not be paid less because of your sex",
+   "summary": "In employment relationships, equal or equivalent work may not be paid with lower pay because of the employee's sex than is agreed or paid to an employee of the other sex for it.",
+   "keywords": [
+    "entgeltgleichheitsgebot",
+    "gender pay gap law germany",
+    "gleiche arbeit gleiches entgelt geschlecht",
+    "7 entgtranspg",
+    "paid less than male colleague",
+    "wegen meines geschlechts weniger lohn"
+   ],
+   "source": "https://www.gesetze-im-internet.de/entgtranspg/__7.html"
+  },
+  "lower_pay_because_of_pregnancy_or_maternity_is_direct_pay_discrimination": {
+   "area": "work",
+   "law": "§ 3 Abs. 2 EntgTranspG",
+   "title": "Paying a woman less because of pregnancy or motherhood counts as direct pay discrimination",
+   "summary": "Direct pay discrimination exists when an employee receives lower pay than a person of the other sex doing equal or equivalent work. The Entgelttransparenzgesetz states that lower pay for a woman because of pregnancy or maternity also counts as direct discrimination.",
+   "keywords": [
+    "lohn kürzen schwangerschaft diskriminierung",
+    "pay cut because of pregnancy",
+    "entgeltdiskriminierung mutterschaft",
+    "less pay after maternity",
+    "3 abs 2 entgtranspg",
+    "unmittelbare entgeltbenachteiligung"
+   ],
+   "source": "https://www.gesetze-im-internet.de/entgtranspg/__3.html"
+  },
+  "neutral_pay_rules_that_hit_one_sex_are_indirect_discrimination_unless_justified": {
+   "area": "work",
+   "law": "§ 3 Abs. 3 EntgTranspG",
+   "title": "Pay rules that look neutral but particularly disadvantage one sex are indirect discrimination unless objectively justified",
+   "summary": "Indirect pay discrimination exists where apparently neutral rules, criteria or procedures can particularly disadvantage persons of one sex in pay. It does not exist if they are objectively justified by a legitimate aim and the means are appropriate and necessary. Labour-market, performance and work-result criteria can justify different pay if proportionality is respected.",
+   "keywords": [
+    "mittelbare entgeltdiskriminierung",
+    "indirect pay discrimination",
+    "scheinbar neutrale regelung entgelt",
+    "pay criteria disadvantage women",
+    "3 abs 3 entgtranspg",
+    "teilzeit lohn mittelbare benachteiligung geschlecht"
+   ],
+   "source": "https://www.gesetze-im-internet.de/entgtranspg/__3.html"
+  },
+  "employer_need_not_notify_changes_that_come_from_law_or_collective_agreement": {
+   "area": "work",
+   "law": "§ 3 Abs. 1 Satz 3 NachwG",
+   "title": "Your employer does not have to notify you in writing of changes that come from a statute, collective agreement or works agreement",
+   "summary": "The duty to notify changes of essential contract terms in writing by the day they take effect does not apply to changes in statutory provisions governing the employment, collective agreements, works or service agreements, or church commission rules.",
+   "keywords": [
+    "änderung tarifvertrag nachweis",
+    "employer notify changes collective agreement",
+    "betriebsvereinbarung änderung mitteilen",
+    "no written notice law change",
+    "3 nachwg",
+    "nachweispflicht gesetzesänderung"
+   ],
+   "source": "https://www.gesetze-im-internet.de/nachwg/__3.html"
+  },
+  "written_amendment_contract_replaces_separate_notice_of_changes": {
+   "area": "work",
+   "law": "§ 3 Abs. 2 NachwG",
+   "title": "If you received a written amendment contract for the change, the employer need not send a separate notice",
+   "summary": "The employer's duty to notify a change in the essential contract terms lapses if the employee was given a written amendment contract covering the change. A text-form amendment contract sent under § 2 Abs. 1 Satz 2 also suffices, except in the cases of § 2 Abs. 1 Satz 6.",
+   "keywords": [
+    "änderungsvertrag nachweis",
+    "amendment contract notification duty",
+    "vertragsänderung schriftlich nachweisgesetz",
+    "contract change written agreement employer",
+    "3 abs 2 nachwg",
+    "textform änderungsvertrag",
+    "signed addendum for my new hours",
+    "schriftlichen änderungsvertrag bekommen"
+   ],
+   "source": "https://www.gesetze-im-internet.de/nachwg/__3.html"
+  },
+  "dismissal_unjustified_if_retraining_or_changed_terms_could_keep_you": {
+   "area": "work",
+   "law": "§ 1 Abs. 2 Satz 2 und 3 KSchG",
+   "title": "A dismissal can also be socially unjustified if the works council objected and you could stay after reasonable retraining or on changed terms that you agree to",
+   "summary": "Under the dismissal protection law, a dismissal is also socially unjustified if the works council (in a private-sector business) or the staff council (in the public sector) objected in writing in time, and the employee could continue working after reasonable retraining or further training, or under changed working conditions to which the employee has agreed (Abs. 2 Satz 2 and 3).",
+   "keywords": [
+    "umschulung statt kündigung",
+    "retraining instead of dismissal",
+    "weiterbeschäftigung geänderte bedingungen",
+    "dismissal retraining possible",
+    "1 abs 2 satz 3 kschg",
+    "kündigung ultima ratio weiterbildung",
+    "offer retraining before he can dismiss me",
+    "weiterbeschäftigung nach umschulung möglich"
+   ],
+   "source": "https://www.gesetze-im-internet.de/kschg/__1.html"
+  },
+  "employees_inviting_to_works_meeting_or_election_protected_from_dismissal": {
+   "area": "work",
+   "law": "§ 15 Abs. 3a KSchG",
+   "title": "If you invite colleagues to a meeting to elect a works council, you are protected from dismissal until the election result",
+   "summary": "An employee who invites to a works meeting to elect an election committee, or who applies for the appointment of one, cannot be dismissed from the invitation or application until the election result is announced, except for good cause. Protection covers the first six employees named in an invitation and the first three named in an application. If no works council is elected, it lasts three months from the invitation or application.",
+   "keywords": [
+    "betriebsrat gründen kündigungsschutz",
+    "invite to works council election dismissal protection",
+    "einladung betriebsversammlung kündigungsschutz",
+    "start a works council protected",
+    "15 abs 3a kschg",
+    "wahlvorstand antrag kündigung"
+   ],
+   "source": "https://www.gesetze-im-internet.de/kschg/__15.html"
   }
  },
  "free_help": {
