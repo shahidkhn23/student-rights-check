@@ -29741,6 +29741,622 @@
     "berufungszulassung begründung zwei monate"
    ],
    "source": "https://www.gesetze-im-internet.de/vwgo/__124a.html"
+  },
+  "photo_of_you_published_needs_your_consent": {
+   "area": "data",
+   "law": "§ 22 Satz 1 KUG",
+   "title": "Someone wants to publish a picture of you: they generally need your consent first",
+   "summary": "Under the Kunsturhebergesetz, portraits (Bildnisse) may be distributed or publicly displayed only with the consent of the person shown. The exceptions are in § 23 KUG.",
+   "keywords": [
+    "photo of me on instagram without asking",
+    "foto von mir ohne einverständnis veröffentlichen",
+    "recht am eigenen bild",
+    "bildnis verbreiten einwilligung",
+    "22 kug"
+   ],
+   "source": "https://www.gesetze-im-internet.de/kunsturhg/__22.html"
+  },
+  "photo_consent_presumed_if_you_were_paid": {
+   "area": "data",
+   "law": "§ 22 Satz 2 KUG",
+   "title": "If you were paid to be photographed, your consent to publication is presumed",
+   "summary": "If the person shown received payment for posing, the law presumes in case of doubt that they consented to the picture being distributed or displayed. This is a presumption about consent, not a blanket permission for every use.",
+   "keywords": [
+    "paid for a photo shoot",
+    "bezahlt für fotoshooting",
+    "fotoshooting gegen bezahlung",
+    "tfp fotoshooting rechte",
+    "kug 22 satz 2 entlohnung"
+   ],
+   "source": "https://www.gesetze-im-internet.de/kunsturhg/__22.html"
+  },
+  "photo_of_deceased_relatives_consent_ten_years": {
+   "area": "data",
+   "law": "§ 22 Satz 3, 4 KUG",
+   "title": "Pictures of a person who has died: relatives must consent until 10 years after the death",
+   "summary": "After the person shown has died, the consent of their relatives is needed for publishing the portrait until 10 years after the death. Relatives are the surviving spouse or registered partner and the children; if there are none, the parents.",
+   "keywords": [
+    "picture of my deceased uncle",
+    "foto eines verstorbenen veröffentlichen",
+    "bildnis nach dem tod zehn jahre",
+    "10 jahre nach tod recht am bild",
+    "22 satz 3 kug"
+   ],
+   "source": "https://www.gesetze-im-internet.de/kunsturhg/__22.html"
+  },
+  "photo_exception_public_figure_contemporary_history": {
+   "area": "data",
+   "law": "§ 23 Abs. 1 Nr. 1 KUG",
+   "title": "Pictures from contemporary history can be published without consent",
+   "summary": "Portraits from the sphere of contemporary history (Zeitgeschichte) may be distributed and displayed without the consent required by § 22 KUG. § 23 Abs. 2 limits this where a legitimate interest of the person shown is violated.",
+   "keywords": [
+    "picture of a politician without asking",
+    "person der zeitgeschichte foto",
+    "bild aus dem bereich der zeitgeschichte",
+    "foto von prominenten ohne einwilligung",
+    "23 abs 1 nr 1 kug"
+   ],
+   "source": "https://www.gesetze-im-internet.de/kunsturhg/__23.html"
+  },
+  "photo_exception_bystander_in_landscape_or_place": {
+   "area": "data",
+   "law": "§ 23 Abs. 1 Nr. 2 KUG",
+   "title": "If you only appear as incidental in a picture of a place, no consent is needed",
+   "summary": "No consent is needed to publish an image on which people appear only as incidental figures next to a landscape or other location (Beiwerk). The exception does not apply if the person is the actual subject, and § 23 Abs. 2 still protects legitimate interests.",
+   "keywords": [
+    "background of a tourist photo",
+    "zufällig auf einem landschaftsfoto",
+    "beiwerk neben landschaft foto",
+    "passant im hintergrund foto veröffentlichen",
+    "23 abs 1 nr 2 kug"
+   ],
+   "source": "https://www.gesetze-im-internet.de/kunsturhg/__23.html"
+  },
+  "photo_exception_assemblies_and_events": {
+   "area": "data",
+   "law": "§ 23 Abs. 1 Nr. 3 KUG",
+   "title": "Pictures of demonstrations, processions and similar gatherings can be published without consent",
+   "summary": "Images of assemblies, processions and similar events in which the people shown took part may be distributed and displayed without individual consent. The exception is limited by § 23 Abs. 2 if a legitimate interest of the person is violated.",
+   "keywords": [
+    "photos of a demonstration",
+    "fotos von einem umzug",
+    "versammlungen aufzüge bilder",
+    "festival crowd photo consent",
+    "23 abs 1 nr 3 kug"
+   ],
+   "source": "https://www.gesetze-im-internet.de/kunsturhg/__23.html"
+  },
+  "photo_exception_artistic_portraits_not_commissioned": {
+   "area": "data",
+   "law": "§ 23 Abs. 1 Nr. 4 KUG",
+   "title": "Uncommissioned portraits serving a higher artistic interest are exempt from the consent rule",
+   "summary": "Portraits that were not commissioned may be distributed or shown without consent if this serves a higher interest of art. This narrow exception is also subject to the limit in § 23 Abs. 2.",
+   "keywords": [
+    "street photography of strangers",
+    "kunstfotografie fremde",
+    "höheres interesse der kunst bildnis",
+    "art photo of strangers",
+    "23 abs 1 nr 4 kug"
+   ],
+   "source": "https://www.gesetze-im-internet.de/kunsturhg/__23.html"
+  },
+  "photo_exceptions_end_where_legitimate_interest_violated": {
+   "area": "data",
+   "law": "§ 23 Abs. 2 KUG",
+   "title": "Even when a photo exception applies, it ends if it violates your legitimate interests",
+   "summary": "The exceptions in § 23 Abs. 1 KUG do not cover distribution or display that violates a legitimate interest of the person shown or, after death, of their relatives. So an embarrassing or intrusive picture can still be challenged.",
+   "keywords": [
+    "berechtigtes interesse verletzt foto",
+    "embarrassing photo of me published exception",
+    "bildnis ausnahme schranke",
+    "photo violates my interests",
+    "23 abs 2 kug"
+   ],
+   "source": "https://www.gesetze-im-internet.de/kunsturhg/__23.html"
+  },
+  "authorities_may_use_pictures_for_justice_and_security": {
+   "area": "data",
+   "law": "§ 24 KUG",
+   "title": "Authorities may reproduce and publish pictures of people for justice and public safety without consent",
+   "summary": "Authorities may copy, distribute and publicly display portraits for the purposes of the administration of justice and public security. The rightholder, the person shown or their relatives do not need to consent.",
+   "keywords": [
+    "fahndungsfoto ohne einwilligung",
+    "police wanted photo consent",
+    "behörde bildnis öffentliche sicherheit",
+    "rechtspflege bildnisse vervielfältigen",
+    "24 kug"
+   ],
+   "source": "https://www.gesetze-im-internet.de/kunsturhg/__24.html"
+  },
+  "unlawful_publication_of_photo_up_to_one_year": {
+   "area": "data",
+   "law": "§ 33 Abs. 1 KUG",
+   "title": "Publishing a picture of someone against §§ 22 and 23 KUG can be punished with up to one year in prison",
+   "summary": "Anyone who distributes or publicly displays a portrait in breach of §§ 22 and 23 KUG faces imprisonment of up to one year or a fine.",
+   "keywords": [
+    "posting someone's picture without consent criminal",
+    "strafe für ein foto ohne einwilligung",
+    "strafe verbreiten bildnis ohne einwilligung",
+    "33 kug",
+    "kunsturhebergesetz strafbar"
+   ],
+   "source": "https://www.gesetze-im-internet.de/kunsturhg/__33.html"
+  },
+  "photo_offence_only_prosecuted_on_complaint": {
+   "area": "data",
+   "law": "§ 33 Abs. 2 KUG",
+   "title": "Unlawful photo publication is prosecuted only if the person shown files a complaint",
+   "summary": "The offence under § 33 KUG is prosecuted only on application (Antrag), so in practice the person shown has to file a criminal complaint themselves.",
+   "keywords": [
+    "strafantrag foto veröffentlicht",
+    "strafantrag wegen veröffentlichung meines bildes",
+    "antragsdelikt recht am eigenen bild",
+    "file complaint photo published",
+    "33 abs 2 kug"
+   ],
+   "source": "https://www.gesetze-im-internet.de/kunsturhg/__33.html"
+  },
+  "impressum_must_include_email_address": {
+   "area": "consumer",
+   "law": "§ 5 Abs. 1 Nr. 2 DDG",
+   "title": "A commercial website's Impressum must give an email address for quick contact",
+   "summary": "The legal notice of a commercial digital service must contain contact details that allow quick electronic contact and direct communication, including an email address.",
+   "keywords": [
+    "impressum email adresse pflicht",
+    "impressum without email address",
+    "kontaktdaten schnelle elektronische kontaktaufnahme",
+    "5 abs 1 nr 2 ddg",
+    "impressum kontaktformular reicht nicht"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ddg/__5.html"
+  },
+  "impressum_name_and_address_of_provider": {
+   "area": "consumer",
+   "law": "§ 5 Abs. 1 Nr. 1 DDG",
+   "title": "The Impressum must name the provider and give a postal address; companies also state legal form and representatives",
+   "summary": "Providers must state their name and the address of their establishment. For legal entities this also includes the legal form and the authorised representatives, and share capital if it is disclosed.",
+   "keywords": [
+    "impressum name und anschrift",
+    "impressum postal address required",
+    "anschrift niederlassung impressum",
+    "vertretungsberechtigter impressum gmbh",
+    "5 abs 1 nr 1 ddg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ddg/__5.html"
+  },
+  "impressum_register_and_vat_id": {
+   "area": "consumer",
+   "law": "§ 5 Abs. 1 Nr. 4, 6 DDG",
+   "title": "Impressum: register entry and VAT ID must be stated if the provider has them",
+   "summary": "A provider entered in a commercial or similar register must give the register and its registration number. A VAT ID number or business ID number must be stated if the provider has one.",
+   "keywords": [
+    "impressum handelsregister nummer",
+    "impressum umsatzsteuer-id",
+    "vat id in impressum",
+    "registernummer impressum pflicht",
+    "5 abs 1 nr 6 ddg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ddg/__5.html"
+  },
+  "impressum_missing_fine_up_to_50000": {
+   "area": "consumer",
+   "law": "§ 33 Abs. 2 Nr. 1, Abs. 6 Nr. 3 DDG",
+   "title": "A missing or incomplete Impressum can be fined with up to 50,000 euro",
+   "summary": "Intentionally or negligently failing to keep the required § 5 information available, or giving it incorrectly or incompletely, is an administrative offence under the DDG. The maximum fine is 50,000 euro.",
+   "keywords": [
+    "fine for missing impressum",
+    "bußgeld fehlendes impressum",
+    "impressum bußgeld 50000 euro",
+    "impressumspflicht verstoß strafe",
+    "33 ddg bußgeld"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ddg/__33.html"
+  },
+  "ads_must_be_recognisable_as_advertising_online": {
+   "area": "consumer",
+   "law": "§ 6 Abs. 1 Nr. 1, 2 DDG",
+   "title": "Online advertising must be clearly recognisable as advertising and show who is behind it",
+   "summary": "For commercial communications in digital services, providers must ensure that they are clearly recognisable as such and that the person on whose behalf they are made is clearly identifiable.",
+   "keywords": [
+    "werbung muss erkennbar sein",
+    "hidden advertising online must be labelled",
+    "schleichwerbung kennzeichnung ddg",
+    "commercial communication clearly recognisable",
+    "6 abs 1 ddg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ddg/__6.html"
+  },
+  "online_promotions_and_prize_draws_clear_conditions": {
+   "area": "consumer",
+   "law": "§ 6 Abs. 1 Nr. 3, 4 DDG",
+   "title": "Online discounts, gifts and prize draws must be recognisable and their conditions easy to find",
+   "summary": "Sales promotions such as discounts, premiums and gifts, and promotional prize draws or games, must be clearly recognisable as such. Their conditions must be easy to access and stated clearly and unambiguously.",
+   "keywords": [
+    "gewinnspiel teilnahmebedingungen online",
+    "prize draw conditions easy to access",
+    "rabattaktion bedingungen klar",
+    "online giveaway rules required",
+    "6 abs 1 nr 4 ddg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ddg/__6.html"
+  },
+  "promotional_email_must_not_hide_sender_in_header": {
+   "area": "consumer",
+   "law": "§ 6 Abs. 2 DDG",
+   "title": "Promotional emails may not disguise the sender or the advertising nature in the header or subject line",
+   "summary": "In commercial emails, neither the sender nor the commercial nature of the message may be concealed or disguised in the header or subject line. Concealment exists where the header or subject line is deliberately designed so that the recipient gets no or misleading information about this before reading the content.",
+   "keywords": [
+    "werbe-mail betreff verschleiert absender",
+    "spam email fake subject line",
+    "absender verschleiern kommerzielle kommunikation",
+    "email header disguised sender advertising",
+    "6 abs 2 ddg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ddg/__6.html"
+  },
+  "disguised_promotional_email_fine_up_to_300000": {
+   "area": "consumer",
+   "law": "§ 33 Abs. 1, Abs. 6 Nr. 1 DDG",
+   "title": "Disguising the sender or advertising nature of a promotional email can be fined up to 300,000 euro",
+   "summary": "Intentionally concealing or disguising the sender or the commercial character of an email contrary to § 6 Abs. 2 Satz 1 DDG is an administrative offence. The maximum fine is 300,000 euro.",
+   "keywords": [
+    "bußgeld verschleierte werbe-mail",
+    "fine for disguised advertising email",
+    "300000 euro bußgeld ddg",
+    "spam mail strafe absender verschleiert",
+    "33 abs 1 ddg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ddg/__33.html"
+  },
+  "wlan_provider_cannot_be_forced_to_require_password": {
+   "area": "consumer",
+   "law": "§ 7 Abs. 2 DDG",
+   "title": "Offering WLAN: authorities cannot require you to register users, use a password or permanently shut it down",
+   "summary": "Providers who give users internet access over a wireless local network cannot be required by an authority to collect users' data before granting access, to require a password, or to permanently stop the service. They may do so voluntarily.",
+   "keywords": [
+    "offene wlan betreiber passwort pflicht",
+    "free wifi operator must require password",
+    "wlan registrierung nutzer behörde",
+    "freifunk betreiber verpflichtung",
+    "7 abs 2 ddg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ddg/__7.html"
+  },
+  "wlan_provider_not_liable_for_damages_by_users": {
+   "area": "consumer",
+   "law": "§ 7 Abs. 3 DDG",
+   "title": "If your open WLAN is used for unlawful acts, you are generally not liable for damages or removal",
+   "summary": "A provider who is not liable under Article 4 of the Digital Services Act cannot be held liable for damages, removal or an injunction over a user's unlawful act, and not for the costs of enforcing such claims. This does not apply if the provider deliberately cooperates with the user.",
+   "keywords": [
+    "störerhaftung wlan",
+    "guest used my wifi for illegal download liable",
+    "haftung offenes wlan schadensersatz",
+    "wlan betreiber haftet nicht",
+    "7 abs 3 ddg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ddg/__7.html"
+  },
+  "existing_customer_email_ads_four_conditions": {
+   "area": "consumer",
+   "law": "§ 7 Abs. 3 UWG",
+   "title": "Advertising emails without consent to existing customers: only if all four conditions are met",
+   "summary": "A business may email advertising for its own similar goods or services without prior consent only if it got the address in connection with a sale, the customer has not objected, and the customer was told clearly, at collection and at every use, that they can object at any time at no cost beyond basic transmission rates.",
+   "keywords": [
+    "bestandskunden werbung per email",
+    "email advertising to existing customers conditions",
+    "werbe-mail ohne einwilligung ähnliche waren",
+    "opt-out hinweis bei jeder email",
+    "7 abs 3 uwg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/uwg_2004/__7.html"
+  },
+  "fax_and_robocall_ads_need_prior_consent": {
+   "area": "consumer",
+   "law": "§ 7 Abs. 2 Nr. 2 UWG",
+   "title": "Advertising by fax, automatic calling machine or email needs prior express consent (narrow exception for email to existing customers)",
+   "summary": "Advertising using an automatic calling machine, a fax or electronic mail is always treated as an unacceptable nuisance unless the addressee gave prior express consent. For email there is a narrow exception for existing customers in § 7 Abs. 3 UWG.",
+   "keywords": [
+    "werbung per fax einwilligung",
+    "robocall advertising consent",
+    "automatische anrufmaschine werbung",
+    "werbefax ohne einwilligung",
+    "7 abs 2 nr 2 uwg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/uwg_2004/__7.html"
+  },
+  "advertising_message_needs_working_unsubscribe_address": {
+   "area": "consumer",
+   "law": "§ 7 Abs. 2 Nr. 3 Buchst. c UWG",
+   "title": "Advertising messages must offer a valid address to stop them, at no more than basic rates",
+   "summary": "An advertising message counts as an unacceptable nuisance if there is no valid address to which you can send a request to stop such messages, or if using that address costs more than the basic transmission rates.",
+   "keywords": [
+    "abbestellen von werbung kostet mehr als basistarife",
+    "no unsubscribe address in advertising message",
+    "abbestellen nur gegen gebühr",
+    "unsubscribe must be free",
+    "7 abs 2 nr 3 uwg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/uwg_2004/__7.html"
+  },
+  "phone_ads_to_businesses_need_at_least_presumed_consent": {
+   "area": "consumer",
+   "law": "§ 7 Abs. 2 Nr. 1 UWG",
+   "title": "Advertising calls to businesses or self-employed people need at least presumed consent",
+   "summary": "For phone advertising to consumers prior express consent is required. For other market participants, such as businesses and the self-employed, a call is unacceptable without at least presumed consent (mutmaßliche Einwilligung).",
+   "keywords": [
+    "werbeanruf gewerbetreibende mutmaßliche einwilligung",
+    "cold call to freelancer presumed consent",
+    "telefonwerbung unternehmer",
+    "werbeanruf selbstständige",
+    "7 abs 2 nr 1 uwg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/uwg_2004/__7.html"
+  },
+  "recording_private_conversation_up_to_three_years": {
+   "area": "data",
+   "law": "§ 201 Abs. 1 Nr. 1 StGB",
+   "title": "Secretly recording someone's private spoken words can mean up to three years in prison",
+   "summary": "Anyone who, without authorisation, records another person's non-public spoken words on a sound recording is punishable with imprisonment of up to three years or a fine.",
+   "keywords": [
+    "secretly recording a conversation illegal",
+    "heimlich gespräch aufnehmen strafbar",
+    "tonaufnahme ohne einwilligung",
+    "record phone call without permission germany",
+    "201 abs 1 stgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stgb/__201.html"
+  },
+  "using_or_sharing_secret_recording_punishable": {
+   "area": "data",
+   "law": "§ 201 Abs. 1 Nr. 2 StGB",
+   "title": "Using or passing on a recording made without authorisation is punishable too",
+   "summary": "Anyone who uses a recording of another person's non-public words made in this way, or makes it available to a third party, faces up to three years in prison or a fine.",
+   "keywords": [
+    "send secret recording to others",
+    "weitergabe heimliche tonaufnahme",
+    "audio recording shared without consent",
+    "tonaufnahme zugänglich machen strafbar",
+    "201 abs 1 nr 2 stgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stgb/__201.html"
+  },
+  "eavesdropping_with_device_up_to_three_years": {
+   "area": "data",
+   "law": "§ 201 Abs. 2 Satz 1 Nr. 1 StGB",
+   "title": "Listening in on private words with an eavesdropping device is punishable",
+   "summary": "Anyone who without authorisation uses a listening device to eavesdrop on another person's non-public words that were not meant for them faces up to three years in prison or a fine. The attempt is punishable.",
+   "keywords": [
+    "bugging a room illegal",
+    "put a bug in my flatmate's room",
+    "wanze in wohnung",
+    "abhören mit abhörgerät strafbar",
+    "201 abs 2 stgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stgb/__201.html"
+  },
+  "publishing_secret_recording_only_punishable_if_harmful": {
+   "area": "data",
+   "law": "§ 201 Abs. 2 Satz 1 Nr. 2, Satz 2, 3 StGB",
+   "title": "Publishing a secret recording is punishable if it can harm someone, unless it protects overriding public interests",
+   "summary": "Publicly disclosing words recorded or overheard in breach of § 201 is punishable only if the disclosure is suitable to harm another person's legitimate interests. It is not unlawful if it is made to protect overriding public interests.",
+   "keywords": [
+    "secret recording published public interest",
+    "veröffentlichung heimliche aufnahme überwiegendes öffentliches interesse",
+    "whistleblower recording legal",
+    "aufnahme veröffentlichen berechtigte interessen",
+    "201 abs 2 nr 2 stgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stgb/__201.html"
+  },
+  "filming_someone_helpless_up_to_two_years": {
+   "area": "data",
+   "law": "§ 201a Abs. 1 Nr. 2 StGB",
+   "title": "Filming or photographing a helpless person and violating their private sphere can mean up to two years in prison",
+   "summary": "Anyone who without authorisation makes or transmits an image showing another person's helplessness, and thereby violates that person's highly personal sphere of life, is punishable with imprisonment of up to two years or a fine.",
+   "keywords": [
+    "foto von hilfloser person machen",
+    "filming a helpless person who collapsed",
+    "bilder hilflose person strafbar",
+    "hilflosigkeit abbilden",
+    "201a abs 1 nr 2 stgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stgb/__201a.html"
+  },
+  "sharing_a_damaging_picture_of_someone_up_to_two_years": {
+   "area": "data",
+   "law": "§ 201a Abs. 2 StGB",
+   "title": "Sharing a picture that can considerably harm someone's reputation can be punishable",
+   "summary": "Anyone who without authorisation makes accessible to a third party an image of another person that is suitable to considerably harm that person's reputation faces up to two years in prison or a fine (same penalty as Abs. 1). The same applies to such images of deceased persons.",
+   "keywords": [
+    "embarrassing picture shared with others",
+    "bild verbreiten ansehen erheblich schädigen",
+    "rachefotos teilen strafbar",
+    "damaging photo reputation shared",
+    "201a abs 2 stgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stgb/__201a.html"
+  },
+  "nude_pictures_of_minors_buying_for_payment_201a": {
+   "area": "data",
+   "law": "§ 201a Abs. 3 StGB",
+   "title": "Producing, offering or buying nude images of a person under 18 for payment is punishable",
+   "summary": "Anyone who produces or offers an image showing the nudity of a person under 18 in order to procure it for a third party for payment, or who procures such an image for themselves or a third party for payment, faces up to two years in prison or a fine.",
+   "keywords": [
+    "nacktbilder minderjähriger gegen bezahlung",
+    "buying nude pictures of a minor",
+    "nacktbild unter 18 kaufen",
+    "paid nude pictures under 18",
+    "201a abs 3 stgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stgb/__201a.html"
+  },
+  "image_offences_exception_for_art_science_reporting": {
+   "area": "data",
+   "law": "§ 201a Abs. 4 StGB",
+   "title": "Some image offences do not apply to acts serving art, science, teaching or reporting; photos inside a home are not covered by this exception",
+   "summary": "§ 201a Abs. 4 StGB exempts acts carried out in the exercise of predominant legitimate interests, such as art, science, research, teaching or reporting on current events, from Abs. 1 Nr. 2 and 3, Abs. 2 and Abs. 3. Abs. 1 Nr. 1 (images in a home or protected space) is not listed.",
+   "keywords": [
+    "ausnahme berichterstattung 201a",
+    "exception for journalism image offence",
+    "kunst wissenschaft bildaufnahme ausnahme",
+    "201a abs 4 stgb",
+    "predominant legitimate interests photo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stgb/__201a.html"
+  },
+  "upskirting_photos_up_to_two_years": {
+   "area": "data",
+   "law": "§ 184k Abs. 1 StGB",
+   "title": "Upskirting and secret photos of intimate body parts: up to two years in prison",
+   "summary": "Anyone who intentionally or knowingly and without authorisation photographs or films another person's genitals, buttocks or female breast, or underwear covering them, where these areas are protected from view, faces up to two years in prison or a fine. Using or passing on such images is punishable too.",
+   "keywords": [
+    "upskirting strafbar",
+    "upskirting a crime in germany",
+    "unter den rock fotografieren",
+    "secret photo of intimate body parts",
+    "184k stgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stgb/__184k.html"
+  },
+  "upskirting_prosecuted_on_complaint_or_public_interest": {
+   "area": "data",
+   "law": "§ 184k Abs. 2 StGB",
+   "title": "Upskirting is prosecuted on the victim's complaint, or if prosecutors see a special public interest",
+   "summary": "Offences under § 184k StGB are prosecuted only on the victim's complaint. The prosecuting authority may also act without a complaint if it considers intervention necessary because of a special public interest.",
+   "keywords": [
+    "strafantrag upskirting",
+    "upskirting complaint victim",
+    "besonderes öffentliches interesse upskirting",
+    "184k abs 2 stgb",
+    "anzeige intimaufnahme"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stgb/__184k.html"
+  },
+  "opening_someone_elses_sealed_letter_up_to_one_year": {
+   "area": "data",
+   "law": "§ 202 Abs. 1 StGB",
+   "title": "Opening a sealed letter that is not meant for you can mean up to one year in prison",
+   "summary": "Anyone who without authorisation opens a sealed letter or other sealed document not meant for them, or learns its contents using technical means without opening it, faces up to one year in prison or a fine. This applies only if the act is not already punishable under § 206 StGB.",
+   "keywords": [
+    "opening my flatmate's post",
+    "fremden brief öffnen strafbar",
+    "briefgeheimnis verletzung",
+    "open someone else's letter illegal",
+    "202 abs 1 stgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stgb/__202.html"
+  },
+  "intercepting_data_with_technical_means_up_to_two_years": {
+   "area": "data",
+   "law": "§ 202b StGB",
+   "title": "Intercepting someone's non-public data transmissions with technical means: up to two years",
+   "summary": "Anyone who without authorisation uses technical means to obtain data not meant for them from a non-public data transmission, or from the electromagnetic emissions of a data processing system, faces up to two years in prison or a fine. A heavier penalty under another provision takes precedence.",
+   "keywords": [
+    "abfangen von daten strafbar",
+    "sniffing wlan traffic illegal",
+    "intercept data transmission",
+    "mitlesen datenübertragung",
+    "202b stgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stgb/__202b.html"
+  },
+  "passwords_and_hacking_tools_preparing_offence_up_to_two_years": {
+   "area": "data",
+   "law": "§ 202c Abs. 1 StGB",
+   "title": "Selling or sharing passwords or hacking programs to prepare data crimes can mean up to two years in prison",
+   "summary": "Anyone who prepares data espionage (§ 202a) or data interception (§ 202b) by producing, obtaining, selling, passing on, distributing or otherwise making accessible passwords or other security codes that give access to data, or computer programs whose purpose is such an offence, faces up to two years in prison or a fine.",
+   "keywords": [
+    "selling stolen passwords",
+    "hackertools verkaufen strafbar",
+    "passwörter weitergeben vorbereiten ausspähen",
+    "hacking program distribute illegal",
+    "202c stgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stgb/__202c.html"
+  },
+  "stalking_using_your_data_for_orders_or_contacts": {
+   "area": "data",
+   "law": "§ 238 Abs. 1 Nr. 3 StGB",
+   "title": "Ordering goods in your name or getting others to contact you with your data can count as stalking",
+   "summary": "Repeatedly misusing a person's personal data to order goods or services in their name, or to make third parties contact them, is one of the listed forms of stalking in § 238 Abs. 1 StGB, if it is suitable to significantly impair the victim's way of life. The penalty is up to three years or a fine.",
+   "keywords": [
+    "someone orders goods in my name harassment",
+    "bestellungen in meinem namen stalking",
+    "fake dating profile with my data",
+    "personenbezogene daten missbrauchen nachstellung",
+    "238 abs 1 nr 3 stgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stgb/__238.html"
+  },
+  "stalking_spreading_images_or_fake_content_in_your_name": {
+   "area": "data",
+   "law": "§ 238 Abs. 1 Nr. 6, 7 StGB",
+   "title": "Spreading your picture, or degrading content falsely presented as yours, can count as stalking",
+   "summary": "Repeatedly distributing or publicly displaying an image of the victim or a close person, or degrading content falsely presented as written by the victim, are listed forms of stalking in § 238 Abs. 1 StGB when they are suitable to significantly impair the victim's way of life.",
+   "keywords": [
+    "fake profile in my name humiliating posts",
+    "bilder von mir verbreiten nachstellung",
+    "cyberstalking posts as me",
+    "inhalte unter meinem namen herabsetzend",
+    "238 abs 1 nr 7 stgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stgb/__238.html"
+  },
+  "stalking_serious_cases_three_months_to_five_years": {
+   "area": "data",
+   "law": "§ 238 Abs. 2 StGB",
+   "title": "Serious stalking cases carry three months to five years in prison",
+   "summary": "In particularly serious cases of stalking under § 238 Abs. 1 Nr. 1 to 7 the penalty is three months to five years. This is typically so if the offender causes physical harm to the victim, a relative or a close person, puts them in danger of death or serious health damage, stalks the victim through many acts over at least six months, or the offender is over 21 and the victim under 16 (among other listed examples).",
+   "keywords": [
+    "stalking besonders schwerer fall",
+    "stalking for more than six months penalty",
+    "nachstellung mindestens sechs monate",
+    "stalking victim under 16",
+    "238 abs 2 stgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stgb/__238.html"
+  },
+  "minors_data_from_age_checks_not_for_commercial_use": {
+   "area": "data",
+   "law": "§ 20 TDDDG",
+   "title": "Data about minors collected for youth protection, e.g. age checks, may not be used for commercial purposes",
+   "summary": "If a digital service provider collected personal data of minors to protect young people, for example through age verification, or got it otherwise, it may not process that data for commercial purposes.",
+   "keywords": [
+    "altersverifikation daten kommerziell nutzen",
+    "age verification data commercial use",
+    "daten minderjähriger kommerzielle zwecke",
+    "jugendschutz daten verarbeiten",
+    "20 tdddg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ttdsg/__20.html"
+  },
+  "digital_services_anonymous_or_pseudonymous_use": {
+   "area": "consumer",
+   "law": "§ 19 Abs. 2 TDDDG",
+   "title": "Providers of digital services must allow anonymous or pseudonymous use where technically possible and reasonable",
+   "summary": "Providers must enable the use of digital services, and payment for them, anonymously or under a pseudonym if this is technically possible and reasonable. Users must be told about this option.",
+   "keywords": [
+    "anonym im internet nutzen anspruch",
+    "use a pseudonym on a platform",
+    "pseudonyme nutzung digitaler dienste",
+    "klarnamenpflicht pseudonym",
+    "19 abs 2 tdddg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ttdsg/__19.html"
+  },
+  "digital_services_users_can_end_use_at_any_time": {
+   "area": "consumer",
+   "law": "§ 19 Abs. 1 TDDDG",
+   "title": "Providers must let you end your use of a digital service at any time and protect it from third-party access",
+   "summary": "Providers of digital services must use technical and organisational measures so that users can end their use of the service at any time and can use it protected against access by third parties.",
+   "keywords": [
+    "jederzeit nutzung beenden digitaler dienst",
+    "protect my use of service from third parties",
+    "technische vorkehrungen digitale dienste",
+    "anbieter schutz vor zugriff dritter",
+    "19 abs 1 tdddg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ttdsg/__19.html"
   }
  },
  "free_help": {
