@@ -27,7 +27,7 @@ Lawyers are expensive. Free advice exists (Mieterverein, Verbraucherzentrale, th
 
 ## What it covers
 
-There are 1,200 verified rules across 10 areas of student life. `python -m rightscheck topics` lists them all.
+There are 1,832 verified rules across 10 areas of student life. `python -m rightscheck topics` lists them all.
 
 | Area | Examples |
 |---|---|
@@ -91,7 +91,7 @@ I couldn't find a verified rule for this question, so I won't guess.
 flowchart LR
     Q[Question] --> R[Retrieval<br/>BM25 over rules<br/>EN + DE keywords]
     D[PDF / text] --> X[Extract text] --> C[Classify document] --> E[Rule engine<br/>clause + numbers]
-    R --> K[(Verified knowledge base<br/>1,200 rules · sources · dates)]
+    R --> K[(Verified knowledge base<br/>1,832 rules · sources · dates)]
     E --> K
     K --> O[Report / answer<br/>law · source · free help]
     O --> L[Optional LLM<br/>plain language, any language<br/>only from verified facts]
@@ -110,7 +110,7 @@ A wrong answer here can cost a student real money or an exam attempt, so I split
 
 `python -m rightscheck agent "<message>" [--file contract.pdf] [--trace]`
 
-In this mode the model decides what to do. It has two tools, both backed by the tested code above: `check_document` (red-flag checks on the attached document) and `search_rights` (the 1,200 verified rules). It can use both, for example check a lease, look up a related right and write a polite message to the landlord.
+In this mode the model decides what to do. It has two tools, both backed by the tested code above: `check_document` (red-flag checks on the attached document) and `search_rights` (the 1,832 verified rules). It can use both, for example check a lease, look up a related right and write a polite message to the landlord.
 
 This is a real run from 14 Nov 2026, shortened. I used an open-weight 120B model through a chat-completions API and started it from the "live run" workflow in GitHub Actions:
 
@@ -178,7 +178,7 @@ pytest                                                              # run the te
 
 ## Quality
 
-- 1,208 tests: every sample contract, number parsing, 1,172 real student questions in English and German, and the minimum wage switch on 1 Jan 2027.
+- 2,310 tests: every sample contract, number parsing, 2,278 real student questions in English and German, and the minimum wage switch on 1 Jan 2027.
 - A precision test: a fair contract (`samples/fairer_vertrag.txt`) must produce zero warnings, and an unrelated question must get no answer. A tool that warns about everything or answers everything is useless.
 - Integrity tests: every rule has an area, a source link and keywords, and every answer only contains text from the verified knowledge base.
 
@@ -189,6 +189,7 @@ pytest                                                              # run the te
 - [x] v0.3: 50 verified rules, 27 automatic contract checks
 - [x] v0.4: AI agent mode with tool calling and a code-enforced grounding check
 - [x] Grew the knowledge base to 1,200 rules in batches (each rule checked against its official source, each with a test question)
+- [x] Grew it to 1,832 rules in December 2026. Every new rule was checked twice against the official law text, once when it was written and once in a separate review; the review corrected 122 rules and dropped one before anything was merged
 - [ ] OCR so students can upload a photo of a letter
 - [ ] n8n workflow: upload → check → deadline into Google Calendar → reminder e-mail
 - [ ] Zapier version: forward a letter by e-mail, get the explanation back

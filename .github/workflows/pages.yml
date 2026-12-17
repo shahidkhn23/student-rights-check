@@ -27,7 +27,7 @@ jobs:
       - name: Build site
         run: |
           mkdir -p _site/py
-          cp web/index.html _site/
+          cp web/index.html web/hinweis.html _site/
           cp src/rightscheck/__init__.py src/rightscheck/rules.py src/rightscheck/report.py src/rightscheck/ask.py _site/py/
           cp knowledge_base/laws.json _site/py/
           cp samples/wg_mietvertrag.txt _site/py/sample_lease.txt

@@ -19,6 +19,20 @@ So "AI lawyer" is the wrong product. Student Rights Check is a legal information
 
 Values that change are stored with their validity year (minimum wage 2026/2027, Minijob limit 2026/2027). The engine picks the value valid on the day of the check. Planned but not yet enacted changes (e.g. the BAföG reform) are described as plans, not as law. `_meta.last_verified` is shown in every output. Before each release, every entry is checked again.
 
+## Extension checked on 2026-12-17
+
+632 rules were added, each checked against the official text of the paragraph it cites and then checked again in a separate review. The review corrected 122 of them (missing conditions, wrong Absatz, overstated titles) and dropped one. Laws covered in this round:
+
+- **Housing:** BGB §§ 535-580a, BetrKV, BMG (Wohnungsgeberbestätigung)
+- **Consumer:** BGB §§ 312-312k, 327-327u, 355-361, 433-479, 651a-651y, AGB law, limitation; TKG customer protection; KCanG; eKFV; PflVG
+- **Work:** BGB §§ 611a-630, EntgFG, JArbSchG, BetrVG, ArbStättV
+- **Money:** BAföG, EStG (Werbungskosten, tariff 2026, when a return is required), AFBG, StipG
+- **Health:** SGB V, SGB XI, BGB §§ 630a-630h
+- **International:** AufenthG, StAG, FreizügG/EU
+- **Exams (Bavaria):** BayHIG
+- **Data:** BDSG (with the note that § 4 BDSG does not apply to private camera operators, BVerwG 6 C 2.18 of 27.03.2019)
+- **Copyright and discrimination:** UrhG, AGG
+
 ## Sources checked on 2026-11-08
 
 **Exams (Bavaria)**
