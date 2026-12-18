@@ -32221,6 +32221,801 @@
     "236 abs 1 sgb v"
    ],
    "source": "https://www.gesetze-im-internet.de/sgb_5/__236.html"
+  },
+  "author_is_the_person_who_created_the_work": {
+   "area": "copyright",
+   "law": "§ 7 UrhG",
+   "title": "The author of a work is the person who actually created it",
+   "summary": "Under German copyright law the author is the creator of the work. The law ties authorship to the act of creating, so a person who only pays for, orders or organises a work is not its author by that fact alone.",
+   "keywords": [
+    "wer ist urheber",
+    "who is the author under copyright law",
+    "urheber ist der schöpfer",
+    "creator is the author",
+    "7 urhg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/urhg/__7.html"
+  },
+  "co_authors_if_contributions_cannot_be_used_separately": {
+   "area": "copyright",
+   "law": "§ 8 Abs. 1 UrhG",
+   "title": "Group project: you are co-authors if your parts cannot be used separately",
+   "summary": "If several people create a work together and their individual contributions cannot be exploited separately, they are co-authors (Miturheber) of the whole work. A work that is simply a collection of separately usable parts is a different situation.",
+   "keywords": [
+    "miturheber gemeinschaftliches werk",
+    "co-authors group project copyright",
+    "wir haben zusammen ein werk geschaffen urheberrecht",
+    "parts cannot be used separately",
+    "joint work several authors",
+    "8 abs 1 urhg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/urhg/__8.html"
+  },
+  "co_authors_need_consent_for_publishing_or_changing": {
+   "area": "copyright",
+   "law": "§ 8 Abs. 2 Satz 1 und 2 UrhG",
+   "title": "Co-authors: publishing, using or changing the joint work needs everyone's consent, but not against good faith",
+   "summary": "Co-authors hold the right to publish and exploit the work together, and any change to it needs the consent of all co-authors. A co-author may not refuse consent to publication, use or change in a way that goes against good faith (Treu und Glauben).",
+   "keywords": [
+    "miturheber zustimmung veröffentlichung",
+    "co-author refuses to publish joint work",
+    "gemeinsames werk änderung zustimmung aller miturheber",
+    "team member blocks publication of our project",
+    "8 abs 2 urhg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/urhg/__8.html"
+  },
+  "co_author_can_sue_but_only_for_all": {
+   "area": "copyright",
+   "law": "§ 8 Abs. 2 Satz 3 UrhG",
+   "title": "A co-author can enforce the joint copyright alone, but can only demand performance to all co-authors",
+   "summary": "Each co-author may assert claims arising from an infringement of the joint copyright on their own. However, they can only demand that the infringer performs to all co-authors together, not to themselves alone.",
+   "keywords": [
+    "miturheber klagen verletzung",
+    "co-author sue infringement joint copyright",
+    "co-author enforce claims",
+    "joint copyright",
+    "leistung an alle miturheber",
+    "8 abs 2 satz 3 urhg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/urhg/__8.html"
+  },
+  "co_authors_share_proceeds_by_contribution": {
+   "area": "copyright",
+   "law": "§ 8 Abs. 3 UrhG",
+   "title": "Co-authors split income from the joint work by their contribution unless they agreed otherwise",
+   "summary": "Unless the co-authors have agreed differently, income from exploiting the joint work is shared in proportion to each person's contribution to creating it.",
+   "keywords": [
+    "miturheber einnahmen aufteilung",
+    "split between co-authors",
+    "how to split revenue co-authors",
+    "erträge gemeinsames werk anteil beitrag",
+    "share of earnings joint work",
+    "8 abs 3 urhg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/urhg/__8.html"
+  },
+  "name_on_copies_creates_presumption_of_authorship": {
+   "area": "copyright",
+   "law": "§ 10 Abs. 1 UrhG",
+   "title": "Whoever is named as author on published copies is presumed to be the author",
+   "summary": "A person who is named in the usual way as author on copies of a published work, or on the original of an artwork, is presumed to be the author until the contrary is proven. This also applies to a pseudonym or artist's mark that is known as that author's.",
+   "keywords": [
+    "urhebervermutung",
+    "presumed author named on the work",
+    "presumed to be the author",
+    "urhebervermutung bei namensnennung",
+    "proof of authorship name on copy",
+    "10 abs 1 urhg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/urhg/__10.html"
+  },
+  "author_decides_whether_and_how_work_is_published": {
+   "area": "copyright",
+   "law": "§ 12 Abs. 1 UrhG",
+   "title": "Only the author decides whether and how an unpublished work is published",
+   "summary": "The author has the right to decide whether a work is published at all and in what way. For example, a draft or thesis that you wrote is not allowed to be published by someone else without your decision.",
+   "keywords": [
+    "veröffentlichungsrecht urheber",
+    "who decides whether my work is published",
+    "right of first publication author",
+    "ungeveröffentlichte arbeit veröffentlichen ohne zustimmung",
+    "12 abs 1 urhg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/urhg/__12.html"
+  },
+  "author_alone_may_describe_unpublished_work": {
+   "area": "copyright",
+   "law": "§ 12 Abs. 2 UrhG",
+   "title": "Until a work is published with your consent, only you may publicly describe its content",
+   "summary": "As long as neither the work, its essential content nor a description of it has been published with the author's consent, only the author may publicly communicate or describe its content.",
+   "keywords": [
+    "inhalt eines unveröffentlichten werkes mitteilen",
+    "describe content of unpublished work",
+    "leak content of unpublished thesis",
+    "vorabveröffentlichung inhalt urheber",
+    "12 abs 2 urhg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/urhg/__12.html"
+  },
+  "right_to_be_named_as_author": {
+   "area": "copyright",
+   "law": "§ 13 Satz 1 UrhG",
+   "title": "You have the right to be recognised as the author of your work",
+   "summary": "The author has the right to have their authorship of the work recognised. Someone who presents your work as their own violates this moral right.",
+   "keywords": [
+    "anerkennung der urheberschaft",
+    "right to be recognised as the author",
+    "right to be credited as author",
+    "plagiat urheberschaft verleugnet",
+    "someone claims my work as his own copyright",
+    "13 urhg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/urhg/__13.html"
+  },
+  "author_decides_whether_and_how_credit_is_shown": {
+   "area": "copyright",
+   "law": "§ 13 Satz 2 UrhG",
+   "title": "The author decides whether the work carries an author credit and which name is used",
+   "summary": "The author determines whether the work is marked with an author designation and which name or designation is used, so you can be named, use a pseudonym or stay anonymous.",
+   "keywords": [
+    "urheberbezeichnung",
+    "credit under pseudonym or anonymous",
+    "wie darf ich als urheber genannt werden",
+    "author credit name choice",
+    "13 satz 2 urhg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/urhg/__13.html"
+  },
+  "author_can_forbid_distortion_of_work": {
+   "area": "copyright",
+   "law": "§ 14 UrhG",
+   "title": "You can forbid distortions of your work that endanger your legitimate interests",
+   "summary": "The author may prohibit a distortion or other impairment of the work that is suited to endanger the author's legitimate intellectual or personal interests in the work.",
+   "keywords": [
+    "entstellung des werkes",
+    "prohibit a distortion",
+    "distortion of my work prohibited",
+    "someone altered my picture without permission",
+    "werk verändert urheberpersönlichkeitsrecht",
+    "14 urhg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/urhg/__14.html"
+  },
+  "public_means_more_than_a_circle_of_personal_contacts": {
+   "area": "copyright",
+   "law": "§ 15 Abs. 3 UrhG",
+   "title": "A showing counts as public if it is aimed at several people who are not personally connected to you",
+   "summary": "Public reproduction means it is meant for a plurality of members of the public. Everyone who is not connected by personal relationships to the person using the work, or to the others who get access, counts as a member of the public.",
+   "keywords": [
+    "was ist öffentlich urheberrecht",
+    "what counts as public performance copyright",
+    "öffentliche wiedergabe definition",
+    "showing film to friends vs public",
+    "15 abs 3 urhg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/urhg/__15.html"
+  },
+  "reproduction_right_includes_temporary_copies": {
+   "area": "copyright",
+   "law": "§ 16 Abs. 1 UrhG",
+   "title": "The author's reproduction right covers temporary and permanent copies by any method and in any number",
+   "summary": "Reproduction means making copies of a work, temporary or permanent, by any process and in any number. Saving, printing or scanning a work is a reproduction that needs permission unless a legal exception applies.",
+   "keywords": [
+    "vervielfältigungsrecht",
+    "author's reproduction right",
+    "reproduction right copy scan print",
+    "kopieren scannen speichern urheberrecht erlaubnis",
+    "temporary copy counts as reproduction",
+    "16 abs 1 urhg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/urhg/__16.html"
+  },
+  "resale_of_copies_sold_in_eu_is_allowed": {
+   "area": "copyright",
+   "law": "§ 17 Abs. 2 UrhG",
+   "title": "Once a copy was sold with consent in the EU or EEA, it can be resold, but not rented out freely",
+   "summary": "If the original or a copy of a work has been put into circulation by sale with the consent of the person entitled to distribute it within the EU or another EEA state, further distribution is allowed. Rental is excluded from this permission.",
+   "keywords": [
+    "erschöpfungsgrundsatz weiterverkauf",
+    "resell used book copyright exhaustion",
+    "gebrauchtes buch weiterverkaufen urheberrecht",
+    "verbreitungsrecht erschöpft eu",
+    "17 abs 2 urhg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/urhg/__17.html"
+  },
+  "uploading_work_online_is_making_it_available": {
+   "area": "copyright",
+   "law": "§ 19a UrhG",
+   "title": "Putting a work online so that people can access it when they like needs the author's permission",
+   "summary": "The right of making available to the public covers offering a work by wire or wireless means so that members of the public can access it from places and at times of their own choosing, for example uploading it to a website or file-sharing network.",
+   "keywords": [
+    "öffentliche zugänglichmachung",
+    "uploading copyrighted work to website",
+    "tauschbörse upload urheberrecht",
+    "making available to the public online",
+    "19a urhg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/urhg/__19a.html"
+  },
+  "adaptation_needs_consent_unless_enough_distance": {
+   "area": "copyright",
+   "law": "§ 23 Abs. 1 UrhG",
+   "title": "Publishing an adaptation of someone's work needs their consent, unless your work keeps enough distance",
+   "summary": "Adaptations and other transformations of a work may be published or exploited only with the author's consent. If the new work keeps a sufficient distance from the work used, it does not count as an adaptation under this rule.",
+   "keywords": [
+    "bearbeitung umgestaltung zustimmung",
+    "fan art remix needs permission",
+    "hinreichender abstand urheberrecht",
+    "adaptation of someone's work consent",
+    "23 abs 1 urhg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/urhg/__23.html"
+  },
+  "copyright_cannot_be_transferred_only_licensed": {
+   "area": "copyright",
+   "law": "§ 29 Abs. 1 und 2 UrhG",
+   "title": "Copyright itself cannot be sold or transferred, only usage rights can be granted",
+   "summary": "Copyright cannot be transferred, apart from a testamentary disposition or an estate division among co-heirs. The author can grant usage rights, give consents and enter agreements about exploitation rights instead.",
+   "keywords": [
+    "urheberrecht übertragen",
+    "can copyright be sold in germany",
+    "urheberrecht nicht übertragbar nutzungsrecht",
+    "copyright buyout assign rights",
+    "29 urhg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/urhg/__29.html"
+  },
+  "simple_versus_exclusive_usage_right": {
+   "area": "copyright",
+   "law": "§ 31 Abs. 1 bis 3 UrhG",
+   "title": "A simple usage right lets others use the work too, an exclusive one shuts everyone else out",
+   "summary": "The author may grant a usage right for one or all types of use, as a simple or exclusive right, limited by place, time or content. A simple right does not exclude other users; an exclusive right excludes everyone else and lets the holder grant further rights, unless the author kept the right to use the work personally.",
+   "keywords": [
+    "einfaches nutzungsrecht ausschließliches nutzungsrecht",
+    "exclusive licence vs non-exclusive licence",
+    "exklusive lizenz urheberrecht",
+    "simple usage right",
+    "31 urhg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/urhg/__31.html"
+  },
+  "contract_purpose_decides_which_uses_are_granted": {
+   "area": "copyright",
+   "law": "§ 31 Abs. 5 UrhG",
+   "title": "If a contract does not list the uses, its purpose decides what rights you handed over",
+   "summary": "If the types of use are not named individually and expressly, the purpose of the contract as both sides intended it decides which uses the usage right covers. This also applies to the question whether the right is simple or exclusive and how far it reaches.",
+   "keywords": [
+    "zweckübertragungslehre",
+    "contract purpose decides which rights granted",
+    "contract does not list the types of use",
+    "nutzungsrechte vertrag nicht genannt",
+    "what rights did I give away in contract",
+    "31 abs 5 urhg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/urhg/__31.html"
+  },
+  "author_can_demand_fair_pay_if_agreed_pay_too_low": {
+   "area": "copyright",
+   "law": "§ 32 Abs. 1 UrhG",
+   "title": "If the agreed fee for your work is not appropriate, you can ask the other side to adjust the contract",
+   "summary": "The author is entitled to the agreed remuneration. If none is set, an appropriate one counts as agreed. If the agreed pay is not appropriate, the author can demand that the contract partner agrees to change the contract so that it provides appropriate remuneration.",
+   "keywords": [
+    "angemessene vergütung urheber",
+    "fair pay for creators contract adjustment",
+    "appropriate remuneration",
+    "agreed fee is too low",
+    "freelance designer underpaid usage rights",
+    "32 abs 1 urhg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/urhg/__32.html"
+  },
+  "author_may_grant_free_simple_licence_to_everyone": {
+   "area": "copyright",
+   "law": "§ 32 Abs. 3 Satz 3 UrhG",
+   "title": "The fair-pay rules do not stop you from licensing your work for free as a simple usage right",
+   "summary": "Even though contract terms that are worse for the author than the fair-pay rules cannot be relied on, the author may still grant anyone a simple usage right free of charge, as with open licences.",
+   "keywords": [
+    "unentgeltliches einfaches nutzungsrecht",
+    "give away work for free open licence",
+    "kostenlose lizenz urheber erlaubt",
+    "free licence for everyone author",
+    "32 abs 3 urhg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/urhg/__32.html"
+  },
+  "temporary_technical_copies_are_allowed": {
+   "area": "copyright",
+   "law": "§ 44a UrhG",
+   "title": "Temporary technical copies, such as caching or streaming, are allowed if they have no economic meaning of their own",
+   "summary": "Temporary reproductions are permitted if they are transient or incidental, an integral and essential part of a technical process, serve only to transmit data in a network via an intermediary or to enable a lawful use, and have no independent economic significance.",
+   "keywords": [
+    "vorübergehende vervielfältigungshandlungen",
+    "caching streaming temporary copy legal",
+    "zwischenspeicherung urheberrecht erlaubt",
+    "browser cache copyright",
+    "44a urhg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/urhg/__44a.html"
+  },
+  "text_and_data_mining_allowed_unless_rightsholder_reserved": {
+   "area": "copyright",
+   "law": "§ 44b Abs. 2 und 3 UrhG",
+   "title": "Text and data mining of lawfully accessible works is allowed unless the rightsholder has reserved it",
+   "summary": "Copies of lawfully accessible works may be made for text and data mining, meaning automated analysis to extract patterns, trends and correlations, and must be deleted once no longer needed. This only applies if the rightsholder has not reserved the use; for online works a reservation counts only if it is machine-readable.",
+   "keywords": [
+    "text und data mining erlaubt",
+    "text and data mining opt-out machine-readable",
+    "scraping websites for ai training copyright",
+    "tdm vorbehalt maschinenlesbar",
+    "44b urhg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/urhg/__44b.html"
+  },
+  "research_organisations_may_mine_text_and_data": {
+   "area": "copyright",
+   "law": "§ 60d Abs. 2 und 3 UrhG",
+   "title": "Universities and non-commercial researchers may copy works for text and data mining in scientific research",
+   "summary": "Reproductions for text and data mining for scientific research are allowed for research organisations such as universities that pursue no commercial purposes, reinvest all profits in research or act under a state-recognised public-interest mandate. Individual researchers without commercial purposes and cultural heritage institutions are also covered. Organisations controlled by a private company with preferential access to results are not.",
+   "keywords": [
+    "text and data mining wissenschaftliche forschung",
+    "tdm for research university allowed",
+    "forschungsorganisation vervielfältigung data mining",
+    "masterarbeit data mining urheberrecht",
+    "60d urhg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/urhg/__60d.html"
+  },
+  "tdm_corpus_may_be_shared_only_with_research_group_or_for_checking": {
+   "area": "copyright",
+   "law": "§ 60d Abs. 4 UrhG",
+   "title": "A text-mining corpus may be shared only with a defined research group or for quality checks, then sharing must end",
+   "summary": "Non-commercial entitled parties may make the copies available to a clearly defined group of people for their joint scientific research, or to individual third parties to check the quality of the research. Once the joint research or the check is finished, making them available has to end.",
+   "keywords": [
+    "data mining korpus weitergeben",
+    "share text mining corpus with research group",
+    "peer review dataset copyrighted",
+    "bestimmter personenkreis gemeinsame forschung",
+    "60d abs 4 urhg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/urhg/__60d.html"
+  },
+  "buildings_and_art_in_public_places_may_be_photographed": {
+   "area": "copyright",
+   "law": "§ 59 Abs. 1 UrhG",
+   "title": "You may photograph or film works permanently in public places, for buildings only the outside view",
+   "summary": "Works that are permanently located on public ways, streets or squares may be reproduced, distributed and publicly reproduced by painting, graphic art, photography or film. For buildings this covers only the external view.",
+   "keywords": [
+    "panoramafreiheit",
+    "photograph building from street copyright",
+    "fotografieren öffentliche plätze urheberrecht",
+    "skulptur im park fotografieren veröffentlichen",
+    "59 urhg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/urhg/__59.html"
+  },
+  "public_place_reproductions_not_allowed_on_a_building": {
+   "area": "copyright",
+   "law": "§ 59 Abs. 2 UrhG",
+   "title": "The public-place exception does not allow copies of a work to be applied to a building",
+   "summary": "Reproductions made under the rule for works in public places must not be made on a building. A mural copying a protected work onto a wall is not covered by that exception.",
+   "keywords": [
+    "nachbildung an bauwerk nicht erlaubt",
+    "copy of artwork painted on a building wall",
+    "wandbild kopie urheberrecht panoramafreiheit",
+    "mural copying protected work",
+    "59 abs 2 urhg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/urhg/__59.html"
+  },
+  "portraits_may_be_copied_by_commissioner_not_for_profit": {
+   "area": "copyright",
+   "law": "§ 60 Abs. 1 UrhG",
+   "title": "Portraits may be copied non-commercially by the person who commissioned them or the person depicted",
+   "summary": "A portrait may be reproduced, and distributed free of charge and without commercial purpose, by the person who commissioned it or their successor. For portraits made to order, the depicted person and after their death close relatives may do so. If the portrait is a work of fine art, it may only be used as a photograph.",
+   "keywords": [
+    "bildnis vervielfältigen besteller",
+    "portrait commissioned copy rights",
+    "porträt fotograf erlaubt kopieren abgebildete person",
+    "bestellte porträts nutzen privat",
+    "60 urhg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/urhg/__60.html"
+  },
+  "quoted_works_may_not_be_changed": {
+   "area": "copyright",
+   "law": "§ 62 Abs. 1 bis 3 UrhG",
+   "title": "When you use a work under a copyright exception, you generally may not change it",
+   "summary": "Where the copyright limitations allow a work to be used, the work may not be altered. The law lists narrow exceptions, for example translations or excerpts where the purpose of the use requires it, and size changes for artworks and photos or changes caused by the reproduction process. Further special exceptions exist, for example for accessible formats and for caricature, parody and pastiche.",
+   "keywords": [
+    "änderungsverbot urheberrecht schranken",
+    "may i edit a quoted text copyright",
+    "zitat verändern erlaubt",
+    "change work used under exception",
+    "62 urhg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/urhg/__62.html"
+  },
+  "copyright_exceptions_require_naming_the_source": {
+   "area": "copyright",
+   "law": "§ 63 Abs. 1 Satz 1 und 3 UrhG",
+   "title": "If you use a work under a copyright exception such as quotation or teaching, you must clearly name the source",
+   "summary": "When a work is reproduced or distributed under many of the limitations, including quotation (§ 51), works in public places (§ 59) and teaching and research uses (§§ 60a to 60c), the source must always be clearly named. The duty lapses if the source is not stated on the copy and not otherwise known to the user. Where § 60a or § 60b exam purposes require it, the source may be omitted.",
+   "keywords": [
+    "quellenangabe pflicht urheberrecht",
+    "must i cite the source when quoting",
+    "quellenangabe zitat pflicht",
+    "source attribution exception teaching",
+    "63 urhg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/urhg/__63.html"
+  },
+  "online_use_under_exception_requires_author_name": {
+   "area": "copyright",
+   "law": "§ 63 Abs. 2 Satz 2 UrhG",
+   "title": "For public use under many exceptions, the source including the author's name must be given unless impossible",
+   "summary": "For public communication under the listed limitations, including quotation, religious collections and the teaching and research rules, and for digital other uses under § 60a, the source with the author's name must always be stated, unless that is impossible.",
+   "keywords": [
+    "urhebername nennen online zitat",
+    "name the author when quoting online",
+    "quelle inklusive name des urhebers",
+    "public communication exception author name",
+    "63 abs 2 urhg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/urhg/__63.html"
+  },
+  "song_with_lyrics_protected_70_years_after_last_of_the_two_dies": {
+   "area": "copyright",
+   "law": "§ 65 Abs. 3 UrhG",
+   "title": "A song with lyrics stays protected until 70 years after the death of the longer-living of lyricist and composer",
+   "summary": "For a musical composition with text, protection lasts 70 years after the death of the longest-living of the two, the lyricist and the composer. This applies only if both contributions were created specifically for that composition.",
+   "keywords": [
+    "schutzdauer lied text komponist",
+    "how long is a song protected after death",
+    "songtext komponist 70 jahre nach tod",
+    "copyright term song lyricist composer",
+    "65 abs 3 urhg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/urhg/__65.html"
+  },
+  "film_protected_70_years_after_last_of_four_creators_dies": {
+   "area": "copyright",
+   "law": "§ 65 Abs. 2 UrhG",
+   "title": "A film is protected until 70 years after the death of the last of four people",
+   "summary": "For film works, copyright lasts until 70 years after the death of the longest-living of the chief director, the author of the screenplay, the author of the dialogue and the composer of the music created for the film.",
+   "keywords": [
+    "schutzdauer film urheberrecht",
+    "how long is a film protected",
+    "hauptregisseur drehbuchautor komponist schutzfrist",
+    "copyright term movie",
+    "65 abs 2 urhg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/urhg/__65.html"
+  },
+  "anonymous_works_protected_70_years_after_publication": {
+   "area": "copyright",
+   "law": "§ 66 Abs. 1 und 2 UrhG",
+   "title": "Anonymous and pseudonymous works are protected for 70 years after publication",
+   "summary": "For anonymous and pseudonymous works, copyright expires 70 years after publication, or 70 years after creation if the work is not published within that period. If the author reveals their identity within the 70-year period, the pseudonym leaves no doubt about it, or the real name is entered in the register of anonymous and pseudonymous works, the normal term based on the author's death applies (§§ 64, 65).",
+   "keywords": [
+    "anonyme werke schutzdauer",
+    "copyright term pseudonymous work",
+    "pseudonym werk schutzfrist",
+    "unknown author how long protected",
+    "66 urhg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/urhg/__66.html"
+  },
+  "copyright_terms_run_to_the_end_of_the_calendar_year": {
+   "area": "copyright",
+   "law": "§ 69 UrhG",
+   "title": "Copyright protection periods start at the end of the calendar year of the triggering event",
+   "summary": "In the section of the Act on the duration of copyright, the protection periods begin at the end of the calendar year in which the triggering event happened. For example a term that runs 70 years from an author's death starts counting at the end of that calendar year, 31 December. Other provisions, such as those on photographs and sound recordings, refer to this rule.",
+   "keywords": [
+    "fristberechnung urheberrecht jahresende",
+    "when does copyright term start counting",
+    "schutzfrist beginnt am ende des kalenderjahres",
+    "copyright expires 31 december",
+    "69 urhg",
+    "day the author died or at the end of the year",
+    "start on the day the author died"
+   ],
+   "source": "https://www.gesetze-im-internet.de/urhg/__69.html"
+  },
+  "photo_protection_50_years_after_publication": {
+   "area": "copyright",
+   "law": "§ 72 Abs. 1 bis 3 UrhG",
+   "title": "Simple photographs without creative level are protected for 50 years after publication",
+   "summary": "Photographs and similar images are protected by the rules for photographic works, with the right belonging to the photographer. The right expires 50 years after publication, or after the first permitted public reproduction if that came earlier. If the photo was neither published nor lawfully reproduced in public within 50 years of its creation, it expires 50 years after creation.",
+   "keywords": [
+    "lichtbild schutzdauer 50 jahre",
+    "how long is a photo protected",
+    "fotografie schutzfrist urheberrecht",
+    "snapshot photo copyright duration",
+    "72 urhg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/urhg/__72.html"
+  },
+  "sound_recording_producer_rights_last_70_years": {
+   "area": "copyright",
+   "law": "§ 85 Abs. 1 und 3 UrhG",
+   "title": "A sound recording producer's rights last 70 years after the recording is published",
+   "summary": "The producer of a sound recording has the exclusive right to reproduce, distribute and make it available. This expires 70 years after publication. If it is not published within 50 years of production but lawfully played in public, it is 70 years after that; if neither, 50 years after production.",
+   "keywords": [
+    "tonträgerhersteller schutzdauer",
+    "how long are record label rights",
+    "tonaufnahme schutzfrist 70 jahre",
+    "sound recording copyright duration",
+    "85 urhg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/urhg/__85.html"
+  },
+  "program_ideas_and_principles_are_not_protected": {
+   "area": "copyright",
+   "law": "§ 69a Abs. 2 UrhG",
+   "title": "Copyright protects how a program is written, not the ideas and principles behind it",
+   "summary": "Protection of a computer program covers all expressions of the program. The ideas and principles underlying any element of the program, including those underlying its interfaces, are not protected.",
+   "keywords": [
+    "ideen und grundsätze software nicht geschützt",
+    "are ideas in software protected",
+    "algorithmus urheberrecht idee",
+    "can i copy the idea of an app",
+    "69a abs 2 urhg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/urhg/__69a.html"
+  },
+  "program_protected_if_own_intellectual_creation_without_quality_test": {
+   "area": "copyright",
+   "law": "§ 69a Abs. 3 UrhG",
+   "title": "A program is protected if it is the author's own intellectual creation; quality does not matter",
+   "summary": "Computer programs are protected if they are individual works, that is the result of the author's own intellectual creation. No other criteria, in particular no qualitative or aesthetic criteria, may be applied to decide whether they are protected.",
+   "keywords": [
+    "computerprogramm individuelle werke",
+    "code quality and copyright protection",
+    "software schutz eigene geistige schöpfung",
+    "code quality irrelevant for copyright",
+    "69a abs 3 urhg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/urhg/__69a.html"
+  },
+  "employer_gets_software_rights_if_employee_writes_it_in_job": {
+   "area": "copyright",
+   "law": "§ 69b Abs. 1 und 2 UrhG",
+   "title": "Programs an employee writes as part of their duties belong to the employer's economic rights unless agreed otherwise",
+   "summary": "If an employee creates a computer program in performing their duties or following the employer's instructions, the employer alone is entitled to exercise all economic rights in it, unless something else was agreed. The same applies in public service relationships.",
+   "keywords": [
+    "software im arbeitsverhältnis urheberrecht arbeitgeber",
+    "code i wrote at my job who owns it",
+    "werkstudent programmiert software rechte",
+    "programm arbeitnehmer pflichten nutzungsrechte",
+    "69b urhg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/urhg/__69b.html"
+  },
+  "rightsholder_controls_copying_adapting_and_distributing_programs": {
+   "area": "copyright",
+   "law": "§ 69c UrhG",
+   "title": "Only the rightsholder may copy, adapt, distribute or make a program publicly available",
+   "summary": "The rightsholder alone may permit permanent or temporary reproduction of a computer program, its translation or adaptation, any distribution including rental, and public communication including online making available. A copy first sold in the EU or EEA with the rightsholder's consent can be resold, but rental is not exhausted.",
+   "keywords": [
+    "software kopieren verbreiten zustimmung rechtsinhaber",
+    "who may copy or distribute software",
+    "computerprogramm weitergeben urheberrecht",
+    "software resale copyright eu",
+    "69c urhg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/urhg/__69c.html"
+  },
+  "backup_copy_of_a_program_cannot_be_forbidden": {
+   "area": "copyright",
+   "law": "§ 69d Abs. 2 Satz 1 UrhG",
+   "title": "Anyone entitled to use a program may make a backup copy, and a contract cannot forbid it if needed",
+   "summary": "A person who is entitled to use a computer program may make a backup copy, and this cannot be prohibited by contract if the copy is necessary to secure future use of the program.",
+   "keywords": [
+    "sicherungskopie software erlaubt",
+    "backup copy of software allowed",
+    "softwarelizenz sicherungskopie verbot vertrag",
+    "can license forbid backups",
+    "69d abs 2 urhg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/urhg/__69d.html"
+  },
+  "you_may_test_how_a_licensed_program_works": {
+   "area": "copyright",
+   "law": "§ 69d Abs. 3 UrhG",
+   "title": "A licensed user may observe, study and test a program to find out the ideas behind it",
+   "summary": "A person entitled to use a program copy may, without the rightsholder's consent, observe, study or test how the program works to determine its underlying ideas and principles. This is allowed only while doing the loading, displaying, running, transmitting or storing they are entitled to do.",
+   "keywords": [
+    "software testen untersuchen erlaubt",
+    "study how a program works legally",
+    "funktionsweise programm beobachten urheberrecht",
+    "reverse engineer for learning legal",
+    "69d abs 3 urhg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/urhg/__69d.html"
+  },
+  "decompiling_a_program_only_for_interoperability": {
+   "area": "copyright",
+   "law": "§ 69e UrhG",
+   "title": "Decompiling a program is allowed only to make your own program interoperable, within strict limits",
+   "summary": "Consent is not needed to copy or translate code where this is indispensable to obtain information needed to make an independently created program interoperable. The person must be entitled to use the program, the information must not be readily available, and only necessary parts may be used. The information must not be used for other purposes, passed on needlessly or used to build a similar program.",
+   "keywords": [
+    "dekompilierung erlaubt",
+    "decompile software legally interoperability",
+    "reverse engineering programm interoperabilität",
+    "schnittstelle informationen programm",
+    "69e urhg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/urhg/__69e.html"
+  },
+  "rightsholder_can_demand_information_on_commercial_infringers": {
+   "area": "copyright",
+   "law": "§ 101 Abs. 1 UrhG",
+   "title": "Rightsholders can demand information about origin and distribution from commercial-scale infringers",
+   "summary": "Someone who infringes copyright on a commercial scale can be required by the injured party to give information without delay about the origin and distribution channels of the infringing copies or products. A commercial scale can result from the number or the seriousness of the infringements.",
+   "keywords": [
+    "auskunftsanspruch urheberrecht gewerbliches ausmaß",
+    "copyright information claim commercial scale",
+    "urheberrechtsverletzung auskunft herkunft vertriebsweg",
+    "rightsholder demands info infringer",
+    "101 abs 1 urhg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/urhg/__101.html"
+  },
+  "traffic_data_information_needs_prior_court_order": {
+   "area": "copyright",
+   "law": "§ 101 Abs. 9 UrhG",
+   "title": "If an information claim needs traffic data, such as who used an IP address, a court order is required first",
+   "summary": "If information can only be given using traffic data, the injured party must first obtain a court order allowing its use. The Landgericht where the obliged party lives or has its seat has exclusive jurisdiction, the injured party bears the order costs, and a complaint against the decision must be filed within two weeks.",
+   "keywords": [
+    "ip adresse auskunft gerichtsbeschluss urheberrecht",
+    "court order to identify ip address copyright",
+    "verkehrsdaten gestattung landgericht",
+    "filesharing provider auskunft beschluss",
+    "101 abs 9 urhg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/urhg/__101.html"
+  },
+  "infringing_copies_can_be_destroyed_or_recalled": {
+   "area": "copyright",
+   "law": "§ 98 Abs. 1 bis 4 UrhG",
+   "title": "Rightsholders can demand destruction or recall of infringing copies, unless that would be disproportionate",
+   "summary": "An injured party may demand destruction of unlawfully made or distributed copies the infringer owns or possesses, and of devices mainly used to make them. They may also demand recall or permanent removal from distribution channels, or transfer of the copies for reasonable compensation not above production costs. These claims are excluded if disproportionate in the individual case.",
+   "keywords": [
+    "vernichtung rechtsverletzender vervielfältigungsstücke",
+    "destruction of infringing copies copyright",
+    "rückruf urheberrechtsverletzung",
+    "recall of pirated copies",
+    "98 urhg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/urhg/__98.html"
+  },
+  "copyright_infringement_is_a_crime_up_to_three_years": {
+   "area": "copyright",
+   "law": "§ 106 Abs. 1 und 2 UrhG",
+   "title": "Copying, distributing or publicly showing a work without permission can be punished with up to three years in prison or a fine",
+   "summary": "Anyone who, outside the cases permitted by law and without the rightsholder's consent, reproduces, distributes or publicly reproduces a work or its adaptation can be punished with up to three years' imprisonment or a fine. The attempt is punishable too.",
+   "keywords": [
+    "urheberrechtsverletzung strafbar",
+    "is copyright infringement a crime in germany",
+    "unerlaubte verwertung urheberrechtlich geschützter werke strafe",
+    "piracy punishment prison fine",
+    "106 urhg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/urhg/__106.html"
+  },
+  "uploads_of_up_to_15_seconds_160_characters_125_kb_are_minor_uses": {
+   "area": "copyright",
+   "law": "§ 10 UrhDaG",
+   "title": "On upload platforms, clips of up to 15 seconds, text up to 160 characters or images up to 125 KB can count as minor uses",
+   "summary": "Under the Upload Platform Act, a use of third-party content counts as minor, which matters for the presumption of permitted use in § 9, if it is per work up to 15 seconds of film, up to 15 seconds of audio, up to 160 characters of text, or a photo or graphic up to 125 kilobytes. The use must not serve commercial purposes or must bring only insignificant revenue.",
+   "keywords": [
+    "geringfügige nutzungen upload plattform",
+    "15 seconds 160 characters 125 kb upload",
+    "upload filter minor use youtube",
+    "urhdag 10 geringfügig",
+    "10 urhdag"
+   ],
+   "source": "https://www.gesetze-im-internet.de/urhdag/__10.html"
+  },
+  "uploads_with_less_than_half_of_a_work_are_presumed_permitted": {
+   "area": "copyright",
+   "law": "§ 9 Abs. 2 UrhDaG",
+   "title": "Uploads with less than half of a third-party work, mixed with other content, are presumed permitted and stay online during a complaint",
+   "summary": "User uploads are presumed permitted, subject to rebuttal, if they contain less than half of a third-party work, combine it with other content, and either use third-party works only minimally (§ 10) or are flagged by the user as legally permitted (§ 11). Images may be used in full, but still subject to §§ 10 and 11. To avoid disproportionate blocking, the platform must keep such uses publicly available until the complaint procedure is concluded.",
+   "keywords": [
+    "mutmaßlich erlaubte nutzung upload",
+    "upload blocked less than half of a work",
+    "youtube video copyright claim presumed permitted",
+    "pre-flagging upload permitted use",
+    "9 urhdag"
+   ],
+   "source": "https://www.gesetze-im-internet.de/urhdag/__9.html"
+  },
+  "abusive_competition_warnings_are_inadmissible_and_cost_the_sender": {
+   "area": "copyright",
+   "law": "§ 8c Abs. 1 und 3 UWG",
+   "title": "Abusively asserted competition-law claims are inadmissible, and you can claim your defence costs",
+   "summary": "Claims under the Unfair Competition Act are inadmissible if asserting them is abusive in view of all circumstances. The person claimed against can then demand reimbursement of the expenses needed for their defence, and further damages claims remain possible.",
+   "keywords": [
+    "rechtsmissbräuchliche abmahnung uwg",
+    "abusive warning letter competition law",
+    "abmahnung missbrauch kosten zurückfordern",
+    "wettbewerbsrecht abmahnung unzulässig",
+    "8c uwg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/uwg_2004/__8c.html"
+  },
+  "signs_of_abusive_warnings_include_inflated_value_and_excessive_penalties": {
+   "area": "copyright",
+   "law": "§ 8c Abs. 2 UWG",
+   "title": "Signs of an abusive warning include mass warnings, an inflated dispute value and excessive contractual penalties",
+   "summary": "Abuse is presumed in case of doubt, among other things, if claims mainly aim to generate cost reimbursement or contractual penalties, a competitor warns an out-of-proportion number of violations, sets an unreasonably high dispute value, demands obviously excessive penalties, or splits warnings that could be combined.",
+   "keywords": [
+    "anzeichen missbräuchliche abmahnung",
+    "how to recognise an abusive warning letter",
+    "überhöhter gegenstandswert abmahnung",
+    "massenabmahnung unzulässig",
+    "8c abs 2 uwg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/uwg_2004/__8c.html"
+  },
+  "competition_warning_must_state_costs_and_facts_clearly": {
+   "area": "copyright",
+   "law": "§ 13 Abs. 2 UWG",
+   "title": "A competition-law warning must state who warns, why, the legal violation and any costs claimed",
+   "summary": "A warning under the Unfair Competition Act must clearly and understandably state the name of the warning party, the facts giving them standing, whether costs are claimed with the amount and how it is calculated, and the violation with the actual circumstances.",
+   "keywords": [
+    "abmahnung uwg inhalt anforderungen",
+    "what must a warning letter contain competition law",
+    "abmahnung kosten berechnung angeben",
+    "wettbewerbsrecht abmahnung formal",
+    "13 abs 2 uwg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/uwg_2004/__13.html"
+  },
+  "no_warning_costs_for_first_mistakes_in_online_shop_labels_or_small_firm_gdpr": {
+   "area": "copyright",
+   "law": "§ 13 Abs. 4 und 5 UWG",
+   "title": "Competitors cannot claim warning costs for breaches of online information duties, or for other GDPR breaches by small firms",
+   "summary": "Reimbursement of warning costs is excluded for competitors in two cases: violations of statutory information or labelling duties in electronic commerce or digital services, and other GDPR or BDSG violations by businesses and commercial associations that generally employ fewer than 250 people. A warning that claims costs anyway can lead to a claim for the recipient's defence costs.",
+   "keywords": [
+    "abmahnkosten ausgeschlossen impressum dsgvo",
+    "no warning costs gdpr violation small business",
+    "kostenerstattung abmahnung online shop informationspflichten",
+    "unter 250 mitarbeiter dsgvo abmahnung",
+    "13 abs 4 uwg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/uwg_2004/__13.html"
+  },
+  "trademark_owner_can_forbid_confusing_similar_signs_in_business": {
+   "area": "copyright",
+   "law": "§ 14 Abs. 2 MarkenG",
+   "title": "A trade mark owner can forbid identical or confusingly similar signs for similar goods or services in business",
+   "summary": "Without the owner's consent third parties may not use in the course of trade an identical sign for identical goods or services, or an identical or similar sign for identical or similar goods or services where there is a likelihood of confusion. For well-known marks, unfair exploitation or impairment of reputation is also covered.",
+   "keywords": [
+    "markenrecht verwechslungsgefahr",
+    "using a brand name or logo in business trademark",
+    "logo ähnlich marke abmahnung",
+    "trademark infringement likelihood of confusion",
+    "14 abs 2 markeng"
+   ],
+   "source": "https://www.gesetze-im-internet.de/markeng/__14.html"
+  },
+  "trademark_owner_can_claim_injunction_and_damages": {
+   "area": "copyright",
+   "law": "§ 14 Abs. 5 und 6 MarkenG",
+   "title": "A trade mark owner can claim an injunction, and damages if the infringement was intentional or negligent",
+   "summary": "The owner can seek an injunction against anyone using a sign in breach of the rules if there is a risk of repetition, or if a first infringement is threatened. Anyone who infringes intentionally or negligently must compensate the owner; profit may be considered and damages may be based on a reasonable licence fee.",
+   "keywords": [
+    "markenverletzung unterlassung schadensersatz",
+    "trademark infringement damages injunction",
+    "markenrechtsverletzung lizenzgebühr schaden",
+    "what happens if i infringe a trademark",
+    "14 abs 5 markeng"
+   ],
+   "source": "https://www.gesetze-im-internet.de/markeng/__14.html"
   }
  },
  "free_help": {
