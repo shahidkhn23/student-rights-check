@@ -1,7 +1,7 @@
 {
  "_meta": {
   "description": "Verified general legal information for students in Germany, used by Student Rights Check. Every statement the tool makes must come from this file. Nothing here is advice for an individual case.",
-  "last_verified": "2026-12-17",
+  "last_verified": "2026-12-18",
   "verified_by": "Checked against the official law text (gesetze-im-internet.de, gesetze-bayern.de, eur-lex) or the official source listed in each entry",
   "region_note": "Federal law applies everywhere. University (exam) rules are verified for Bavaria (RaPO / BayHIG / AGVwGO); housing values marked 'München' are Munich-specific."
  },
@@ -30971,6 +30971,604 @@
     "2 abs 6 bafoeg"
    ],
    "source": "https://www.gesetze-im-internet.de/baf_g/__2.html"
+  },
+  "apprentice_probation_one_to_four_months": {
+   "area": "work",
+   "law": "§ 20 BBiG",
+   "title": "Apprenticeship probation period must be between one and four months",
+   "summary": "The training relationship starts with a probation period (Probezeit). By law it must last at least one month and at most four months.",
+   "keywords": [
+    "probezeit ausbildung wie lang",
+    "apprenticeship probation length",
+    "how long is probation in an apprenticeship",
+    "probezeit azubi vier monate",
+    "20 bbig"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bbig_2005/__20.html"
+  },
+  "apprentice_training_materials_free": {
+   "area": "work",
+   "law": "§ 14 Abs. 1 Nr. 3 BBiG",
+   "title": "Your training company must provide tools and materials for training and exams free of charge",
+   "summary": "The employer has to provide, at no cost to the apprentice, the training materials needed for training and for the interim and final exams, such as tools, materials and specialist literature. This also covers exams held after the training relationship has ended.",
+   "keywords": [
+    "ausbildungsmittel kostenlos",
+    "apprentice buy tools who pays",
+    "azubi werkzeug fachliteratur kosten",
+    "ausbildungsmittel kostenlos zur verfügung stellen",
+    "14 bbig"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bbig_2005/__14.html"
+  },
+  "apprentice_tasks_must_serve_training": {
+   "area": "work",
+   "law": "§ 14 Abs. 3 BBiG",
+   "title": "Apprentices may only be given tasks that serve the training purpose",
+   "summary": "An apprentice may only be given tasks that serve the purpose of the training and that suit their physical strength.",
+   "keywords": [
+    "azubi muss kaffee kochen",
+    "apprentice menial tasks not related to training",
+    "ausbildungsfremde tätigkeiten",
+    "apprentice doing unrelated work",
+    "14 abs 3 bbig",
+    "cleaning and errands unrelated to my apprenticeship",
+    "boss makes me do cleaning errands apprenticeship"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bbig_2005/__14.html"
+  },
+  "apprentice_training_record_at_work": {
+   "area": "work",
+   "law": "§ 14 Abs. 2 BBiG",
+   "title": "Your employer must give you the chance to keep your training record (Berichtsheft) at the workplace",
+   "summary": "The employer must encourage apprentices to keep their written or electronic training record and review it regularly. Apprentices must be given the opportunity to keep the record at the workplace.",
+   "keywords": [
+    "berichtsheft arbeitszeit",
+    "training record apprentice working hours",
+    "berichtsheft führen am arbeitsplatz",
+    "ausbildungsnachweis",
+    "14 abs 2 bbig"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bbig_2005/__14.html"
+  },
+  "apprentice_contract_must_be_written_before_start": {
+   "area": "work",
+   "law": "§ 11 Abs. 1 BBiG",
+   "title": "The essential terms of your apprenticeship contract must be put in writing before training starts",
+   "summary": "The employer must record the essential contents of the training contract in text form without delay after it is concluded and no later than before training begins. The record has to include at least 12 listed points, such as pay, probation period, daily training hours, leave and termination conditions.",
+   "keywords": [
+    "ausbildungsvertrag niederschrift",
+    "apprenticeship contract written terms before start",
+    "ausbildungsvertrag pflichtangaben",
+    "vertragsniederschrift azubi",
+    "11 bbig",
+    "what has to be in my apprenticeship contract",
+    "apprenticeship contract and when do I get it"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bbig_2005/__11.html"
+  },
+  "apprentice_receipt_of_contract_and_record_retention": {
+   "area": "work",
+   "law": "§ 11 Abs. 2 BBiG",
+   "title": "The employer must hand you the written apprenticeship contract record and keep proof of receipt",
+   "summary": "The employer must give the written record of the training contract to the apprentice and their legal representatives without delay and must document that they received it. The record and the proof of receipt must be kept until three years after the end of the calendar year in which the training ended.",
+   "keywords": [
+    "ausbildungsvertrag aushändigen",
+    "apprentice contract copy",
+    "niederschrift empfangsbestätigung azubi",
+    "11 abs 2 bbig",
+    "apprenticeship contract not received"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bbig_2005/__11.html"
+  },
+  "apprentice_no_contractual_penalty_or_training_fee": {
+   "area": "work",
+   "law": "§ 12 Abs. 2 BBiG",
+   "title": "Apprenticeship contracts cannot require you to pay for the training or agree a contractual penalty",
+   "summary": "Agreements are void if they make the apprentice pay compensation for the vocational training, set contractual penalties (Vertragsstrafen), exclude or limit damages claims, or fix damages as lump sums.",
+   "keywords": [
+    "ausbildung vertragsstrafe unwirksam",
+    "apprentice contractual penalty void",
+    "azubi ausbildungskosten zurückzahlen",
+    "pauschalierter schadensersatz azubi",
+    "12 abs 2 bbig",
+    "training contract make me pay a penalty if I quit my apprenticeship",
+    "penalty if I quit my apprenticeship"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bbig_2005/__12.html"
+  },
+  "apprentice_no_ban_on_working_elsewhere_after": {
+   "area": "work",
+   "law": "§ 12 Abs. 1 BBiG",
+   "title": "An agreement restricting where you work after your apprenticeship is void, unless you commit within the last six months",
+   "summary": "Agreements that restrict the apprentice's occupational activity after the training ends are void. The exception is a commitment to take up employment with the training company after training, made within the last six months of the training relationship.",
+   "keywords": [
+    "übernahmeverpflichtung ausbildung",
+    "apprentice must stay with company after training",
+    "bindung nach ausbildung unwirksam",
+    "12 abs 1 bbig",
+    "apprentice non-compete after training",
+    "apprenticeship contract says I must work for the company for 2 years after",
+    "must work for the company after my apprenticeship valid"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bbig_2005/__12.html"
+  },
+  "apprentice_school_day_release_rules": {
+   "area": "work",
+   "law": "§ 15 Abs. 1 BBiG",
+   "title": "Your employer must release you for vocational school and may not schedule you before a class that starts before 9 a.m.",
+   "summary": "Apprentices must be released for vocational school (Berufsschule) lessons. They may not be scheduled for work before lessons that start before 9:00. They are also released once a week after a school day with more than five lessons of at least 45 minutes, and in block-teaching weeks of at least 25 hours spread over at least five days.",
+   "keywords": [
+    "berufsschule freistellung",
+    "apprentice day off vocational school",
+    "berufsschule vor 9 uhr arbeiten",
+    "blockunterricht freistellung azubi",
+    "15 bbig"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bbig_2005/__15.html"
+  },
+  "apprentice_day_before_written_exam_off": {
+   "area": "work",
+   "law": "§ 15 Abs. 1 Satz 2 Nr. 5 BBiG",
+   "title": "Apprentices get released from work on the working day before the written final exam",
+   "summary": "The employer must release the apprentice on the working day immediately before the written final exam (Abschlussprüfung). This day counts as the average daily training time.",
+   "keywords": [
+    "tag vor der abschlussprüfung frei",
+    "apprentice day off before final exam",
+    "freistellung vor prüfung ausbildung",
+    "azubi prüfung freistellung",
+    "15 abs 1 bbig prüfungstag"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bbig_2005/__15.html"
+  },
+  "apprentice_certificate_at_end_of_training": {
+   "area": "work",
+   "law": "§ 16 BBiG",
+   "title": "You are entitled to a written certificate when your apprenticeship ends",
+   "summary": "The employer must issue the apprentice a written certificate at the end of the training. It states the type, duration and goal of the training and the skills and knowledge acquired. Information on conduct and performance is added only if the apprentice asks for it.",
+   "keywords": [
+    "ausbildungszeugnis anspruch",
+    "apprenticeship certificate at end",
+    "ausbildungszeugnis verhalten leistung auf verlangen",
+    "azubi zeugnis nach ausbildung",
+    "16 bbig"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bbig_2005/__16.html"
+  },
+  "apprentice_pay_due_last_working_day_of_month": {
+   "area": "work",
+   "law": "§ 18 Abs. 1 und 2 BBiG",
+   "title": "Apprenticeship pay (Ausbildungsvergütung) is due at the latest on the last working day",
+   "summary": "Apprenticeship pay is calculated per calendar month, and it must be paid no later than the last working day of that calendar month. For pay covering individual days, a month counts as 30 days.",
+   "keywords": [
+    "ausbildungsvergütung fälligkeit letzter arbeitstag",
+    "apprenticeship salary due date apprentice",
+    "azubi ausbildungsvergütung letzter arbeitstag",
+    "apprentice pay due last working day",
+    "18 bbig"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bbig_2005/__18.html"
+  },
+  "apprentice_pay_continues_for_school_and_cancelled_training": {
+   "area": "work",
+   "law": "§ 19 Abs. 1 BBiG",
+   "title": "Apprentices keep their pay during school release and up to six weeks of cancelled training",
+   "summary": "The apprentice's pay continues for periods of release under § 15, such as Berufsschule. It also continues for up to six weeks if the apprentice is ready to train but training is cancelled, or if they are unavoidably prevented from training for a personal reason that is not their fault.",
+   "keywords": [
+    "azubi lohnfortzahlung berufsschule",
+    "apprentice pay during school",
+    "ausbildungsvergütung weiterzahlung sechs wochen",
+    "vergütung fortzahlung ausbildung ausfall",
+    "19 bbig",
+    "do I still get paid on the days I am at berufsschule",
+    "paid on the days at berufsschule"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bbig_2005/__19.html"
+  },
+  "apprentice_training_ends_on_passing_final_exam": {
+   "area": "work",
+   "law": "§ 21 Abs. 2 BBiG",
+   "title": "If you pass your final exam early, the apprenticeship ends when the exam board announces the result",
+   "summary": "The training relationship normally ends when the training period expires. If the apprentice passes the final exam before then, it ends when the examination board announces the result.",
+   "keywords": [
+    "ausbildung endet mit bestehen der prüfung",
+    "apprenticeship ends when pass exam early",
+    "ausbildungsende prüfungsergebnis bekanntgabe",
+    "vorzeitig prüfung bestanden ausbildung ende",
+    "21 bbig",
+    "passed my abschlussprüfung before the planned end date",
+    "when does my apprenticeship end"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bbig_2005/__21.html"
+  },
+  "apprentice_extension_after_failing_exam_one_year": {
+   "area": "work",
+   "law": "§ 21 Abs. 3 BBiG",
+   "title": "If you fail the final exam, your apprenticeship is extended on request until the next resit, by at most one year",
+   "summary": "An apprentice who does not pass the final exam can ask the employer to extend the training relationship until the next possible repeat exam. The extension is at most one year.",
+   "keywords": [
+    "durchgefallen ausbildung verlängerung",
+    "failed final exam apprenticeship extension",
+    "ausbildung verlängern wiederholungsprüfung",
+    "apprenticeship extended after failing",
+    "21 abs 3 bbig"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bbig_2005/__21.html"
+  },
+  "apprentice_damages_claim_three_months": {
+   "area": "work",
+   "law": "§ 23 BBiG",
+   "title": "Damages after an early end of an apprenticeship must be claimed within three months",
+   "summary": "If an apprenticeship is ended early after the probation period, either side can claim damages if the other is responsible for the reason. The claim expires if it is not made within three months after the training relationship ends.",
+   "keywords": [
+    "schadensersatz vorzeitige beendigung ausbildung",
+    "apprenticeship early termination damages",
+    "ausbildung abbrechen schadensersatz drei monate",
+    "azubi kündigt schadensersatz",
+    "23 bbig",
+    "company demand damages from me if I quit my apprenticeship early",
+    "demand damages quit apprenticeship early"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bbig_2005/__23.html"
+  },
+  "apprentice_kept_on_without_agreement_permanent_job": {
+   "area": "work",
+   "law": "§ 24 BBiG",
+   "title": "If you keep working after your apprenticeship without any agreement, you are treated as having a permanent employment contract",
+   "summary": "If the apprentice is kept on after the end of the training relationship without any explicit agreement, an employment relationship of indefinite duration is deemed to exist.",
+   "keywords": [
+    "weiterarbeit nach ausbildung ohne vereinbarung",
+    "apprentice keeps working after training unlimited contract",
+    "unbefristetes arbeitsverhältnis nach ausbildung",
+    "azubi nach ausbildung weiterbeschäftigt",
+    "24 bbig"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bbig_2005/__24.html"
+  },
+  "apprentice_protections_cannot_be_waived": {
+   "area": "work",
+   "law": "§ 25 BBiG",
+   "title": "Terms that put apprentices at a disadvantage compared with the BBiG training rules are void",
+   "summary": "Any agreement that deviates from the vocational-training provisions of this part of the BBiG to the detriment of the apprentice is void. An apprentice cannot waive these protections by contract.",
+   "keywords": [
+    "ausbildungsvertrag abweichung zum nachteil unwirksam",
+    "apprenticeship contract worse than law void",
+    "azubi verzicht unwirksam",
+    "unabdingbarkeit bbig",
+    "25 bbig",
+    "ausbildung contract gives me fewer rights than the law",
+    "apprenticeship contract fewer rights than the law"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bbig_2005/__25.html"
+  },
+  "minors_scope_under_18_exceptions": {
+   "area": "work",
+   "law": "§ 1 JArbSchG",
+   "title": "The Youth Employment Protection Act covers under-18s in training, jobs and similar work, with narrow exceptions",
+   "summary": "The JArbSchG applies to people under 18 who work in vocational training, as employees or home workers, or in similar services. It does not apply to minor help given only occasionally as a favour, under family law, in youth welfare facilities or in facilities for integrating people with disabilities, or to work for the legal guardians in the family household.",
+   "keywords": [
+    "jugendarbeitsschutzgesetz geltungsbereich",
+    "does youth employment protection act apply to me",
+    "jugendarbeitsschutzgesetz gilt für",
+    "under 18 work law applies",
+    "1 jarbschg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/jarbschg/__1.html"
+  },
+  "minors_weekly_hours_week_monday_to_sunday": {
+   "area": "work",
+   "law": "§ 4 Abs. 4 JArbSchG",
+   "title": "For under-18s a working week runs Monday to Sunday and public-holiday hours lost count toward it",
+   "summary": "For young workers the week is measured Monday through Sunday. If working time is lost on a weekday because of a public holiday, it is credited toward the weekly working time.",
+   "keywords": [
+    "jugendarbeitsschutz woche montag bis sonntag",
+    "minor working week monday sunday",
+    "feiertag wochenarbeitszeit jugendliche",
+    "minor public holiday counts toward weekly hours",
+    "4 abs 4 jarbschg",
+    "working week counted for a 17-year-old employee public holiday",
+    "17-year-old employee public holiday working week"
+   ],
+   "source": "https://www.gesetze-im-internet.de/jarbschg/__4.html"
+  },
+  "minors_two_employers_hours_added_together": {
+   "area": "work",
+   "law": "§ 4 Abs. 5 JArbSchG",
+   "title": "If a minor has several employers, their working hours, shift times and working days are added together",
+   "summary": "When a child or young person is employed by more than one employer, the working times, shift times and working days are added together for the purpose of the protection limits.",
+   "keywords": [
+    "jugendlicher zwei arbeitgeber arbeitszeit zusammenrechnen",
+    "minor two jobs hours added together",
+    "under 18 two employers working hours",
+    "mehrere arbeitgeber jugendarbeitsschutz",
+    "4 abs 5 jarbschg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/jarbschg/__4.html"
+  },
+  "minors_release_for_exams_and_day_before_written_exam": {
+   "area": "work",
+   "law": "§ 10 JArbSchG",
+   "title": "Under-18 employees must be released for exams and the day before the written final exam without loss of pay",
+   "summary": "The employer must release a young employee for exams and training measures required by law or contract that take place outside the training site, and for the working day before the written final exam. The release must not reduce pay, and the time counts as working time.",
+   "keywords": [
+    "jugendlicher freistellung prüfung",
+    "minor release for exam without pay loss",
+    "tag vor schriftlicher abschlussprüfung jugendliche",
+    "10 jarbschg",
+    "freistellung außerbetriebliche ausbildungsmaßnahme",
+    "i am 17 time off for exams and still pay me",
+    "17 employer time off for exams still paid"
+   ],
+   "source": "https://www.gesetze-im-internet.de/jarbschg/__10.html"
+  },
+  "minors_shift_time_10_hours_hospitality_11": {
+   "area": "work",
+   "law": "§ 12 JArbSchG",
+   "title": "Under-18s may not have a shift time over 10 hours, or 11 hours in hospitality, farming and construction",
+   "summary": "The shift time (working time plus breaks) of a young worker may not exceed 10 hours. In hospitality, agriculture, animal husbandry and on construction and assembly sites it may be up to 11 hours, and in underground mining 8 hours.",
+   "keywords": [
+    "schichtzeit jugendliche 10 stunden",
+    "minor shift length restaurant 11 hours",
+    "jugendarbeitsschutz gaststätte schichtzeit",
+    "maximum shift under 18",
+    "12 jarbschg",
+    "total shift including breaks 16-year-old restaurant",
+    "shift including breaks for a 16-year-old"
+   ],
+   "source": "https://www.gesetze-im-internet.de/jarbschg/__12.html"
+  },
+  "minimum_wage_contract_below_it_is_void": {
+   "area": "work",
+   "law": "§ 3 Satz 1 MiLoG",
+   "title": "A contract term paying less than the minimum wage, or limiting your right to claim it, is void",
+   "summary": "Agreements that pay less than the statutory minimum wage, or that limit or exclude the right to assert it, are void to that extent.",
+   "keywords": [
+    "vertrag unter mindestlohn unwirksam",
+    "contract pays below minimum wage void",
+    "mindestlohn verzichten arbeitsvertrag",
+    "agreement below minimum wage invalid",
+    "3 milog"
+   ],
+   "source": "https://www.gesetze-im-internet.de/milog/__3.html"
+  },
+  "minimum_wage_claim_waiver_only_by_court_settlement": {
+   "area": "work",
+   "law": "§ 3 Satz 2 und 3 MiLoG",
+   "title": "You can waive an already-earned minimum wage claim only in a court settlement, and the claim cannot be forfeited",
+   "summary": "An employee can waive a minimum wage claim that has already arisen only through a court settlement (gerichtlicher Vergleich). Any other waiver is excluded, and forfeiture (Verwirkung) of the claim is excluded as well.",
+   "keywords": [
+    "mindestlohn verzicht gerichtlicher vergleich",
+    "waive minimum wage claim settlement",
+    "aufhebungsvertrag mindestlohn verzicht",
+    "mindestlohn verwirkung ausgeschlossen",
+    "3 satz 2 milog",
+    "signed a paper saying I have no more wage claims minimum wage",
+    "no more wage claims does that cover the minimum wage"
+   ],
+   "source": "https://www.gesetze-im-internet.de/milog/__3.html"
+  },
+  "minimum_wage_underpayment_fine_up_to_500000": {
+   "area": "work",
+   "law": "§ 21 Abs. 1 Nr. 13, Abs. 3 MiLoG",
+   "title": "An employer who does not pay the minimum wage, or pays it late, risks a fine of up to 500,000 euros",
+   "summary": "Not paying the minimum wage, or not paying it on time, is an administrative offence if done intentionally or negligently. The fine can be up to 500,000 euros. For other violations the limit is lower: up to 50,000 euros for not creating, or not keeping for at least two years, the required working-time records, and up to 30,000 euros in most other cases, such as incorrect or late information or documents.",
+   "keywords": [
+    "bußgeld mindestlohn nicht gezahlt",
+    "fine employer not paying minimum wage",
+    "mindestlohn bußgeld 500000",
+    "employer penalty minimum wage violation",
+    "21 milog",
+    "what happens to an employer who pays less than minimum wage",
+    "employer who pays less than minimum wage"
+   ],
+   "source": "https://www.gesetze-im-internet.de/milog/__21.html"
+  },
+  "minimum_wage_not_for_volunteers_and_training_pay": {
+   "area": "work",
+   "law": "§ 22 Abs. 3 MiLoG",
+   "title": "The minimum wage law does not set pay for apprentices or for honorary volunteers",
+   "summary": "The Minimum Wage Act does not regulate pay for people employed for vocational training (Berufsausbildung) or for honorary (ehrenamtlich) volunteers. Apprentice pay follows the BBiG instead.",
+   "keywords": [
+    "ehrenamt mindestlohn",
+    "volunteer minimum wage germany",
+    "ehrenamtlich tätige kein mindestlohn",
+    "azubi mindestlohn gilt nicht",
+    "22 abs 3 milog"
+   ],
+   "source": "https://www.gesetze-im-internet.de/milog/__22.html"
+  },
+  "minimum_wage_set_by_government_ordinance_after_commission": {
+   "area": "work",
+   "law": "§ 1 Abs. 2 MiLoG",
+   "title": "The minimum wage amount is changed by government ordinance on a proposal from the Mindestlohnkommission",
+   "summary": "The Act itself names an amount of 12 euros gross per hour from 1 October 2022. The Federal Government can change it by ordinance, based on a proposal from the permanent Mindestlohnkommission made up of the social partners. Check the current ordinance for the amount that applies today.",
+   "keywords": [
+    "mindestlohnkommission",
+    "who sets the minimum wage germany",
+    "mindestlohn erhöhung rechtsverordnung",
+    "minimum wage commission proposal",
+    "1 abs 2 milog",
+    "who decides how high the minimum wage is",
+    "how high the minimum wage is in germany"
+   ],
+   "source": "https://www.gesetze-im-internet.de/milog/__1.html"
+  },
+  "minijob_two_months_unforeseen_excess_allowed": {
+   "area": "work",
+   "law": "§ 8 Abs. 1b SGB IV",
+   "title": "A Minijob can stay a Minijob if you unforeseeably exceed the earnings limit in up to two months of the year",
+   "summary": "An unforeseeable overrun of the Minijob earnings limit does not end the minor employment if it happens in no more than two calendar months in the relevant year and each time only up to the amount of the limit itself.",
+   "keywords": [
+    "minijob grenze überschritten unvorhersehbar",
+    "minijob exceed earnings limit two months",
+    "minijob verdient mehr in einem monat",
+    "unvorhersehbares überschreiten geringfügigkeitsgrenze",
+    "8 abs 1b sgb iv",
+    "earned more than the minijob limit in one month covering a sick colleague"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_4/__8.html"
+  },
+  "minijobs_added_together_with_other_jobs": {
+   "area": "work",
+   "law": "§ 8 Abs. 2 Satz 1 SGB IV",
+   "title": "Several Minijobs, or a Minijob plus a regular job, are added together when checking the Minijob limits",
+   "summary": "Several minor employments are added together when checking the Minijob limits. A minor employment is also added to a non-minor employment, except for one earnings-limit Minijob (Nr. 1) held alongside a non-minor job, which is not counted. So two earnings-limit Minijobs together must stay within the limit.",
+   "keywords": [
+    "zwei minijobs zusammenrechnen",
+    "two minijobs added together limit",
+    "minijob und hauptjob zusammenrechnen",
+    "mehrere geringfügige beschäftigungen",
+    "8 abs 2 sgb iv",
+    "two minijobs at the same time as a student"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_4/__8.html"
+  },
+  "whistleblower_retaliation_threats_and_attempts_banned": {
+   "area": "work",
+   "law": "§ 36 Abs. 1 HinSchG",
+   "title": "Reprisals against people who make a protected report at work are banned, including threats and attempts",
+   "summary": "Reprisals against persons who make a protected report or disclosure under the HinSchG are prohibited. The ban also covers threatening reprisals and attempting them.",
+   "keywords": [
+    "hinweisgeber repressalien verbot androhung",
+    "my boss threatened me after I reported a safety violation",
+    "repressalien androhung versuch",
+    "hinweisgeberschutzgesetz verbot von repressalien",
+    "36 abs 1 hinschg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/hinschg/__36.html"
+  },
+  "whistleblower_burden_of_proof_employer": {
+   "area": "work",
+   "law": "§ 36 Abs. 2 HinSchG",
+   "title": "A work disadvantage after a protected tip-off is presumed to be a reprisal until the employer proves otherwise",
+   "summary": "If a person who made a protected report or disclosure under the HinSchG suffers a work-related disadvantage and says it resulted from that report, the disadvantage is presumed to be a reprisal. The person who caused it must prove that it rested on sufficiently justified grounds or did not result from the report.",
+   "keywords": [
+    "beweislastumkehr hinweisgeberschutzgesetz",
+    "moved to worse shifts after I reported misconduct who has to prove",
+    "benachteiligung nach meldung vermutung repressalie",
+    "presumed reprisal employer must prove",
+    "36 abs 2 hinschg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/hinschg/__36.html"
+  },
+  "minors_dangerous_work_banned_list": {
+   "area": "work",
+   "law": "§ 22 Abs. 1 JArbSchG",
+   "title": "Under-18s may not do work that is beyond their capacity or exposes them to listed hazards",
+   "summary": "Young people may not be employed in work that exceeds their physical or mental capacity, exposes them to moral hazards, carries accident risks they cannot recognise because of limited experience, or endangers their health through extreme heat, cold or wetness, harmful noise, vibration or radiation, or harmful hazardous or biological substances.",
+   "keywords": [
+    "gefährliche arbeiten jugendliche",
+    "dangerous work under 18 banned",
+    "jugendarbeitsschutz lärm gefahrstoffe verbot",
+    "minor heavy physical work not allowed",
+    "22 abs 1 jarbschg",
+    "dangerous tasks is a 17-year-old not allowed to do at work",
+    "17-year-old not allowed dangerous tasks"
+   ],
+   "source": "https://www.gesetze-im-internet.de/jarbschg/__22.html"
+  },
+  "minors_dangerous_work_training_exception_conditions": {
+   "area": "work",
+   "law": "§ 22 Abs. 2 JArbSchG",
+   "title": "Some hazardous tasks are allowed for trainees under 18 only if needed for training and supervised by an expert",
+   "summary": "The ban on accident-risk, heat/cold, noise and radiation, hazardous-substance and biological-agent work can be lifted only if the work is necessary to reach the training goal and a qualified expert supervises. For hazardous substances the air limit value must also be respected. Capacity limits and moral hazards are not covered by this exception, and it does not apply to deliberate work with biological agents of risk groups 3 and 4 or to work at protection level 3 or 4 under the Biostoffverordnung.",
+   "keywords": [
+    "ausnahme gefährliche arbeiten ausbildung jugendliche",
+    "trainee under 18 hazardous task expert supervision",
+    "fachkundiger aufsicht jugendlicher",
+    "minor apprentice exception dangerous work",
+    "22 abs 2 jarbschg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/jarbschg/__22.html"
+  },
+  "leave_employer_must_consider_your_wishes": {
+   "area": "work",
+   "law": "§ 7 Abs. 1 Satz 1 BUrlG",
+   "title": "Your employer must consider your holiday wishes; refusal only for urgent operational or priority reasons",
+   "summary": "When setting the timing of leave, the employer has to take the employee's wishes into account. They can be set aside only if urgent operational concerns or the leave wishes of other employees who deserve priority for social reasons conflict with them.",
+   "keywords": [
+    "urlaubswunsch ablehnen arbeitgeber",
+    "employer refuse my vacation dates",
+    "dringende betriebliche belange urlaub",
+    "urlaubswünsche berücksichtigen",
+    "7 abs 1 burlg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/burlg/__7.html"
+  },
+  "leave_directly_after_rehab_must_be_granted": {
+   "area": "work",
+   "law": "§ 7 Abs. 1 Satz 2 BUrlG",
+   "title": "Leave straight after a medical prevention or rehab measure must be granted if you ask for it",
+   "summary": "If an employee asks for leave to follow directly on from a medical prevention or rehabilitation measure, the employer must grant it.",
+   "keywords": [
+    "urlaub nach kur anschluss",
+    "anschlussurlaub nach maßnahme",
+    "take my holiday right after a rehabilitation measure",
+    "holiday straight after rehabilitation measure",
+    "7 abs 1 satz 2 burlg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/burlg/__7.html"
+  },
+  "sick_pay_based_on_regular_working_hours": {
+   "area": "work",
+   "law": "§ 4 Abs. 1 und 1a EntgFG",
+   "title": "Sick pay is calculated on the pay you would have earned for your regular working hours",
+   "summary": "During the continued-pay period the employer must keep paying the pay the employee would have received for the regular working hours. Overtime pay and expense-based benefits are excluded separately.",
+   "keywords": [
+    "entgeltfortzahlung höhe regelmäßige arbeitszeit",
+    "how is sick pay calculated",
+    "krankengeld arbeitgeber wie viel lohn bei krankheit",
+    "sick pay regular hours amount",
+    "4 abs 1 entgfg",
+    "sick pay calculated on regular working hours or actual hours",
+    "pay during sickness based on regular hours"
+   ],
+   "source": "https://www.gesetze-im-internet.de/entgfg/__4.html"
+  },
+  "sector_minimum_wages_cannot_fall_below_general_minimum": {
+   "area": "work",
+   "law": "§ 1 Abs. 3 MiLoG",
+   "title": "Sector-specific minimum wages take priority only if they are at least as high as the general minimum wage",
+   "summary": "Rules under the Arbeitnehmer-Entsendegesetz and the Arbeitnehmerüberlassungsgesetz, and ordinances based on them, take precedence over the MiLoG as long as the sector minimum wage is not lower than the general statutory minimum wage.",
+   "keywords": [
+    "branchenmindestlohn",
+    "sector minimum wage higher than statutory",
+    "tarif mindestlohn vorrang milog",
+    "do sector minimum wages override the general statutory minimum wage",
+    "1 abs 3 milog"
+   ],
+   "source": "https://www.gesetze-im-internet.de/milog/__1.html"
+  },
+  "apprentice_trainer_must_train_personally_or_assign_trainer": {
+   "area": "work",
+   "law": "§ 14 Abs. 1 Nr. 1 und 2 BBiG",
+   "title": "Your training company must train you itself or expressly assign a trainer, and plan the training so the goal can be reached",
+   "summary": "The employer must provide the training personally or expressly assign it to a trainer (Ausbilder). The training must also be planned and structured so the training goal can be reached within the scheduled training period.",
+   "keywords": [
+    "ausbilder zuweisen azubi",
+    "apprenticeship no trainer assigned",
+    "ausbildungsplan sachlich zeitlich gegliedert",
+    "azubi wird nicht ausgebildet",
+    "14 abs 1 bbig ausbilder",
+    "apprentice but nobody actually trains me",
+    "nobody trains me apprentice company allowed"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bbig_2005/__14.html"
+  },
+  "apprentice_school_time_counts_as_working_time": {
+   "area": "work",
+   "law": "§ 15 Abs. 2 BBiG",
+   "title": "Time at vocational school counts as training time, including breaks and necessary travel to the company",
+   "summary": "Time in Berufsschule that you are released for counts fully toward your training time, including breaks and the necessary travel between school and the training site. A school day with more than five lessons counts as the average daily training time, and a block-teaching week as the average weekly training time.",
+   "keywords": [
+    "berufsschule zählt als arbeitszeit",
+    "vocational school counts as working time",
+    "berufsschultag anrechnung ausbildungszeit",
+    "blockunterricht anrechnung wochenarbeitszeit",
+    "15 abs 2 bbig",
+    "does berufsschule count as working hours for my apprenticeship",
+    "berufsschule count as working hours"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bbig_2005/__15.html"
   }
  },
  "free_help": {
