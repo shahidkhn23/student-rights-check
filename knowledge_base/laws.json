@@ -36509,6 +36509,547 @@
     "cancel my private health insurance backwards"
    ],
    "source": "https://www.gesetze-im-internet.de/vvg_2008/__205.html"
+  },
+  "p_account_demand_any_time_credit_basis": {
+   "area": "money",
+   "law": "§ 850k Abs. 1 ZPO",
+   "title": "You can ask your bank for a P-Konto at any time, even if the account is overdrawn",
+   "summary": "Any natural person can demand at any time that the bank runs their payment account as a Pfändungsschutzkonto (P-Konto); this is also possible if the account is overdrawn when the demand is made. A P-Konto may only be run on a credit basis, so it cannot be overdrawn.",
+   "keywords": [
+    "p-konto beantragen jederzeit",
+    "ask bank for p-konto",
+    "convert account to p-konto overdrawn",
+    "pfändungsschutzkonto umwandeln",
+    "p-konto guthabenbasis",
+    "850k abs 1 zpo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/zpo/__850k.html"
+  },
+  "p_account_only_one_per_person": {
+   "area": "money",
+   "law": "§ 850k Abs. 3 und 4 ZPO",
+   "title": "You may hold only one P-Konto; with several, the court can keep just the one the creditor names",
+   "summary": "Each person may have only one Pfändungsschutzkonto, and when asking for conversion you must assure the bank that you have no other. If someone holds several, the enforcement court can order, on the creditor's application and without hearing the debtor, that only the account named by the creditor stays a P-Konto.",
+   "keywords": [
+    "only one p-konto allowed",
+    "two p-konten",
+    "zweites p-konto",
+    "mehrere pfändungsschutzkonten",
+    "creditor picks which p-konto",
+    "850k abs 3 zpo",
+    "p-konto at two different banks",
+    "p-konto bei zwei banken",
+    "two different banks p-konto"
+   ],
+   "source": "https://www.gesetze-im-internet.de/zpo/__850k.html"
+  },
+  "p_account_switch_back_to_normal_account": {
+   "area": "money",
+   "law": "§ 850k Abs. 5 ZPO",
+   "title": "You can turn your P-Konto back into a normal account, with four business days' notice before a month-end",
+   "summary": "The holder can demand that the P-Konto be run again as an ordinary account without garnishment protection, with at least four business days' notice to the end of a month. The account contract itself stays in place.",
+   "keywords": [
+    "end p-konto status",
+    "p-konto zurück in normales girokonto",
+    "switch p-konto back to normal account",
+    "p-konto aufheben",
+    "850k abs 5 zpo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/zpo/__850k.html"
+  },
+  "joint_account_garnishment_one_month_block": {
+   "area": "money",
+   "law": "§ 850l Abs. 1 ZPO",
+   "title": "Garnishment on a joint account: the bank may not pay the creditor for one month",
+   "summary": "If credit on a joint account is garnished for one account holder, the bank may not pay the creditor or deposit the money until one month after the garnishment order was served. This one-month wait also applies to credit that arrives later.",
+   "keywords": [
+    "joint account garnished",
+    "gemeinschaftskonto pfändung",
+    "gemeinschaftskonto pfändung einen monat",
+    "partner account seized joint account",
+    "850l zpo",
+    "gemeinschaftskonto wird gepfändet",
+    "gemeinschaftskonto gepfändet bank zahlen gläubiger",
+    "joint account seized when may bank pay creditor"
+   ],
+   "source": "https://www.gesetze-im-internet.de/zpo/__850l.html"
+  },
+  "joint_account_transfer_own_share_to_own_account": {
+   "area": "money",
+   "law": "§ 850l Abs. 2 und 3 ZPO",
+   "title": "Joint account garnished: move your own share to a sole account within the month",
+   "summary": "Within the one-month period of § 850l Abs. 1, a debtor who is a natural person can demand that the bank transfer existing or future credit from the joint account to an account in their sole name at the same bank, without the other holders or the creditor having to agree. The amount is the debtor's per-head share (Kopfteil), unless all holders and the creditor agree on a different split in text form. The debtor can also demand within that month that the new account be run as a P-Konto. The other natural-person co-holders have the same transfer right for their own shares, but the P-Konto demand is not extended to them by this provision.",
+   "keywords": [
+    "joint account garnished move my share",
+    "kopfteil gemeinschaftskonto",
+    "gemeinschaftskonto anteil auf eigenes konto",
+    "transfer share joint account sole account",
+    "850l abs 2 zpo",
+    "anteil auf dem gemeinschaftskonto pfändung",
+    "anteil gemeinschaftskonto retten",
+    "rette ich meinen anteil gemeinschaftskonto"
+   ],
+   "source": "https://www.gesetze-im-internet.de/zpo/__850l.html"
+  },
+  "garnishment_half_of_overtime_pay_unseizable": {
+   "area": "money",
+   "law": "§ 850a Nr. 1 ZPO",
+   "title": "Wage garnishment: half of your overtime pay cannot be seized",
+   "summary": "When your wages are garnished, half of the pay portions you receive for overtime hours is unseizable under § 850a Nr. 1 ZPO. This protection applies in addition to the general garnishment thresholds.",
+   "keywords": [
+    "überstundenvergütung pfändung",
+    "garnishment overtime pay",
+    "half of overtime protected from seizure",
+    "überstunden unpfändbar",
+    "lohnpfändung überstunden",
+    "850a nr 1 zpo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/zpo/__850a.html"
+  },
+  "garnishment_christmas_bonus_protected_up_to_half_monthly_amount": {
+   "area": "money",
+   "law": "§ 850a Nr. 4 ZPO",
+   "title": "Wage garnishment: your Christmas bonus is protected up to half of the monthly basic exempt amount",
+   "summary": "In a wage garnishment, a Christmas bonus (Weihnachtsvergütung) is unseizable up to half of the monthly exempt amount under § 850c Abs. 1 ZPO, rounded up to the next full 10 euro. The part above that limit is not protected by this rule.",
+   "keywords": [
+    "weihnachtsgeld pfändung",
+    "garnishment christmas bonus",
+    "christmas bonus seized wage garnishment",
+    "weihnachtsvergütung unpfändbar",
+    "850a nr 4 zpo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/zpo/__850a.html"
+  },
+  "garnishment_holiday_extras_and_company_event_payments_protected": {
+   "area": "money",
+   "law": "§ 850a Nr. 2 ZPO",
+   "title": "Wage garnishment: extra holiday pay and company-event bonuses are protected if they are customary",
+   "summary": "Payments granted for the duration of leave on top of your regular earnings (such as Urlaubsgeld), bonuses given on the occasion of a special company event and loyalty payments (Treugelder) are unseizable in a wage garnishment, but only as far as they do not exceed what is customary.",
+   "keywords": [
+    "urlaubsgeld pfändung",
+    "garnishment holiday bonus",
+    "treuegeld unpfändbar",
+    "extra holiday pay garnishment protected",
+    "jubiläumszuwendung pfändung",
+    "850a nr 2 zpo",
+    "urlaubsgeld lohnpfändung",
+    "extra holiday pay wages garnished",
+    "urlaubsgeld bei einer lohnpfändung"
+   ],
+   "source": "https://www.gesetze-im-internet.de/zpo/__850a.html"
+  },
+  "garnishment_expense_allowances_and_dirt_pay_protected": {
+   "area": "money",
+   "law": "§ 850a Nr. 3 ZPO",
+   "title": "Wage garnishment: expense allowances, per diems and danger or dirt supplements are protected if customary",
+   "summary": "In a wage garnishment, expense allowances, per diems and similar social allowances for work away from home, pay for work materials you supply yourself, and danger, dirt or hardship supplements are unseizable. This holds only as far as the amounts do not exceed what is customary.",
+   "keywords": [
+    "spesen pfändung",
+    "garnishment expense allowance",
+    "schmutzzulage pfändung",
+    "per diem garnishment protected",
+    "auslösung unpfändbar lohn",
+    "850a nr 3 zpo",
+    "travel allowances wages garnished",
+    "reisekosten zulagen lohnpfändung",
+    "expense allowance wage garnishment"
+   ],
+   "source": "https://www.gesetze-im-internet.de/zpo/__850a.html"
+  },
+  "garnishment_study_grants_and_child_raising_benefits_protected": {
+   "area": "money",
+   "law": "§ 850a Nr. 6 ZPO",
+   "title": "Wage garnishment: child-raising benefits and study grants paid alongside earnings are unseizable",
+   "summary": "Under § 850a Nr. 6 ZPO, child-raising benefits (Erziehungsgelder), study grants (Studienbeihilfen) and similar payments are among the parts of income that are unseizable in a wage garnishment. The law sets no euro limit for them.",
+   "keywords": [
+    "studienbeihilfe pfändung",
+    "study grant garnishment",
+    "erziehungsgeld unpfändbar",
+    "studienbeihilfen unpfändbar",
+    "stipendium pfändung lohn",
+    "850a nr 6 zpo",
+    "seize a study grant",
+    "studienbeihilfen pfändbar",
+    "creditor seize study grant"
+   ],
+   "source": "https://www.gesetze-im-internet.de/zpo/__850a.html"
+  },
+  "garnishment_limits_adjusted_every_first_of_july": {
+   "area": "money",
+   "law": "§ 850c Abs. 4 ZPO",
+   "title": "The garnishment thresholds are adjusted every 1 July and published by the Justice Ministry",
+   "summary": "The amounts in § 850c ZPO change each year on 1 July, following the change in the income-tax basic allowance (Grundfreibetrag). The Federal Ministry of Justice publishes the current figures and the table in the Pfändungsfreigrenzenbekanntmachung in the Bundesgesetzblatt.",
+   "keywords": [
+    "pfändungsfreigrenzen jährlich anpassung",
+    "garnishment thresholds change every july",
+    "pfändungsfreigrenzenbekanntmachung",
+    "when do garnishment limits change",
+    "pfändungstabelle aktuell",
+    "850c abs 4 zpo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/zpo/__850c.html"
+  },
+  "garnishment_court_can_disregard_dependant_with_own_income": {
+   "area": "money",
+   "law": "§ 850c Abs. 6 ZPO",
+   "title": "A dependant with their own income can be ignored by the court when your garnishment-free amount is calculated",
+   "summary": "If someone you pay maintenance to has their own income, the enforcement court can, on the creditor's application and at its reasonable discretion, disregard that person wholly or partly when calculating the unseizable part of your earnings. This lowers the extra protected amount for dependants.",
+   "keywords": [
+    "unterhaltsberechtigter eigenes einkommen pfändung",
+    "dependant own income garnishment",
+    "partner earns money wage garnishment calculated",
+    "ehepartner mit eigenem einkommen pfändung",
+    "creditor asks court ignore dependant",
+    "850c abs 6 zpo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/zpo/__850c.html"
+  },
+  "garnishment_net_pay_taxes_and_social_contributions_not_counted": {
+   "area": "money",
+   "law": "§ 850e Nr. 1 Satz 1 ZPO",
+   "title": "Garnishment is calculated on your net pay: taxes and social insurance contributions are deducted first",
+   "summary": "When seizable earnings are calculated, earnings that are exempt under § 850a and amounts that the debtor must pay directly under tax or social-security law to meet statutory obligations are not counted.",
+   "keywords": [
+    "nettoeinkommen pfändung berechnung",
+    "garnishment net pay calculation",
+    "lohnpfändung steuern sozialversicherung abziehen",
+    "how is garnishable income calculated",
+    "pfändbares arbeitseinkommen",
+    "850e nr 1 zpo",
+    "lohnpfändung vom netto oder brutto",
+    "brutto netto lohnpfändung",
+    "garnishment gross or net pay"
+   ],
+   "source": "https://www.gesetze-im-internet.de/zpo/__850e.html"
+  },
+  "garnishment_health_insurance_premiums_not_counted_if_customary": {
+   "area": "money",
+   "law": "§ 850e Nr. 1 Satz 2 ZPO",
+   "title": "Garnishment: premiums to a private insurer or Ersatzkasse and voluntary insurance are not counted if customary",
+   "summary": "For the calculation of seizable earnings, contributions to voluntary continued insurance under social insurance law and payments to a substitute fund (Ersatzkasse) or a private insurer for sickness cover are treated like the deductions for taxes and social security. This holds only to the extent they do not exceed what is customary.",
+   "keywords": [
+    "private krankenversicherung lohnpfändung",
+    "garnishment private insurance premium deducted first",
+    "ersatzkasse beitrag pfändung",
+    "weiterversicherung pfändung berechnung",
+    "850e nr 1 satz 2 zpo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/zpo/__850e.html"
+  },
+  "garnishment_two_jobs_combined_on_application": {
+   "area": "money",
+   "law": "§ 850e Nr. 2 ZPO",
+   "title": "Two jobs and a garnishment: the court can combine the earnings, and your basic protected amount comes from the main job",
+   "summary": "If you have several earnings, the enforcement court combines them for the garnishment on application. The unseizable basic amount is then taken first from the earnings that are the main basis of your living.",
+   "keywords": [
+    "zwei jobs lohnpfändung zusammenrechnen",
+    "garnishment two employers combined",
+    "mehrere arbeitseinkommen zusammenrechnung",
+    "minijob und hauptjob pfändung",
+    "second job garnishment",
+    "850e nr 2 zpo",
+    "two jobs and a garnishment",
+    "two jobs garnishment wages added together",
+    "mehrere arbeitgeber pfändung zusammengerechnet"
+   ],
+   "source": "https://www.gesetze-im-internet.de/zpo/__850e.html"
+  },
+  "garnishment_social_benefits_combined_with_wages_on_application": {
+   "area": "money",
+   "law": "§ 850e Nr. 2a ZPO",
+   "title": "Garnishment: recurring social benefits can be added to your wages if the creditor applies",
+   "summary": "On application, recurring cash benefits under the Sozialgesetzbuch are combined with earnings for the garnishment, as far as they are seizable. Unless the claim is for statutory maintenance, the basic protected amount is taken first from those social benefits. Child benefit may be combined only as far as it can be seized.",
+   "keywords": [
+    "sozialleistungen und arbeitslohn pfändung zusammengerechnet",
+    "social benefit besides pay added together garnishment",
+    "laufende geldleistungen sgb pfändung",
+    "kindergeld zusammenrechnung pfändung lohn",
+    "850e nr 2a zpo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/zpo/__850e.html"
+  },
+  "garnishment_court_can_raise_protected_amount_if_living_costs_not_covered": {
+   "area": "money",
+   "law": "§ 850f Abs. 1 Nr. 1 ZPO",
+   "title": "Garnishment: on your application the court can leave you more if you would fall below basic subsistence",
+   "summary": "On the debtor's application, the enforcement court can let the debtor keep part of the earnings that would otherwise be seizable, if the debtor proves that the normal protected amount does not cover the necessary living costs under SGB XII or SGB II for the debtor and the people they must support. It does not apply if overriding creditor interests oppose it.",
+   "keywords": [
+    "höheren pfändungsfreien betrag beantragen vollstreckungsgericht",
+    "basic living costs after wage garnishment what can i do",
+    "pfändungsfreigrenze erhöhen antrag",
+    "850f antrag lebensnotwendiger bedarf",
+    "court raise protected amount garnishment",
+    "850f abs 1 nr 1 zpo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/zpo/__850f.html"
+  },
+  "garnishment_court_can_leave_more_for_special_personal_or_professional_needs": {
+   "area": "money",
+   "law": "§ 850f Abs. 1 Nr. 2 ZPO",
+   "title": "Garnishment: the court can let you keep more for special personal or professional needs",
+   "summary": "On application, the enforcement court can leave the debtor part of otherwise seizable earnings if the debtor has special needs for personal or professional reasons. This applies only if overriding creditor interests do not oppose it.",
+   "keywords": [
+    "besonderer bedarf pfändung antrag",
+    "special needs garnishment keep more",
+    "mehrbedarf lohnpfändung berufliche gründe",
+    "garnishment professional needs court",
+    "850f abs 1 nr 2 zpo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/zpo/__850f.html"
+  },
+  "garnishment_intentional_wrongdoing_debt_court_can_lift_limits": {
+   "area": "money",
+   "law": "§ 850f Abs. 2 ZPO",
+   "title": "If the debt comes from an intentional wrongful act, the court can allow seizure beyond the normal limits",
+   "summary": "If enforcement is for a claim from an intentionally committed unerlaubte Handlung, the court can, on the creditor's application, set the seizable part of your earnings without the normal § 850c limits. You must still be left what you need for necessary living costs and your ongoing statutory maintenance duties.",
+   "keywords": [
+    "pfändungsfreigrenzen vorsätzlich begangener unerlaubter handlung",
+    "vorsätzliche unerlaubte handlung pfändung",
+    "garnishment intentional tort debt",
+    "deliberate damage garnishment limits lifted",
+    "850f abs 2 zpo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/zpo/__850f.html"
+  },
+  "garnishment_order_must_be_changed_when_circumstances_change": {
+   "area": "money",
+   "law": "§ 850g ZPO",
+   "title": "Your life changes (new dependant, lower income): debtor, creditor or dependant can ask the court to amend the garnishment",
+   "summary": "If the conditions for calculating the unseizable part of your earnings change, the enforcement court must amend the garnishment order on application by the debtor or the creditor. A person you must support by law can apply too. Until the amended order reaches the payer, the payer can still pay under the old order with discharging effect.",
+   "keywords": [
+    "pfändungsbeschluss ändern unterhaltspflichten ändern",
+    "wage garnishment changed child was born",
+    "amend garnishment order new dependant",
+    "pfändung abänderung antrag",
+    "850g zpo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/zpo/__850g.html"
+  },
+  "garnishment_pay_sent_to_third_party_can_still_be_seized": {
+   "area": "money",
+   "law": "§ 850h Abs. 1 ZPO",
+   "title": "Pay disguised as payments to someone else: the creditor can garnish it as if it were yours",
+   "summary": "If the recipient of your work has agreed to pay a third party an amount that, given the circumstances, is wholly or partly pay for your work, the creditor can garnish the third party's claim against you as if it were your own, for that pay portion. Garnishing your pay claim automatically covers it, and the order must be served on the third party too.",
+   "keywords": [
+    "lohn an einen dritten ausgezahlt gläubiger pfänden",
+    "lohnverschleierung pfändung",
+    "employer pays my wage to someone else creditors garnish",
+    "verschleiertes arbeitseinkommen",
+    "850h abs 1 zpo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/zpo/__850h.html"
+  },
+  "garnishment_unpaid_or_underpaid_work_for_relatives_reasonable_pay_assumed": {
+   "area": "money",
+   "law": "§ 850h Abs. 2 ZPO",
+   "title": "Working for little or no pay in an ongoing arrangement: creditors can treat reasonable pay as owed",
+   "summary": "If you perform work or services for another person in an ongoing relationship that would normally be paid, but you do it free or for disproportionately low pay, a creditor can treat reasonable pay as owed to you. The court weighs all circumstances, such as the type of work, family ties and the principal's financial strength.",
+   "keywords": [
+    "unbezahlte mitarbeit familienbetrieb angemessene vergütung",
+    "work for my father's business for almost nothing creditors fair wage",
+    "unterbezahlte arbeit gläubiger",
+    "reasonable pay assumed garnishment",
+    "850h abs 2 zpo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/zpo/__850h.html"
+  },
+  "garnishment_self_employed_one_off_payments_court_leaves_appropriate_amount": {
+   "area": "money",
+   "law": "§ 850i Abs. 1 ZPO",
+   "title": "Freelancers: when a one-off payment for your work is seized, the court must leave you an amount on application",
+   "summary": "If a non-recurring payment for work you personally performed, or other income that is not employee wages, is garnished, the court must on your application leave you an amount for an appropriate period. It freely estimates what you would have kept from ongoing wages. The application is refused to the extent overriding creditor interests oppose it.",
+   "keywords": [
+    "freiberufler pfändung einmalzahlung",
+    "freelancer garnishment one-off payment",
+    "selbstständig pfändung pfändungsschutz antrag",
+    "self-employed income seized protection",
+    "sonstige einkünfte pfändungsschutz",
+    "850i abs 1 zpo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/zpo/__850i.html"
+  },
+  "account_seized_p_account_conversion_takes_effect_from_fourth_business_day": {
+   "area": "money",
+   "law": "§ 850k Abs. 2 ZPO",
+   "title": "Your account is already seized: a P-Konto conversion takes effect from the fourth business day after your demand",
+   "summary": "If funds on your account have already been seized, you can still demand that the bank turn it into a P-Konto. The conversion takes effect from the start of the fourth business day after your demand. Otherwise your contract with the bank is unchanged.",
+   "keywords": [
+    "konto gepfändet p-konto umwandlung vierter geschäftstag",
+    "seized account p-konto fourth business day",
+    "p-konto wirksam ab vierten geschäftstag",
+    "convert seized account to p-konto how long",
+    "850k abs 2 zpo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/zpo/__850k.html"
+  },
+  "maintenance_claims_garnishment_not_limited_by_normal_thresholds": {
+   "area": "money",
+   "law": "§ 850d Abs. 1 Satz 1 und 2 ZPO",
+   "title": "Child or spousal maintenance debts: the normal garnishment thresholds do not apply, but you keep what you need",
+   "summary": "Earnings can be seized for statutory maintenance owed to a relative, spouse, former spouse, life partner or a parent under §§ 1615l or 1615n BGB without the normal § 850c limits. The debtor must still keep enough for necessary maintenance and for ongoing maintenance duties to those ranking ahead of, or equally with, the creditor.",
+   "keywords": [
+    "unterhaltsschulden lohnpfändung",
+    "maintenance debt garnishment lower threshold",
+    "unterhaltspfändung notwendiger selbstbehalt",
+    "child support garnishment wages",
+    "pfändung wegen unterhalt freigrenze",
+    "850d abs 1 zpo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/zpo/__850d.html"
+  },
+  "maintenance_arrears_older_than_one_year_protection_rules_do_not_apply": {
+   "area": "money",
+   "law": "§ 850d Abs. 1 Satz 4 ZPO",
+   "title": "Maintenance arrears from more than one year before the seizure application: the privileged maintenance seizure does not apply",
+   "summary": "For maintenance arrears that fell due more than one year before the application for the seizure order, the maintenance-creditor privilege of § 850d Abs. 1 (seizure without the § 850c limits) does not apply, so the normal limits apply. The exception is when the circumstances suggest the debtor deliberately evaded the payment obligation.",
+   "keywords": [
+    "alte unterhaltsrückstände bevorrechtigt gepfändet",
+    "unterhaltsrückstand älter als ein jahr pfändung",
+    "maintenance arrears older than one year",
+    "old child support arrears garnishment",
+    "850d abs 1 satz 4 zpo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/zpo/__850d.html"
+  },
+  "garnishment_accident_annuities_and_maintenance_annuities_unseizable": {
+   "area": "money",
+   "law": "§ 850b Abs. 1 Nr. 1 und 2 ZPO",
+   "title": "Annuities for injury to body or health and statutory maintenance annuities are unseizable",
+   "summary": "Under § 850b Abs. 1 ZPO, annuities paid because of injury to body or health, and statutory maintenance annuities (including annuities paid because a maintenance claim was taken away), are unseizable. Under § 850b Abs. 2 they can still be seized in limited cases.",
+   "keywords": [
+    "creditors seize my accident annuity",
+    "rente wegen körperverletzung pfändbar",
+    "unfallrente pfändung",
+    "schmerzensgeldrente pfändung",
+    "850b abs 1 zpo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/zpo/__850b.html"
+  },
+  "conditionally_protected_income_seizable_if_other_assets_fall_short": {
+   "area": "money",
+   "law": "§ 850b Abs. 2 und 3 ZPO",
+   "title": "Conditionally protected income (such as accident annuities) can be seized only if other assets will not cover the debt and seizure is fair",
+   "summary": "The benefits listed in § 850b Abs. 1 ZPO can be seized under the earnings rules only if enforcement against the debtor's other movable property has not fully satisfied the creditor (or probably will not), and seizure is equitable given the type of claim and the amount of the benefit. The enforcement court should hear the parties before deciding.",
+   "keywords": [
+    "bedingt pfändbare bezüge doch pfändbar",
+    "creditor still seize annuity other assets not enough equitable",
+    "bedingt pfändbar billigkeit",
+    "court hears parties seizure annuity",
+    "850b abs 2 zpo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/zpo/__850b.html"
+  },
+  "wohngeld_not_paid_if_under_ten_euro_a_month": {
+   "area": "money",
+   "law": "§ 21 Nr. 1 WoGG",
+   "title": "Wohngeld: no entitlement if the amount would be less than 10 euro a month",
+   "summary": "Under § 21 Nr. 1 WoGG there is no Wohngeld claim if the benefit would come to less than 10 euro per month.",
+   "keywords": [
+    "calculated housing benefit only 8 euro",
+    "wohngeld unter 10 euro",
+    "wohngeld mindestbetrag",
+    "wohngeld weniger als 10 euro nicht ausgezahlt",
+    "21 nr 1 wogg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/wogg/__21.html"
+  },
+  "wohngeld_abuse_exclusion_for_considerable_assets": {
+   "area": "money",
+   "law": "§ 21 Nr. 3 WoGG",
+   "title": "Wohngeld can be refused if claiming it would be abusive, for example with considerable assets",
+   "summary": "Under § 21 Nr. 3 WoGG there is no Wohngeld claim to the extent that claiming it would be abusive, in particular because of considerable assets (erhebliches Vermögen). The law text does not state a fixed asset limit.",
+   "keywords": [
+    "lot of savings still get housing benefit",
+    "wohngeld erhebliches vermögen",
+    "wohngeld missbräuchlich vermögen",
+    "wohngeld sparguthaben ausschluss",
+    "21 nr 3 wogg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/wogg/__21.html"
+  },
+  "wohngeld_no_claim_if_all_household_members_excluded": {
+   "area": "money",
+   "law": "§ 21 Nr. 2 WoGG",
+   "title": "Wohngeld: no claim if every member of the household is excluded under §§ 7 and 8",
+   "summary": "Under § 21 Nr. 2 WoGG there is no Wohngeld claim if all household members are excluded from Wohngeld under §§ 7 and 8 Abs. 1 WoGG. If at least one household member is not excluded, this rule does not apply.",
+   "keywords": [
+    "wohngeld alle haushaltsmitglieder ausgeschlossen",
+    "housing benefit all household members excluded",
+    "wohngeld ausschluss haushalt 7 und 8",
+    "wg wohngeld ausgeschlossen alle",
+    "21 nr 2 wogg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/wogg/__21.html"
+  },
+  "wohngeld_only_paid_on_application": {
+   "area": "money",
+   "law": "§ 22 Abs. 1 WoGG",
+   "title": "Wohngeld is only paid if you apply for it",
+   "summary": "Under § 22 Abs. 1 WoGG, Wohngeld is paid only on application by the person entitled to it. It is not paid automatically.",
+   "keywords": [
+    "wohngeld antrag nötig",
+    "housing benefit only on application",
+    "wohngeld nur auf antrag",
+    "wohngeld automatisch",
+    "22 abs 1 wogg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/wogg/__22.html"
+  },
+  "wohngeld_follow_up_application_two_months_before_period_ends": {
+   "area": "money",
+   "law": "§ 22 Abs. 4 WoGG",
+   "title": "Wohngeld renewal: applying more than two months early still counts from the second month before the period ends",
+   "summary": "If your new application covers the period after your current approval period and you file it more than two months before that period ends, the first day of the second month before the period ends counts as the filing date. Filing earlier therefore gains nothing.",
+   "keywords": [
+    "follow-up application for housing benefit",
+    "wohngeld weiterbewilligungsantrag früh",
+    "wohngeld folgeantrag zwei monate vorher",
+    "wohngeld verlängern antrag wann",
+    "22 abs 4 wogg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/wogg/__22.html"
+  },
+  "wohngeld_continues_to_period_end_if_training_starts_during_period": {
+   "area": "money",
+   "law": "§ 20 Abs. 2 Satz 4 WoGG",
+   "title": "Wohngeld already granted keeps being paid until the approval period ends, even if the household becomes excluded through training",
+   "summary": "Wohngeld is excluded where all household members are entitled to BAföG or the other training benefits named in § 20 Abs. 2 Satz 1 WoGG. If Wohngeld was already approved for a period that includes the start of the training, it continues unchanged until the end of that approval period. §§ 27 Abs. 2 and 28 WoGG remain unaffected.",
+   "keywords": [
+    "wohngeld läuft weiter studium beginnt",
+    "housing benefit continues when studies start",
+    "wohngeld bewilligungszeitraum studienbeginn",
+    "wohngeld weiter bis zum ende des bewilligungszeitraums",
+    "20 abs 2 satz 4 wogg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/wogg/__20.html"
+  },
+  "wohngeld_other_household_member_can_apply_if_main_applicant_moves_out_or_dies": {
+   "area": "money",
+   "law": "§ 22 Abs. 3 WoGG",
+   "title": "Wohngeld: if the person who applied moves out or dies, another household member can file the application",
+   "summary": "If the person entitled to Wohngeld moves out or dies, another household member who meets the requirements of § 3 Abs. 1 or 2 WoGG can file the application. § 3 Abs. 3 to 5 apply accordingly.",
+   "keywords": [
+    "wohngeld antragsteller zieht aus",
+    "housing benefit applicant moves out other household member",
+    "wohngeld antragsteller verstorben haushaltsmitglied",
+    "wohngeld berechtigte person auszug",
+    "22 abs 3 wogg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/wogg/__22.html"
+  },
+  "landlord_bears_burden_of_proof_if_use_was_given_on_time": {
+   "area": "housing",
+   "law": "§ 543 Abs. 4 Satz 2 BGB",
+   "title": "Dispute over whether the landlord handed over the flat on time or fixed the problem: the landlord must prove it",
+   "summary": "If a tenant terminates under § 543 Abs. 2 Nr. 1 BGB and it is disputed whether the landlord granted use on time or remedied the problem before the deadline expired, the landlord bears the burden of proof.",
+   "keywords": [
+    "wer muss beweisen wohnung rechtzeitig übergeben",
+    "beweislast vermieter gebrauch rechtzeitig gewährt",
+    "landlord burden of proof handover on time",
+    "landlord says he fixed the defect in time who proves",
+    "543 abs 4 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__543.html"
   }
  },
  "free_help": {
