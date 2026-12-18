@@ -31569,6 +31569,658 @@
     "berufsschule count as working hours"
    ],
    "source": "https://www.gesetze-im-internet.de/bbig_2005/__15.html"
+  },
+  "employees_paid_job_compulsorily_insured_statutory_health": {
+   "area": "health",
+   "law": "§ 5 Abs. 1 Nr. 1 SGB V",
+   "title": "Employees paid for their work are compulsorily insured in statutory insurance",
+   "summary": "People who work as employees or in vocational training for pay (Arbeitsentgelt) are compulsorily insured in statutory insurance. Some jobs are exempt, for example a minijob (§ 7 SGB V) or pay above the income limit (§ 6 SGB V), and working students have their own rules.",
+   "keywords": [
+    "pflichtversichert als arbeitnehmer krankenversicherung",
+    "automatically in the public statutory insurance",
+    "als angestellter automatisch pflichtversichert",
+    "versicherungspflicht beschäftigte gkv",
+    "employee statutory insurance mandatory germany",
+    "5 abs 1 nr 1 sgb v"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_5/__5.html"
+  },
+  "unpaid_compulsory_internship_students_insured_as_praktikant": {
+   "area": "health",
+   "law": "§ 5 Abs. 1 Nr. 10, Abs. 7 SGB V",
+   "title": "A compulsory internship without pay prescribed by your study regulations is covered by compulsory statutory insurance",
+   "summary": "People who do a practical activity required by their study or exam regulations without pay (Praktikanten) are compulsorily insured in statutory insurance under Nr. 10. Unpaid people in vocational training fall under the same number. This does not apply if you are already insured another way, for example through a job or family insurance (Abs. 7, with exceptions). Their contribution base is set in § 236 SGB V.",
+   "keywords": [
+    "unbezahltes pflichtpraktikum krankenversicherung",
+    "unpaid mandatory internship statutory insurance",
+    "praktikant versicherungspflicht studienordnung",
+    "pflichtpraktikum ohne vergütung krankenkasse",
+    "5 abs 1 nr 10 sgb v"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_5/__5.html"
+  },
+  "unemployment_benefit_recipients_compulsorily_health_insured": {
+   "area": "health",
+   "law": "§ 5 Abs. 1 Nr. 2 SGB V",
+   "title": "Receiving Arbeitslosengeld I makes you compulsorily insured in statutory insurance",
+   "summary": "People who receive Arbeitslosengeld I under SGB III are compulsorily insured in statutory insurance. The same applies if the benefit is not paid only because of a Sperrzeit or a payment for untaken holiday.",
+   "keywords": [
+    "arbeitslosengeld 1 krankenversicherung pflicht",
+    "health insured when i get arbeitslosengeld",
+    "krankenversicherung bei arbeitslosengeld 1",
+    "in einer sperrzeit krankenversicherung",
+    "alg 1 krankenkasse pflichtversichert",
+    "5 abs 1 nr 2 sgb v"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_5/__5.html"
+  },
+  "minijob_exempt_from_health_insurance_in_that_job": {
+   "area": "health",
+   "law": "§ 7 Abs. 1 Satz 1 SGB V",
+   "title": "A minijob does not make you compulsorily health insured in that job",
+   "summary": "If you work in a geringfügige Beschäftigung (minijob) under §§ 8, 8a SGB IV, you are exempt from compulsory statutory insurance for that job. You still need health cover some other way, for example as a student, through family insurance or voluntarily.",
+   "keywords": [
+    "minijob krankenversicherung versicherungsfrei",
+    "give me statutory insurance",
+    "über meinen minijob krankenversichert",
+    "geringfügige beschäftigung krankenversicherung",
+    "7 abs 1 sgb v"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_5/__7.html"
+  },
+  "minijob_exemption_not_for_vocational_training_or_volunteer_service": {
+   "area": "health",
+   "law": "§ 7 Abs. 1 Satz 1 Nr. 1-3 SGB V",
+   "title": "The minijob exemption from statutory insurance does not apply to vocational training, FSJ or Bundesfreiwilligendienst",
+   "summary": "The exemption for minor employment does not apply to employment in company vocational training (betriebliche Berufsbildung) or to service under the Jugendfreiwilligendienstegesetz (FSJ/FÖJ) or the Bundesfreiwilligendienstgesetz. In those cases the normal insurance rules apply even if the pay is low.",
+   "keywords": [
+    "fsj krankenversicherung geringes taschengeld",
+    "insured during my fsj",
+    "bundesfreiwilligendienst krankenversicherungspflicht",
+    "bfd statutory insurance low pay",
+    "ausbildung minijob krankenversicherung",
+    "7 abs 1 nr 1 sgb v"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_5/__7.html"
+  },
+  "minijob_added_to_other_job_only_if_that_job_is_insured": {
+   "area": "health",
+   "law": "§ 7 Abs. 1 Satz 2 SGB V",
+   "title": "A minijob is added to a second job for statutory insurance only if that second job is itself compulsorily insured",
+   "summary": "For statutory insurance, § 8 Abs. 2 SGB IV (adding up several jobs) applies with a change: a minijob is added to another job only if that other job leads to compulsory insurance. A job that is itself insurance-free does not make the minijob count as insured.",
+   "keywords": [
+    "zwei minijobs krankenversicherung zusammenrechnen",
+    "minijob plus second job statutory insurance",
+    "mehrere beschäftigungen zusammenrechnen krankenversicherung",
+    "minijob und hauptjob krankenkasse",
+    "7 abs 1 satz 2 sgb v"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_5/__7.html"
+  },
+  "voluntary_health_insurance_after_compulsory_membership_needs_prior_cover": {
+   "area": "health",
+   "law": "§ 9 Abs. 1 Satz 1 Nr. 1 SGB V",
+   "title": "Voluntary statutory insurance after compulsory membership ends: you need 24 months in 5 years or 12 months directly before",
+   "summary": "When compulsory membership ends, you can join the statutory scheme as a voluntary member if you were insured for at least 24 months in the previous 5 years, or at least 12 months without a break immediately before. Membership periods under § 189 are not counted.",
+   "keywords": [
+    "freiwillige krankenversicherung vorversicherungszeit",
+    "stay in the public insurance on a voluntary basis",
+    "vorher versichert gewesen sein für die freiwillige mitgliedschaft",
+    "24 monate in 5 jahren krankenversicherung",
+    "voluntary statutory statutory insurance prior insurance period",
+    "9 abs 1 nr 1 sgb v"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_5/__9.html"
+  },
+  "voluntary_insurance_after_family_insurance_ends_report_within_three_months": {
+   "area": "health",
+   "law": "§ 9 Abs. 1 Satz 1 Nr. 2, Abs. 2 Nr. 2 SGB V",
+   "title": "When free family insurance ends you can continue as a voluntary member, but you must report within 3 months",
+   "summary": "People whose family insurance (§ 10 SGB V) ends can join as voluntary members if they, or the parent through whom they were covered, meet the prior-insurance requirement of Nr. 1. The joining must be reported to the insurance fund within 3 months after the family insurance ends.",
+   "keywords": [
+    "familienversicherung endet freiwillig weiterversichern",
+    "bis wann muss ich mich freiwillig melden",
+    "family insurance ends continue voluntary",
+    "how long do i have to sign up for voluntary insurance",
+    "anzeige krankenkasse 3 monate",
+    "9 abs 2 nr 2 sgb v"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_5/__9.html"
+  },
+  "cost_reimbursement_instead_of_benefits_in_kind_choice_binds_one_quarter": {
+   "area": "health",
+   "law": "§ 13 Abs. 2 SGB V",
+   "title": "Kostenerstattung: you can choose to be reimbursed instead of using your card, but only up to what the fund would pay",
+   "summary": "Insured people may choose Kostenerstattung instead of benefits in kind. You must tell the insurance fund before using the service, and you are bound by the choice for at least one calendar quarter. The refund is capped at what the fund would have paid in kind, and the statutes may deduct up to 5 percent administrative costs.",
+   "keywords": [
+    "kostenerstattung statt sachleistung",
+    "pay the doctor myself and get the money back",
+    "reimbursement instead of health card treatment",
+    "kostenerstattung krankenkasse quartal gebunden",
+    "an die kostenerstattung gebunden",
+    "13 abs 2 sgb v"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_5/__13.html"
+  },
+  "health_fund_must_decide_within_three_weeks_five_with_expert_opinion": {
+   "area": "health",
+   "law": "§ 13 Abs. 3a Satz 1-4, 9 SGB V",
+   "title": "The insurance fund must decide on your application within 3 weeks, or 5 weeks if it asks the Medizinischer Dienst",
+   "summary": "The insurance fund must decide on an application for a benefit promptly, at the latest within 3 weeks of receipt. If an expert opinion (for example from the Medizinischer Dienst) is needed, the deadline is 5 weeks, and the Medizinischer Dienst must give its opinion within 3 weeks. For dental expert procedures the deadline is 6 weeks. Rehabilitation follows SGB IX rules.",
+   "keywords": [
+    "krankenkasse entscheidet drei wochen antrag",
+    "insurer respond to a request for a therapy",
+    "insurer decision deadline 3 weeks",
+    "how long does the krankenkasse have to answer",
+    "frist antrag krankenkasse fünf wochen mdk",
+    "13 abs 3a sgb v"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_5/__13.html"
+  },
+  "benefit_deemed_approved_if_health_fund_misses_deadline_without_reason": {
+   "area": "health",
+   "law": "§ 13 Abs. 3a Satz 5-7 SGB V",
+   "title": "If the insurance fund misses the decision deadline without telling you a good reason, the benefit counts as approved",
+   "summary": "If the fund cannot meet the 3 or 5 week deadline it must tell you in time with reasons. If it does not give a sufficient reason, the benefit is deemed approved when the deadline ends. If you then obtain a necessary service yourself, the fund must reimburse the costs.",
+   "keywords": [
+    "genehmigungsfiktion krankenkasse",
+    "insurer never answered my application in time",
+    "krankenkasse hat frist verpasst",
+    "deemed approval statutory insurance deadline missed",
+    "fiktive genehmigung antrag krankenkasse frist",
+    "13 abs 3a satz 6 sgb v"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_5/__13.html"
+  },
+  "self_arranged_treatment_refund_if_urgent_or_wrongly_refused": {
+   "area": "health",
+   "law": "§ 13 Abs. 3 Satz 1 SGB V",
+   "title": "You can get costs of self-arranged care refunded if the fund could not help in time or wrongly refused",
+   "summary": "If the insurance fund could not provide an urgently needed service in time, or wrongly refused a service, the costs you had for arranging it yourself are refunded in the amount incurred, as far as the service was necessary.",
+   "keywords": [
+    "selbstbeschaffte leistung kostenerstattung",
+    "unaufschiebbare leistung krankenkasse nicht rechtzeitig",
+    "krankenkasse lehnt zu unrecht ab kosten erstattung",
+    "refund self paid treatment wrongly refused",
+    "13 abs 3 sgb v"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_5/__13.html"
+  },
+  "treatment_in_eu_eea_switzerland_via_cost_reimbursement_capped_at_german_price": {
+   "area": "health",
+   "law": "§ 13 Abs. 4 SGB V",
+   "title": "Treatment in another EU/EEA country or Switzerland is generally reimbursed only up to what it would cost in Germany",
+   "summary": "Insured people may use providers in other EU or EEA states and Switzerland through Kostenerstattung. The refund is capped at the cost of the same benefit in kind in Germany, minus administrative costs of up to 5 percent and applicable co-payments. Only providers admitted in that country's public system or covered by an EU directive may be used. If the treatment is available only in another EU/EEA state or Switzerland, the fund may cover the full cost of the necessary treatment.",
+   "keywords": [
+    "behandlung im ausland eu kostenerstattung",
+    "treatment in austria",
+    "behandlung in der schweiz krankenkasse",
+    "auslandsbehandlung krankenkasse erstattung",
+    "treatment abroad eu reimbursement german statutory insurance",
+    "13 abs 4 sgb v"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_5/__13.html"
+  },
+  "krankengeld_maximum_78_weeks_in_three_years_for_same_illness": {
+   "area": "health",
+   "law": "§ 48 Abs. 1 SGB V",
+   "title": "Krankengeld for the same illness is paid for at most 78 weeks within 3 years",
+   "summary": "For incapacity to work due to the same illness, Krankengeld is paid for a maximum of 78 weeks within each 3-year period, counted from the start of the incapacity. A further illness that begins during that time does not extend the period.",
+   "keywords": [
+    "krankengeld 78 wochen",
+    "wie lange zahlt die krankenkasse krankengeld",
+    "how long can i get krankengeld for one illness",
+    "krankengeld dauer drei jahre gleiche krankheit",
+    "48 abs 1 sgb v"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_5/__48.html"
+  },
+  "new_krankengeld_claim_for_same_illness_after_six_months_working_and_not_ill": {
+   "area": "health",
+   "law": "§ 48 Abs. 2 SGB V",
+   "title": "You can get Krankengeld again for the same illness after a new 3-year period if you were not ill with it and worked or were available for work for 6 months",
+   "summary": "After 78 weeks of Krankengeld for one illness, a new claim for the same illness is possible when a new 3-year period begins, you are insured with a Krankengeld entitlement, and in the meantime you were not unfit for work because of it for at least 6 months and were in employment or available to the employment agency for at least 6 months.",
+   "keywords": [
+    "krankengeld erneut gleiche krankheit",
+    "when do i get krankengeld again for that illness",
+    "new krankengeld entitlement after 78 weeks",
+    "krankengeld neuer dreijahreszeitraum",
+    "sechs monate arbeitsfähig krankengeld",
+    "48 abs 2 sgb v"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_5/__48.html"
+  },
+  "krankengeld_suspended_until_illness_reported_to_fund_unless_within_one_week": {
+   "area": "health",
+   "law": "§ 49 Abs. 1 Nr. 5 SGB V",
+   "title": "Krankengeld is suspended until the insurance fund knows about your incapacity, unless it was reported within a week",
+   "summary": "The right to Krankengeld is suspended as long as the incapacity for work has not been reported to the insurance fund. This does not apply if it is reported within one week of the start, or if the data is sent electronically by the doctor under § 295 Abs. 1 Satz 10 SGB V.",
+   "keywords": [
+    "krankengeld ruht meldung krankenkasse",
+    "krankengeld ruht wenn krankmeldung zu spät",
+    "arbeitsunfähigkeit melden eine woche krankenkasse",
+    "sick note to the insurer lose krankengeld",
+    "krankengeld verspätet gemeldet",
+    "49 abs 1 nr 5 sgb v"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_5/__49.html"
+  },
+  "krankengeld_suspended_while_you_earn_pay_from_work": {
+   "area": "health",
+   "law": "§ 49 Abs. 1 Nr. 1 SGB V",
+   "title": "Krankengeld is suspended to the extent you still receive pay or self-employment income",
+   "summary": "The right to Krankengeld is suspended to the extent and for as long as you receive pay or income from self-employment that is subject to contributions. One-off payments are not counted.",
+   "keywords": [
+    "krankengeld ruht arbeitsentgelt",
+    "krankengeld and my wages from the employer at once",
+    "krankengeld und gehalt gleichzeitig",
+    "sick pay and salary at the same time",
+    "krankengeld ruht einkommen selbstständig",
+    "49 abs 1 nr 1 sgb v"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_5/__49.html"
+  },
+  "health_fund_may_cut_costs_and_krankengeld_for_tattoo_piercing_complications": {
+   "area": "health",
+   "law": "§ 52 Abs. 2 SGB V",
+   "title": "Complications from a tattoo, piercing or purely cosmetic surgery: the fund must charge you a share and must deny or reclaim sick pay in whole or in part",
+   "summary": "If you fall ill because of a medically unnecessary cosmetic operation, a tattoo or a piercing, the insurance fund must require you to pay a reasonable share of the costs. It must also deny Krankengeld wholly or partly for the duration of that treatment, or reclaim it.",
+   "keywords": [
+    "tattoo komplikation krankenkasse kosten",
+    "piercing entzündung krankenkasse selbstbeteiligung",
+    "complications tattoo piercing statutory insurance pays",
+    "schönheitsoperation krankengeld versagen",
+    "52 abs 2 sgb v"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_5/__52.html"
+  },
+  "health_fund_may_charge_share_if_illness_caused_intentionally_or_through_crime": {
+   "area": "health",
+   "law": "§ 52 Abs. 1 SGB V",
+   "title": "If you caused an illness intentionally or while committing a serious offence, the fund may charge a share and refuse sick pay",
+   "summary": "If an insured person caused an illness intentionally, or while committing a Verbrechen or an intentional Vergehen, the insurance fund may require a reasonable share of the costs and may deny or reclaim Krankengeld wholly or partly for that illness. It is a discretionary power of the fund.",
+   "keywords": [
+    "selbstverschuldete krankheit krankenkasse",
+    "refuse to pay if i hurt myself on purpose",
+    "vorsätzlich verursachte krankheit leistungsbeschränkung",
+    "leistungsbeschränkung bei selbstverschulden",
+    "52 abs 1 sgb v"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_5/__52.html"
+  },
+  "health_fund_pays_travel_costs_for_inpatient_and_emergency_trips_minus_copayment": {
+   "area": "health",
+   "law": "§ 60 Abs. 1, 2 SGB V",
+   "title": "The insurance fund pays medically necessary travel costs for hospital stays and emergency transport, minus the copayment",
+   "summary": "The fund pays travel costs, including ambulance transport, when medically necessary for a service it covers. Typical cases are inpatient treatment, emergency transport to hospital and transport needing medical supervision, minus the legal copayment per trip. Trips to outpatient treatment are paid only in exceptional cases and need the fund's prior approval.",
+   "keywords": [
+    "fahrkosten krankenkasse krankenhaus",
+    "krankentransport kostenübernahme",
+    "statutory insurance pays taxi to hospital",
+    "ambulante behandlung fahrkosten genehmigung",
+    "60 abs 1 sgb v"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_5/__60.html"
+  },
+  "travel_cost_refund_uses_cheapest_suitable_transport_private_car_capped": {
+   "area": "health",
+   "law": "§ 60 Abs. 3 SGB V",
+   "title": "Reimbursed travel costs: public transport first, taxi only if public transport is not possible",
+   "summary": "The fund recognises public transport fares first, using all discounts. A taxi or rental car is covered only if public transport cannot be used, and an ambulance only if the other options cannot be used. For a private car the per-kilometre rate of the Bundesreisekostengesetz applies, capped at what the cheaper options would have cost.",
+   "keywords": [
+    "taxi krankenkasse erstattung öffentliche verkehrsmittel",
+    "taxi to a medical appointment paid by the insurer",
+    "fahrkosten mit dem eigenen auto kilometer",
+    "mit eigenem auto zum arzt kilometerpauschale krankenkasse",
+    "statutory insurance taxi only if public transport impossible",
+    "60 abs 3 sgb v"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_5/__60.html"
+  },
+  "free_choice_of_doctor_among_contract_doctors": {
+   "area": "health",
+   "law": "§ 76 Abs. 1 SGB V",
+   "title": "With statutory insurance you may freely choose among contract doctors",
+   "summary": "Insured people may freely choose among doctors admitted to statutory care (contract doctors), medical care centres and other listed providers. Other doctors may be used only in an emergency.",
+   "keywords": [
+    "freie arztwahl gesetzlich versichert",
+    "pick any doctor with public statutory insurance",
+    "als kassenpatient den arzt frei aussuchen",
+    "kassenarzt frei wählen",
+    "choose my own doctor statutory statutory insurance",
+    "76 abs 1 sgb v"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_5/__76.html"
+  },
+  "changing_contract_doctor_within_a_quarter_only_for_important_reason": {
+   "area": "health",
+   "law": "§ 76 Abs. 3 Satz 1 SGB V",
+   "title": "Within one quarter you should switch contract doctors only for an important reason",
+   "summary": "Insured people should change their contract doctor within a calendar quarter only if there is an important reason. The law also says insured people choose a family doctor (Hausarzt), who must inform them in advance about the content and scope of family-doctor care.",
+   "keywords": [
+    "arztwechsel im quartal wichtiger grund",
+    "change doctor within quarter germany",
+    "hausarzt wählen krankenkasse",
+    "doctor hopping statutory insurance quarter",
+    "76 abs 3 sgb v"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_5/__76.html"
+  },
+  "extra_costs_if_you_skip_the_nearest_suitable_doctor_without_compelling_reason": {
+   "area": "health",
+   "law": "§ 76 Abs. 2 SGB V",
+   "title": "If you go to a farther provider without a compelling reason, you pay the additional costs",
+   "summary": "If an insured person uses a provider who is not one of the nearest eligible providers without a compelling reason, the insured person bears the additional costs.",
+   "keywords": [
+    "mehrkosten entfernter arzt krankenkasse",
+    "who pays the additional cost clinic far away",
+    "additional costs farther provider statutory insurance",
+    "nächst erreichbarer arzt mehrkosten",
+    "mehrkosten nicht den nächstgelegenen arzt",
+    "76 abs 2 sgb v"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_5/__76.html"
+  },
+  "health_fund_tariff_binding_periods_one_or_three_years": {
+   "area": "health",
+   "law": "§ 53 Abs. 8 SGB V",
+   "title": "Wahltarife bind you to the insurance fund for 1 or 3 years, depending on the tariff",
+   "summary": "If you choose an optional tariff (Wahltarif), the minimum binding period is 1 year for no-claims premium and cost-reimbursement tariffs, and 3 years for deductible (Selbstbehalt) tariffs and sick-pay tariffs. There is no minimum period for care-model tariffs. The fund's statutes must provide a special termination right for hardship cases.",
+   "keywords": [
+    "wahltarif mindestbindung krankenkasse",
+    "wahltarif krankenkasse wie lange gebunden",
+    "selbstbehalt tarif drei jahre bindung",
+    "optional tariff statutory insurance binding period",
+    "wahltarif kündigen",
+    "53 abs 8 sgb v"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_5/__53.html"
+  },
+  "no_claims_bonus_tariff_premium_up_to_one_twelfth_of_contributions": {
+   "area": "health",
+   "law": "§ 53 Abs. 2 SGB V",
+   "title": "No-claims bonus tariff: at most one twelfth of your contributions is paid back",
+   "summary": "An insurance fund can offer a premium to members who were insured for more than three months in the year and neither they nor their family-insured relatives claimed benefits charged to the fund. The premium is at most one twelfth of the contributions paid that year and is paid within a year after year-end. Benefits from the prevention and early-detection chapters generally do not count as claims, with exceptions for some prevention care, pregnancy-related benefits and benefits for under-18s.",
+   "keywords": [
+    "beitragsrückerstattung krankenkasse keine leistungen",
+    "money back if i never use my statutory insurance",
+    "beitragsrückerstattung krankenkasse wenn ich nie zum arzt gehe",
+    "no claims bonus statutory insurance germany",
+    "prämie wahltarif keine inanspruchnahme",
+    "53 abs 2 sgb v"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_5/__53.html"
+  },
+  "child_sick_pay_for_children_under_12_with_doctors_certificate": {
+   "area": "health",
+   "law": "§ 45 Abs. 1 SGB V",
+   "title": "Child sick pay (Kinderkrankengeld) is for a sick insured child under 12, or disabled and dependent on help",
+   "summary": "Insured parents get Kinderkrankengeld if a doctor certifies that they must stay away from work to supervise, care for or nurse their sick insured child, no other person in the household can do it, and the child is under 12 or disabled and dependent on help.",
+   "keywords": [
+    "kinderkrankengeld kind unter 12",
+    "bis zu welchem alter gibt es kinderkrankengeld",
+    "my child is 10 and sick",
+    "child sick pay under 12 germany",
+    "kinderkrankengeld alter voraussetzung",
+    "kinderkrankengeld kind krank 12 jahre"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_5/__45.html"
+  },
+  "child_sick_pay_2026_fifteen_working_days_per_child_thirty_for_single_parents": {
+   "area": "health",
+   "law": "§ 45 Abs. 2a SGB V",
+   "title": "Kinderkrankengeld in 2026: 15 working days per child (30 for single parents), 35 per person",
+   "summary": "For calendar year 2026 only, Abs. 2a raises the limits: up to 15 working days per child, 30 for single parents, and at most 35 working days per insured person, 70 for single parents. The normal limits in Abs. 2 are 10 and 20 days per child.",
+   "keywords": [
+    "kinderkrankentage 2026 15 tage",
+    "kinderkrankengeld 2026 anzahl tage",
+    "child sick days 2026 germany 15",
+    "kinderkrankentage alleinerziehende 30",
+    "45 abs 2a sgb v"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_5/__45.html"
+  },
+  "child_sick_pay_is_90_percent_of_lost_net_pay": {
+   "area": "health",
+   "law": "§ 45 Abs. 2 Satz 3 SGB V",
+   "title": "Kinderkrankengeld is 90 percent of your lost net pay, or 100 percent if you received a one-off payment",
+   "summary": "Kinderkrankengeld amounts to 90 percent of the net pay lost. It is 100 percent if you received one-off pay (Einmalzahlung) in the last 12 months before the start of the incapacity. It is capped at 70 percent of the contribution assessment ceiling.",
+   "keywords": [
+    "kinderkrankengeld höhe 90 prozent",
+    "how much money do i get as kinderkrankengeld",
+    "kinderkrankengeld höhe wie viel prozent vom netto",
+    "child sick pay amount percent of net",
+    "kinderkrankengeld nettoentgelt einmalzahlung",
+    "kinderkrankengeld berechnung nettolohn"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_5/__45.html"
+  },
+  "employer_must_give_unpaid_leave_during_child_sick_pay_entitlement": {
+   "area": "health",
+   "law": "§ 45 Abs. 3 SGB V",
+   "title": "While you have a child sick pay entitlement, your employer must release you from work (unpaid)",
+   "summary": "During the Kinderkrankengeld entitlement, employees can claim release from work without pay from their employer, unless they already have paid release for the same reason. This right cannot be excluded or limited by contract.",
+   "keywords": [
+    "freistellung kinderkrankengeld arbeitgeber",
+    "muss mein arbeitgeber mich bei kinderkrankentagen freistellen",
+    "employer refuse to let me stay home with my sick kid",
+    "unbezahlte freistellung kind krank",
+    "kinderkrankentage arbeitgeber verweigern",
+    "kinderkrankengeld freistellung gesetz"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_5/__45.html"
+  },
+  "maternity_allowance_from_health_fund_up_to_13_euro_a_day": {
+   "area": "health",
+   "law": "§ 24i Abs. 1, 2 SGB V",
+   "title": "Mutterschaftsgeld from the insurance fund is capped at 13 euro per day; the employer pays the excess",
+   "summary": "Female members of the statutory scheme who are entitled to Krankengeld, or who get no pay during the protection periods of § 3 MuSchG, receive Mutterschaftsgeld. Employed members get their average daily net pay of the last three calendar months, but the fund pays at most 13 euro per day; the employer or the responsible body pays the excess under the MuSchG rules.",
+   "keywords": [
+    "mutterschaftsgeld 13 euro",
+    "maternity allowance statutory statutory insurance amount",
+    "mutterschaftsgeld krankenkasse arbeitgeberzuschuss",
+    "mutterschaftsgeld höhe",
+    "24i sgb v"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_5/__24i.html"
+  },
+  "adults_get_regular_check_ups_from_age_18": {
+   "area": "health",
+   "law": "§ 25 Abs. 1, 4 SGB V",
+   "title": "From age 18 you are entitled to regular medical check-ups (Gesundheitsuntersuchung) paid by the statutory insurer",
+   "summary": "Insured people aged 18 or older are entitled to age-appropriate medical check-ups that assess risk factors, detect widespread diseases early, include prevention advice and a review of vaccination status. The Gemeinsamer Bundesausschuss sets the exact ages, intervals and content in its guidelines.",
+   "keywords": [
+    "check up 35 gesundheitsuntersuchung",
+    "gesundheits-check ab 18 krankenkasse",
+    "free medical check up statutory insurance",
+    "vorsorgeuntersuchung erwachsene kostenlos",
+    "routine check up adults germany",
+    "25 abs 1 sgb v"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_5/__25.html"
+  },
+  "braces_orthodontics_you_pay_20_percent_first_and_get_it_back_when_finished": {
+   "area": "health",
+   "law": "§ 29 Abs. 2, 3 SGB V",
+   "title": "Braces for a child: you pay 20 percent to the orthodontist first, and the insurer refunds it when treatment is finished",
+   "summary": "For medically justified orthodontic treatment (indication groups) insured people pay 20 percent of the cost to the contract dentist; the insurer pays the rest. Conservative-surgical and X-ray services provided with it are not part of that share. If at least two insured children who were under 18 at the start of treatment and live in the same household are in treatment, the share for the second and each further child is 10 percent. Once treatment is completed to the medically necessary extent set by the treatment plan, the insurer refunds the shares paid.",
+   "keywords": [
+    "who pays for my child's dental braces",
+    "kieferorthopädie eigenanteil 20 prozent",
+    "zahnspange eigenanteil bekomme ich das geld zurück",
+    "kfo eigenanteil rückerstattung",
+    "29 abs 2 sgb v"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_5/__29.html"
+  },
+  "orthodontics_for_adults_not_covered_unless_severe_jaw_anomaly": {
+   "area": "health",
+   "law": "§ 28 Abs. 2 Satz 6 Nr. 2, Satz 7 SGB V",
+   "title": "Braces for adults: orthodontics is not covered if you were 18 or older at the start, except severe jaw anomalies",
+   "summary": "Orthodontic treatment is not part of covered dental treatment for insured people who were 18 or older at the start of treatment. The exception is severe jaw anomalies that need combined surgical and orthodontic treatment.",
+   "keywords": [
+    "will the insurer pay for my braces",
+    "zahnspange mit 25 jahren",
+    "kieferorthopädie ab 18 kassenleistung",
+    "braces adult statutory insurance not covered",
+    "kfo erwachsene kieferanomalie operation",
+    "28 abs 2 sgb v"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_5/__28.html"
+  },
+  "fillings_better_than_standard_you_pay_the_extra_with_written_agreement": {
+   "area": "health",
+   "law": "§ 28 Abs. 2 Satz 2-5 SGB V",
+   "title": "Filling better than the standard one: you pay the difference, after a written agreement with your dentist",
+   "summary": "If you choose a more extensive filling than the standard, you pay the difference yourself. The insurer pays the comparable most economical plastic filling, and dentist and patient must agree in writing before treatment starts. The surcharge rule does not apply when intact plastic fillings are replaced.",
+   "keywords": [
+    "füllung zuzahlung zahnarzt",
+    "keramikfüllung inlay krankenkasse mehrkosten",
+    "better filling difference cost statutory insurance",
+    "mehrkostenvereinbarung zahnfüllung schriftlich",
+    "28 abs 2 satz 2 sgb v"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_5/__28.html"
+  },
+  "psychotherapist_needs_doctors_consultation_report_before_treatment_starts": {
+   "area": "health",
+   "law": "§ 28 Abs. 3 Satz 3, 4 SGB V",
+   "title": "Before psychotherapy starts, a doctor's report is needed to rule out a physical cause",
+   "summary": "After the trial sessions and before treatment begins, the psychotherapist must obtain a consultation report from a contract doctor to rule out a physical illness. A psychiatric report is also needed if that doctor thinks it necessary. No report is needed if a contract doctor referred you or a hospital recommended therapy after inpatient psychiatric, psychosomatic or psychotherapeutic treatment.",
+   "keywords": [
+    "konsiliarbericht psychotherapie",
+    "therapist want a note from my gp",
+    "konsiliarbericht hausarzt psychotherapeut",
+    "psychotherapie arzt untersuchung vorher",
+    "28 abs 3 sgb v"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_5/__28.html"
+  },
+  "insurer_benefits_must_be_economical_and_not_exceed_what_is_necessary": {
+   "area": "health",
+   "law": "§ 12 Abs. 1 SGB V",
+   "title": "Statutory insurance covers only what is sufficient, appropriate and economical, not more than necessary",
+   "summary": "Benefits must be sufficient, appropriate and economical and must not exceed what is necessary. Insured people cannot claim, providers cannot supply and insurers cannot approve benefits that are unnecessary or uneconomical.",
+   "keywords": [
+    "wirtschaftlichkeitsgebot krankenkasse",
+    "ausreichend zweckmäßig wirtschaftlich",
+    "why insurer refuses unnecessary treatment",
+    "krankenkasse lehnt ab nicht notwendig",
+    "12 abs 1 sgb v"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_5/__12.html"
+  },
+  "outside_eu_eea_urgent_treatment_paid_only_in_narrow_cases_up_to_six_weeks": {
+   "area": "health",
+   "law": "§ 18 Abs. 3 SGB V",
+   "title": "Outside the EU/EEA, the insurer pays urgent treatment only in a narrow case, for up to 6 weeks a year",
+   "summary": "During a temporary stay outside the EU/EEA, the insurer must cover urgently needed treatment only if you provably could not get other insurance because of a pre-existing condition or age, and the insurer confirmed this before the stay. Costs are paid at most up to the German cost and for no more than six weeks per calendar year; travelling for the purpose of treatment is excluded. For stays abroad required for school or study, the same first condition and the exclusion apply, with costs covered only up to the German cost level.",
+   "keywords": [
+    "get sick on exchange in the usa",
+    "krankenversicherung außerhalb eu auslandsaufenthalt",
+    "treatment outside eu statutory insurance study abroad",
+    "sechs wochen ausland krankenkasse",
+    "18 abs 3 sgb v"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_5/__18.html"
+  },
+  "glasses_for_adults_only_with_severe_visual_impairment_or_over_6_diopters": {
+   "area": "health",
+   "law": "§ 33 Abs. 2 SGB V",
+   "title": "Glasses for adults: covered only with severe visual impairment or more than 6 diopters (4 for astigmatism)",
+   "summary": "Under 18, insured people can get visual aids under the normal aid rules. From age 18, glasses are covered only with a severe visual impairment of at least level 1 on best correction in both eyes, or a prescribed correction of more than 6 diopters for short or long sight, or more than 4 diopters for astigmatism. Frame costs are not covered.",
+   "keywords": [
+    "brille krankenkasse zuschuss erwachsene",
+    "glasses statutory insurance adults diopters",
+    "sehhilfe ab 18 6 dioptrien",
+    "who pays for my glasses",
+    "33 abs 2 sgb v"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_5/__33.html"
+  },
+  "over_the_counter_medicines_not_covered_except_children_under_12": {
+   "area": "health",
+   "law": "§ 34 Abs. 1 SGB V",
+   "title": "Over-the-counter medicines are not covered by statutory insurance, except for children under 12",
+   "summary": "Non-prescription medicines are excluded from the insurer's drug coverage. This exclusion does not apply to insured children under 12 and to insured minors under 18 with developmental disorders. The Gemeinsamer Bundesausschuss can list exceptions for non-prescription drugs that are standard therapy for serious illnesses.",
+   "keywords": [
+    "nasal spray without prescription",
+    "rezeptfreie medikamente krankenkasse",
+    "otc medicines statutory insurance",
+    "nicht verschreibungspflichtige arzneimittel erstattung",
+    "34 abs 1 sgb v"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_5/__34.html"
+  },
+  "dental_check_up_twice_a_year_and_molar_sealing_for_ages_6_to_17": {
+   "area": "health",
+   "law": "§ 22 Abs. 1, 3 SGB V",
+   "title": "Children and teenagers aged 6 to 17 get a dental prevention check once per half-year and molar sealing",
+   "summary": "Insured people who have completed their sixth but not their eighteenth year can have a dental prevention check-up once per calendar half-year. They are also entitled to fissure sealing of the molars. Details are set by the Gemeinsamer Bundesausschuss guidelines.",
+   "keywords": [
+    "zahnvorsorge kinder halbjahr",
+    "individualprophylaxe 6 bis 17",
+    "fissurenversiegelung krankenkasse",
+    "dental prevention teenagers statutory insurance",
+    "22 abs 1 sgb v"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_5/__22.html"
+  },
+  "household_help_when_ill_if_no_one_else_in_household_can_help": {
+   "area": "health",
+   "law": "§ 38 Abs. 1, 3 SGB V",
+   "title": "Household help (Haushaltshilfe) after hospital or serious illness: up to 4 weeks, up to 26 with a child under 12",
+   "summary": "Insured people get household help if they cannot run their household because of hospital treatment or certain other listed services, provided a child under 12 (or a disabled child dependent on help) lives in the household. Without care level 2 to 5, help is also possible for up to 4 weeks after a serious illness, an outpatient operation or a hospital stay; if such a child lives in the household, up to 26 weeks. It is granted only if no other person in the household can continue running it.",
+   "keywords": [
+    "household help from the insurer after an operation",
+    "haushaltshilfe krankenkasse anspruch",
+    "haushaltshilfe nach krankenhaus 4 wochen",
+    "haushaltshilfe 26 wochen kind",
+    "38 abs 1 sgb v"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_5/__38.html"
+  },
+  "students_can_choose_the_local_aok_at_their_university_location": {
+   "area": "health",
+   "law": "§ 173 Abs. 3 SGB V",
+   "title": "As a student you can also choose the local AOK of the place where your university is based",
+   "summary": "Compulsorily and voluntarily insured people may choose, among others, the local AOK of their workplace or residence, any Ersatzkasse and their former insurer. Students may additionally choose the Ortskrankenkasse at the place where their university has its seat.",
+   "keywords": [
+    "krankenkasse wählen studenten hochschulort",
+    "student choose aok university location",
+    "aok am studienort wählen",
+    "welche krankenkasse darf ich wählen",
+    "173 abs 3 sgb v"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_5/__173.html"
+  },
+  "student_membership_starts_with_the_semester_not_before_enrolment": {
+   "area": "health",
+   "law": "§ 186 Abs. 7 SGB V",
+   "title": "Student insurance membership starts with the semester, but not before the day you enrol",
+   "summary": "Membership of compulsorily insured students begins with the semester, but not earlier than the day of enrolment or re-registration. Where trimesters are used they replace semesters; at schools without semesters, 1 April to 30 September and 1 October to 31 March count as semesters.",
+   "keywords": [
+    "krankenversicherung der studenten nach immatrikulation",
+    "beginn mitgliedschaft student krankenversicherung",
+    "when does student insurance start enrolment",
+    "semesterbeginn krankenkasse mitgliedschaft",
+    "186 abs 7 sgb v"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_5/__186.html"
+  },
+  "student_contribution_base_is_one_thirtieth_of_bafoeg_need_per_day": {
+   "area": "health",
+   "law": "§ 236 Abs. 1 SGB V",
+   "title": "Student insurance contributions are based on the BAföG need rate for students not living with their parents",
+   "summary": "For compulsorily insured students and interns the contribution base is one thirtieth of the monthly BAföG need under § 13 Abs. 1 Nr. 2 and Abs. 2 BAföG (the rate for students not living with their parents). Changes of the BAföG rate apply from the start of the following semester.",
+   "keywords": [
+    "my student insurance contribution calculated",
+    "beitragsbemessung studenten bafög bedarf",
+    "student contribution base bafög rate",
+    "beitrag für studierende in der krankenkasse berechnet",
+    "236 abs 1 sgb v"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_5/__236.html"
   }
  },
  "free_help": {
