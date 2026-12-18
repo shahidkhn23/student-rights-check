@@ -33627,6 +33627,829 @@
     "what must a recognition decision contain"
    ],
    "source": "https://www.gesetze-im-internet.de/bqfg/__7.html"
+  },
+  "tkg_fault_repair_immediately_and_free": {
+   "area": "consumer",
+   "law": "§ 58 Abs. 1 TKG",
+   "title": "Phone or internet fault: the provider must fix it immediately and free of charge unless you caused it",
+   "summary": "If your phone or internet service has a fault, you can require the provider to remove it without undue delay and free of charge, unless you are responsible for the fault. You are expected to cooperate in clearing the fault. This does not cover number-independent messaging services or machine-to-machine transmission services.",
+   "keywords": [
+    "internet störung beheben kostenlos",
+    "provider must fix internet fault free",
+    "entstörung telekommunikation",
+    "fault clearance internet provider",
+    "internet down who pays technician",
+    "58 abs 1 tkg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/tkg_2021/__58.html"
+  },
+  "tkg_fault_report_documented_and_update_after_one_day": {
+   "area": "consumer",
+   "law": "§ 58 Abs. 2 TKG",
+   "title": "Fault report: the provider must document it and, if not fixed within a day, tell you the plan by the next day",
+   "summary": "The provider must immediately document, towards you, that your fault report arrived and any service or installation appointments agreed. If it cannot fix the fault within one calendar day of the report, it must tell you by the following day at the latest which measures it has started and when it expects the fault to be gone.",
+   "keywords": [
+    "document my fault report",
+    "provider must confirm fault report",
+    "internet fault not fixed after one day information",
+    "techniker termin dokumentieren",
+    "entstörung frist ein kalendertag",
+    "58 abs 2 tkg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/tkg_2021/__58.html"
+  },
+  "tkg_total_outage_compensation_from_day_three": {
+   "area": "consumer",
+   "law": "§ 58 Abs. 3 Satz 1, 2 TKG",
+   "title": "Complete internet or phone outage not fixed within 2 days: fixed compensation per day, 5 euro or 10 euro (or 10/20 percent)",
+   "summary": "If a fault is not fixed within two calendar days of your report, you can claim compensation from the next day for each day of complete outage. For a contract with a fixed monthly fee it is 5 euro or 10 percent of the monthly fee (whichever is higher) for days 3 and 4, and 10 euro or 20 percent from day 5. No compensation is due if you caused the fault, or the outage results from legally required measures, authority orders or force majeure.",
+   "keywords": [
+    "internet outage compensation",
+    "entschädigung bei internetausfall",
+    "internet ausfall entschädigung 10 euro",
+    "total outage compensation provider",
+    "vollständiger ausfall entschädigung tkg",
+    "58 abs 3 tkg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/tkg_2021/__58.html"
+  },
+  "tkg_missed_technician_appointment_compensation": {
+   "area": "consumer",
+   "law": "§ 58 Abs. 4 TKG",
+   "title": "Provider misses a technician or installation appointment: 10 euro or 20 percent of the monthly fee per missed appointment",
+   "summary": "If the provider does not keep an agreed service or installation appointment, you can claim 10 euro or 20 percent of the fixed monthly fee, whichever is higher, for each missed appointment. This does not apply if you are responsible for the missed appointment. Further damages are not excluded, but the compensation is credited against them.",
+   "keywords": [
+    "techniker termin verpasst entschädigung",
+    "provider missed installation appointment",
+    "internet installation appointment not kept compensation",
+    "verpasster servicetermin telekommunikation",
+    "technician did not show up internet",
+    "58 abs 4 tkg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/tkg_2021/__58.html"
+  },
+  "tkg_provider_switch_max_one_working_day_outage": {
+   "area": "consumer",
+   "law": "§ 59 Abs. 2 TKG",
+   "title": "Switching internet or phone provider: service may not be down for more than one working day",
+   "summary": "When you switch provider, your old provider may not cut your service before the contractual and technical conditions for the switch are met, unless you ask for that. The new provider must activate the service without delay on the day expressly agreed with you. The service may not be interrupted for more than one working day.",
+   "keywords": [
+    "without internet when i switch providers",
+    "switching internet provider downtime",
+    "anbieterwechsel unterbrechung",
+    "new provider activation agreed day",
+    "anbieterwechsel internet ausfall maximal ein arbeitstag",
+    "59 abs 2 tkg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/tkg_2021/__59.html"
+  },
+  "tkg_provider_switch_compensation_per_extra_day": {
+   "area": "consumer",
+   "law": "§ 59 Abs. 4 TKG",
+   "title": "Switching provider: more than one working day offline gives 10 euro or 20 percent of the monthly fee per extra day",
+   "summary": "If your service is interrupted for more than one working day during a provider switch, you can claim compensation from the old provider for each further day: 10 euro or 20 percent of the agreed monthly fee for fixed-fee contracts, whichever is higher. This does not apply if you caused the delay. Missed installation or service appointments by either provider give the same amount per missed appointment.",
+   "keywords": [
+    "compensation after changing provider",
+    "entschädigung anbieterwechsel ausfall",
+    "wechsel internet länger als ein arbeitstag",
+    "altanbieter entschädigung pro tag",
+    "verpasster termin anbieterwechsel",
+    "59 abs 4 tkg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/tkg_2021/__59.html"
+  },
+  "tkg_old_provider_charges_after_contract_end_connection_fee_halved": {
+   "area": "consumer",
+   "law": "§ 59 Abs. 3 TKG",
+   "title": "During a provider switch the old provider can bill until the switch, but the connection fee drops by 50 percent after contract end",
+   "summary": "The old provider may charge you from the end of the contract until its duty to keep the service running ends, under the original terms, except that connection fees are reduced by 50 percent after contract end, unless it proves you caused the delay. If service continues before the switch prerequisites are met, billing must be per day. The new provider's payment claim only arises after the switch has been completed successfully.",
+   "keywords": [
+    "pay both providers",
+    "double billing provider switch",
+    "anschlussentgelt 50 prozent anbieterwechsel",
+    "doppelt zahlen internet wechsel",
+    "neuer anbieter zahlung erst nach wechsel",
+    "59 abs 3 tkg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/tkg_2021/__59.html"
+  },
+  "tkg_new_provider_leads_switch_no_switch_without_new_contract": {
+   "area": "consumer",
+   "law": "§ 59 Abs. 1 TKG",
+   "title": "When you switch internet or phone provider, the new provider organises the switch for you",
+   "summary": "The new provider leads the switch and any number porting, and providers must inform you sufficiently before and during the switch. The old provider, new provider and network operators must cooperate, avoid service interruptions and not delay or abuse the switch. A switch or porting may not take place without your contract with the new provider.",
+   "keywords": [
+    "anbieterwechsel neuer anbieter kümmert sich",
+    "who organises internet provider switch",
+    "do I cancel old internet contract myself switch",
+    "aufnehmender anbieter federführend",
+    "rufnummernmitnahme anbieterwechsel ablauf",
+    "59 abs 1 tkg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/tkg_2021/__59.html"
+  },
+  "tkg_keep_phone_number_portability": {
+   "area": "consumer",
+   "law": "§ 59 Abs. 5 TKG",
+   "title": "You can keep your phone number when you change provider, within the same type of service",
+   "summary": "Providers of number-based interpersonal communications services must let you keep your assigned phone number on request (number portability). Geographic numbers can be ported only at a specific location, non-geographic numbers at any location, and only within number ranges designated for the same service. Porting between fixed-location and non-fixed-location voice services is not allowed in either direction.",
+   "keywords": [
+    "take my mobile number",
+    "keep phone number new provider",
+    "number portability germany",
+    "rufnummer portierung anspruch",
+    "festnetznummer mobilfunk mitnehmen",
+    "59 abs 5 tkg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/tkg_2021/__59.html"
+  },
+  "tkg_number_porting_request_up_to_one_month_after_contract_end": {
+   "area": "consumer",
+   "law": "§ 59 Abs. 6 TKG",
+   "title": "After cancelling, you can ask for number porting up to one month after the contract ends",
+   "summary": "If you cancel your contract, you can request number porting up to one month after the contract ends. Porting and technical activation must happen on the agreed day and no later than the following working day, otherwise the provider at fault owes 10 euro per day of delay. For mobile services you can request porting at any time, and your existing contract is not affected.",
+   "keywords": [
+    "move my phone number after cancelling",
+    "number porting after contract end one month",
+    "rufnummernportierung verzug 10 euro pro tag",
+    "handynummer portieren jederzeit",
+    "number porting delay compensation",
+    "59 abs 6 tkg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/tkg_2021/__59.html"
+  },
+  "tkg_move_fee_capped_at_new_connection_fee": {
+   "area": "consumer",
+   "law": "§ 60 Abs. 1 TKG",
+   "title": "Provider's relocation fee for your connection: reasonable, and capped at its new-connection fee",
+   "summary": "If you relocate and want to keep your telecom contract, the provider must deliver the contracted service at your new address if it offers that service there, with term and other terms unchanged. It may charge a reasonable fee for the cost of the relocation, which may not be higher than its fee for setting up a new connection.",
+   "keywords": [
+    "relocation fee provider",
+    "umzugspauschale telekommunikation",
+    "umzugsgebühr anschluss",
+    "fee cap new connection provider",
+    "60 abs 1 tkg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/tkg_2021/__60.html"
+  },
+  "tkg_move_service_activated_on_agreed_day": {
+   "area": "consumer",
+   "law": "§ 60 Abs. 3 TKG",
+   "title": "Relocation: providers must activate your service at the new address on the day agreed with you",
+   "summary": "Service providers and network operators must work together so that your service is switched on at the new address on the day expressly agreed with you. The compensation rules for faults (§ 58 Abs. 3) and for provider switches (§ 59 Abs. 4) apply accordingly.",
+   "keywords": [
+    "activation at new address",
+    "anschluss neue adresse vereinbarter tag",
+    "freischaltung am umzugstag",
+    "service not active on agreed day new address",
+    "60 abs 3 tkg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/tkg_2021/__60.html"
+  },
+  "tkg_free_block_of_premium_and_short_code_numbers": {
+   "area": "consumer",
+   "law": "§ 61 Abs. 1 TKG",
+   "title": "You can have premium-rate and short-code numbers blocked free of charge",
+   "summary": "You can ask your voice or internet provider to block, at network level and free of charge, use of your connection for certain number ranges and short-code services, where technically possible. Lifting the block may be charged.",
+   "keywords": [
+    "0900 nummern sperren kostenlos",
+    "block premium rate numbers free",
+    "drittanbietersperre",
+    "kurzwahl sperre handy",
+    "premium sms sperren",
+    "61 abs 1 tkg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/tkg_2021/__61.html"
+  },
+  "tkg_provider_block_for_unpaid_bills_needs_100_euro_and_two_weeks_warning": {
+   "area": "consumer",
+   "law": "§ 61 Abs. 4 Satz 1, 2 TKG",
+   "title": "Phone or internet block for unpaid bills: at least 100 euro overdue and a written warning two weeks in advance",
+   "summary": "A provider may block your service for non-payment only if you are in default after repeated non-payment with at least 100 euro owed (after deducting down payments). It must threaten the block in writing at least two weeks beforehand and inform you of your right to seek court protection.",
+   "keywords": [
+    "sperre wegen zahlungsverzug",
+    "provider blocks phone unpaid bill",
+    "anschluss gesperrt ab welchem betrag",
+    "sperrandrohung zwei wochen",
+    "mobile phone blocked non payment rules",
+    "61 abs 4 tkg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/tkg_2021/__61.html"
+  },
+  "tkg_disputed_bills_do_not_count_towards_the_100_euro_block_threshold": {
+   "area": "consumer",
+   "law": "§ 61 Abs. 4 Satz 3 bis 5 TKG",
+   "title": "Bills you disputed in time and in writing with reasons do not count towards the 100 euro blocking threshold",
+   "summary": "When working out whether you owe at least 100 euro, claims that you disputed in time, in the proper form and with reasons do not count, unless a court or other enforceable title has confirmed them. The same applies to disputed third-party claims without an enforceable title, even if they were assigned to the provider.",
+   "keywords": [
+    "rechnung widersprochen sperre",
+    "disputed phone bill block threshold",
+    "bestrittene forderung handyrechnung sperre",
+    "dispute bill before provider blocks",
+    "drittanbieter forderung widersprochen",
+    "61 abs 4 satz 3 tkg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/tkg_2021/__61.html"
+  },
+  "tkg_full_block_incoming_calls_only_one_week_after_outgoing_block": {
+   "area": "consumer",
+   "law": "§ 61 Abs. 6 TKG",
+   "title": "A block for unpaid bills must be limited to the affected services, and incoming calls can be cut only a week later",
+   "summary": "A block must be limited to the services affected by the payment default or misuse. If the default concerns one part of a bundle, only that part may be blocked. A full block that also covers incoming calls may be imposed no earlier than one week after outgoing calls were blocked. For disputed high bills for premium-rate services you keep a minimum offer of voice and internet access.",
+   "keywords": [
+    "sperre eingehende anrufe eine woche",
+    "block incoming calls phone unpaid",
+    "sperre nur betroffene dienste",
+    "vollsperre handy zahlungsverzug",
+    "minimum voice internet access dispute",
+    "61 abs 6 tkg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/tkg_2021/__61.html"
+  },
+  "tkg_block_only_as_long_as_reason_lasts": {
+   "area": "consumer",
+   "law": "§ 61 Abs. 7 TKG",
+   "title": "A phone or internet block may stay in place only as long as the reason for it exists",
+   "summary": "A provider may keep a block in place only for as long as the reason for it continues. Once the cause, for example the overdue amount, is gone, the reason for the block no longer exists.",
+   "keywords": [
+    "sperre aufheben nach zahlung",
+    "block lifted after paying phone bill",
+    "anschluss entsperren zahlung",
+    "sperre dauer handy",
+    "unblock phone line after payment",
+    "61 abs 7 tkg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/tkg_2021/__61.html"
+  },
+  "tkg_partial_payment_of_phone_bill_split_proportionally": {
+   "area": "consumer",
+   "law": "§ 62 Abs. 3 TKG",
+   "title": "Part-paying a phone or internet bill: unless you say otherwise, the payment is split across all items in proportion",
+   "summary": "If you pay only part of an invoice, the payment is allocated to the individual claims on the invoice in proportion to their share of the total, unless you specified otherwise before or when paying. So a part payment is not automatically applied to the oldest or the disputed item.",
+   "keywords": [
+    "partial payment phone bill",
+    "teilzahlung handyrechnung",
+    "teilzahlung telekommunikationsrechnung verteilung",
+    "part pay disputed phone bill",
+    "how is a part payment allocated invoice",
+    "62 abs 3 tkg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/tkg_2021/__62.html"
+  },
+  "tkg_third_party_charges_on_phone_bill_full_payment_releases_you": {
+   "area": "consumer",
+   "law": "§ 62 Abs. 2 TKG",
+   "title": "Third-party charges on your phone bill must show the third party's details, and paying the full bill frees you from that third party",
+   "summary": "If the invoice also includes claims of third parties, it must show the third party's name and serviceable address, a customer-service number and a reference to a website with its contact details. If you pay the full invoice amount to the billing provider, that also releases you from the payment obligation towards the third party.",
+   "keywords": [
+    "third party charges on phone bill",
+    "drittanbieter rechnung handy",
+    "fremdforderung handyrechnung",
+    "third party provider mobile bill paid",
+    "abofalle handyrechnung drittanbieter",
+    "62 abs 2 tkg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/tkg_2021/__62.html"
+  },
+  "tkg_phone_invoice_must_name_provider_address_and_objection_right": {
+   "area": "consumer",
+   "law": "§ 62 Abs. 1, 4 TKG",
+   "title": "A phone or internet invoice must itemise services, give the provider's address and tell you that you can object",
+   "summary": "An invoice must describe each billed service, show the billing provider's name and an address at which it can be served with documents, and give a customer-service phone number, email address and website. The invoice must also state that you may raise justified objections against individual claims.",
+   "keywords": [
+    "what must a phone invoice contain",
+    "rechnung inhalt telekommunikation",
+    "phone bill must show provider address",
+    "invoice objection notice phone bill",
+    "handyrechnung pflichtangaben",
+    "62 abs 1 tkg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/tkg_2021/__62.html"
+  },
+  "tkg_prepaid_remaining_credit_refund_on_request": {
+   "area": "consumer",
+   "law": "§ 64 Abs. 4 TKG",
+   "title": "When a prepaid mobile contract ends, the provider must refund your remaining credit if you ask",
+   "summary": "For prepaid services, the previous provider must refund your remaining credit (Restguthaben) to you when the contract ends, but only if you request it.",
+   "keywords": [
+    "prepaid guthaben auszahlen",
+    "prepaid remaining credit refund",
+    "restguthaben prepaid kündigung",
+    "refund prepaid balance when switching",
+    "prepaid sim credit back",
+    "64 abs 4 tkg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/tkg_2021/__64.html"
+  },
+  "tkg_consumers_can_get_prepaid_phone_and_internet": {
+   "area": "consumer",
+   "law": "§ 64 Abs. 1, 2 TKG",
+   "title": "Consumers must be able to use phone and internet access on a prepaid basis",
+   "summary": "Consumers must be able to get access to the public telecommunications network on a prepaid basis, and to use voice, internet access or number-based messaging services this way. If such a service is not offered, the Bundesnetzagentur must put it out to tender.",
+   "keywords": [
+    "offer prepaid access",
+    "prepaid verträge pflicht anbieter",
+    "prepaid internet access consumers",
+    "vorausbezahlung telekommunikation",
+    "guthabenkarte anspruch",
+    "64 abs 1 tkg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/tkg_2021/__64.html"
+  },
+  "tkg_itemised_phone_bill_any_time_for_the_future": {
+   "area": "consumer",
+   "law": "§ 65 Abs. 1 TKG",
+   "title": "You can ask your provider for an itemised bill (Einzelverbindungsnachweis) at any time, for the future",
+   "summary": "You may demand an itemised bill at any time, effective for the future. It must contain at least the information needed to check the partial amounts of the bill. The right does not apply where technical obstacles prevent itemised bills or the nature of the transaction means a bill is generally not issued.",
+   "keywords": [
+    "einzelverbindungsnachweis",
+    "itemised phone bill",
+    "einzelverbindungsnachweis verlangen",
+    "itemized bill mobile provider",
+    "call record bill request",
+    "65 abs 1 tkg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/tkg_2021/__65.html"
+  },
+  "tkg_service_bundle_rules_apply_to_every_part_of_package": {
+   "area": "consumer",
+   "law": "§ 66 Abs. 1 TKG",
+   "title": "Package of internet or phone plus other services or a device: the telecom consumer rules apply to every part",
+   "summary": "If a bundle offered to consumers contains at least an internet access service or number-based communication service, the TKG rules on contract information (§ 52), contract summary (§ 54 Abs. 3), contract term and renewal (§ 56), contract changes (§ 57) and switching (§ 59 Abs. 1) apply to every element of the bundle, including parts that would not otherwise fall under them.",
+   "keywords": [
+    "internet and tv bundle contract",
+    "paketvertrag telekommunikation",
+    "bundle contract with tv and internet rules",
+    "angebotspaket handy mit gerät",
+    "kombiangebot kündigung tkg",
+    "66 abs 1 tkg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/tkg_2021/__66.html"
+  },
+  "tkg_bundle_one_part_fails_cancel_whole_package": {
+   "area": "consumer",
+   "law": "§ 66 Abs. 2 TKG",
+   "title": "If one part of a bundle can be cancelled early because it is not delivered, you may cancel the whole package",
+   "summary": "If a component of a service bundle can be terminated before the agreed term ends because contract terms were not met or the component was not provided, you may terminate the contract for all components of the package instead of only the affected one.",
+   "keywords": [
+    "cancel whole bundle if one part fails",
+    "paket kündigen ein bestandteil nicht geliefert",
+    "bundle component not provided cancel",
+    "kombipaket sonderkündigung",
+    "tv part not working cancel whole package",
+    "66 abs 2 tkg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/tkg_2021/__66.html"
+  },
+  "tkg_ordering_extras_does_not_extend_contract_without_express_consent": {
+   "area": "consumer",
+   "law": "§ 66 Abs. 3 TKG",
+   "title": "Ordering extra services or a device from your provider does not extend your contract unless you expressly agree",
+   "summary": "If you order additional services or devices from the same provider, that cannot extend the term of your existing contract. An extension is only possible if you expressly agree to it when ordering the additional services or devices.",
+   "keywords": [
+    "extra option extend contract term",
+    "vertragsverlängerung durch zusatzoption",
+    "ordering additional device extends contract",
+    "laufzeit verlängert zubuchung",
+    "contract extended by add on",
+    "66 abs 3 tkg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/tkg_2021/__66.html"
+  },
+  "tkg_object_to_phone_bill_within_eight_weeks_provider_must_check": {
+   "area": "consumer",
+   "law": "§ 67 Abs. 2 TKG",
+   "title": "You can object to a phone or internet bill within eight weeks, and the provider must then check it technically",
+   "summary": "End users may object to a bill for connections, or to a deduction from prepaid credit, within eight weeks. After an objection the provider must itemise the connection volume per connection record as proof and carry out a technical check, unless the objection is demonstrably not due to a technical defect.",
+   "keywords": [
+    "object to phone bill eight weeks",
+    "einwendung handyrechnung acht wochen",
+    "technische prüfung rechnung beanstandung",
+    "dispute mobile bill technical check",
+    "rechnung beanstanden telefon",
+    "67 abs 2 tkg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/tkg_2021/__67.html"
+  },
+  "tkg_provider_slow_to_prove_charges_default_claims_lapse": {
+   "area": "consumer",
+   "law": "§ 67 Abs. 3 TKG",
+   "title": "If the provider does not deliver proof within eight weeks of your objection, its default claims lapse and the amount is not yet due",
+   "summary": "Within the objection period you can demand the proof of charges and the technical check results. If the provider does not provide them within eight weeks after your objection, claims for default accrued up to that point expire. The billed claim becomes due only when the demanded documents are provided.",
+   "keywords": [
+    "provider no proof after objection",
+    "verzugsansprüche erlöschen beanstandung",
+    "mobile bill objection no answer eight weeks",
+    "nachweis nicht erbracht handyrechnung",
+    "fälligkeit rechnung nach beanstandung",
+    "67 abs 3 tkg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/tkg_2021/__67.html"
+  },
+  "tkg_provider_must_prove_service_error_free_and_presumption_if_check_late": {
+   "area": "consumer",
+   "law": "§ 67 Abs. 5 TKG",
+   "title": "Disputed phone bill: the provider must prove error-free service, and a late or defective check favours you",
+   "summary": "The provider must prove that it delivered the service or network access without technical error up to the handover point. If the technical check finds defects that could have affected the charge to your detriment, or if it is finished later than two months after the objection, it is presumed that the billed connection volume was calculated incorrectly (this can be rebutted).",
+   "keywords": [
+    "burden of proof phone bill dispute",
+    "beweislast handyrechnung",
+    "technical check two months presumption",
+    "provider must prove error free connection",
+    "rechnung falsch berechnet vermutung",
+    "67 abs 5 tkg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/tkg_2021/__67.html"
+  },
+  "tkg_no_payment_claim_if_charges_cannot_be_attributed_to_you": {
+   "area": "consumer",
+   "law": "§ 67 Abs. 6 TKG",
+   "title": "If you prove that connection charges cannot be attributed to you, the provider has no payment claim",
+   "summary": "If you prove that the billed services cannot be attributed to you, the provider has no payment claim against you. The claim also lapses if facts justify the assumption that third parties influenced the charge through unauthorised changes to public telecommunications networks.",
+   "keywords": [
+    "charges not attributable to me phone",
+    "kein zahlungsanspruch handyrechnung",
+    "manipulation telefonanschluss kosten",
+    "third party manipulation phone bill",
+    "dialer rechnung zahlungsanspruch",
+    "67 abs 6 tkg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/tkg_2021/__67.html"
+  },
+  "tkg_arbitration_board_telecommunication_at_bundesnetzagentur": {
+   "area": "consumer",
+   "law": "§ 68 Abs. 1, 2 TKG",
+   "title": "Dispute with your phone or internet provider: you can apply to the Schlichtungsstelle Telekommunikation at the Bundesnetzagentur",
+   "summary": "End users can start an arbitration procedure at the Schlichtungsstelle Telekommunikation of the Bundesnetzagentur in disputes with a public network operator or telecom provider about matters under the TKG customer-protection rules (§§ 51, 52, 54 to 67 TKG, and certain EU roaming and open-internet rules). Arbitration ends, for example, if you withdraw, the parties agree, or the board says that no agreement was reached.",
+   "keywords": [
+    "schlichtungsstelle telekommunikation",
+    "bundesnetzagentur schlichtung antrag",
+    "arbitration board telecom dispute",
+    "dispute with internet provider arbitration",
+    "schlichtung handyvertrag",
+    "68 abs 1 tkg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/tkg_2021/__68.html"
+  },
+  "tkg_provider_breaking_telecom_law_must_stop_and_pay_damages": {
+   "area": "consumer",
+   "law": "§ 69 Abs. 1 TKG",
+   "title": "A provider that breaks the telecom rules must stop it, and owes damages if it acted intentionally or negligently",
+   "summary": "If a telecom provider violates the TKG, a regulation under it or an order of the Bundesnetzagentur, an affected end user or competitor can require it to stop; the claim exists as soon as a violation is threatened. If the provider acted intentionally or negligently, it must also compensate the damage caused, and money debts bear interest from the time of the damage.",
+   "keywords": [
+    "provider violates telecommunications act",
+    "unterlassungsanspruch telekommunikationsgesetz",
+    "schadensersatz provider verstoß tkg",
+    "injunction against telecom provider",
+    "provider negligent damages tkg",
+    "69 abs 1 tkg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/tkg_2021/__69.html"
+  },
+  "tkg_provider_liability_for_financial_loss_capped_12500_per_user": {
+   "area": "consumer",
+   "law": "§ 70 TKG",
+   "title": "A phone or internet provider's liability for financial loss is capped at 12,500 euro per user, unless intent or gross negligence",
+   "summary": "A public telecom provider's liability for financial loss towards an end user is limited to 12,500 euro per end user. If one event harms several users, total liability is limited to 30 million euro and payments are reduced proportionally. The caps do not apply to intentional or grossly negligent conduct, or to damage from late payment of compensation. For non-consumers the amount can be set by individual contract.",
+   "keywords": [
+    "telecom provider liability cap 12500",
+    "haftungsbegrenzung telekommunikation 12500",
+    "provider haftung vermögensschaden internet",
+    "financial loss internet outage liability limit",
+    "haftung anbieter 30 millionen",
+    "70 tkg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/tkg_2021/__70.html"
+  },
+  "tkg_customer_protection_rules_cannot_be_waived_to_your_detriment": {
+   "area": "consumer",
+   "law": "§ 71 Abs. 1 TKG",
+   "title": "Contract terms cannot cut back your TKG customer protection rights",
+   "summary": "The customer-protection rules in this Part of the Telecommunications Act, and ordinances issued under it, may not be departed from to the detriment of the end user, unless the law itself provides otherwise.",
+   "keywords": [
+    "tkg rights cannot be waived",
+    "abweichende vereinbarung telekommunikation unwirksam",
+    "agb telekommunikation verbraucherschutz abweichen",
+    "provider terms worse than tkg",
+    "kundenschutz tkg zwingend",
+    "71 abs 1 tkg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/tkg_2021/__71.html"
+  },
+  "tkg_landlord_provided_internet_or_tv_cancel_after_24_months_tenancy": {
+   "area": "consumer",
+   "law": "§ 71 Abs. 2 TKG",
+   "title": "Internet or TV provided through your landlord: the telecom consumer rules apply, and after 24 months of tenancy you can end the service",
+   "summary": "Anyone who provides telecom services in connection with a lease or tenancy, or bills consumers for them, must make sure the customer-protection rules of this Part are complied with towards the consumer. This does not cover number-independent interpersonal services or machine-to-machine transmission. In line with § 56 Abs. 3, a consumer can declare to the landlord that they are ending use of the telecom services, but only if the tenancy has lasted 24 months or longer.",
+   "keywords": [
+    "landlord cable tv internet cancel",
+    "kabelanschluss vermieter kündigen",
+    "nebenkosten kabel tv 24 monate",
+    "telecom service through landlord rent",
+    "kabelfernsehen mietvertrag kündigung",
+    "71 abs 2 tkg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/tkg_2021/__71.html"
+  },
+  "bank_refund_unauthorised_payment_no_expense_claim_and_account_restored": {
+   "area": "consumer",
+   "law": "§ 675u Satz 1, 2 BGB",
+   "title": "Unauthorised payment: your bank cannot claim its costs from you and must restore your account to its prior state",
+   "summary": "If a payment was not authorised by you, your bank has no claim against you for reimbursement of its expenses. It must refund the amount without undue delay and, if the amount was debited from your account, restore the account to the balance it would have had without the unauthorised debit.",
+   "keywords": [
+    "restore account balance unauthorised debit",
+    "konto wiederherstellen nicht autorisierte zahlung",
+    "bank no claim expenses unauthorised payment",
+    "unauthorised debit bank must restore",
+    "675u satz 2 bgb",
+    "nicht autorisierte abbuchung bank erstattung"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__675u.html"
+  },
+  "bank_fraud_suspicion_may_delay_refund_only_after_notifying_authority": {
+   "area": "consumer",
+   "law": "§ 675u Satz 4 BGB",
+   "title": "A bank may delay refunding an unauthorised payment only if it has given an authority written, justified grounds to suspect you of fraud",
+   "summary": "If the bank has given a competent authority written, justified grounds to suspect the payer of fraud, it must promptly check the case. If the suspicion is not confirmed, it must then perform the refund without undue delay. So a delay needs a documented fraud suspicion reported to an authority, not just a general doubt.",
+   "keywords": [
+    "bank delay refund fraud suspicion",
+    "bank verweigert erstattung betrugsverdacht",
+    "refund unauthorised payment fraud suspicion authority",
+    "betrugsverdacht gegen kunden bank erstattung",
+    "bank suspects me of fraud refund delayed",
+    "675u satz 4 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__675u.html"
+  },
+  "bank_liability_limited_to_50_euro_if_card_misused_you_could_not_notice": {
+   "area": "consumer",
+   "law": "§ 675v Abs. 1, 2 BGB",
+   "title": "Lost or stolen card: your liability is normally capped at 50 euro, and zero if you could not have noticed the loss",
+   "summary": "For unauthorised payments caused by a lost, stolen or otherwise misappropriated payment instrument, your bank can demand compensation of at most 50 euro. You are not liable at all if you could not have noticed the loss, theft or misuse before the payment, or if the loss was caused by the provider's employee, agent, branch or outsourced party. Paragraph 3 sets out when you can be liable for everything.",
+   "keywords": [
+    "card stolen liability 50 euro",
+    "karte gestohlen haftung 50 euro",
+    "could not notice theft of card not liable",
+    "bank card misuse liability limit",
+    "bankkarte missbrauch selbstbeteiligung",
+    "675v abs 1 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__675v.html"
+  },
+  "bank_full_liability_only_for_fraud_or_intentional_or_grossly_negligent_breach": {
+   "area": "consumer",
+   "law": "§ 675v Abs. 3 BGB",
+   "title": "You are liable for the whole damage only if you acted fraudulently or with intent or gross negligence",
+   "summary": "Beyond the 50 euro rule, you are liable for the entire damage only if you acted fraudulently, or caused the damage through an intentional or grossly negligent breach of your duties under § 675l Abs. 1 or of agreed terms for issuing and using the payment instrument. Ordinary carelessness does not lead to full liability under this paragraph.",
+   "keywords": [
+    "gross negligence bank card liability",
+    "grobe fahrlässigkeit pin bank haftung",
+    "full liability unauthorised payment",
+    "bank claims gross negligence phishing",
+    "grob fahrlässig onlinebanking haftung",
+    "675v abs 3 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__675v.html"
+  },
+  "bank_no_liability_if_no_strong_customer_authentication_required": {
+   "area": "consumer",
+   "law": "§ 675v Abs. 4 BGB",
+   "title": "No strong customer authentication required or accepted: you are not liable for the damage",
+   "summary": "You are not liable for an unauthorised payment if your bank did not require strong customer authentication, or if the payee or its provider did not accept it. This does not apply if you acted fraudulently. Whoever failed to accept strong authentication must compensate your bank for the damage.",
+   "keywords": [
+    "strong customer authentication liability",
+    "starke kundenauthentifizierung haftung",
+    "2fa not required bank liability",
+    "sca payment not liable",
+    "zwei faktor authentifizierung zahlung haftung",
+    "675v abs 4 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__675v.html"
+  },
+  "bank_card_blocked_after_your_report_no_further_liability": {
+   "area": "consumer",
+   "law": "§ 675v Abs. 5 BGB",
+   "title": "After you report your lost card or compromised access to the bank, you are not liable for later misuse",
+   "summary": "You are not liable for damage from use of a payment instrument after you notified the bank of the loss, theft or misuse. You are also not liable for the 50 euro under Abs. 1 if the bank failed to make notification possible at any time. These exemptions do not apply if you acted fraudulently.",
+   "keywords": [
+    "card blocked after reporting liability",
+    "sperrmeldung keine haftung",
+    "report lost card no liability afterwards",
+    "kartensperre haftung danach",
+    "notification of loss bank card liability ends",
+    "675v abs 5 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__675v.html"
+  },
+  "bank_refund_if_authorised_payment_was_higher_than_expected": {
+   "area": "consumer",
+   "law": "§ 675x Abs. 1, 4 BGB",
+   "title": "Authorised payment collected by the payee that was higher than you could expect: you can claim a refund",
+   "summary": "If you authorised a payment initiated by or through the payee (such as a hotel or car rental), the exact amount was not stated at authorisation, and the amount exceeds what you could reasonably have expected given your past spending, the contract terms and the circumstances, you can demand a refund from your bank. Currency-exchange reasons do not count if the agreed reference rate was used. On request you must prove that the payment was authorised and initiated through the payee and that no exact amount was stated. The claim is excluded if you do not assert it with the bank within eight weeks of the debit date.",
+   "keywords": [
+    "amount higher than expected refund",
+    "hotel kaution abbuchung zu hoch erstattung",
+    "car rental higher charge refund bank",
+    "abbuchung höher als erwartet",
+    "refund claim higher payment payee",
+    "675x abs 1 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__675x.html"
+  },
+  "bank_must_answer_refund_request_within_ten_business_days": {
+   "area": "consumer",
+   "law": "§ 675x Abs. 5 BGB",
+   "title": "Refund request for a payment: the bank must refund in full or give its reasons within ten business days",
+   "summary": "Within ten business days of receiving your refund request under § 675x, the bank must either refund the full amount or give you its reasons for refusing. If it refuses, it must point out the complaint options under §§ 60 to 62 ZAG and the possibility of contacting an arbitration body under § 14 UKlaG.",
+   "keywords": [
+    "bank answer refund request ten business days",
+    "rückerstattung zehn geschäftstage",
+    "lastschrift erstattung bank frist",
+    "refund request direct debit bank reply",
+    "bank refuses refund where to complain",
+    "675x abs 5 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__675x.html"
+  },
+  "bank_transfer_wrong_iban_no_refund_but_bank_must_try_to_recover": {
+   "area": "consumer",
+   "law": "§ 675y Abs. 5 BGB",
+   "title": "Transfer to a wrong IBAN: the bank is not liable for the error, but must make reasonable efforts to get the money back",
+   "summary": "If a transfer was executed according to an incorrect unique identifier (such as a wrong IBAN) that you supplied, you have no refund claim for non-execution or faulty execution. On request, your bank must make reasonable efforts to recover the money, the recipient's bank must share information for that purpose, and a fee for the recovery effort may be agreed in the account contract.",
+   "keywords": [
+    "wrong iban transfer",
+    "falsche iban überweisung",
+    "transfer to wrong account number",
+    "überweisung falsches konto zurückholen",
+    "wrong iban bank recover money",
+    "675y abs 5 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__675y.html"
+  },
+  "bank_must_trace_payment_on_request": {
+   "area": "consumer",
+   "law": "§ 675y Abs. 7 BGB",
+   "title": "If a payment was not executed or was executed wrongly, your bank must trace it on request and tell you the result",
+   "summary": "If a payment order was not executed or was executed incorrectly, the provider of the person who initiated the payment (or through whom it was initiated) must, on request, trace the transaction and tell you the result.",
+   "keywords": [
+    "bank trace payment",
+    "zahlung nachverfolgen bank",
+    "überweisung nachverfolgen",
+    "bank tracing transfer request",
+    "where is my transfer",
+    "675y abs 7 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__675y.html"
+  },
+  "transfer_cannot_be_revoked_after_it_reaches_your_bank_direct_debit_exception": {
+   "area": "consumer",
+   "law": "§ 675p Abs. 1, 2 BGB",
+   "title": "In general you cannot cancel a transfer once it reached your bank, but a direct debit can be revoked until the business day before its due date",
+   "summary": "Subject to the exceptions in § 675p Abs. 2 to 4 (for example future-dated orders or an agreement with the bank), a payment order can no longer be revoked once it has reached the payer's bank. For a direct debit, you can still revoke it, without affecting your refund rights under § 675x, until the end of the business day before the agreed due date.",
+   "keywords": [
+    "cancel a transfer after sending",
+    "überweisung widerrufen",
+    "lastschrift widerrufen vor fälligkeit",
+    "revoke direct debit before due date",
+    "stop bank transfer already sent",
+    "675p bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__675p.html"
+  },
+  "scheduled_transfer_can_be_revoked_until_day_before_execution_date": {
+   "area": "consumer",
+   "law": "§ 675p Abs. 3, 4 BGB",
+   "title": "Future-dated transfer: you can revoke it until the end of the business day before the agreed execution date",
+   "summary": "If you agreed a specific execution date with your bank, for example a future-dated transfer, you can revoke the order until the end of the business day before that date. After that, revocation is only possible if you and the bank agreed on it, and the bank may agree a fee for handling it in the framework contract.",
+   "keywords": [
+    "future dated transfer cancel",
+    "terminüberweisung stornieren",
+    "dauerauftrag widerrufen frist",
+    "cancel scheduled transfer",
+    "revoke standing order before execution",
+    "675p abs 3 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__675p.html"
+  },
+  "bank_transfer_full_amount_without_deductions_each_side_pays_own_bank": {
+   "area": "consumer",
+   "law": "§ 675q Abs. 1 bis 3 BGB",
+   "title": "Transfers: the full amount must reach the recipient's bank, and within the EEA payer and payee each pay their own bank's fees",
+   "summary": "The bank of the payer and every intermediary must pass the full payment amount on to the payee's bank without deductions. If both banks are in the European Economic Area, payer and payee each bear the fees charged by their own bank. The payee's bank may deduct its own fees only if the payee agreed to this.",
+   "keywords": [
+    "transfer fees shared payer payee",
+    "überweisung gebühren teilen sepa",
+    "full amount transfer no deductions",
+    "bank deducts fee from transfer",
+    "share transfer fees eea",
+    "675q bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__675q.html"
+  },
+  "transfer_must_reach_recipients_bank_by_end_of_next_business_day": {
+   "area": "consumer",
+   "law": "§ 675s Abs. 1 BGB",
+   "title": "A transfer in euro must reach the recipient's bank by the end of the business day after your order arrived",
+   "summary": "Your bank must ensure the payment amount reaches the payee's bank by the end of the business day after it received your order. For payments within the EEA not in euro, up to four business days can be agreed, and paper-based orders may take one more business day.",
+   "keywords": [
+    "how long does a transfer take",
+    "überweisung dauer geschäftstag",
+    "transfer must arrive next business day",
+    "sepa überweisung ausführungsfrist",
+    "paper transfer one extra business day",
+    "675s abs 1 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__675s.html"
+  },
+  "cash_deposit_by_consumer_available_immediately_with_same_value_date": {
+   "area": "consumer",
+   "law": "§ 675t Abs. 2 Satz 1, 2 BGB",
+   "title": "Cash you pay into your own account in the same currency must be available without undue delay with a matching value date",
+   "summary": "If a consumer pays cash into a payment account in the same currency as the account, the bank must make the amount available without undue delay after receipt and give it a matching value date. For users who are not consumers, the deadline is the business day after receipt.",
+   "keywords": [
+    "cash deposit available immediately",
+    "bareinzahlung wertstellung",
+    "einzahlung gutschrift sofort",
+    "cash deposit bank value date",
+    "geld einzahlen verfügbar",
+    "675t abs 2 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__675t.html"
+  },
+  "card_payment_hold_only_on_amount_you_agreed_to_and_release_promptly": {
+   "area": "consumer",
+   "law": "§ 675t Abs. 4 BGB",
+   "title": "A bank may block money on your account for a card payment only if you agreed to the exact amount, and must release it promptly",
+   "summary": "For card payments, your bank may block an available amount on your account only if the payment was initiated by or through the payee and you agreed to the exact blocked amount. It must release the blocked amount without undue delay once the exact payment amount is known or the payment order is received.",
+   "keywords": [
+    "card hold amount bank",
+    "kartenreservierung hotel kaution konto",
+    "bank blocks money card payment",
+    "kreditkarte reservierung freigabe",
+    "pre authorisation release funds",
+    "675t abs 4 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__675t.html"
+  },
+  "bank_must_let_you_report_lost_card_free_and_prove_report_for_18_months": {
+   "area": "consumer",
+   "law": "§ 675m Abs. 1, 2 BGB",
+   "title": "Banks must let you report a lost card at any time for free, stop its use, and prove your report for 18 months",
+   "summary": "The issuer of a payment instrument must keep personal security features secret from others, not send instruments unrequested (except replacements), allow you to report loss or misuse at any time, make this report free of charge and prevent any use after the report. On request it must give you the means to prove the report, for at least 18 months after it. The issuer bears the risk of sending the card and security features to you.",
+   "keywords": [
+    "report lost card free of charge",
+    "sperrmeldung kostenlos bank",
+    "proof of card blocking 18 months",
+    "kartensperre nachweis 18 monate",
+    "bank sends card risk",
+    "675m bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__675m.html"
+  },
+  "bank_replacement_card_fee_limited_to_direct_costs": {
+   "area": "consumer",
+   "law": "§ 675l Abs. 1 BGB",
+   "title": "Replacement of a lost or stolen card: the bank may charge only its direct replacement costs",
+   "summary": "For replacing a lost, stolen or misused payment instrument, the bank may agree a fee with you, but the fee may at most cover costs that are exclusively and directly connected to the replacement. You also have to take reasonable precautions to protect security features and report loss or misuse without undue delay.",
+   "keywords": [
+    "replacement card fee",
+    "ersatzkarte gebühr bank",
+    "new bank card after loss fee",
+    "gebühr neue karte verloren",
+    "card replacement cost limit",
+    "675l bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__675l.html"
+  },
+  "bank_claims_for_wrong_payments_lost_if_not_notified_within_13_months": {
+   "area": "consumer",
+   "law": "§ 676b Abs. 1, 2 BGB",
+   "title": "Unauthorised or wrongly executed payment: notify your bank within 13 months of the debit or your claims are excluded",
+   "summary": "You must notify the bank immediately after discovering an unauthorised or wrongly executed payment. Claims and objections against the bank under these payment rules are excluded if you do not notify it no later than 13 months after the debit. The period starts only once the bank has given you the required information about the transaction; otherwise it starts on the day you are informed. The exception for late claims where you were prevented through no fault of your own (Abs. 3) is written for claims other than those in § 675z Satz 1, so do not rely on it for the core refund claims.",
+   "keywords": [
+    "13 months notify bank unauthorised payment",
+    "13 monate frist unautorisierte zahlung",
+    "unauthorised debit deadline bank",
+    "falsche abbuchung frist 13 monate",
+    "how long to dispute bank debit",
+    "676b abs 2 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__676b.html"
+  },
+  "bank_must_prove_authentication_card_use_record_alone_not_enough": {
+   "area": "consumer",
+   "law": "§ 675w BGB",
+   "title": "Disputed payment: the bank must prove it was authenticated, and the card record alone does not prove you were careless",
+   "summary": "If you dispute that you authorised a payment, the bank must prove that authentication took place and that the payment was properly recorded and not affected by a malfunction. The mere record that the payment instrument was used is not necessarily enough to prove you authorised it, acted fraudulently or breached your duties; the bank must provide supporting evidence of fraud, intent or gross negligence.",
+   "keywords": [
+    "bank must prove authorisation payment",
+    "beweislast bank unautorisierte zahlung",
+    "anscheinsbeweis onlinebanking",
+    "bank proves gross negligence",
+    "burden of proof bank payment dispute",
+    "675w bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__675w.html"
   }
  },
  "free_help": {
