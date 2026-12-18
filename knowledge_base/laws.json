@@ -35457,6 +35457,1058 @@
     "anfertigung beweglicher sachen"
    ],
    "source": "https://www.gesetze-im-internet.de/bgb/__650.html"
+  },
+  "travel_agent_becomes_organiser_if_two_services_single_price": {
+   "area": "consumer",
+   "law": "§ 651b Abs. 1 Satz 2, 3 BGB",
+   "title": "A travel seller cannot call itself a mere broker if it sells two kinds of services as a package",
+   "summary": "A business cannot claim to only broker contracts if it offers at least two different types of travel services for the same trip and one of three things applies: you choose them in one sales outlet in one booking process before committing to pay, they are offered or invoiced at a single total price, or they are advertised as a package trip under that or a similar name. In that case the business counts as the Reiseveranstalter.",
+   "keywords": [
+    "travel agency only broker or organiser",
+    "reisevermittler oder reiseveranstalter",
+    "booked flight and hotel at one price who is liable",
+    "651b abs 1 bgb",
+    "nur vermittler wenn flug und hotel",
+    "gesamtpreis verkauft"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__651b.html"
+  },
+  "travel_asking_wishes_does_not_start_booking_process": {
+   "area": "consumer",
+   "law": "§ 651b Abs. 1 Satz 4 BGB",
+   "title": "Being asked about your travel wishes and advised on offers does not yet count as starting a booking",
+   "summary": "For the rule in § 651b Abs. 1 Satz 2 Nr. 1 (services selected at one sales outlet in the same booking process before committing to pay), the booking process has not yet begun while the traveller is only asked about travel wishes and advised on travel offers.",
+   "keywords": [
+    "travel consultation counts as booking",
+    "reiseberatung buchungsvorgang beginn",
+    "advice at travel agency organiser",
+    "reisewünsche beratung pauschalreise",
+    "651b abs 1 satz 4 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__651b.html"
+  },
+  "linked_online_booking_within_24_hours_treated_as_package_tour": {
+   "area": "consumer",
+   "law": "§ 651c Abs. 1, 2 BGB",
+   "title": "Booking a second travel service within 24 hours via a link after your first booking can create a package tour",
+   "summary": "If a business takes your name, payment details and email address and passes them to another business's online booking, and you conclude that further contract for the same trip no later than 24 hours after the first one is confirmed, the business is treated as a tour operator. The contracts together are then treated as a package travel contract, subject to the exceptions in § 651a Abs. 4.",
+   "keywords": [
+    "flight booking then hotel offer within 24 hours package",
+    "verbundenes online buchungsverfahren",
+    "24 stunden nach buchungsbestätigung pauschalreise",
+    "booking page forwards my data to hotel site",
+    "651c bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__651c.html"
+  },
+  "package_tour_liability_limit_three_times_price_only_minor_damage": {
+   "area": "consumer",
+   "law": "§ 651p Abs. 1 BGB",
+   "title": "A tour operator may limit its liability to three times the trip price, but not for injury or culpably caused damage",
+   "summary": "The organiser can agree with you to limit its liability for damage to three times the travel price. This only works for damage that is not bodily injury and was not caused culpably (schuldhaft).",
+   "keywords": [
+    "travel operator liability limit three times price",
+    "haftungsbeschränkung dreifacher reisepreis",
+    "reiseveranstalter haftung begrenzen",
+    "tour operator terms limit damages",
+    "651p abs 1 bgb",
+    "haftung auf den dreifachen reisepreis beschränken"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__651p.html"
+  },
+  "package_tour_compensation_from_airline_is_offset": {
+   "area": "consumer",
+   "law": "§ 651p Abs. 3 BGB",
+   "title": "Airline or rail compensation you already got for the same event is offset against your claim against the tour operator",
+   "summary": "If you have a damages or price-reduction claim against the organiser, you must offset compensation you already received for the same event under international conventions or EU regulations such as 261/2004 (air), 2021/782 (rail), 392/2009, 1177/2010 (sea) or 181/2011 (bus). The reverse also applies if the organiser has already paid you.",
+   "keywords": [
+    "flight delay compensation and tour operator refund both",
+    "fluggastrechte anrechnung reiseveranstalter",
+    "entschädigung anrechnen pauschalreise",
+    "double compensation package holiday",
+    "651p abs 3 bgb",
+    "fluggastentschädigung auf schadensersatz"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__651p.html"
+  },
+  "organiser_must_help_traveller_in_difficulty_promptly": {
+   "area": "consumer",
+   "law": "§ 651q Abs. 1 BGB",
+   "title": "If you get into difficulty on a package trip the organiser must help promptly, for example with information and contacts",
+   "summary": "If a traveller is in difficulty, including in the cases of § 651k Abs. 4, the organiser must give assistance promptly and appropriately. Examples are suitable information on medical services, local authorities and consular help, help with long-distance communication and help finding other travel options.",
+   "keywords": [
+    "package holiday problem abroad organiser must help",
+    "beistandspflicht reiseveranstalter",
+    "notlage im urlaub hilfe veranstalter",
+    "651q abs 1 bgb",
+    "stuck abroad on a package holiday",
+    "tour operator have to do to help me"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__651q.html"
+  },
+  "organiser_may_claim_assistance_costs_only_if_you_caused_the_problem": {
+   "area": "consumer",
+   "law": "§ 651q Abs. 2 BGB",
+   "title": "The organiser can charge you for its assistance costs only if you caused the problem culpably, and only reasonable actual costs",
+   "summary": "The organiser may claim reimbursement of its expenses for assisting you only if you culpably caused the circumstances that required assistance. Only reasonable expenses that were actually incurred can be claimed.",
+   "keywords": [
+    "tour operator bills me for help abroad",
+    "kosten beistand reiseveranstalter erstattung",
+    "assistance costs package holiday",
+    "selbst verschuldet notlage urlaub kosten",
+    "651q abs 2 bgb",
+    "kosten der hilfe im ausland erstatten"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__651q.html"
+  },
+  "package_tour_insolvency_refund_and_return_transport_secured": {
+   "area": "consumer",
+   "law": "§ 651r Abs. 1 BGB",
+   "title": "If the tour operator goes insolvent, your paid price and your return transport and stay must be secured",
+   "summary": "The organiser must ensure that you get the paid trip price refunded if it becomes insolvent and travel services fail, or if you have to pay service providers for services already received that the organiser did not pay. If transport is included, the agreed return transport and accommodation until return are also secured. Opening of insolvency proceedings or rejection for lack of assets counts as insolvency.",
+   "keywords": [
+    "tour operator insolvent what happens to my money",
+    "insolvenz reiseveranstalter rückzahlung",
+    "reiseveranstalter pleite rückreise",
+    "651r abs 1 bgb",
+    "tour operator went bankrupt",
+    "bankrupt before my trip"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__651r.html"
+  },
+  "package_tour_insolvency_security_via_fund_or_insurer_turnover_10_million": {
+   "area": "consumer",
+   "law": "§ 651r Abs. 2 BGB",
+   "title": "Organisers must use the travel guarantee fund; those under 10 million euros turnover may use insurance",
+   "summary": "Since 1 November 2021 an organiser must meet the insolvency protection duty through a security contract with an authorised Reisesicherungsfonds. Organisers with turnover under 10 million euros in the last completed financial year may in the following year use a licensed insurer or a bank payment guarantee instead. The duties apply regardless of your residence, departure place or where the contract was made.",
+   "keywords": [
+    "reisesicherungsfonds",
+    "insolvency protection tour operator fund or insurance",
+    "insolvenzsicherung reiseveranstalter 10 millionen",
+    "who guarantees my package tour deposit",
+    "651r abs 2 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__651r.html"
+  },
+  "package_tour_insolvency_insurer_must_pay_without_delay": {
+   "area": "consumer",
+   "law": "§ 651r Abs. 3 BGB",
+   "title": "If you demand a refund after the organiser's insolvency, the security provider must pay without delay",
+   "summary": "The fund, insurer or bank securing the organiser may offer to continue your package trip. If you demand a refund under § 651r Abs. 1, it must pay unverzüglich (without undue delay). For insurers and banks covering organisers with prior-year turnover under 3 million euros, liability per insolvency may be capped at 1 million euros, with claims reduced proportionally if exceeded.",
+   "keywords": [
+    "security provider pays refund after tour operator insolvency",
+    "absicherer zahlung unverzüglich",
+    "reiseveranstalter insolvenz haftungsgrenze 1 million",
+    "insurer cap package tour insolvency",
+    "651r abs 3 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__651r.html"
+  },
+  "sicherungsschein_gives_direct_claim_against_insurer": {
+   "area": "consumer",
+   "law": "§ 651r Abs. 4 BGB",
+   "title": "The Sicherungsschein gives you a direct claim against the organiser's insolvency insurer",
+   "summary": "The organiser must give you a direct claim against the security provider and prove it with a Sicherungsschein issued by or for that provider. The provider named in the contract cannot raise objections from its own security contract against you, nor rely on its termination if that happened after your package contract was concluded.",
+   "keywords": [
+    "sicherungsschein",
+    "insolvency certificate package holiday",
+    "direct claim against insurer travel",
+    "sicherungsschein pauschalreise anspruch",
+    "651r abs 4 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__651r.html"
+  },
+  "organiser_from_other_eu_state_may_use_that_states_insolvency_protection": {
+   "area": "consumer",
+   "law": "§ 651s BGB",
+   "title": "An organiser established in another EU or EEA state may use that state's insolvency protection",
+   "summary": "If the organiser has its establishment in another EU member state or EEA state when the contract is concluded, it meets its insolvency protection duty by providing security under that state's rules, provided they implement Article 17 of Directive (EU) 2015/2302 on package travel.",
+   "keywords": [
+    "foreign tour operator insolvency protection eu",
+    "reiseveranstalter ausland insolvenzsicherung",
+    "package holiday company based in another eu country",
+    "insolvenzsicherung anderer eu mitgliedstaat",
+    "651s bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__651s.html"
+  },
+  "organiser_may_take_payments_only_with_insolvency_security_in_place": {
+   "area": "consumer",
+   "law": "§ 651t BGB",
+   "title": "A tour operator may demand or accept payments before the trip ends only with valid insolvency security and insurer details given to you",
+   "summary": "The organiser may demand or accept payments toward the trip price before the trip ends only if a valid security contract exists and you have been given the name and contact details of the insurer or other security provider clearly, comprehensibly and prominently. The same applies to arranging repatriation.",
+   "keywords": [
+    "down payment package holiday allowed",
+    "anzahlung reise nur mit sicherungsschein",
+    "tour operator deposit insolvency cover",
+    "vorauszahlung pauschalreise sicherungsvertrag",
+    "651t bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__651t.html"
+  },
+  "travel_agent_must_inform_you_and_bears_burden_of_proof": {
+   "area": "consumer",
+   "law": "§ 651v Abs. 1 BGB",
+   "title": "A travel agent brokering a package tour must give you the legally required information and must prove it did",
+   "summary": "A business that brokers a package travel contract (Reisevermittler) must inform you under Art. 250 §§ 1-3 EGBGB. Doing so also satisfies the organiser's information duty, and the agent bears the burden of proving that it met its information duties.",
+   "keywords": [
+    "travel agent information duty package tour",
+    "reisevermittler informationspflicht",
+    "reisebüro beweislast information",
+    "651v abs 1 bgb",
+    "travel agency gave me the required pre-contract information",
+    "reisebüro informationspflichten beweislast"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__651v.html"
+  },
+  "travel_agent_deemed_authorised_to_receive_complaints": {
+   "area": "consumer",
+   "law": "§ 651v Abs. 4 BGB",
+   "title": "You can report a defect on your package trip to the travel agent, who must pass it on without delay",
+   "summary": "The travel agent who brokered your package trip is treated as authorised by the organiser to receive your defect notices and other declarations about the travel services. The agent must forward them to the organiser unverzüglich.",
+   "keywords": [
+    "complain to travel agent instead of tour operator",
+    "reisebüro mängelanzeige entgegennehmen",
+    "reisevermittler weiterleitung beschwerde",
+    "report defect via travel agency",
+    "651v abs 4 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__651v.html"
+  },
+  "travel_agent_payments_valid_if_you_got_confirmation": {
+   "area": "consumer",
+   "law": "§ 651v Abs. 2 BGB",
+   "title": "A travel agent is treated as authorised to take your payments if it gives you a proper booking confirmation",
+   "summary": "The rule that payments may only be accepted with insolvency security also applies to the agent. The agent is treated as authorised by the organiser to accept payments toward the price if it gives you a copy or confirmation meeting Art. 250 § 6 EGBGB, or if other circumstances attributable to the organiser show it was entrusted with arranging contracts. This does not apply if its exclusion from taking payments is stated prominently to you.",
+   "keywords": [
+    "pay travel agency directly package holiday",
+    "reisebüro zahlung entgegennehmen",
+    "paid the travel agent not the organiser",
+    "zahlung an reisevermittler wirksam",
+    "651v abs 2 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__651v.html"
+  },
+  "linked_travel_services_provider_must_secure_your_payments": {
+   "area": "consumer",
+   "law": "§ 651w Abs. 3 BGB",
+   "title": "A broker of linked travel services that takes your payments must secure refunds in case of its insolvency",
+   "summary": "If a business brokers linked travel services (separate contracts for a trip that is not a package) and takes your payments, it must ensure they are refunded to the extent it is to provide the services itself or other providers' payment claims remain open. This covers insolvency where services fail or you face payment demands for services already provided. If it undertook the transport itself, return transport and accommodation are also secured.",
+   "keywords": [
+    "linked travel services insolvency protection",
+    "verbundene reiseleistungen insolvenzschutz",
+    "separate bookings one trip broker bankrupt",
+    "651w abs 3 bgb",
+    "separate contracts through one broker",
+    "broker who then went insolvent"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__651w.html"
+  },
+  "linked_travel_services_two_contracts_at_one_visit_definition": {
+   "area": "consumer",
+   "law": "§ 651w Abs. 1 BGB",
+   "title": "Booking two separate travel services for one trip at one visit to a seller can make it a broker of linked travel services",
+   "summary": "A business is an intermediary of linked travel services if, for the same trip that is not a package, it brokers contracts with other entrepreneurs for at least two different types of travel service at a single visit or contact with its sales outlet and you choose and pay or commit to pay for each separately. It is also one if it purposefully brokers a further contract with another entrepreneur no later than 24 hours after confirming a first one.",
+   "keywords": [
+    "verbundene reiseleistungen definition",
+    "linked travel arrangement vs package tour",
+    "separate payment flight and hotel one trip",
+    "vermittler verbundener reiseleistungen 24 stunden",
+    "651w abs 1 bgb",
+    "was sind verbundene reiseleistungen"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__651w.html"
+  },
+  "traveller_can_claim_damages_for_booking_system_errors": {
+   "area": "consumer",
+   "law": "§ 651x BGB",
+   "title": "You can claim damages if a booking system error or a mistake in the booking process caused you loss",
+   "summary": "A traveller is entitled to compensation for damage caused by a technical error in the booking system of the organiser, travel agent, broker of linked travel services or service provider, unless that business is not responsible for the error. Damage caused by an error during the booking process is also covered, unless the traveller caused it or it resulted from unavoidable, extraordinary circumstances.",
+   "keywords": [
+    "travel booking website error damages",
+    "buchungssystem technischer fehler schadensersatz",
+    "wrong booking confirmation travel claim",
+    "fehler buchungsvorgang reise haftung",
+    "651x bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__651x.html"
+  },
+  "package_travel_rules_cannot_be_made_worse_for_traveller_by_contract": {
+   "area": "consumer",
+   "law": "§ 651y BGB",
+   "title": "Travel contract terms that make the package tour rules worse for you are not valid",
+   "summary": "Unless a provision says otherwise, the package travel rules of the BGB cannot be changed by agreement to the traveller's disadvantage. They also apply if someone tries to circumvent them through other arrangements.",
+   "keywords": [
+    "travel terms and conditions worse than law",
+    "abweichende vereinbarung reisevertrag unwirksam",
+    "reisebedingungen zum nachteil des reisenden",
+    "package holiday terms waive rights",
+    "651y bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__651y.html"
+  },
+  "host_school_stay_three_months_covered_by_package_travel_rules": {
+   "area": "consumer",
+   "law": "§ 651u Abs. 1 BGB",
+   "title": "A school stay abroad of at least three months with a host family is covered by the package travel rules",
+   "summary": "Contracts for a stay of at least three months with a host family in another country combined with regular school attendance are covered by large parts of the package travel rules (including §§ 651e to 651t). Shorter school stays, or stays combined with a regulated internship with a host family, are covered only if the parties agree.",
+   "keywords": [
+    "school year abroad host family consumer rights",
+    "gastschulaufenthalt reiserecht",
+    "exchange student contract package travel law",
+    "auslandsschuljahr gastfamilie vertrag",
+    "651u abs 1 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__651u.html"
+  },
+  "host_school_organiser_must_arrange_family_and_school_attendance": {
+   "area": "consumer",
+   "law": "§ 651u Abs. 2 BGB",
+   "title": "A host school stay provider must arrange suitable accommodation, supervision and regular school attendance",
+   "summary": "When you cooperate, the provider of a school stay abroad acts as tour operator and must arrange accommodation, supervision and care in a host family appropriate for conditions in the host country, and create the conditions for you to attend school regularly there.",
+   "keywords": [
+    "exchange year host family duties of provider",
+    "gastfamilie betreuung schulbesuch veranstalter",
+    "student exchange organisation obligations",
+    "schüleraustausch anbieter pflichten",
+    "651u abs 2 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__651u.html"
+  },
+  "host_school_free_cancellation_conditions_two_weeks_before_departure": {
+   "area": "consumer",
+   "law": "§ 651u Abs. 3 BGB",
+   "title": "A host school stay provider can charge a withdrawal fee only if it prepared you and named the host family and a contact person two weeks before departure",
+   "summary": "If you withdraw before a school stay abroad starts, the provider can claim compensation under § 651h Abs. 1 Satz 3 and Abs. 2 only if it adequately prepared you for the stay and at least two weeks before departure told you the name and address of the host family assigned after arrival and the name and contact details of a contact person in the host country.",
+   "keywords": [
+    "exchange year cancellation fee host family not named",
+    "gastschulaufenthalt rücktritt gastfamilie zwei wochen",
+    "host family details two weeks before departure",
+    "stornogebühr schüleraustausch",
+    "651u abs 3 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__651u.html"
+  },
+  "respite_care_up_to_eight_weeks_per_year_pflegegrad_2": {
+   "area": "health",
+   "law": "§ 39 Abs. 1 Satz 1 SGB XI",
+   "title": "Care insurance pays for substitute care of up to eight weeks a year when the home carer is unavailable",
+   "summary": "If the person who cares for someone with at least Pflegegrad 2 at home cannot provide care because of holiday, illness or other reasons, the Pflegekasse covers the proven costs of necessary substitute care (Verhinderungspflege) for up to eight weeks per calendar year.",
+   "keywords": [
+    "verhinderungspflege acht wochen",
+    "respite care germany care insurance",
+    "39 abs 1 sgb xi",
+    "someone else steps in",
+    "who pays when she is ill",
+    "verhinderungspflege wie lange pro jahr"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_11/__39.html"
+  },
+  "respite_care_no_advance_application_claim_by_end_of_next_year": {
+   "area": "health",
+   "law": "§ 39 Abs. 1 Satz 2, 3 SGB XI",
+   "title": "Respite care does not need prior approval; you claim the costs by the end of the following calendar year",
+   "summary": "You do not have to apply in advance for Verhinderungspflege. Reimbursement requires an application with proof of costs, filed by the end of the calendar year after the substitute care was provided.",
+   "keywords": [
+    "verhinderungspflege antrag frist",
+    "respite care reimbursement deadline",
+    "apply for respite care after the fact",
+    "verhinderungspflege rückwirkend beantragen",
+    "39 abs 1 satz 3 sgb xi"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_11/__39.html"
+  },
+  "respite_care_by_relatives_limited_to_care_allowance_two_months": {
+   "area": "health",
+   "law": "§ 39 Abs. 3 SGB XI",
+   "title": "Respite care by a relative who is not a professional is generally capped at the care allowance for two months",
+   "summary": "If the substitute carer is a relative or in-law up to the second degree or lives in the household, the Pflegekasse's costs are generally limited to the Pflegegeld amount for the person's Pflegegrad for up to two months per calendar year, unless the carer provides the care professionally. Necessary expenses can be covered beyond that on proof, but the total stays within the Gemeinsamer Jahresbetrag.",
+   "keywords": [
+    "respite care by family member how much",
+    "verhinderungspflege angehörige pflegegeld",
+    "ersatzpflege durch verwandte zweiten grades",
+    "39 abs 3 sgb xi",
+    "sister takes over care",
+    "how much does care insurance pay her"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_11/__39.html"
+  },
+  "short_term_care_eight_weeks_per_year_pflegegrad_2_to_5": {
+   "area": "health",
+   "law": "§ 42 Abs. 1, 2 SGB XI",
+   "title": "Short-term residential care is available for up to eight weeks a year after a hospital stay or in a crisis",
+   "summary": "People with Pflegegrade 2 to 5 can get full inpatient short-term care (Kurzzeitpflege) if home care is temporarily, not yet or not sufficiently possible and day or night care is not enough, for example after hospital treatment or in another crisis. The entitlement is limited to eight weeks per calendar year.",
+   "keywords": [
+    "kurzzeitpflege acht wochen",
+    "short term care after hospital germany",
+    "temporary nursing home stay care insurance",
+    "42 sgb xi",
+    "kurzzeitpflege nach krankenhaus"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_11/__42.html"
+  },
+  "respite_and_short_term_care_share_joint_annual_budget_3539_euro": {
+   "area": "health",
+   "law": "§ 42a Abs. 1 SGB XI",
+   "title": "Respite care and short-term care share one joint annual budget of 3,539 euros",
+   "summary": "People with at least Pflegegrad 2 can claim Verhinderungspflege and Kurzzeitpflege together up to a combined limit of 3,539 euros per calendar year, called the Gemeinsamer Jahresbetrag, according to the current text of the law.",
+   "keywords": [
+    "gemeinsamer jahresbetrag 3539",
+    "verhinderungspflege kurzzeitpflege budget",
+    "joint annual amount respite short term care",
+    "entlastungsbudget pflege",
+    "42a abs 1 sgb xi"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_11/__42a.html"
+  },
+  "care_allowance_and_in_kind_benefits_can_be_combined_six_months_bound": {
+   "area": "health",
+   "law": "§ 38 Satz 1-3 SGB XI",
+   "title": "You can combine home-care services with a reduced care allowance, but you are bound to the split for six months",
+   "summary": "If the person in need of care uses only part of the in-kind care benefit (Pflegesachleistung), they also get a proportionate Pflegegeld, reduced by the percentage of the in-kind benefit used. They are bound to the chosen split between cash and in-kind benefit for six months.",
+   "keywords": [
+    "kombinationsleistung pflege",
+    "combine care allowance and care service",
+    "pflegegeld und pflegedienst kombinieren",
+    "bindung sechs monate pflegegeld sachleistung",
+    "38 sgb xi"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_11/__38.html"
+  },
+  "care_allowance_continues_at_half_during_respite_and_short_term_care": {
+   "area": "health",
+   "law": "§ 38 Satz 4 SGB XI",
+   "title": "During respite care or short-term care, half of the previous care allowance continues for up to eight weeks a year",
+   "summary": "While the care recipient is in Kurzzeitpflege or has Verhinderungspflege, proportionate Pflegegeld continues for up to eight weeks per calendar year, at half the amount paid before that care began.",
+   "keywords": [
+    "care allowance during respite care",
+    "pflegegeld weiter bei verhinderungspflege",
+    "pflegegeld kurzzeitpflege hälfte",
+    "half care allowance short term care",
+    "38 satz 4 sgb xi"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_11/__38.html"
+  },
+  "family_carer_pension_contributions_pflegegrad_2_ten_hours_two_days": {
+   "area": "health",
+   "law": "§ 44 Abs. 1 SGB XI; § 19 Satz 2 SGB XI",
+   "title": "Care insurance pays pension contributions for a family carer who cares at least 10 hours a week and works up to 30 hours",
+   "summary": "The Pflegekasse pays pension insurance contributions for a non-professional carer if the care recipient has at least Pflegegrad 2, the carer works regularly no more than 30 hours a week, and the carer provides care for at least ten hours per week spread over at least two days. Time spent with several care recipients can be added up.",
+   "keywords": [
+    "rentenversicherung pflegeperson",
+    "pension contributions for caring relatives",
+    "pflegeperson rentenbeiträge zehn stunden",
+    "carer pension insurance care insurance pays",
+    "44 abs 1 sgb xi",
+    "rentenbeiträge für pflegende angehörige"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_11/__44.html"
+  },
+  "family_carer_covered_by_accident_and_unemployment_insurance": {
+   "area": "health",
+   "law": "§ 44 Abs. 2a, 2b SGB XI",
+   "title": "A family carer is covered by statutory accident insurance and unemployment insurance while caring",
+   "summary": "While caring for someone with at least Pflegegrad 2 under the conditions of § 44, a family carer is covered by statutory accident insurance (§ 2 Abs. 1 Nr. 17 SGB VII) and insured under unemployment insurance (§ 26 Abs. 2b SGB III), with the care insurer paying the contributions to the Bundesagentur für Arbeit.",
+   "keywords": [
+    "unfallversicherung pflegeperson",
+    "pflegende angehörige arbeitslosenversicherung",
+    "caregiver accident insurance care at home",
+    "carer unemployment insurance care insurance pays",
+    "44 abs 2a sgb xi"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_11/__44.html"
+  },
+  "family_carer_means_unpaid_care_at_home_ten_hours": {
+   "area": "health",
+   "law": "§ 19 SGB XI",
+   "title": "Who counts as a family carer under care insurance: unpaid home care, and ten hours a week for social security benefits",
+   "summary": "A Pflegeperson is someone who cares for a person in need of care in that person's home without doing so on a commercial basis. The social security benefits of § 44 apply only if the carer provides at least ten hours of care per week, regularly spread over at least two days a week.",
+   "keywords": [
+    "wer ist pflegeperson",
+    "definition pflegeperson sgb xi",
+    "non professional carer definition germany",
+    "pflegeperson nicht erwerbsmäßig",
+    "19 sgb xi",
+    "officially a pflegeperson"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_11/__19.html"
+  },
+  "child_family_insured_in_care_insurance_up_to_25_while_studying": {
+   "area": "health",
+   "law": "§ 25 Abs. 2 Nr. 3 SGB XI",
+   "title": "Children stay family-insured in care insurance until 25 while in school or training; for university until the end of the semester",
+   "summary": "Children are covered by family insurance in statutory care insurance until age 25 if they are in school or vocational training or doing a voluntary social or ecological year. For a degree at a state or state-recognised university, cover lasts until the end of the semester, at most until age 25. Statutory service or certain voluntary services can extend this, capped at 12 months for the voluntary ones.",
+   "keywords": [
+    "familienversicherung pflegeversicherung student 25",
+    "care insurance family cover student age limit",
+    "pflegeversicherung kind bis 25 studium",
+    "25 abs 2 sgb xi",
+    "parents' care insurance while studying",
+    "pflegeversicherung studium altersgrenze"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_11/__25.html"
+  },
+  "family_insurance_care_income_limit_one_seventh_of_reference_figure": {
+   "area": "health",
+   "law": "§ 25 Abs. 1 Satz 1 Nr. 5 SGB XI",
+   "title": "Family insurance in care insurance requires total income not regularly above one seventh of the monthly reference figure",
+   "summary": "A spouse, registered partner or child of a member is family-insured in statutory care insurance only if, among other conditions, their total income does not regularly exceed one seventh of the monthly Bezugsgröße under § 18 SGB IV. They must also live in Germany and not be self-employed as a main occupation.",
+   "keywords": [
+    "familienversicherung einkommensgrenze pflegeversicherung",
+    "family insurance income limit student",
+    "ein siebtel bezugsgröße",
+    "25 abs 1 sgb xi",
+    "lose the free family insurance in care insurance",
+    "earn as a student before i lose"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_11/__25.html"
+  },
+  "disabled_adult_child_family_insured_in_care_insurance_without_age_limit": {
+   "area": "health",
+   "law": "§ 25 Abs. 2 Satz 1 Nr. 4 SGB XI",
+   "title": "A child who cannot support themselves because of a disability can stay family-insured without an age limit",
+   "summary": "Children can stay in family care insurance without age limit if they cannot support themselves because of a physical, mental or psychological disability. The disability must have existed while the child was family-insured within the usual age limits.",
+   "keywords": [
+    "behindertes kind familienversicherung ohne altersgrenze",
+    "disabled adult child family insurance care",
+    "familienversicherung behinderung pflegeversicherung",
+    "child with disability stays insured parents",
+    "25 abs 2 nr 4 sgb xi"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_11/__25.html"
+  },
+  "care_insurance_prefers_home_care_and_day_night_care_over_full_residential": {
+   "area": "health",
+   "law": "§ 3 SGB XI",
+   "title": "Care insurance gives priority to home care, and day or short-term care come before full residential care",
+   "summary": "The care insurance should prioritise support for home care and for relatives' and neighbours' willingness to provide care, so that people can stay in their home environment as long as possible. Partial inpatient care (day or night care) and short-term care take precedence over full inpatient care.",
+   "keywords": [
+    "vorrang häusliche pflege",
+    "home care priority care insurance",
+    "tagespflege vor pflegeheim",
+    "3 sgb xi",
+    "prefer care at home over a nursing home"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_11/__3.html"
+  },
+  "works_council_codetermines_workplace_conduct_rules": {
+   "area": "work",
+   "law": "§ 87 Abs. 1 Nr. 1, Abs. 2 BetrVG",
+   "title": "The works council has a say in house rules on order and conduct in the workplace",
+   "summary": "Where there is a works council, it has a co-determination right on the order of the establishment and the conduct of employees at work, for example house rules, but only where no statute or collective agreement already regulates the matter. If no agreement is reached, the conciliation board (Einigungsstelle) decides.",
+   "keywords": [
+    "house rules works council say",
+    "dress code works council approval",
+    "betriebsordnung verhalten im betrieb",
+    "company code of conduct works council approval",
+    "87 abs 1 nr 1 betrvg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/betrvg/__87.html"
+  },
+  "works_council_codetermines_technical_monitoring_of_employees": {
+   "area": "work",
+   "law": "§ 87 Abs. 1 Nr. 6, Abs. 2 BetrVG",
+   "title": "The works council must agree before the employer introduces technology designed to monitor your behaviour or performance",
+   "summary": "Introducing and using technical devices that are designed to monitor employee behaviour or performance is subject to co-determination by the works council, where one exists and no statute or collective agreement already regulates the matter. If employer and works council cannot agree, the conciliation board decides.",
+   "keywords": [
+    "works council monitoring software",
+    "betriebsrat überwachung technische einrichtung",
+    "leistungskontrolle software mitbestimmung",
+    "employer tracking tool needs works council",
+    "87 abs 1 nr 6 betrvg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/betrvg/__87.html"
+  },
+  "works_council_codetermines_pay_structure_and_new_pay_methods": {
+   "area": "work",
+   "law": "§ 87 Abs. 1 Nr. 10 BetrVG",
+   "title": "The works council co-decides on pay principles and when new pay methods are introduced",
+   "summary": "Questions of pay design in the establishment, including pay principles and the introduction, application and change of pay methods, are subject to co-determination by the works council. This does not mean the council sets your individual salary, and it applies only where no statute or collective agreement already governs the matter.",
+   "keywords": [
+    "works council pay structure",
+    "betriebsrat entlohnungsgrundsätze",
+    "vergütungssystem mitbestimmung",
+    "new bonus system works council",
+    "87 abs 1 nr 10 betrvg",
+    "entlohnungsmethoden änderung betriebsrat mitbestimmung"
+   ],
+   "source": "https://www.gesetze-im-internet.de/betrvg/__87.html"
+  },
+  "works_council_codetermines_mobile_work_design": {
+   "area": "work",
+   "law": "§ 87 Abs. 1 Nr. 14 BetrVG",
+   "title": "The works council has a say in how mobile work using IT, such as working from home, is designed",
+   "summary": "The design of mobile work performed using information and communication technology is subject to co-determination by the works council, where one exists and no statute or collective agreement already governs the matter. This concerns the rules for how it is organised, not a personal right of each employee to work from home.",
+   "keywords": [
+    "mobile work works council",
+    "homeoffice betriebsrat mitbestimmung",
+    "mobile arbeit ausgestaltung",
+    "87 abs 1 nr 14 betrvg",
+    "decide on our home office rules",
+    "mitbestimmung betriebsrat mobile arbeit"
+   ],
+   "source": "https://www.gesetze-im-internet.de/betrvg/__87.html"
+  },
+  "works_council_must_approve_employee_questionnaires_and_assessment_principles": {
+   "area": "work",
+   "law": "§ 94 Abs. 1, 2 BetrVG",
+   "title": "Personnel questionnaires, standard contract details and general appraisal principles need the works council's consent",
+   "summary": "Where there is a works council, personnel questionnaires (Personalfragebögen) need its consent. The same applies to personal details in written employment contracts meant for general use in the establishment and to the setting up of general assessment principles. If no agreement is reached, the conciliation board decides.",
+   "keywords": [
+    "personalfragebogen betriebsrat zustimmung",
+    "employee questionnaire works council consent",
+    "beurteilungsgrundsätze betriebsrat",
+    "hr form works council approval",
+    "94 betrvg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/betrvg/__94.html"
+  },
+  "employer_must_inform_and_consult_works_council_on_major_operational_changes": {
+   "area": "work",
+   "law": "§ 111 Satz 1, 3 BetrVG",
+   "title": "Companies over 20 employees must inform and consult the works council early on closures or relocation",
+   "summary": "In companies that generally have more than 20 employees entitled to vote, the employer must inform the works council in good time and comprehensively about planned operational changes that could bring significant disadvantages for the workforce, and must consult it about them. Examples are closing or relocating the plant or essential parts, mergers or splits, fundamental organisational changes and fundamentally new work methods.",
+   "keywords": [
+    "betriebsänderung betriebsrat unterrichten",
+    "company closure inform works council",
+    "betriebsstilllegung betriebsrat beteiligung",
+    "111 betrvg",
+    "plans to close our branch",
+    "betriebsänderung unterrichtung betriebsrat mehr als 20 arbeitnehmer"
+   ],
+   "source": "https://www.gesetze-im-internet.de/betrvg/__111.html"
+  },
+  "works_council_may_call_in_advisor_in_company_over_300_employees": {
+   "area": "work",
+   "law": "§ 111 Satz 2 BetrVG",
+   "title": "In companies with over 300 employees the works council can bring in an advisor for planned operational changes",
+   "summary": "In companies with more than 300 employees the works council may call in an advisor to assist it in matters of planned operational changes (§ 111 BetrVG), with § 80 Abs. 4 applying accordingly.",
+   "keywords": [
+    "works council advisor restructuring",
+    "betriebsrat berater betriebsänderung 300 arbeitnehmer",
+    "beraterhinzuziehung betriebsrat",
+    "works council expert over 300 employees",
+    "111 satz 2 betrvg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/betrvg/__111.html"
+  },
+  "social_plan_must_be_written_and_has_effect_of_works_agreement": {
+   "area": "work",
+   "law": "§ 112 Abs. 1 BetrVG",
+   "title": "A reconciliation of interests and a social plan must be in writing and signed, and the social plan works like a works agreement",
+   "summary": "An agreement between employer and works council on the planned operational change (Interessenausgleich) must be in writing and signed by both. The same applies to a Sozialplan, which compensates or softens the economic disadvantages for employees. A Sozialplan has the effect of a Betriebsvereinbarung.",
+   "keywords": [
+    "sozialplan schriftform",
+    "social plan redundancy compensation works council",
+    "interessenausgleich sozialplan unterschrift",
+    "sozialplan wirkung betriebsvereinbarung",
+    "112 abs 1 betrvg",
+    "social plan binding"
+   ],
+   "source": "https://www.gesetze-im-internet.de/betrvg/__112.html"
+  },
+  "conciliation_board_can_force_social_plan_if_no_agreement": {
+   "area": "work",
+   "law": "§ 112 Abs. 2, 4 BetrVG",
+   "title": "If employer and works council cannot agree on a social plan, the conciliation board decides and its ruling replaces the agreement",
+   "summary": "If no agreement on an Interessenausgleich or Sozialplan is reached, either side may ask the Federal Employment Agency for mediation, and if that is not requested or fails, either side may call the Einigungsstelle. If no Sozialplan is agreed, the Einigungsstelle decides whether and how one is drawn up, and its ruling replaces the agreement.",
+   "keywords": [
+    "no agreement on social plan what happens",
+    "einigungsstelle sozialplan spruch",
+    "sozialplan erzwingen betriebsrat",
+    "conciliation board social plan decision",
+    "112 abs 4 betrvg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/betrvg/__112.html"
+  },
+  "social_plan_conciliation_board_weighs_social_interests_and_company_viability": {
+   "area": "work",
+   "law": "§ 112 Abs. 5 BetrVG",
+   "title": "When deciding on a social plan, the conciliation board weighs employees' social interests against the company's economic viability",
+   "summary": "In deciding a Sozialplan the Einigungsstelle must consider the employees' social interests and the economic viability of its decision for the company. Its guidance includes benefits that take the individual case into account (such as income loss, relocation or travel costs), the employees' job-market prospects, and not endangering the company's continued existence or remaining jobs.",
+   "keywords": [
+    "social plan amount how decided",
+    "sozialplan abfindung bemessung einigungsstelle",
+    "redundancy payment social plan factors",
+    "wirtschaftliche vertretbarkeit sozialplan",
+    "112 abs 5 betrvg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/betrvg/__112.html"
+  },
+  "works_council_members_must_not_be_obstructed_or_disadvantaged": {
+   "area": "work",
+   "law": "§ 78 Satz 1, 2 BetrVG",
+   "title": "Works council members must not be disturbed in their work, and may not be disadvantaged or favoured because of the role",
+   "summary": "Members of the works council and other bodies named in § 78 BetrVG (such as youth and trainee representation or the conciliation board) may not be disturbed or obstructed in carrying out their tasks. They may also not be disadvantaged or favoured because of their activity, which includes their professional development.",
+   "keywords": [
+    "works council member disadvantaged",
+    "betriebsrat behinderung verboten",
+    "betriebsratsmitglied benachteiligung begünstigung",
+    "obstruct works council",
+    "78 betrvg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/betrvg/__78.html"
+  },
+  "works_council_must_hold_works_meeting_each_quarter": {
+   "area": "work",
+   "law": "§ 43 Abs. 1 Satz 1, 4 BetrVG",
+   "title": "The works council must hold a works meeting for all employees once every calendar quarter",
+   "summary": "The works council must convene a works meeting (Betriebsversammlung) once every calendar quarter and report on its activities there. Under certain conditions two of these may be held as department meetings. It may hold one additional works meeting per calendar half-year if special reasons make it appropriate.",
+   "keywords": [
+    "betriebsversammlung pro quartal",
+    "works meeting every quarter",
+    "betriebsrat tätigkeitsbericht versammlung",
+    "how often works meeting",
+    "43 abs 1 betrvg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/betrvg/__43.html"
+  },
+  "employees_can_force_works_meeting_if_a_quarter_request_it": {
+   "area": "work",
+   "law": "§ 43 Abs. 3 BetrVG",
+   "title": "A works meeting must be called if the employer or one quarter of the eligible employees ask for it",
+   "summary": "The works council may convene a works meeting and must do so if the employer requests it or if at least one quarter of the eligible employees request it. The requested topic must be put on the agenda.",
+   "keywords": [
+    "quarter of employees request works meeting",
+    "betriebsversammlung einberufen ein viertel",
+    "betriebsversammlung verlangen arbeitnehmer",
+    "call a works meeting employees",
+    "43 abs 3 betrvg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/betrvg/__43.html"
+  },
+  "works_meeting_time_is_paid_working_time": {
+   "area": "work",
+   "law": "§ 44 Abs. 1 BetrVG",
+   "title": "Attending a regular works meeting is paid working time and the employer reimburses your travel costs",
+   "summary": "Works meetings under §§ 14a, 17 and 43 Abs. 1 and meetings called at the employer's request take place during working hours unless the nature of the establishment requires otherwise. The time spent, including extra travel time, is paid as working time even if the meeting must be held outside working hours, and the employer must reimburse travel costs.",
+   "keywords": [
+    "betriebsversammlung arbeitszeit bezahlt",
+    "paid time works meeting",
+    "betriebsversammlung fahrtkosten erstattung",
+    "works meeting outside working hours pay",
+    "44 abs 1 betrvg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/betrvg/__44.html"
+  },
+  "works_council_consent_needed_to_fire_members_and_candidates_without_notice": {
+   "area": "work",
+   "law": "§ 103 Abs. 1 BetrVG",
+   "title": "Summary dismissal of works council members and of people standing for election needs the council's consent",
+   "summary": "An extraordinary dismissal of members of the works council, youth and trainee representation, the election committee (Wahlvorstand) and of people standing for election to it requires the works council's consent. The text names no exceptions.",
+   "keywords": [
+    "dismiss works council member immediately consent",
+    "außerordentliche kündigung betriebsratsmitglied zustimmung",
+    "fire a works council member without notice",
+    "fristlose kündigung betriebsrat zustimmung",
+    "103 abs 1 betrvg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/betrvg/__103.html"
+  },
+  "labour_court_can_replace_works_council_consent_to_summary_dismissal": {
+   "area": "work",
+   "law": "§ 103 Abs. 2, 2a BetrVG",
+   "title": "If the works council refuses consent to an extraordinary dismissal, the labour court can replace it, and the employee is a party",
+   "summary": "If the works council refuses consent under § 103, the labour court may replace the consent on the employer's application if the extraordinary dismissal is justified considering all circumstances. The affected employee is a party to those proceedings, and the rule also applies where there is no works council.",
+   "keywords": [
+    "works council refuses dismissal labour court",
+    "arbeitsgericht ersetzt zustimmung betriebsrat",
+    "zustimmungsersetzungsverfahren kündigung",
+    "103 abs 2 betrvg",
+    "zustimmungsersetzung außerordentliche kündigung betriebsrat",
+    "labour court replace the council's refusal"
+   ],
+   "source": "https://www.gesetze-im-internet.de/betrvg/__103.html"
+  },
+  "insurer_must_refund_within_30_days_after_withdrawal": {
+   "area": "consumer",
+   "law": "§ 9 Abs. 1 VVG",
+   "title": "After you withdraw from an insurance contract, premiums and benefits must be returned within 30 days",
+   "summary": "After a withdrawal under § 8 Abs. 1 VVG, the benefits received must be returned without delay and no later than 30 days. For the insurer the period starts when it receives your withdrawal declaration, for you when you send it.",
+   "keywords": [
+    "insurance withdrawal refund 30 days",
+    "versicherung widerruf rückzahlung 30 tage",
+    "insurer must repay premium after withdrawal",
+    "9 abs 1 vvg",
+    "pay back my premiums after i withdrew",
+    "how quickly must the insurer pay back"
+   ],
+   "source": "https://www.gesetze-im-internet.de/vvg_2008/__9.html"
+  },
+  "insurance_withdrawal_with_early_cover_only_pay_premium_for_time_covered": {
+   "area": "consumer",
+   "law": "§ 9 Abs. 2 VVG",
+   "title": "If cover started before your withdrawal period ended, you generally only get back the premium for the time after withdrawal",
+   "summary": "If cover started before the withdrawal period ended, the insurer refunds only the premium for the time after it received your withdrawal. This applies if you were properly told of this consequence before making your contract declaration and, for a distance contract, expressly agreed to early cover start. Benefits already claimed for an insured event need not be returned.",
+   "keywords": [
+    "withdraw insurance after cover started refund",
+    "widerruf versicherung vorzeitiger versicherungsschutz",
+    "prämie anteilig widerruf",
+    "insurance already active withdraw how much refund",
+    "9 abs 2 vvg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/vvg_2008/__9.html"
+  },
+  "insurance_withdrawal_ends_related_contracts_and_causes_no_costs": {
+   "area": "consumer",
+   "law": "§ 9 Abs. 5 VVG",
+   "title": "Withdrawing from an insurance contract also frees you from related contracts and must not cost you anything",
+   "summary": "If you validly withdraw under § 8 VVG, you are no longer bound by a related contract, meaning one connected to the insurance and concerning a service of the insurer or of a third party based on an agreement with the insurer. Exercising the withdrawal right must not cause you any costs.",
+   "keywords": [
+    "insurance withdrawal related contract",
+    "widerruf versicherung verbundener vertrag",
+    "kosten widerruf versicherung",
+    "9 abs 5 vvg",
+    "my linked contract end too if i withdraw from the insurance",
+    "charge me for withdrawing"
+   ],
+   "source": "https://www.gesetze-im-internet.de/vvg_2008/__9.html"
+  },
+  "insurance_auto_renewal_clause_void_beyond_one_year": {
+   "area": "consumer",
+   "law": "§ 11 Abs. 1 VVG",
+   "title": "A fixed-term insurance cannot be automatically extended for more than one year at a time",
+   "summary": "If a fixed-term insurance contract provides in advance that it extends unless terminated before the term ends, that extension is void to the extent it runs for more than one year.",
+   "keywords": [
+    "insurance automatic renewal more than one year",
+    "versicherung stillschweigende verlängerung ein jahr",
+    "verlängerungsklausel unwirksam versicherung",
+    "contract extends automatically insurance",
+    "11 abs 1 vvg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/vvg_2008/__11.html"
+  },
+  "open_ended_insurance_notice_periods_one_to_three_months_same_for_both": {
+   "area": "consumer",
+   "law": "§ 11 Abs. 2, 3 VVG",
+   "title": "Open-ended insurance can only be terminated for the end of the insurance period, with equal notice of one to three months",
+   "summary": "A policy with an indefinite term can be terminated by either party only effective at the end of the current insurance period. The parties may waive the right to terminate for up to two years by mutual agreement. Notice periods must be the same for both sides, at least one month and at most three months.",
+   "keywords": [
+    "insurance notice period one to three months",
+    "versicherung kündigungsfrist ein bis drei monate",
+    "kündigung zum ende der versicherungsperiode",
+    "how long notice cancel insurance contract",
+    "11 abs 2 vvg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/vvg_2008/__11.html"
+  },
+  "first_premium_late_insurer_may_withdraw_unless_not_your_fault": {
+   "area": "consumer",
+   "law": "§ 37 Abs. 1 VVG",
+   "title": "If you do not pay the first insurance premium on time, the insurer can withdraw from the contract unless it is not your fault",
+   "summary": "If the single or first premium is not paid on time, the insurer may withdraw from the contract for as long as the payment has not been made. This does not apply if you are not responsible for the non-payment.",
+   "keywords": [
+    "first premium not paid insurer withdraw",
+    "erstprämie nicht rechtzeitig gezahlt rücktritt",
+    "37 abs 1 vvg",
+    "erstprämie zu spät bezahlt",
+    "versicherer rücktritt",
+    "forgot to pay the first premium"
+   ],
+   "source": "https://www.gesetze-im-internet.de/vvg_2008/__37.html"
+  },
+  "no_insurance_payout_if_first_premium_unpaid_and_you_were_warned": {
+   "area": "consumer",
+   "law": "§ 37 Abs. 2 VVG",
+   "title": "If the first premium is unpaid when the damage happens, the insurer need not pay, but only if it warned you",
+   "summary": "If the first premium is still unpaid when the insured event occurs, the insurer does not have to pay, unless you are not responsible for the non-payment. It is released only if it warned you of this consequence in a separate notice in text form or by a conspicuous note on the policy document.",
+   "keywords": [
+    "no cover first premium unpaid claim",
+    "erstprämie nicht gezahlt kein versicherungsschutz",
+    "versicherungsfall vor zahlung der ersten prämie",
+    "insurer refuses claim premium not paid",
+    "37 abs 2 vvg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/vvg_2008/__37.html"
+  },
+  "follow_up_premium_late_insurer_must_set_two_week_deadline_in_text_form": {
+   "area": "consumer",
+   "law": "§ 38 Abs. 1 VVG",
+   "title": "For a late follow-up premium the insurer must set a payment deadline of at least two weeks in text form",
+   "summary": "If a follow-up premium is not paid on time, the insurer may set a deadline for payment in text form at your expense. The deadline must be at least two weeks. It is valid only if the notice itemises the overdue premium, interest and costs and states the legal consequences of missing the deadline.",
+   "keywords": [
+    "follow up premium late reminder deadline",
+    "folgeprämie zahlungsfrist zwei wochen",
+    "mahnung versicherung qualifiziert",
+    "insurer payment reminder two weeks",
+    "38 abs 1 vvg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/vvg_2008/__38.html"
+  },
+  "no_insurance_cover_after_follow_up_premium_deadline_if_still_in_default": {
+   "area": "consumer",
+   "law": "§ 38 Abs. 2 VVG",
+   "title": "If you are still in default after the reminder deadline expires, the insurer does not have to pay for a claim",
+   "summary": "If the insured event occurs after the payment deadline for a follow-up premium has expired and you are in default with the premium, interest or costs at that time, the insurer is not obliged to pay.",
+   "keywords": [
+    "insurance claim after missed premium deadline",
+    "folgeprämie verzug leistungsfreiheit",
+    "kein versicherungsschutz nach zahlungsfrist",
+    "insurer refuses to pay overdue premium",
+    "38 abs 2 vvg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/vvg_2008/__38.html"
+  },
+  "insurance_premium_rise_without_more_cover_you_can_cancel_within_one_month": {
+   "area": "consumer",
+   "law": "§ 40 Abs. 1 VVG",
+   "title": "If the insurer raises your premium without more cover you can cancel within one month of the notice",
+   "summary": "If the insurer raises the premium under an adjustment clause without the scope of cover changing accordingly, you may terminate within one month after receiving its notice, with immediate effect but no earlier than the date the increase takes effect. The insurer must tell you about this right in the notice, and the notice must reach you at least one month before the increase.",
+   "keywords": [
+    "insurance premium increase special cancellation",
+    "versicherung beitragserhöhung sonderkündigungsrecht",
+    "insurer raises price cancel one month",
+    "prämienerhöhung kündigen versicherung",
+    "40 abs 1 vvg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/vvg_2008/__40.html"
+  },
+  "insurance_either_side_can_terminate_after_an_insured_event_within_one_month": {
+   "area": "consumer",
+   "law": "§ 92 Abs. 1, 2 VVG",
+   "title": "After a claim either you or the insurer can terminate the policy, but only until one month after settlement talks end",
+   "summary": "After an insured event either party may terminate the contract, but only until one month after the negotiations on the compensation have ended. The insurer must observe a one-month notice period, while you cannot terminate for a date later than the end of the current insurance period.",
+   "keywords": [
+    "cancel insurance after claim",
+    "kündigung nach versicherungsfall",
+    "insurer terminates after damage",
+    "versicherung nach schadensfall kündigen",
+    "92 vvg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/vvg_2008/__92.html"
+  },
+  "liability_insurance_compulsory_insurer_must_certify_cover_and_sum": {
+   "area": "consumer",
+   "law": "§ 113 Abs. 1, 2 VVG",
+   "title": "For compulsory liability insurance the insurer must be authorised in Germany and certify the cover and sum insured to you",
+   "summary": "A liability insurance required by law must be taken out with an insurer authorised to do business in Germany. The insurer must certify to you, stating the sum insured, that the compulsory insurance meeting the legal requirement exists.",
+   "keywords": [
+    "compulsory liability insurance certificate",
+    "pflichtversicherung bescheinigung versicherungssumme",
+    "versicherungsbestätigung pflichthaftpflicht",
+    "proof of mandatory liability insurance insurer",
+    "113 vvg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/vvg_2008/__113.html"
+  },
+  "everyone_resident_in_germany_must_have_health_cost_insurance": {
+   "area": "health",
+   "law": "§ 193 Abs. 3 Satz 1, 2 VVG",
+   "title": "Everyone living in Germany must have health insurance for outpatient and inpatient care, unless already covered by statutory insurance or similar; deductible max 5,000 euros",
+   "summary": "A person resident in Germany must take out and maintain medical cost insurance (Krankenversicherung) for themselves and for those they legally represent who cannot contract for themselves. It must cover at least reimbursement of outpatient and inpatient treatment, and absolute and percentage deductibles may not exceed 5,000 euros per calendar year per insured person. The insurer must be licensed in Germany. The duty does not apply to people who are already statutorily insured, entitled to free medical care or Beihilfe (to that extent), or entitled under the Asylbewerberleistungsgesetz, among other exceptions in Satz 2.",
+   "keywords": [
+    "health insurance mandatory germany",
+    "krankenversicherungspflicht deutschland",
+    "versicherungspflicht krankenversicherung wohnsitz",
+    "pflicht zur krankenversicherung selbstbehalt 5000",
+    "193 abs 3 vvg",
+    "legally required to have health insurance when i live in germany"
+   ],
+   "source": "https://www.gesetze-im-internet.de/vvg_2008/__193.html"
+  },
+  "late_health_insurance_application_triggers_premium_surcharge": {
+   "area": "health",
+   "law": "§ 193 Abs. 4 VVG",
+   "title": "Applying for private health insurance more than one month after the duty began triggers a one-off premium surcharge",
+   "summary": "If the application for medical insurance is made more than one month after the duty to insure arises, a one-time premium surcharge is due on top of the regular premium. It is one monthly premium for each further started month without insurance, and from the sixth month one-sixth of a monthly premium for each further started month. If the period cannot be determined, at least five years are assumed.",
+   "keywords": [
+    "late health insurance application surcharge",
+    "prämienzuschlag krankenversicherung nicht versichert",
+    "193 abs 4 vvg",
+    "not insured for a year",
+    "health insurer charge me extra when i sign up",
+    "prämienzuschlag krankenversicherung"
+   ],
+   "source": "https://www.gesetze-im-internet.de/vvg_2008/__193.html"
+  },
+  "private_health_insurer_must_send_two_reminders_before_suspending_cover": {
+   "area": "health",
+   "law": "§ 193 Abs. 6 VVG",
+   "title": "A private health insurer must send two reminders before suspending cover for unpaid premiums",
+   "summary": "If you are two months behind on premiums under a policy meeting the insurance duty, the insurer must send a reminder and charge a late fee of 1 percent of the arrears per started month instead of default interest. If arrears and fees still exceed one month's premium two months later, it sends a second reminder pointing to the consequences. If they still exceed one month's premium one month after that, the policy is suspended from the first day of the next month. This does not happen if you are in need under SGB II or SGB XII as confirmed by the competent agency.",
+   "keywords": [
+    "private health insurance unpaid premiums suspended",
+    "beitragsschulden private krankenversicherung mahnung",
+    "ruhen der leistungen pkv",
+    "pkv zweite mahnung notlagentarif",
+    "193 abs 6 vvg",
+    "mahnungen muss die pkv"
+   ],
+   "source": "https://www.gesetze-im-internet.de/vvg_2008/__193.html"
+  },
+  "private_health_insurance_in_arrears_moves_to_emergency_tariff": {
+   "area": "health",
+   "law": "§ 193 Abs. 7 VVG",
+   "title": "While your private health policy is suspended for unpaid premiums you are placed in the emergency tariff",
+   "summary": "While the policy is suspended after the reminder procedure, you are deemed insured under the Notlagentarif (§ 153 VAG). Risk surcharges, exclusions and deductibles lapse, and the insurer may suspend supplementary policies. Switching into or out of the Notlagentarif is not allowed, and percentage-only policies are placed in the closest variant of 20, 30 or 50 percent.",
+   "keywords": [
+    "notlagentarif",
+    "private health insurance emergency tariff",
+    "pkv notlagentarif leistungen",
+    "193 abs 7 vvg",
+    "land in the notlagentarif",
+    "was ist der notlagentarif"
+   ],
+   "source": "https://www.gesetze-im-internet.de/vvg_2008/__193.html"
+  },
+  "cancelling_mandatory_private_health_insurance_needs_a_new_insurer_first": {
+   "area": "health",
+   "law": "§ 205 Abs. 6 VVG",
+   "title": "You can terminate compulsory health insurance only after you have a new insurer, with proof of uninterrupted cover",
+   "summary": "For the medical insurance required under § 193 Abs. 3 Satz 1, you may terminate only after concluding a new contract with another insurer that fulfils the duty for the same person. The termination is effective only if you prove within two months after the termination notice that the person is insured without interruption with the new insurer, or by the termination date if that is more than two months away.",
+   "keywords": [
+    "switch private health insurer proof new insurance",
+    "pkv wechsel nahtlose versicherung nachweis",
+    "kündigung pflichtversicherung neuer versicherer",
+    "change health insurer without gap",
+    "205 abs 6 vvg",
+    "new health insurer lined up before i can cancel"
+   ],
+   "source": "https://www.gesetze-im-internet.de/vvg_2008/__205.html"
+  },
+  "insurance_over_three_years_you_can_cancel_after_year_three": {
+   "area": "consumer",
+   "law": "§ 11 Abs. 4 VVG",
+   "title": "For insurance contracts longer than three years you can terminate after the third year with three months' notice",
+   "summary": "For an insurance contract concluded for more than three years, only the policyholder may terminate it, effective at the end of the third year or any later year, with three months' notice.",
+   "keywords": [
+    "long term insurance contract cancel after three years",
+    "versicherung länger als drei jahre kündigen",
+    "laufzeit über drei jahre kündigung versicherungsnehmer",
+    "insurance five year term early cancellation",
+    "11 abs 4 vvg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/vvg_2008/__11.html"
+  },
+  "insurer_may_terminate_after_premium_deadline_void_if_paid_in_a_month": {
+   "area": "consumer",
+   "law": "§ 38 Abs. 3 VVG",
+   "title": "After the deadline passes the insurer can terminate immediately, but the termination lapses if you pay within one month",
+   "summary": "After the follow-up premium deadline expires the insurer may terminate the contract without notice period if you are in default. The termination can be combined with the deadline notice. It becomes void if you pay within one month after the termination, or after the deadline expiry if combined. The insurer still need not pay for events during the default.",
+   "keywords": [
+    "insurer terminates for unpaid premium",
+    "kündigung wegen beitragsrückstand versicherung",
+    "38 abs 3 vvg",
+    "terminated the contract because of unpaid premiums",
+    "save the cover by paying now",
+    "prämienverzug zahlung innerhalb eines monats"
+   ],
+   "source": "https://www.gesetze-im-internet.de/vvg_2008/__38.html"
+  },
+  "cancel_private_health_insurance_when_statutory_duty_begins_three_months": {
+   "area": "health",
+   "law": "§ 205 Abs. 2 VVG",
+   "title": "You can cancel private health insurance retroactively within three months when statutory insurance becomes compulsory",
+   "summary": "If you become subject to a statutory medical or long-term care insurance obligation, you may terminate private medical cost, sickness daily allowance or nursing care insurance within three months after the obligation begins, effective retroactively from its start. The termination is void if you do not prove the obligation within two months after the insurer's written request, unless you are not at fault. Family insurance entitlement also counts as an insurance obligation. Separately, § 205 Abs. 6 sets stricter conditions for ending a policy that satisfies the duty under § 193 Abs. 3 Satz 1.",
+   "keywords": [
+    "cancel private health insurance when starting work",
+    "pkv kündigen wegen gesetzlicher versicherungspflicht",
+    "kündigung private krankenversicherung drei monate",
+    "205 abs 2 vvg",
+    "compulsorily insured in the statutory system",
+    "cancel my private health insurance backwards"
+   ],
+   "source": "https://www.gesetze-im-internet.de/vvg_2008/__205.html"
   }
  },
  "free_help": {
