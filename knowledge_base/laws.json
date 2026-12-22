@@ -34687,7 +34687,8 @@
     "loan interest twice market rate",
     "492 abs 9 bgb",
     "zinssatz doppelt so hoch wie marktüblich",
-    "kreditvertrag wegen wucherzinsen nichtig"
+    "kreditvertrag wegen wucherzinsen nichtig",
+    "lender charges more than"
    ],
    "source": "https://www.gesetze-im-internet.de/bgb/__492.html"
   },
@@ -49592,6 +49593,1456 @@
     "93 estg"
    ],
    "source": "https://www.gesetze-im-internet.de/estg/__93.html"
+  },
+  "insurer_advance_payment_if_claim_check_takes_over_month": {
+   "area": "money",
+   "law": "§ 14 Abs. 2 VVG",
+   "title": "Insurer still checking your claim after a month? You can ask for an advance payment",
+   "summary": "If the insurer's enquiries are not finished one month after you reported the insured event, you can demand a part payment of at least what it will probably have to pay. The month does not run while the enquiries are held up through your own fault.",
+   "keywords": [
+    "insurance advance payment",
+    "insurer takes too long to pay claim",
+    "Abschlagszahlung Versicherung",
+    "Versicherung zahlt nicht Vorschuss",
+    "claim still being investigated",
+    "14 abs 2 vvg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/vvg_2008/__14.html"
+  },
+  "insurance_claim_limitation_paused_until_insurer_decides": {
+   "area": "money",
+   "law": "§ 15 VVG",
+   "title": "Reporting a claim to your insurer pauses the limitation period until you get a written decision",
+   "summary": "Once you have filed a claim under your insurance contract with the insurer, the limitation period is suspended until you receive the insurer's decision in text form (for example a letter or email).",
+   "keywords": [
+    "insurance claim limitation period paused",
+    "Verjährung Versicherungsanspruch Hemmung",
+    "insurer never decided on my claim time limit",
+    "time bar insurance claim",
+    "15 vvg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/vvg_2008/__15.html"
+  },
+  "insurer_takes_over_your_claim_against_wrongdoer_after_paying": {
+   "area": "money",
+   "law": "§ 86 Abs. 1, 3 VVG",
+   "title": "After your insurer pays, your claim against the person who caused the damage passes to the insurer",
+   "summary": "If you have a damages claim against someone else and your non-life insurer pays for the loss, that claim moves to the insurer to the extent of its payment. This may not be used to your disadvantage. If the person who caused the damage lived in your household when it happened, the insurer cannot assert the claim against them unless they caused it intentionally.",
+   "keywords": [
+    "insurer recovers money from person who caused damage",
+    "Regress Versicherung Forderungsübergang",
+    "subrogation Germany",
+    "insurance paid can I still claim from the culprit",
+    "86 abs 1 vvg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/vvg_2008/__86.html"
+  },
+  "policy_differs_from_application_object_within_one_month": {
+   "area": "money",
+   "law": "§ 5 Abs. 1-3 VVG",
+   "title": "Policy doesn't match what you applied for? Object in text form within one month",
+   "summary": "A difference in the insurance policy counts as accepted if you do not object in text form within one month of receiving it, but only if the insurer told you this and highlighted each difference conspicuously. Without that notice the contract has the content of your application.",
+   "keywords": [
+    "insurance policy different from application",
+    "Abweichender Versicherungsschein Widerspruch",
+    "Widerspruch Versicherungsschein one month",
+    "wrong terms in my insurance policy",
+    "5 abs 1-3 vvg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/vvg_2008/__5.html"
+  },
+  "lost_insurance_policy_request_new_one_and_copies": {
+   "area": "money",
+   "law": "§ 3 Abs. 3, 4 VVG",
+   "title": "Lost your insurance policy? You can demand a new one and copies of your own declarations",
+   "summary": "If an insurance policy document is lost or destroyed, you can require the insurer to issue a new one. You can also ask at any time for copies of the statements you made about the contract. You bear the cost of both.",
+   "keywords": [
+    "lost insurance policy replacement",
+    "Ersatzversicherungsschein",
+    "copy of my insurance application answers",
+    "Abschrift Erklärungen Versicherung",
+    "3 abs 3, 4 vvg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/vvg_2008/__3.html"
+  },
+  "insurer_must_advise_you_before_and_during_contract": {
+   "area": "money",
+   "law": "§ 6 Abs. 1, 3-6 VVG",
+   "title": "Insurers must ask about your needs, advise you and can owe damages for bad advice",
+   "summary": "Where the product is hard to judge or your situation gives a reason, the insurer must ask about your wishes and needs, advise you and document this; the duty can continue during the contract. A culpable breach makes it liable for damages. You can waive advice, for example at the start by a separate written statement after a warning. These duties do not apply if a broker (Makler) arranged the contract or for large risks.",
+   "keywords": [
+    "bad insurance advice compensation",
+    "Beratungspflicht Versicherer Falschberatung",
+    "insurer sold me useless insurance",
+    "advice documentation insurance",
+    "6 abs 1, 5 vvg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/vvg_2008/__6.html"
+  },
+  "liability_insurer_pays_within_two_weeks_once_claim_fixed": {
+   "area": "money",
+   "law": "§ 106 VVG",
+   "title": "Once a claim against you is settled or decided, your liability insurer has two weeks to pay",
+   "summary": "The insurer must release you from the third party's claim within two weeks after it has been established with binding effect for the insurer by final judgment, acknowledgment or settlement. An admission or deal you make on your own does not automatically bind the insurer. If you already paid with binding effect for the insurer, it must reimburse you within two weeks.",
+   "keywords": [
+    "liability insurer payment deadline two weeks",
+    "Fälligkeit Haftpflicht zwei Wochen",
+    "how long until Haftpflicht pays the victim",
+    "reimburse me after I paid damage",
+    "106 vvg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/vvg_2008/__106.html"
+  },
+  "gross_negligence_causing_damage_insurer_may_reduce_payout": {
+   "area": "money",
+   "law": "§§ 81, 103 VVG",
+   "title": "Caused the damage through gross negligence? Your insurer may cut the payout, not automatically refuse it",
+   "summary": "In non-life insurance such as contents insurance, the insurer pays nothing if you intentionally cause the insured event. If you cause it through gross negligence, it may reduce its payment in proportion to how serious your fault was. Liability insurance has its own rule: there the insurer is free by law only if you caused the damage to the other person intentionally and unlawfully.",
+   "keywords": [
+    "gross negligence insurance reduced payout",
+    "grobe Fahrlässigkeit Kürzung Versicherung",
+    "left window open burglary insurance",
+    "candle left burning insurer pays less",
+    "81 vvg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/vvg_2008/__81.html"
+  },
+  "you_must_limit_the_damage_when_insured_event_happens": {
+   "area": "money",
+   "law": "§ 82 Abs. 1, 2 VVG",
+   "title": "When damage happens you must try to limit it and follow reasonable insurer instructions",
+   "summary": "When the insured event occurs you must, as far as possible, avert and reduce the damage, follow the insurer's instructions where reasonable and ask for them if circumstances allow. If several insurers give conflicting instructions, act as you properly see fit.",
+   "keywords": [
+    "pipe burst limit the damage insurance",
+    "Schadenminderungspflicht Versicherung",
+    "limit the damage for my insurance",
+    "follow insurer instructions after damage",
+    "82 abs 1, 2 vvg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/vvg_2008/__82.html"
+  },
+  "failing_to_limit_damage_intentional_or_gross_negligence_cut": {
+   "area": "money",
+   "law": "§ 82 Abs. 3, 4 VVG",
+   "title": "Not limiting the damage can cost you: no payout if deliberate, a cut if grossly negligent",
+   "summary": "An intentional breach of the duty to limit damage frees the insurer; gross negligence allows a proportional cut, and you must prove you were not grossly negligent. The insurer still pays where the breach made no difference, unless you acted fraudulently.",
+   "keywords": [
+    "did not limit the damage insurer cuts",
+    "Verletzung Schadenminderung Kürzung",
+    "breach of mitigation duty consequences",
+    "insurer says I let damage get worse",
+    "82 abs 3, 4 vvg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/vvg_2008/__82.html"
+  },
+  "insurer_reimburses_costs_of_limiting_damage_even_if_unsuccessful": {
+   "area": "money",
+   "law": "§ 83 Abs. 1 VVG",
+   "title": "Money spent to limit insured damage is reimbursed, even if it didn't work",
+   "summary": "The insurer must repay expenses for averting or reducing the damage that you could reasonably consider necessary, even if they achieved nothing, and must advance the amount if you ask. If it may cut its main payment, it may cut this in the same proportion.",
+   "keywords": [
+    "reimbursement of rescue costs insurance",
+    "Rettungskosten Aufwendungsersatz Versicherung",
+    "will insurer refund my emergency measures",
+    "advance for damage prevention costs",
+    "83 abs 1 vvg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/vvg_2008/__83.html"
+  },
+  "notify_insurer_of_damage_without_delay": {
+   "area": "money",
+   "law": "§ 30 VVG",
+   "title": "Report an insured event to your insurer without delay",
+   "summary": "Once you learn that the insured event has happened, you must notify the insurer without undue delay. A clause letting the insurer refuse payment for late notice cannot be used if it learned of the event in time some other way. Liability insurance has its own one-week rule.",
+   "keywords": [
+    "bike stolen report to insurance company",
+    "Schaden unverzüglich melden Versicherung",
+    "late notification of insurance claim",
+    "how soon report to insurance company",
+    "30 vvg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/vvg_2008/__30.html"
+  },
+  "insurer_may_ask_for_information_and_reasonable_documents_after_claim": {
+   "area": "money",
+   "law": "§ 31 VVG",
+   "title": "After a claim you must answer the insurer's questions and provide documents you can reasonably get",
+   "summary": "After the insured event the insurer may require any information needed to establish the event or how much it has to pay, and may ask for documents as far as you can reasonably be expected to obtain them.",
+   "keywords": [
+    "insurer asks for receipts after claim",
+    "Auskunftspflicht Belege Versicherung",
+    "do I have to send documents to insurer",
+    "proof of purchase claim request",
+    "31 vvg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/vvg_2008/__31.html"
+  },
+  "breach_of_policy_duty_payout_only_reduced_if_grossly_negligent": {
+   "area": "money",
+   "law": "§ 28 Abs. 2 VVG",
+   "title": "Broke a policy condition by gross negligence? The insurer may only cut the payout in proportion",
+   "summary": "Where the contract frees the insurer for breach of a duty you had to perform, it pays nothing only for an intentional breach. For gross negligence it may reduce the payment according to the severity of your fault, and you must prove you were not grossly negligent. Simple negligence has no such effect under this rule.",
+   "keywords": [
+    "broke insurance condition by mistake",
+    "Obliegenheitsverletzung grobe Fahrlässigkeit Kürzung",
+    "simple negligence insurance condition",
+    "insurer refuses because I ignored a clause",
+    "28 abs 2 vvg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/vvg_2008/__28.html"
+  },
+  "policy_breach_that_made_no_difference_does_not_cancel_payout": {
+   "area": "money",
+   "law": "§ 28 Abs. 3 VVG",
+   "title": "A broken policy condition that made no difference doesn't free the insurer from paying",
+   "summary": "The insurer still has to pay as far as your breach caused neither the insured event or its being established nor the insurer's duty to pay or its amount. This protection does not apply if you acted fraudulently.",
+   "keywords": [
+    "breach did not cause the damage insurance",
+    "Kausalitätsgegenbeweis Versicherung",
+    "condition broken but had no effect",
+    "arglistig Obliegenheit Versicherer leistungsfrei",
+    "28 abs 3 vvg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/vvg_2008/__28.html"
+  },
+  "information_duty_after_claim_needs_separate_text_form_warning": {
+   "area": "money",
+   "law": "§ 28 Abs. 4 VVG",
+   "title": "Insurer can't penalise missing information after a claim unless it warned you separately",
+   "summary": "If you breach a duty to give information or explanations after the insured event, the insurer can only refuse or reduce payment if it told you about this consequence in a separate notice in text form.",
+   "keywords": [
+    "no warning about consequences insurance information",
+    "Belehrung in Textform Obliegenheit",
+    "insurer refuses because late answer to questionnaire",
+    "separate notice legal consequence claim",
+    "28 abs 4 vvg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/vvg_2008/__28.html"
+  },
+  "insurer_cannot_withdraw_from_contract_for_policy_breach": {
+   "area": "money",
+   "law": "§ 28 Abs. 1, 5 VVG",
+   "title": "Policy condition broken before a claim: insurer may terminate within a month but cannot rescind",
+   "summary": "For an intentional or grossly negligent breach of a duty due before the insured event, the insurer may terminate without notice within one month of learning of it. A clause allowing it to withdraw from the contract (Rücktritt) for such a breach is void.",
+   "keywords": [
+    "insurer terminates for breach of condition",
+    "Kündigung wegen Obliegenheitsverletzung",
+    "rescind insurance contract clause void",
+    "cancelled my policy for breaking a rule",
+    "28 abs 1, 5 vvg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/vvg_2008/__28.html"
+  },
+  "do_not_increase_insured_risk_without_consent_and_report_changes": {
+   "area": "money",
+   "law": "§§ 23, 27 VVG",
+   "title": "Tell your insurer about changes that make the insured risk bigger",
+   "summary": "After you have applied, you may not increase the insured risk, or let someone else do so, without the insurer's consent. If you notice you did, or if the risk grows without your doing, you must notify the insurer without delay. This does not apply to insignificant increases or where the circumstances show the increase was meant to be covered too.",
+   "keywords": [
+    "tell insurer risk has increased",
+    "Gefahrerhöhung melden Versicherung",
+    "damage more likely than when I signed up",
+    "moving bike storage insurance tell insurer",
+    "23 vvg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/vvg_2008/__23.html"
+  },
+  "insurer_may_terminate_for_increased_risk_within_one_month": {
+   "area": "money",
+   "law": "§ 24 VVG",
+   "title": "Insurer can terminate over an increased risk, but only within one month of finding out",
+   "summary": "If you increased the risk without consent intentionally or by gross negligence, the insurer may terminate without notice; with simple negligence, only with one month's notice. One month's notice also applies if you only noticed later that you had increased the risk, or it rose without your doing. The right lapses if not used within one month of the insurer learning of the increase, or once the old risk level is restored. Insignificant increases do not count.",
+   "keywords": [
+    "insurer cancels because risk increased",
+    "Kündigung wegen Gefahrerhöhung",
+    "terminated for higher risk notice period",
+    "old risk restored termination right lapses",
+    "24 vvg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/vvg_2008/__24.html"
+  },
+  "premium_up_over_ten_percent_for_higher_risk_cancel_immediately": {
+   "area": "money",
+   "law": "§ 25 VVG",
+   "title": "Higher risk leads to a big surcharge or an exclusion? You can cancel your insurance at once",
+   "summary": "Instead of terminating for an increased risk, the insurer may raise the premium or exclude that risk. If the rise exceeds 10 percent or the risk is excluded, you may terminate without notice within one month of receiving the insurer's message, which must tell you about this right.",
+   "keywords": [
+    "cancel after higher risk surcharge",
+    "Prämienerhöhung Gefahrerhöhung Sonderkündigung",
+    "risk excluded from my policy",
+    "Gefahrerhöhung Kündigung Versicherungsnehmer",
+    "25 vvg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/vvg_2008/__25.html"
+  },
+  "payout_after_increased_risk_depends_on_fault_and_causation": {
+   "area": "money",
+   "law": "§ 26 VVG",
+   "title": "Higher risk before the damage: payout depends on your fault and whether it made a difference",
+   "summary": "If you intentionally increased the risk without consent, the insurer need not pay; with gross negligence it may reduce, and you must prove you were not grossly negligent. If you only failed to report an increase, the insurer can be free for events more than one month after the report was due, but only for an intentional breach (a cut for gross negligence) and not if it already knew. It must still pay as far as the increase did not cause the event or affect the amount, or if its deadline to terminate had expired without it terminating.",
+   "keywords": [
+    "risk increase damage insurance payout",
+    "Leistungsfreiheit Gefahrerhöhung",
+    "increased risk did not cause the damage",
+    "insurer says risk was raised so no money",
+    "26 vvg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/vvg_2008/__26.html"
+  },
+  "innocent_or_slight_disclosure_mistake_no_withdrawal_only_month_notice": {
+   "area": "money",
+   "law": "§ 19 Abs. 3-6 VVG",
+   "title": "Honest or slight mistake on an insurance form: no withdrawal, but termination or changed terms are possible",
+   "summary": "If you breached the disclosure duty neither intentionally nor with gross negligence, the insurer cannot withdraw but may terminate with one month's notice. If it would have insured you anyway on other terms, it cannot terminate but can demand that those terms apply: retroactively if you were at fault, from the current insurance period if not. These rights require a prior separate warning in text form and do not exist if the insurer knew the facts. If the change raises the premium by more than 10% or excludes the risk, you can cancel within one month.",
+   "keywords": [
+    "honest mistake on insurance application",
+    "leichte Fahrlässigkeit Anzeigepflicht Kündigung",
+    "forgot to mention something on insurance form",
+    "insurer would have insured me anyway",
+    "19 abs 3, 4 vvg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/vvg_2008/__19.html"
+  },
+  "insurer_disclosure_rights_expire_after_five_or_ten_years": {
+   "area": "money",
+   "law": "§ 21 Abs. 3 VVG",
+   "title": "Old mistakes on an insurance form: the insurer's rights lapse after 5 years, or 10 if deliberate",
+   "summary": "The insurer's rights to withdraw, terminate or change the contract for a disclosure breach end five years after the contract was concluded, unless the insured event happened before then. The period is ten years for intentional or fraudulent breaches.",
+   "keywords": [
+    "five year cut-off old application mistakes",
+    "fünf Jahre Erlöschen Versichererrechte",
+    "ten years intentional non-disclosure",
+    "old lie on insurance form time limit",
+    "21 abs 3 vvg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/vvg_2008/__21.html"
+  },
+  "insurer_withdrawal_after_claim_still_pays_if_fact_irrelevant": {
+   "area": "money",
+   "law": "§ 21 Abs. 2 VVG",
+   "title": "Insurer withdraws after your claim: it still pays if the undisclosed fact played no role",
+   "summary": "If the insurer withdraws after the insured event, it need not pay, except where the undisclosed circumstance affected neither the event or its being established nor the insurer's duty or its amount. With fraudulent non-disclosure it pays nothing.",
+   "keywords": [
+    "withdrawal after claim insurance still pay",
+    "Rücktritt nach Versicherungsfall Kausalität",
+    "undisclosed condition unrelated to claim",
+    "insurer voided contract after I claimed",
+    "21 abs 2 vvg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/vvg_2008/__21.html"
+  },
+  "retroactive_insurance_no_payout_if_you_knew_of_damage": {
+   "area": "money",
+   "law": "§ 2 VVG",
+   "title": "Insuring something after it already happened: no payout if you knew",
+   "summary": "A contract may provide cover starting before it was concluded. But if you already knew when applying that the insured event had happened, the insurer does not have to pay; if the insurer knew it could not happen, it gets no premium.",
+   "keywords": [
+    "buy insurance after damage already happened",
+    "Rückwärtsversicherung bekannter Schaden",
+    "phone already broken then insured",
+    "backdated insurance cover",
+    "2 vvg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/vvg_2008/__2.html"
+  },
+  "moved_without_telling_insurer_letter_to_old_address_counts": {
+   "area": "money",
+   "law": "§ 13 Abs. 1 VVG",
+   "title": "Moved and didn't tell your insurer? A registered letter to your old address can still count",
+   "summary": "If you did not report a new address or name, a declaration sent by registered letter to the last address or name the insurer knows is enough. It is treated as received three days after it was sent.",
+   "keywords": [
+    "moved and did not tell my insurer",
+    "Einschreiben an alte Anschrift Versicherer",
+    "insurer letter sent to my previous flat",
+    "name change insurance notify",
+    "13 abs 1 vvg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/vvg_2008/__13.html"
+  },
+  "insurer_must_pay_late_payment_interest_clause_void": {
+   "area": "money",
+   "law": "§ 14 Abs. 3 VVG",
+   "title": "An insurance clause that rules out late-payment interest is invalid",
+   "summary": "An agreement that releases the insurer from paying default interest on money it owes is void.",
+   "keywords": [
+    "late payment interest insurance payout",
+    "Verzugszinsen Versicherer Klausel unwirksam",
+    "insurer delayed payout can I get interest",
+    "policy excludes interest for delay",
+    "14 abs 3 vvg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/vvg_2008/__14.html"
+  },
+  "first_insurance_premium_due_14_days_after_policy": {
+   "area": "money",
+   "law": "§ 33 Abs. 1 VVG",
+   "title": "The first or one-off insurance premium is due once 14 days have passed after you get the policy",
+   "summary": "You must pay a single premium, or the first of ongoing premiums, without undue delay after 14 days from receiving the insurance policy document.",
+   "keywords": [
+    "when to pay first insurance premium",
+    "Fälligkeit Erstprämie 14 Tage",
+    "insurance first payment deadline",
+    "pay before or after policy arrives",
+    "33 abs 1 vvg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/vvg_2008/__33.html"
+  },
+  "insurer_direct_debit_stops_you_pay_only_after_text_request": {
+   "area": "money",
+   "law": "§ 33 Abs. 2 VVG",
+   "title": "If the insurer used to collect the premium itself, you only have to transfer it once asked",
+   "summary": "Where the insurer last collected the premium itself, you are only obliged to transfer the premium after it has asked you to do so in text form.",
+   "keywords": [
+    "direct debit premium not collected",
+    "Prämie Einzugsermächtigung Übermittlung Aufforderung",
+    "insurer did not debit my account",
+    "transfer premium after direct debit",
+    "33 abs 2 vvg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/vvg_2008/__33.html"
+  },
+  "insurance_ends_early_pay_premium_only_for_covered_time": {
+   "area": "money",
+   "law": "§ 39 Abs. 1 VVG",
+   "title": "Insurance ends early? The insurer keeps premium only for the time you were covered",
+   "summary": "If the insurance relationship ends before the insurance period is over, the insurer is only entitled to the share of premium for the time cover existed. Special rules apply to withdrawal or avoidance for disclosure breaches, and an appropriate business fee if it withdraws over an unpaid first premium.",
+   "keywords": [
+    "refund of premium after cancellation",
+    "anteilige Prämie Rückerstattung Kündigung",
+    "paid a year upfront cancel early money back",
+    "pro rata insurance refund",
+    "39 abs 1 vvg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/vvg_2008/__39.html"
+  },
+  "liability_insurance_termination_after_claim_within_one_month": {
+   "area": "money",
+   "law": "§ 111 VVG",
+   "title": "Liability insurance can be terminated after a claim, by you or the insurer, within one month",
+   "summary": "If the insurer has accepted or wrongly refused to release you from a third party's claim, or tells you to let the lawsuit go ahead, either side may terminate. This is only possible within one month of that acceptance or refusal, or of the judgment becoming final.",
+   "keywords": [
+    "cancel liability insurance after claim",
+    "Haftpflicht Sonderkündigung nach Schadensfall",
+    "insurer cancelled my Haftpflicht after damage",
+    "refused liability claim can I switch",
+    "111 vvg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/vvg_2008/__111.html"
+  },
+  "sell_insured_item_buyer_takes_over_insurance": {
+   "area": "money",
+   "law": "§ 95 VVG",
+   "title": "Sell an insured item and the insurance passes to the buyer",
+   "summary": "If the policyholder sells the insured item, the buyer steps into the insurance contract. Seller and buyer are jointly liable for the premium of the current insurance period. The insurer need not accept the change until it knows of it.",
+   "keywords": [
+    "sold insured item what happens to insurance",
+    "Veräußerung versicherte Sache Übergang",
+    "bought used item with insurance",
+    "selling bike with insurance premium",
+    "95 vvg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/vvg_2008/__95.html"
+  },
+  "buyer_of_insured_item_can_cancel_insurance_within_one_month": {
+   "area": "money",
+   "law": "§ 96 VVG",
+   "title": "Bought something that came with insurance? You can cancel it within one month",
+   "summary": "The buyer may terminate immediately or for the end of the current insurance period, within one month of the purchase or of learning of the insurance. The insurer may also terminate with one month's notice. After such a termination the seller owes the premium, not the buyer.",
+   "keywords": [
+    "cancel insurance taken over from seller",
+    "Kündigung nach Veräußerung Erwerber",
+    "bought used car insurance came along",
+    "do I have to pay previous owner premium",
+    "96 vvg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/vvg_2008/__96.html"
+  },
+  "overinsured_you_can_demand_lower_sum_and_premium": {
+   "area": "money",
+   "law": "§ 74 Abs. 1 VVG",
+   "title": "Sum insured far above the real value? You can demand a lower sum and premium at once",
+   "summary": "If the sum insured considerably exceeds the insured value, either side may demand that it be reduced with immediate effect, with a proportional cut in premium. A contract made to gain an unlawful advantage from over-insurance is void.",
+   "keywords": [
+    "over insured reduce premium",
+    "Überversicherung Herabsetzung Prämie",
+    "sum insured higher than value of my things",
+    "paying for too much cover",
+    "74 abs 1 vvg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/vvg_2008/__74.html"
+  },
+  "two_insurers_same_risk_tell_both_immediately": {
+   "area": "money",
+   "law": "§ 77 VVG",
+   "title": "Insured the same thing twice? Tell each insurer about the other one",
+   "summary": "If you insure the same interest against the same risk with several insurers, you must tell each insurer about the other insurance without delay, naming the other insurer and the sum insured.",
+   "keywords": [
+    "double insurance two policies same thing",
+    "Mehrfachversicherung anzeigen",
+    "insured twice with two companies",
+    "my parents and I both insured the same",
+    "77 vvg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/vvg_2008/__77.html"
+  },
+  "insurer_may_get_health_data_only_from_listed_sources_with_consent": {
+   "area": "data",
+   "law": "§ 213 Abs. 1 VVG",
+   "title": "An insurer may only get your health data from doctors and similar sources if you consent",
+   "summary": "Insurers may collect health data only from listed bodies such as doctors, hospitals, care facilities, other personal insurers, statutory health funds and authorities, only as far as needed to assess the risk or the claim, and only with the affected person's consent.",
+   "keywords": [
+    "insurer asking my doctor for records",
+    "Gesundheitsdaten Versicherer Einwilligung Arzt",
+    "medical records access insurance company",
+    "do I have to release my doctor to the insurer",
+    "213 abs 1 vvg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/vvg_2008/__213.html"
+  },
+  "you_can_object_and_demand_individual_consent_for_health_data": {
+   "area": "data",
+   "law": "§ 213 Abs. 2-4 VVG",
+   "title": "You can object to an insurer's health data request and insist on consenting case by case",
+   "summary": "You must be informed before the insurer collects health data from a third party and may object. You can demand at any time that data is collected only with your consent for each individual request, and you must be told about these rights.",
+   "keywords": [
+    "object to insurer collecting medical data",
+    "Einzeleinwilligung Schweigepflichtentbindung Versicherung",
+    "blanket release from confidentiality insurance",
+    "consent for each health data request",
+    "213 abs 2-4 vvg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/vvg_2008/__213.html"
+  },
+  "sue_insurer_in_the_court_where_you_live": {
+   "area": "money",
+   "law": "§ 215 VVG",
+   "title": "Dispute with your insurer? You can sue at the court where you live",
+   "summary": "For claims from an insurance contract or insurance brokerage, the court at your residence at the time of filing also has jurisdiction. Claims against the policyholder can only be brought there. Another court may be agreed only in limited cases, such as a later move abroad.",
+   "keywords": [
+    "which court to sue insurance company",
+    "Gerichtsstand Versicherungsvertrag Wohnsitz",
+    "insurer headquartered in another city lawsuit",
+    "can insurer sue me far away",
+    "215 vvg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/vvg_2008/__215.html"
+  },
+  "provisional_cover_ends_when_main_insurance_starts": {
+   "area": "money",
+   "law": "§ 52 Abs. 1 VVG",
+   "title": "Provisional insurance cover ends when the main policy starts, or if you don't pay that premium",
+   "summary": "Provisional cover ends at the latest when equivalent cover begins under the main contract or another provisional contract. If that cover depends on paying the premium, it ends at the latest when you are in default, but only if the insurer warned you of this.",
+   "keywords": [
+    "provisional cover ends when",
+    "vorläufige Deckung Ende eVB",
+    "temporary insurance cover premium not paid",
+    "cover note expiry",
+    "52 abs 1 vvg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/vvg_2008/__52.html"
+  },
+  "open_ended_provisional_cover_can_be_ended_without_notice": {
+   "area": "money",
+   "law": "§ 52 Abs. 4 VVG",
+   "title": "Open-ended provisional cover can be ended at any time; the insurer must give you two weeks",
+   "summary": "If provisional cover has no fixed term, either side may terminate it without a notice period, but the insurer's termination only takes effect two weeks after you receive it. These rules cannot be changed to your disadvantage.",
+   "keywords": [
+    "terminate provisional cover",
+    "Kündigung vorläufige Deckung zwei Wochen",
+    "insurer cancels temporary cover",
+    "unbefristete Deckungszusage beenden",
+    "52 abs 4 vvg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/vvg_2008/__52.html"
+  },
+  "agent_can_receive_your_notices_for_the_insurer": {
+   "area": "money",
+   "law": "§ 69 Abs. 1 VVG",
+   "title": "Notices and cancellations handed to the insurer's agent count as received for the insurer",
+   "summary": "An insurance agent (Versicherungsvertreter) is deemed authorised to receive your application and pre-contract statements, changes, cancellations, withdrawals and other notices about the contract, and to hand you the policy. This concerns the insurer's agent, not your own broker.",
+   "keywords": [
+    "give cancellation to insurance agent",
+    "Versicherungsvertreter Vollmacht Kündigung entgegennehmen",
+    "told the agent about damage does it count",
+    "agent forwarded my notice",
+    "69 abs 1 vvg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/vvg_2008/__69.html"
+  },
+  "premium_paid_to_insurance_agent_counts": {
+   "area": "money",
+   "law": "§§ 66, 69 Abs. 2 VVG",
+   "title": "Paying the premium to the insurer's agent generally counts as payment",
+   "summary": "The agent is deemed authorised to accept payments you make in connection with arranging or concluding the contract. A limit on this authority only counts against you if you knew of it, or did not know through gross negligence, when you paid. This rule does not apply to certain small sideline sellers of add-on insurance that are exempt from the trade licence.",
+   "keywords": [
+    "paid cash to insurance agent",
+    "Zahlung an Versicherungsvertreter",
+    "agent took my money insurer says unpaid",
+    "agent collecting premium authority",
+    "69 abs 2 vvg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/vvg_2008/__69.html"
+  },
+  "insurer_must_prove_you_breached_disclosure_after_agent_contact": {
+   "area": "money",
+   "law": "§ 69 Abs. 3 VVG",
+   "title": "Told the insurer's agent? The insurer must prove you breached your duty to disclose",
+   "summary": "Under the agent rules, you must prove that you made an application or declaration to the agent and what it said, but the insurer bears the burden of proving that you breached a disclosure duty or another policy duty.",
+   "keywords": [
+    "agent filled in the form wrong",
+    "Beweislast Anzeigepflichtverletzung Vertreter",
+    "who has to prove I lied on application",
+    "told agent about illness not written down",
+    "69 abs 3 vvg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/vvg_2008/__69.html"
+  },
+  "newborn_covered_by_parents_private_health_insurance_if_registered_in_two_months": {
+   "area": "health",
+   "law": "§ 198 Abs. 1 VVG",
+   "title": "Newborn and private health insurance: register within two months for cover from birth",
+   "summary": "If at least one parent is privately health insured on the day of birth, the insurer must cover the child from birth without risk surcharge or waiting period if registered within two months. The child's cover cannot be higher or broader than the parent's. A minimum prior insurance period of up to three months may be required.",
+   "keywords": [
+    "newborn private health insurance",
+    "Kindernachversicherung zwei Monate",
+    "baby insurance from birth PKV",
+    "register baby with insurer",
+    "198 abs 1 vvg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/vvg_2008/__198.html"
+  },
+  "private_health_insurance_waiting_periods_max_three_or_eight_months": {
+   "area": "health",
+   "law": "§ 197 VVG",
+   "title": "Private health insurance waiting periods: at most 3 months, 8 for dental, birth or psychotherapy",
+   "summary": "Agreed waiting periods may not exceed three months in general and eight months for childbirth, psychotherapy, dental treatment, dentures, orthodontics and certain sick pay cases. Uninterrupted prior time in statutory or other health cost insurance is credited if you apply no later than two months after it ended, for cover that follows on directly from it.",
+   "keywords": [
+    "waiting period private health insurance",
+    "Wartezeiten Krankenversicherung",
+    "switch from public to private dentist wait",
+    "PKV three months eight months",
+    "197 vvg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/vvg_2008/__197.html"
+  },
+  "ask_private_health_insurer_about_coverage_before_expensive_treatment": {
+   "area": "health",
+   "law": "§ 192 Abs. 8 VVG",
+   "title": "Treatment over 2,000 euros expected? You can ask your private health insurer about cover first",
+   "summary": "Before treatment likely to cost more than 2,000 euros you can request information in text form on the cover. The insurer must answer within four weeks, or without delay and at most two weeks if urgent. If it misses the deadline, the treatment is presumed medically necessary unless it proves otherwise.",
+   "keywords": [
+    "cost estimate private insurer before treatment",
+    "Auskunft Versicherungsschutz 2000 Euro Heilbehandlung",
+    "insurer does not answer about treatment cover",
+    "PKV approval before surgery",
+    "192 abs 8 vvg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/vvg_2008/__192.html"
+  },
+  "see_expert_report_private_health_insurer_used": {
+   "area": "health",
+   "law": "§ 202 VVG",
+   "title": "You can ask to see the medical report your private health insurer relied on",
+   "summary": "On request the insurer must give you information about and access to expert opinions or statements on whether a medical treatment was necessary that it obtained when checking whether it has to pay. For significant therapeutic or other significant reasons this may be limited to a named doctor or lawyer.",
+   "keywords": [
+    "see insurer expert opinion medical necessity",
+    "Einsicht Gutachten private Krankenversicherung",
+    "insurer says treatment not necessary report",
+    "access to assessment report PKV",
+    "202 vvg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/vvg_2008/__202.html"
+  },
+  "switch_tariffs_within_private_health_insurer_keeping_reserves": {
+   "area": "health",
+   "law": "§ 204 Abs. 1 VVG",
+   "title": "You can switch to another tariff at your private health insurer and keep your ageing reserves",
+   "summary": "In an open-ended private health policy you can require a switch to another of the insurer's tariffs with similar cover, keeping acquired rights and ageing reserves. For added benefits the insurer may exclude them or charge a surcharge and waiting period. Special limits apply to the Basistarif.",
+   "keywords": [
+    "change tariff private health insurance",
+    "Tarifwechsel PKV Alterungsrückstellung",
+    "cheaper tariff same insurer",
+    "switch plan without losing reserves",
+    "204 abs 1 vvg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/vvg_2008/__204.html"
+  },
+  "injured_party_must_report_to_liability_insurer_within_two_weeks": {
+   "area": "money",
+   "law": "§ 119 Abs. 1 VVG",
+   "title": "Claiming against someone's liability insurer? Report the incident in text form within two weeks",
+   "summary": "A third party who wants to claim against the policyholder, or directly against the insurer, must notify the insurer of the loss event in text form within two weeks of learning of it. Sending it in time is enough. A lawsuit against the policyholder must be reported without delay.",
+   "keywords": [
+    "deadline to notify their insurer as injured person",
+    "Anzeige Dritter Haftpflichtversicherer Textform",
+    "claim against driver's insurer deadline",
+    "victim report accident to their insurance",
+    "119 abs 1 vvg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/vvg_2008/__119.html"
+  },
+  "terms_cannot_ban_assigning_liability_claim_to_victim": {
+   "area": "money",
+   "law": "§ 108 Abs. 2 VVG",
+   "title": "Standard terms can't stop you assigning your liability insurance claim to the person you harmed",
+   "summary": "Standard insurance terms cannot rule out assigning your claim for release from liability to the injured third party. Other dispositions of that claim have no effect against the third party.",
+   "keywords": [
+    "assign insurance claim to victim",
+    "Abtretung Freistellungsanspruch Geschädigten",
+    "insurer terms forbid assignment",
+    "let injured person deal with my insurer",
+    "108 abs 2 vvg",
+    "hand my haftpflicht claim"
+   ],
+   "source": "https://www.gesetze-im-internet.de/vvg_2008/__108.html"
+  },
+  "broker_or_agent_must_say_which_insurers_they_compare": {
+   "area": "money",
+   "law": "§§ 60, 66 VVG",
+   "title": "A broker or agent must be open about how many insurers their advice covers",
+   "summary": "A broker must base advice on a sufficient range of market offers unless expressly telling you the selection is limited. Agents, and brokers with a limited selection, must say what market basis and insurers they rely on; agents must also say whom they work for and whether exclusively. You can waive being told this by a separate written statement. Certain small sideline sellers of add-on insurance are exempt from these duties.",
+   "keywords": [
+    "is insurance advisor independent",
+    "Versicherungsmakler Vertreter Beratungsgrundlage",
+    "comparison limited number of insurers",
+    "does the agent only sell one company",
+    "60 vvg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/vvg_2008/__60.html"
+  },
+  "insurance_intermediary_must_advise_and_document": {
+   "area": "money",
+   "law": "§§ 61, 66 VVG",
+   "title": "An insurance intermediary must ask about your needs, explain recommendations and document it",
+   "summary": "Where the insurance is hard to judge or your situation gives a reason, the intermediary must ask about your wishes and needs, advise you, give reasons for each recommendation and document it. You can waive this only in a separate written statement (text form for distance contracts) after a warning. Certain small sideline sellers of add-on insurance are exempt from this duty.",
+   "keywords": [
+    "insurance broker advice duty",
+    "Beratungsprotokoll Versicherungsvermittler",
+    "agent gave no advice record",
+    "waive insurance advice form",
+    "61 vvg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/vvg_2008/__61.html"
+  },
+  "juschg_restaurant_youth_welfare_event_or_travel_exception": {
+   "area": "consumer",
+   "law": "§ 4 Abs. 2 JuSchG",
+   "title": "Travelling or at a youth welfare event: the age and time limits for restaurants do not apply",
+   "summary": "The limits on when under-18s may stay in a restaurant or pub do not apply if they are taking part in an event of a recognised youth welfare provider or if they are travelling. The ban on under-18s in night bars, night clubs and similar venues (§ 4 Abs. 3) still applies.",
+   "keywords": [
+    "travelling teenager restaurant at night",
+    "youth welfare event restaurant exception",
+    "jugendliche auf reisen gaststätte",
+    "anerkannter träger der jugendhilfe gaststätte",
+    "4 abs 2 juschg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/juschg/__4.html"
+  },
+  "juschg_dance_youth_welfare_or_folk_custom_later_hours": {
+   "area": "consumer",
+   "law": "§ 5 Abs. 2 JuSchG",
+   "title": "Folk custom or youth welfare dances: under-16s may stay alone until midnight, children until 22:00",
+   "summary": "At a public dance event run by a recognised youth welfare provider, or serving artistic activity or the preservation of folk customs, children under 14 may stay until 22:00 and teenagers under 16 until midnight without a parent or authorised adult.",
+   "keywords": [
+    "brauchtumsveranstaltung tanz alter",
+    "folk custom dance under 16",
+    "youth centre dance until midnight",
+    "tanzveranstaltung jugendhilfe bis 24 uhr",
+    "5 abs 2 juschg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/juschg/__5.html"
+  },
+  "juschg_no_minors_in_amusement_arcades": {
+   "area": "consumer",
+   "law": "§ 6 Abs. 1 JuSchG",
+   "title": "Under 18: you may not be let into public amusement arcades (Spielhallen)",
+   "summary": "Children and teenagers under 18 may not be allowed to be present in public amusement arcades or similar rooms used mainly for gaming.",
+   "keywords": [
+    "spielhalle unter 18",
+    "amusement arcade age limit",
+    "gaming hall entry 17 year old",
+    "spielothek zutritt jugendliche",
+    "6 abs 1 juschg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/juschg/__6.html"
+  },
+  "juschg_games_with_winnings_only_fairs_small_prizes": {
+   "area": "consumer",
+   "law": "§ 6 Abs. 2 JuSchG",
+   "title": "Under 18: prize games in public are only allowed at festivals and fairs with low-value goods as prizes",
+   "summary": "Children and teenagers may take part in public games with a chance of winning only at folk festivals, shooting fairs, annual markets, special markets or similar events, and only if the prize is goods of low value.",
+   "keywords": [
+    "gewinnspiel jahrmarkt kinder",
+    "prize games at a fair under 18",
+    "gambling minors funfair",
+    "spiele mit gewinnmöglichkeit jugendliche",
+    "6 abs 2 juschg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/juschg/__6.html"
+  },
+  "juschg_authority_can_ban_minors_from_risky_event_or_business": {
+   "area": "consumer",
+   "law": "§ 7 JuSchG",
+   "title": "Risky event or business: the authority can ban under-18s or set extra age and time limits",
+   "summary": "If a public event or a business poses a risk to children or teenagers, the competent authority can order the organiser or operator not to let them in. The order can set age limits, time limits or other conditions if that removes or clearly reduces the risk.",
+   "keywords": [
+    "authority ban minors from event",
+    "extra age limit party order",
+    "jugendgefährdende veranstaltung anordnung",
+    "behörde altersbegrenzung veranstaltung",
+    "7 juschg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/juschg/__7.html"
+  },
+  "juschg_alcopops_must_carry_under_18_warning": {
+   "area": "consumer",
+   "law": "§ 9 Abs. 4 JuSchG",
+   "title": "Alcopops may only be sold with the label \"no sale to under-18s\"",
+   "summary": "Alcoholic sweet drinks (alcopops) may only be sold commercially with the notice that they may not be given to persons under 18 (§ 9 Jugendschutzgesetz). On bottles it must be on the front label.",
+   "keywords": [
+    "alcopops warning label",
+    "alkopops kennzeichnung",
+    "abgabe an personen unter 18 jahren verboten",
+    "sweet mixed drinks label under 18",
+    "9 abs 4 juschg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/juschg/__9.html"
+  },
+  "juschg_no_tobacco_sale_or_public_smoking_under_18": {
+   "area": "consumer",
+   "law": "§ 10 Abs. 1 JuSchG",
+   "title": "Under 18: no cigarettes or nicotine products may be sold to you, and you may not smoke in public",
+   "summary": "In restaurants, shops or anywhere in public, tobacco and other nicotine products must not be given to children or teenagers under 18, and they must not be allowed to smoke or use nicotine products.",
+   "keywords": [
+    "buy cigarettes at 17",
+    "smoking age germany",
+    "rauchen ab 18",
+    "zigaretten an jugendliche verkaufen",
+    "10 abs 1 juschg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/juschg/__10.html"
+  },
+  "juschg_nicotine_free_vapes_also_18_plus": {
+   "area": "consumer",
+   "law": "§ 10 Abs. 4 JuSchG",
+   "title": "Under 18: the sale and public-use ban also covers nicotine-free e-cigarettes and e-shishas",
+   "summary": "The youth protection rules for tobacco also apply to nicotine-free products such as electronic cigarettes and electronic shishas, so they may not be sold to anyone under 18, and under-18s may not be allowed to use them in public.",
+   "keywords": [
+    "nicotine free vape age",
+    "e shisha under 18",
+    "nikotinfreie e zigarette jugendliche",
+    "vaping at 16 germany",
+    "10 abs 4 juschg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/juschg/__10.html"
+  },
+  "juschg_cigarette_vending_machine_access_control": {
+   "area": "consumer",
+   "law": "§ 10 Abs. 2 JuSchG",
+   "title": "Cigarette vending machines in public are only allowed if under-18s cannot get products from them",
+   "summary": "Tobacco and nicotine products may not be offered in vending machines in public, unless the machine is in a place minors cannot access or technical devices or constant supervision ensure they cannot take anything from it.",
+   "keywords": [
+    "cigarette vending machine age check",
+    "zigarettenautomat jugendschutz",
+    "tobacco vending machine minors",
+    "automat tabakwaren alterskontrolle",
+    "10 abs 2 juschg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/juschg/__10.html"
+  },
+  "juschg_no_online_mail_order_tobacco_to_minors": {
+   "area": "consumer",
+   "law": "§ 10 Abs. 3 JuSchG",
+   "title": "Online orders: tobacco and vapes may not be offered or delivered to under-18s by mail order",
+   "summary": "Tobacco and nicotine products, including nicotine-free e-cigarettes and e-shishas, may not be offered to children or teenagers by mail order or delivered to them that way.",
+   "keywords": [
+    "order vapes online under 18",
+    "versandhandel tabak jugendliche",
+    "mail order e cigarettes minors",
+    "online bestellung zigaretten minderjährig",
+    "10 abs 3 juschg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/juschg/__10.html"
+  },
+  "juschg_prove_your_age_on_request": {
+   "area": "consumer",
+   "law": "§ 2 Abs. 2 JuSchG",
+   "title": "Age limits: you must prove your age if asked, and businesses must check it in case of doubt",
+   "summary": "Where the youth protection law sets an age limit, you have to prove your age in a suitable way when asked. Organisers and businesses must check the age in cases of doubt.",
+   "keywords": [
+    "bouncer asks for id",
+    "prove age buying alcohol",
+    "ausweis zeigen alterskontrolle",
+    "shop can demand id for age check",
+    "2 abs 2 juschg",
+    "cashier asks for my id"
+   ],
+   "source": "https://www.gesetze-im-internet.de/juschg/__2.html"
+  },
+  "juschg_authorised_companion_must_show_authorisation": {
+   "area": "consumer",
+   "law": "§ 2 Abs. 1 JuSchG",
+   "title": "Going out with a minor as their authorised companion: you must prove the authorisation if asked",
+   "summary": "If a rule depends on a minor being accompanied by an adult authorised by the parents, that adult must show the authorisation when asked. Organisers and businesses must check it in cases of doubt.",
+   "keywords": [
+    "muttizettel nachweisen",
+    "erziehungsbeauftragung nachweis club",
+    "permission slip from parents for club",
+    "parents authorisation proof at door",
+    "2 abs 1 juschg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/juschg/__2.html"
+  },
+  "juschg_who_can_be_erziehungsbeauftragte_person": {
+   "area": "consumer",
+   "law": "§ 1 Abs. 1 Nr. 4 JuSchG",
+   "title": "An adult can be a minor's authorised companion if they take on supervision duties by agreement with the parents",
+   "summary": "An \"erziehungsbeauftragte Person\" is anyone over 18 who, by agreement with the parent or guardian, permanently or temporarily takes on upbringing duties, or who looks after the young person as part of training or youth welfare.",
+   "keywords": [
+    "erziehungsbeauftragte person wer",
+    "older friend as guardian for a night out",
+    "muttizettel wer darf",
+    "who can accompany a minor",
+    "1 abs 1 nr 4 juschg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/juschg/__1.html"
+  },
+  "juschg_businesses_must_post_youth_protection_rules": {
+   "area": "consumer",
+   "law": "§ 3 Abs. 1 JuSchG",
+   "title": "Pubs, clubs, shops and organisers must post the youth protection rules that apply to them",
+   "summary": "Organisers and businesses must display the youth protection rules that apply to their premises and events in a clearly visible and easily readable notice.",
+   "keywords": [
+    "jugendschutz aushangpflicht",
+    "youth protection notice in bar",
+    "jugendschutzgesetz aushang gaststätte",
+    "posting age rules at event",
+    "3 abs 1 juschg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/juschg/__3.html"
+  },
+  "juschg_fine_for_adults_who_enable_minors": {
+   "area": "consumer",
+   "law": "§ 28 Abs. 4 und 5 JuSchG",
+   "title": "Helping a minor get alcohol or cigarettes in public: an adult can be fined up to 50,000 euros",
+   "summary": "Anyone over 18 who causes or encourages a child or teenager to do what certain youth protection bans are meant to prevent, for example drinking alcohol or smoking in a restaurant, shop or other public place where this is banned for their age, commits an administrative offence. The maximum fine is 50,000 euros.",
+   "keywords": [
+    "buy alcohol for underage friend",
+    "adult gives cigarettes to teenager fine",
+    "alkohol für minderjährige kaufen bußgeld",
+    "enabling underage drinking germany",
+    "28 abs 4 juschg",
+    "fined for buying vodka"
+   ],
+   "source": "https://www.gesetze-im-internet.de/juschg/__28.html"
+  },
+  "juschg_businesses_fined_up_to_50000_for_violations": {
+   "area": "consumer",
+   "law": "§ 28 Abs. 1 und 5 JuSchG",
+   "title": "Illegal alcohol or tobacco sales to minors: traders and organisers risk fines of up to 50,000 euros",
+   "summary": "Traders and event organisers who intentionally or negligently break youth protection rules, for example by giving alcohol or tobacco to minors or admitting them where this is banned, commit an administrative offence punishable with a fine of up to 50,000 euros.",
+   "keywords": [
+    "fine for selling alcohol to minors",
+    "bartender served a minor penalty",
+    "bußgeld jugendschutz verkauf alkohol",
+    "shop sold cigarettes to child fine",
+    "28 abs 5 juschg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/juschg/__28.html"
+  },
+  "gastg_nonalcoholic_drinks_must_be_offered_on_request": {
+   "area": "consumer",
+   "law": "§ 6 Satz 1 GastG",
+   "title": "A bar that serves alcohol must also serve you non-alcoholic drinks if you ask",
+   "summary": "Where serving alcoholic drinks is allowed, non-alcoholic drinks must also be served for consumption on the premises on request. Some federal states have replaced this federal law with their own.",
+   "keywords": [
+    "bar refuses soft drink",
+    "alkoholfreie getränke verlangen kneipe",
+    "non alcoholic option in a pub",
+    "ausschank alkoholfreier getränke",
+    "6 gastg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/gastg/BJNR004650970.html"
+  },
+  "gastg_one_soft_drink_not_dearer_than_cheapest_alcohol": {
+   "area": "consumer",
+   "law": "§ 6 Satz 2 und 3 GastG",
+   "title": "Bars must offer at least one soft drink that is no more expensive than the cheapest alcoholic drink",
+   "summary": "At least one non-alcoholic drink must be offered at a price no higher than the cheapest alcoholic drink. The comparison also counts the price calculated per litre. Some federal states have replaced this federal law with their own.",
+   "keywords": [
+    "soft drink more expensive than beer",
+    "apfelsaftschorle paragraf",
+    "cheapest non alcoholic drink rule",
+    "alkoholfreies getränk nicht teurer als bier",
+    "6 satz 2 gastg",
+    "water and cola cost more than beer"
+   ],
+   "source": "https://www.gesetze-im-internet.de/gastg/BJNR004650970.html"
+  },
+  "gastg_no_alcohol_to_visibly_drunk_people": {
+   "area": "work",
+   "law": "§ 20 Nr. 2 GastG",
+   "title": "Working behind a bar: you must not serve alcohol to someone who is visibly drunk",
+   "summary": "It is forbidden, in the course of a trade, to serve alcoholic drinks to people who are recognisably drunk. Some federal states have replaced this federal law with their own.",
+   "keywords": [
+    "serve alcohol to drunk guest",
+    "betrunkene kein alkohol ausschenken",
+    "bartender refuse drunk customer",
+    "volltrunkene gäste bedienen",
+    "20 nr 2 gastg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/gastg/BJNR004650970.html"
+  },
+  "gastg_food_must_not_depend_on_ordering_drinks": {
+   "area": "consumer",
+   "law": "§ 20 Nr. 3 GastG",
+   "title": "A restaurant may not force you to order a drink with your food or charge more if you do not",
+   "summary": "Restaurants and pubs may not make serving food dependent on ordering drinks, or raise the prices if no drinks are ordered. Some federal states have replaced this federal law with their own.",
+   "keywords": [
+    "forced to order a drink with food",
+    "getränkezwang restaurant",
+    "surcharge for not ordering drinks",
+    "speisen nur mit getränk bestellung",
+    "20 nr 3 gastg",
+    "order a drink with my meal or pay extra"
+   ],
+   "source": "https://www.gesetze-im-internet.de/gastg/BJNR004650970.html"
+  },
+  "gastg_soft_drinks_must_not_depend_on_ordering_alcohol": {
+   "area": "consumer",
+   "law": "§ 20 Nr. 4 GastG",
+   "title": "Bars may not make soft drinks depend on ordering alcohol or charge more if you drink no alcohol",
+   "summary": "In the restaurant and bar trade it is forbidden to serve non-alcoholic drinks only if alcoholic drinks are ordered, or to raise their price if no alcohol is ordered. Some federal states have replaced this federal law with their own.",
+   "keywords": [
+    "only drinking water at bar higher price",
+    "alkoholzwang kneipe",
+    "soft drink only with alcohol order",
+    "preisaufschlag ohne alkohol bestellung",
+    "20 nr 4 gastg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/gastg/BJNR004650970.html"
+  },
+  "gastg_no_permit_for_food_and_soft_drinks_only": {
+   "area": "work",
+   "law": "§ 2 Abs. 2 GastG",
+   "title": "Selling only food and non-alcoholic drinks: no restaurant licence is needed under the federal law",
+   "summary": "The federal restaurant law requires no permit if you only serve non-alcoholic drinks, prepared food, free samples, or food and drinks to the house guests of accommodation you run. Other rules, such as hygiene and business registration duties, can still apply, and some states have their own law.",
+   "keywords": [
+    "open a student cafe licence",
+    "gaststättenerlaubnis ohne alkohol",
+    "sell food without restaurant permit",
+    "konzession imbiss ohne alkoholausschank",
+    "2 abs 2 gastg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/gastg/BJNR004650970.html"
+  },
+  "restaurant_must_keep_price_list_for_food_and_drinks": {
+   "area": "consumer",
+   "law": "§ 13 Abs. 1 PAngV",
+   "title": "Restaurants, cafés and bars must list the prices of food and drinks in a price list",
+   "summary": "Anyone offering food or drinks in a restaurant or similar business must list the prices in a price list. Food or drinks that are displayed visibly or can be taken immediately must be priced on the item, or can instead be priced in that list.",
+   "keywords": [
+    "café without price list",
+    "speisekarte preise pflicht",
+    "bar does not show drink prices",
+    "preisverzeichnis gaststätte",
+    "13 abs 1 pangv"
+   ],
+   "source": "https://www.gesetze-im-internet.de/pangv_2022/__13.html"
+  },
+  "restaurant_price_list_before_order_and_at_billing": {
+   "area": "consumer",
+   "law": "§ 13 Abs. 2 Satz 1 PAngV",
+   "title": "Restaurant price lists: posted, on the tables, or shown to you before you order",
+   "summary": "At the time of the offer, a restaurant must either post the price list legibly, put it on the tables, or present it to each guest before taking the order and again on request when the bill is settled. The right to have it shown again at billing is part of that third option.",
+   "keywords": [
+    "see prices before ordering",
+    "menu again when paying the bill",
+    "karte bei abrechnung vorlegen",
+    "waiter did not show prices",
+    "13 abs 2 pangv"
+   ],
+   "source": "https://www.gesetze-im-internet.de/pangv_2022/__13.html"
+  },
+  "restaurant_price_list_at_entrance": {
+   "area": "consumer",
+   "law": "§ 13 Abs. 2 Satz 2 und 3 PAngV",
+   "title": "A restaurant must display a price list at its entrance showing the main food and drinks",
+   "summary": "Next to the entrance of a restaurant a price list must be posted showing the prices of the main dishes and drinks offered. If the restaurant is part of a larger business, posting it at the entrance of the restaurant section is enough.",
+   "keywords": [
+    "menu outside restaurant mandatory",
+    "speisekarte am eingang aushang",
+    "prices at the door of restaurant",
+    "preisaushang neben eingang",
+    "13 abs 2 satz 2 pangv"
+   ],
+   "source": "https://www.gesetze-im-internet.de/pangv_2022/__13.html"
+  },
+  "restaurant_prices_include_service_and_all_surcharges": {
+   "area": "consumer",
+   "law": "§ 13 Abs. 5 PAngV",
+   "title": "Menu prices must already include service charges and all other surcharges",
+   "summary": "The prices in restaurant and accommodation price lists must include the service charge (Bedienungsgeld) and all other surcharges.",
+   "keywords": [
+    "service charge added to bill",
+    "bedienungsgeld im preis enthalten",
+    "extra surcharge not on menu",
+    "inklusivpreise gastronomie",
+    "13 abs 5 pangv"
+   ],
+   "source": "https://www.gesetze-im-internet.de/pangv_2022/__13.html"
+  },
+  "hotel_hostel_room_and_breakfast_prices_at_reception": {
+   "area": "consumer",
+   "law": "§ 13 Abs. 3 PAngV",
+   "title": "Hotels and hostels must display room and breakfast prices at the entrance or reception",
+   "summary": "Accommodation businesses must display, clearly visibly at the entrance or reception, a list with the prices of the main room types offered and, if breakfast is offered, the breakfast price.",
+   "keywords": [
+    "hostel price list reception",
+    "zimmerpreise aushang rezeption",
+    "breakfast price not shown hotel",
+    "beherbergung preisverzeichnis",
+    "13 abs 3 pangv"
+   ],
+   "source": "https://www.gesetze-im-internet.de/pangv_2022/__13.html"
+  },
+  "bottle_deposit_shown_separately_from_price": {
+   "area": "consumer",
+   "law": "§ 7 PAngV",
+   "title": "Bottle deposit (Pfand) is shown next to the price, not included in it",
+   "summary": "If a refundable deposit is charged on top of the price, its amount has to be stated next to the total price and is not included in it. The deposit is also left out when the unit price is calculated.",
+   "keywords": [
+    "pfand not included in shelf price",
+    "deposit shown separately price tag",
+    "pfand neben dem gesamtpreis",
+    "rückerstattbare sicherheit preisangabe",
+    "7 pangv"
+   ],
+   "source": "https://www.gesetze-im-internet.de/pangv_2022/BJNR492110021.html"
+  },
+  "compulsory_service_charge_is_not_a_tax_free_tip": {
+   "area": "money",
+   "law": "§ 3 Nr. 51 EStG",
+   "title": "Service fees with a legal claim are not tax-free tips; only voluntary tips are",
+   "summary": "Tips are tax-free for employees only if a third party gives them voluntarily, without any legal entitlement, in addition to the amount owed for the work. Amounts that the recipient has a legal claim to do not fall under this exemption.",
+   "keywords": [
+    "mandatory service charge taxable",
+    "bedienungszuschlag steuerpflichtig",
+    "are service fees tax free tips",
+    "trinkgeld rechtsanspruch steuer",
+    "3 nr 51 estg",
+    "fixed service fee guests must pay",
+    "tax free like a tip"
+   ],
+   "source": "https://www.gesetze-im-internet.de/estg/__3.html"
+  },
+  "allergen_info_required_for_unpacked_food": {
+   "area": "consumer",
+   "law": "§ 4 LMIDV",
+   "title": "Unpacked food in bakeries, canteens and restaurants: allergen information must be available",
+   "summary": "For food sold unpacked, packed at the point of sale at your request, or prepacked for immediate sale but not offered by self-service, allergens must be indicated clearly before you buy, for example on a sign near the food, on the menu or price list, in a notice in the shop or electronically. Informed staff may instead tell you orally if further conditions are met, including a written or electronic record.",
+   "keywords": [
+    "allergen information restaurant menu",
+    "allergene lose ware kennzeichnung",
+    "canteen food allergy labelling",
+    "bäckerei allergene angeben",
+    "4 lmidv"
+   ],
+   "source": "https://www.gesetze-im-internet.de/lmidv/BJNR227210017.html"
+  },
+  "allergen_info_may_be_given_orally_with_written_record": {
+   "area": "consumer",
+   "law": "§ 4 LMIDV",
+   "title": "Staff may tell you allergens orally only if a written record exists that you can see on request",
+   "summary": "For unpacked food, informed staff may give allergen information orally if there is a written or electronic record that the authorities and, on request, customers can access, and the food or a notice says that information is given orally and that the record is available.",
+   "keywords": [
+    "waiter tells allergens verbally",
+    "mündliche allergeninformation dokumentation",
+    "written allergen list on request",
+    "allergen folder at counter",
+    "lmidv mündlich 4"
+   ],
+   "source": "https://www.gesetze-im-internet.de/lmidv/BJNR227210017.html"
+  },
+  "food_labels_must_be_in_german": {
+   "area": "consumer",
+   "law": "§ 2 LMIDV",
+   "title": "Mandatory food information sold in Germany has to be in German",
+   "summary": "Where food labelling is mandatory, the food must be labelled in German when placed on the market. There is an exception for food served in air travel, where another easily understood language may be used, though allergen information must still also be in German.",
+   "keywords": [
+    "food label only in foreign language",
+    "lebensmittelkennzeichnung auf deutsch",
+    "imported snack no german label",
+    "kennzeichnung deutsche sprache lebensmittel",
+    "2 lmidv"
+   ],
+   "source": "https://www.gesetze-im-internet.de/lmidv/BJNR227210017.html"
+  },
+  "eu_fourteen_allergens_must_be_declared": {
+   "area": "consumer",
+   "law": "Art. 9 Abs. 1 Buchst. c, Anhang II VO (EU) 1169/2011",
+   "title": "The 14 allergen groups that food information must declare in the EU",
+   "summary": "Food information must name these if used: gluten cereals, crustaceans, eggs, fish, peanuts, soy, milk (lactose), tree nuts, celery, mustard, sesame, sulphites above 10 mg per kg or litre, lupin and molluscs, including products made from them, with a few processed exceptions.",
+   "keywords": [
+    "list of 14 allergens eu",
+    "hauptallergene liste",
+    "which allergens must be labelled",
+    "anhang ii lmiv allergene",
+    "art 9 vo 1169 2011"
+   ],
+   "source": "https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02011R1169-20250401"
+  },
+  "allergens_highlighted_in_ingredient_list": {
+   "area": "consumer",
+   "law": "Art. 21 Abs. 1 VO (EU) 1169/2011",
+   "title": "Allergens must stand out in the ingredient list, for example in bold",
+   "summary": "Allergens have to appear in the ingredient list and be emphasised so they stand out clearly, for example by font, style or background colour. Without an ingredient list they are stated with \"contains\"; no separate note is needed if the food's name clearly refers to the allergen.",
+   "keywords": [
+    "bold words in ingredient list",
+    "allergene hervorheben zutatenverzeichnis",
+    "contains nuts on packaging",
+    "highlighted allergens label",
+    "art 21 vo 1169 2011"
+   ],
+   "source": "https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02011R1169-20250401"
+  },
+  "use_by_date_food_counts_as_unsafe_after": {
+   "area": "consumer",
+   "law": "Art. 24 Abs. 1 VO (EU) 1169/2011",
+   "title": "\"Zu verbrauchen bis\": after the use-by date the food counts as unsafe",
+   "summary": "Highly perishable food that could soon be a health risk carries a use-by date (\"zu verbrauchen bis\") instead of a best-before date. After that date the food is legally considered unsafe.",
+   "keywords": [
+    "use by date versus best before",
+    "zu verbrauchen bis abgelaufen",
+    "eating meat after use by date",
+    "verbrauchsdatum unsicher",
+    "art 24 vo 1169 2011"
+   ],
+   "source": "https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02011R1169-20250401"
+  },
+  "high_caffeine_drinks_need_warning_label": {
+   "area": "consumer",
+   "law": "Anhang III Nr. 4.1 VO (EU) 1169/2011",
+   "title": "Energy drinks with much caffeine must warn that they are not for children or pregnant women",
+   "summary": "Drinks with more than 150 mg of caffeine per litre must carry a warning that they are not recommended for children or pregnant or breastfeeding women, together with the caffeine content per 100 ml. Drinks based on coffee or tea whose name includes \"coffee\" or \"tea\" are exempt.",
+   "keywords": [
+    "energy drink caffeine warning",
+    "erhöhter koffeingehalt hinweis",
+    "150 mg caffeine per litre label",
+    "energydrink nicht für kinder und schwangere",
+    "anhang iii vo 1169 2011 koffein"
+   ],
+   "source": "https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02011R1169-20250401"
+  },
+  "online_food_information_before_purchase": {
+   "area": "consumer",
+   "law": "Art. 14 Abs. 1 VO (EU) 1169/2011",
+   "title": "Ordering packaged food online: ingredients and allergens must be shown before you buy",
+   "summary": "For prepacked food sold at a distance, the mandatory information except the best-before or use-by date must be available before you conclude the contract, at no extra cost, and all mandatory information at delivery. Vending machines are excluded from the before-purchase rule.",
+   "keywords": [
+    "online grocery ingredients before ordering",
+    "lebensmittel fernabsatz pflichtangaben",
+    "food webshop allergen information",
+    "supermarket delivery app nutrition info",
+    "art 14 vo 1169 2011"
+   ],
+   "source": "https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02011R1169-20250401"
+  },
+  "authorities_must_publish_serious_food_hygiene_violations": {
+   "area": "consumer",
+   "law": "§ 40 Abs. 1a LFGB",
+   "title": "Authorities must name businesses with serious food hygiene violations",
+   "summary": "The authority must inform the public without delay, naming the company, if facts give a well-founded suspicion that (1) legal limits or maximum amounts were exceeded, (2) a banned or unauthorised substance is present, or (3) other consumer protection or hygiene rules were broken to a not merely minor extent or repeatedly and a fine of at least 350 euros or a criminal sanction is expected. The 350 euro threshold applies only to the third case.",
+   "keywords": [
+    "restaurant hygiene violations public list",
+    "lebensmittelkontrolle veröffentlichung betrieb",
+    "name and shame dirty restaurant",
+    "hygieneverstöße 350 euro information öffentlichkeit",
+    "40 abs 1a lfgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/lfgb/__40.html"
+  },
+  "published_food_violations_deleted_after_six_months": {
+   "area": "consumer",
+   "law": "§ 40 Abs. 4a LFGB",
+   "title": "Published food hygiene violations are removed after six months",
+   "summary": "Information the authority has published about food safety or hygiene violations of a business under § 40 Abs. 1a has to be removed six months after publication.",
+   "keywords": [
+    "hygiene violation entry removed",
+    "lebensmittelpranger löschung sechs monate",
+    "how long are restaurant violations online",
+    "veröffentlichung verstöße entfernen",
+    "40 abs 4a lfgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/lfgb/__40.html"
+  },
+  "mandatory_information_on_prepacked_food": {
+   "area": "consumer",
+   "law": "Art. 9 Abs. 1 VO (EU) 1169/2011",
+   "title": "What a food package must tell you: name, ingredients, allergens, amount, date, business and nutrition",
+   "summary": "Mandatory food information includes the name, ingredient list, allergens, quantity of certain ingredients, net quantity, best-before or use-by date, storage or use conditions, the responsible business and a nutrition declaration, in some cases also origin and instructions for use. There are exemptions for some foods.",
+   "keywords": [
+    "what must be on a food label",
+    "pflichtangaben lebensmittelverpackung",
+    "nutrition table mandatory",
+    "mandatory particulars food packaging",
+    "art 9 vo 1169 2011"
+   ],
+   "source": "https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02011R1169-20250401"
+  },
+  "alcohol_strength_on_drinks_above_1_2_percent": {
+   "area": "consumer",
+   "law": "Art. 9 Abs. 1 Buchst. k VO (EU) 1169/2011",
+   "title": "Drinks with more than 1.2% alcohol must state their alcohol strength",
+   "summary": "For beverages containing more than 1.2 percent alcohol by volume, the actual alcoholic strength by volume is mandatory information.",
+   "keywords": [
+    "alcohol percentage on label",
+    "alkoholgehalt angabe 1 2 volumenprozent",
+    "vol percent on bottle mandatory",
+    "alcoholic strength labelling",
+    "art 9 abs 1 k vo 1169 2011"
+   ],
+   "source": "https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02011R1169-20250401"
+  },
+  "food_information_must_not_mislead": {
+   "area": "consumer",
+   "law": "Art. 7 Abs. 1 und 4 VO (EU) 1169/2011",
+   "title": "Food labels and advertising must not mislead about contents, origin or quantity",
+   "summary": "Food information, advertising and presentation must not mislead, in particular about the nature, composition, quantity, origin or method of production, by claiming effects the food does not have, or by presenting as special a feature that all similar foods share.",
+   "keywords": [
+    "misleading food packaging",
+    "irreführende lebensmittelwerbung",
+    "label says something the product is not",
+    "verpackungstäuschung zutaten herkunft",
+    "art 7 vo 1169 2011"
+   ],
+   "source": "https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02011R1169-20250401"
+  },
+  "food_may_not_claim_to_cure_diseases": {
+   "area": "consumer",
+   "law": "Art. 7 Abs. 3 VO (EU) 1169/2011",
+   "title": "Food may not be advertised as preventing or curing diseases",
+   "summary": "Food information and advertising may not attribute to a food the property of preventing, treating or curing a human disease. There are exceptions under EU rules for natural mineral waters and food for special nutritional uses.",
+   "keywords": [
+    "food claims to cure illness",
+    "krankheitsbezogene werbung lebensmittel",
+    "tea heals disease advert",
+    "supplement says it prevents disease",
+    "art 7 abs 3 vo 1169 2011"
+   ],
+   "source": "https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02011R1169-20250401"
+  },
+  "sweetener_foods_must_say_so_near_the_name": {
+   "area": "consumer",
+   "law": "Anhang III Nr. 2 VO (EU) 1169/2011",
+   "title": "Food with sweeteners must say \"with sweetener(s)\" next to the product name",
+   "summary": "Foods containing approved sweeteners must carry the statement \"with sweetener(s)\" with the name of the food, or \"with sugar(s) and sweetener(s)\" if they contain both added sugar and sweetener. Aspartame needs an additional notice about a source of phenylalanine.",
+   "keywords": [
+    "with sweetener label",
+    "mit süßungsmitteln kennzeichnung",
+    "aspartame phenylalanine warning",
+    "zero drink sweetener notice",
+    "anhang iii vo 1169 2011 süßungsmittel"
+   ],
+   "source": "https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02011R1169-20250401"
+  },
+  "polyol_food_laxative_warning": {
+   "area": "consumer",
+   "law": "Anhang III Nr. 2.4 VO (EU) 1169/2011",
+   "title": "Food with more than 10% added polyols must warn of a laxative effect",
+   "summary": "Foods containing more than 10 percent added approved polyols (sugar alcohols) must state that excessive consumption may produce laxative effects.",
+   "keywords": [
+    "sugar free gum laxative warning",
+    "abführend wirken hinweis",
+    "sugar alcohol warning label",
+    "polyole übermäßiger verzehr",
+    "anhang iii vo 1169 2011 polyole"
+   ],
+   "source": "https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02011R1169-20250401"
+  },
+  "frozen_meat_and_fish_show_freezing_date": {
+   "area": "consumer",
+   "law": "Anhang III Nr. 6 VO (EU) 1169/2011",
+   "title": "Packaged frozen meat and unprocessed frozen fish must show the date of freezing",
+   "summary": "Packaged frozen meat, frozen meat preparations and frozen unprocessed fishery products must show the date of freezing, or the date of first freezing if frozen more than once.",
+   "keywords": [
+    "freezing date on frozen meat",
+    "eingefroren am fleisch",
+    "frozen fish date of freezing",
+    "einfrierdatum tiefkühlfleisch",
+    "anhang iii vo 1169 2011 einfrieren"
+   ],
+   "source": "https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02011R1169-20250401"
+  },
+  "foods_exempt_from_best_before_date": {
+   "area": "consumer",
+   "law": "Anhang X Nr. 1 VO (EU) 1169/2011",
+   "title": "No best-before date is needed on salt, vinegar, fresh fruit, wine or bread eaten within a day",
+   "summary": "A best-before date is not required, among others, for untreated fresh fruit and vegetables, wine, drinks with 10 percent alcohol or more, bakery products normally eaten within 24 hours, vinegar, cooking salt, solid sugar, certain sugar confectionery and chewing gum.",
+   "keywords": [
+    "why no best before date on salt",
+    "mindesthaltbarkeitsdatum nicht erforderlich",
+    "foods without expiry date",
+    "obst ohne haltbarkeitsdatum",
+    "anhang x vo 1169 2011"
+   ],
+   "source": "https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02011R1169-20250401"
+  },
+  "distance_sold_loose_food_allergens_before_ordering": {
+   "area": "consumer",
+   "law": "§ 5 Abs. 3 LMIDV",
+   "title": "Ordering unpacked food remotely: allergen information must be available before you order",
+   "summary": "Food that is not prepacked may not be sold at a distance, for example by phone or online ordering, unless the allergen information is available before the contract is concluded.",
+   "keywords": [
+    "food delivery app allergens before ordering",
+    "essen online bestellen allergene",
+    "takeaway online allergy information",
+    "lieferdienst allergenangaben vor vertragsschluss",
+    "5 lmidv"
+   ],
+   "source": "https://www.gesetze-im-internet.de/lmidv/BJNR227210017.html"
+  },
+  "goods_on_display_must_have_price_tags": {
+   "area": "consumer",
+   "law": "§ 10 Abs. 1 PAngV",
+   "title": "Goods you can take yourself or see on display, including in shop windows, must be priced",
+   "summary": "Goods that consumers can take directly must be marked with price tags or labels. This also applies to goods displayed visibly inside or outside the shop, for example in shop windows, showcases, on shelves or at stands. There are exceptions, for example for works of art, collectors' items and antiques.",
+   "keywords": [
+    "shop window without prices",
+    "preisschild pflicht regal",
+    "item on shelf has no price tag",
+    "preisauszeichnung schaufenster",
+    "10 pangv"
+   ],
+   "source": "https://www.gesetze-im-internet.de/pangv_2022/BJNR492110021.html"
+  },
+  "reduced_near_expiry_food_needs_no_new_unit_price": {
+   "area": "consumer",
+   "law": "§ 9 Abs. 1 Nr. 3 PAngV",
+   "title": "Food reduced because it is about to spoil needs no newly calculated unit price",
+   "summary": "For perishable or short-dated goods whose price is cut because they are about to spoil, the shop does not have to state a new total or unit price if the reduction is made clear to consumers in a suitable way.",
+   "keywords": [
+    "reduced food no new unit price",
+    "30 percent sticker expiring food grundpreis",
+    "leicht verderbliche ware preisreduzierung",
+    "rabattaufkleber kurz vor ablauf",
+    "9 pangv"
+   ],
+   "source": "https://www.gesetze-im-internet.de/pangv_2022/BJNR492110021.html"
+  },
+  "temporary_alcohol_sales_ban_for_special_occasion": {
+   "area": "consumer",
+   "law": "§ 19 GastG",
+   "title": "Alcohol sales can be banned temporarily for a special occasion to protect public safety",
+   "summary": "For a particular occasion, commercial serving of alcoholic drinks may be banned wholly or partly for a set time and local area if this is needed to maintain public safety or order. Some federal states have replaced this federal law with their own.",
+   "keywords": [
+    "alcohol ban during big match",
+    "alkoholverbot ausschank anlass",
+    "temporary ban on selling drinks at event",
+    "vorübergehendes ausschankverbot",
+    "19 gastg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/gastg/BJNR004650970.html"
   }
  },
  "free_help": {
