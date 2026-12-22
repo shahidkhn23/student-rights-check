@@ -1,7 +1,7 @@
 {
  "_meta": {
   "description": "Verified general legal information for students in Germany, used by Student Rights Check. Every statement the tool makes must come from this file. Nothing here is advice for an individual case.",
-  "last_verified": "2026-12-18",
+  "last_verified": "2026-12-22",
   "verified_by": "Checked against the official law text (gesetze-im-internet.de, gesetze-bayern.de, eur-lex) or the official source listed in each entry",
   "region_note": "Federal law applies everywhere. University (exam) rules are verified for Bavaria (RaPO / BayHIG / AGVwGO); housing values marked 'München' are Munich-specific."
  },
@@ -15241,7 +15241,9 @@
     "transfer claim",
     "cession",
     "new creditor",
-    "debt"
+    "debt",
+    "transfer a claim to someone else",
+    "creditor transfer a claim"
    ],
    "source": "https://www.gesetze-im-internet.de/bgb/BGB.pdf"
   },
@@ -37050,6 +37052,720 @@
     "543 abs 4 bgb"
    ],
    "source": "https://www.gesetze-im-internet.de/bgb/__543.html"
+  },
+  "parents_need_not_pay_support_if_own_adequate_living_endangered": {
+   "area": "money",
+   "law": "§ 1603 Abs. 1 BGB",
+   "title": "Support is usually not owed if paying would endanger the payer's own adequate living",
+   "summary": "A relative does not have to pay maintenance if, taking their other obligations into account, they cannot pay it without endangering their own appropriate living needs. Parents have a stricter duty towards minor children and towards unmarried children under 21 who live at a parent's home and are still in general school education.",
+   "keywords": [
+    "selbstbehalt eltern unterhalt",
+    "leistungsfähigkeit unterhalt",
+    "parents cannot afford to support me",
+    "parents earn too little to pay maintenance",
+    "1603 abs 1 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__1603.html"
+  },
+  "parents_must_share_all_means_with_minor_children": {
+   "area": "money",
+   "law": "§ 1603 Abs. 2 Satz 1 und 3 BGB",
+   "title": "Parents must stretch all their means to support a minor child",
+   "summary": "Towards minor children, parents who are short of money must use all available means equally for their own and the children's upkeep. This stricter duty does not apply if another liable relative exists or the child's needs can be met from the child's own assets.",
+   "keywords": [
+    "gesteigerte unterhaltspflicht",
+    "minderjährige kinder alle mittel",
+    "broke parent still has to pay child maintenance",
+    "stricter duty toward minor children",
+    "1603 abs 2 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__1603.html"
+  },
+  "adult_school_pupil_under_21_at_home_treated_like_minor": {
+   "area": "money",
+   "law": "§ 1603 Abs. 2 Satz 2 BGB",
+   "title": "Under 21, unmarried, at school and living with a parent: your parents' stricter support duty applies",
+   "summary": "An unmarried adult child up to age 21 who lives in a parent's household and is still in general school education counts like a minor for the parents' stricter duty to support. University students do not fall under this wording, which covers general schooling only.",
+   "keywords": [
+    "privilegiert volljährige kinder",
+    "adult pupil living at home maintenance",
+    "18 still at school unterhalt",
+    "allgemeine schulausbildung unterhalt",
+    "1603 abs 2 satz 2 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__1603.html"
+  },
+  "support_claim_right_to_parents_income_information": {
+   "area": "money",
+   "law": "§ 1605 Abs. 1 Satz 1 BGB",
+   "title": "You can ask your parents to disclose their income and assets to work out maintenance",
+   "summary": "Relatives in a direct line, such as parents and children, must disclose their income and assets on request, as far as this is needed to determine a maintenance claim or duty.",
+   "keywords": [
+    "auskunftsanspruch unterhalt",
+    "parents income disclosure for maintenance",
+    "ask my father how much he earns unterhalt",
+    "einkommensauskunft eltern",
+    "1605 abs 1 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__1605.html"
+  },
+  "support_claim_right_to_salary_proof_from_employer": {
+   "area": "money",
+   "law": "§ 1605 Abs. 1 Satz 2 BGB",
+   "title": "For maintenance you can demand proof of income, such as an employer's certificate",
+   "summary": "On request, a relative who must disclose income for maintenance also has to provide proof of the amount, in particular certificates from the employer.",
+   "keywords": [
+    "einkommensnachweis unterhalt",
+    "gehaltsabrechnung eltern verlangen",
+    "proof of parents salary maintenance",
+    "employer certificate maintenance",
+    "1605 abs 1 satz 2 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__1605.html"
+  },
+  "new_maintenance_income_information_only_after_two_years": {
+   "area": "money",
+   "law": "§ 1605 Abs. 2 BGB",
+   "title": "New income information for maintenance usually only after two years",
+   "summary": "Once information has been given, it can be requested again within two years only if it is made credible that the person now has a significantly higher income or further assets.",
+   "keywords": [
+    "erneute auskunft zwei jahre unterhalt",
+    "ask again for parents income",
+    "two years maintenance information",
+    "auskunft sperrfrist",
+    "1605 abs 2 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__1605.html"
+  },
+  "grandparents_step_in_if_parents_cannot_afford_support": {
+   "area": "money",
+   "law": "§ 1607 Abs. 1 BGB",
+   "title": "If a parent cannot afford maintenance, the next liable relative such as a grandparent must step in",
+   "summary": "Where a relative is not liable because they cannot afford it, the relative who is liable next in line has to provide the maintenance.",
+   "keywords": [
+    "grosseltern unterhalt enkel",
+    "ersatzhaftung unterhalt",
+    "grandparents support student",
+    "next relative must pay if parents cannot",
+    "1607 abs 1 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__1607.html"
+  },
+  "next_relative_pays_if_claim_against_parent_cannot_be_enforced": {
+   "area": "money",
+   "law": "§ 1607 Abs. 2 BGB",
+   "title": "If a parent can hardly be pursued legally in Germany, another relative may have to pay",
+   "summary": "The next liable relative must also provide maintenance if taking legal action in Germany against the first relative is excluded or considerably harder. To the extent that the other relative pays, the claim against the first relative passes to them.",
+   "keywords": [
+    "unterhalt nicht durchsetzbar",
+    "cannot enforce maintenance against parent",
+    "parent hides and does not pay maintenance",
+    "rechtsverfolgung im inland erschwert",
+    "1607 abs 2 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__1607.html"
+  },
+  "maintenance_claim_passes_to_stepparent_or_relative_who_paid": {
+   "area": "money",
+   "law": "§ 1607 Abs. 3 und 4 BGB",
+   "title": "A relative or stepparent who paid in your parent's place may take over your claim against that parent",
+   "summary": "If legal action in Germany against a parent is excluded or considerably harder, and a relative who was not liable, or the other parent's spouse, pays in that parent's place, the child's claim against the parent passes to them. The same applies if a third party pays maintenance as the child's father. This transfer may not be used to the child's disadvantage.",
+   "keywords": [
+    "stiefvater hat unterhalt bezahlt",
+    "stiefvater erstattung unterhalt",
+    "stepparent paid instead of my father",
+    "stepfather paid because my real father did not",
+    "1607 abs 3 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__1607.html"
+  },
+  "your_spouse_owes_support_before_your_parents": {
+   "area": "money",
+   "law": "§ 1608 Abs. 1 BGB",
+   "title": "Married students: your spouse is liable to support you before your parents",
+   "summary": "The spouse or registered partner of a person in need is liable before that person's relatives. Relatives are liable first if the spouse cannot pay without endangering their own appropriate living needs. Relatives may also have to pay if legal action against the spouse in Germany is excluded or considerably harder.",
+   "keywords": [
+    "verheiratete studentin unterhalt eltern",
+    "spouse before parents maintenance",
+    "married student support from parents",
+    "ehegatte haftet vor verwandten",
+    "1608 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__1608.html"
+  },
+  "adult_student_ranks_behind_minor_siblings_for_support": {
+   "area": "money",
+   "law": "§ 1609 Nr. 1 bis 4 BGB",
+   "title": "If parents cannot pay everyone, adult students rank behind minor siblings and spouses",
+   "summary": "When a parent cannot pay all claimants, minor children (and adult school pupils treated like them) come first. Second are parents entitled to maintenance because they care for a child and spouses or ex-spouses from a long marriage, third the other spouses and ex-spouses. Other children, such as adult university students, are only fourth.",
+   "keywords": [
+    "rangfolge unterhalt studenten",
+    "priority minor siblings maintenance",
+    "dad has not enough money for all children",
+    "unterhalt rangfolge volljährige",
+    "1609 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__1609.html"
+  },
+  "support_for_parents_ranks_below_children_and_grandchildren": {
+   "area": "money",
+   "law": "§ 1609 Nr. 6 BGB",
+   "title": "Maintenance for parents ranks behind children and grandchildren",
+   "summary": "If the person who owes maintenance cannot pay everyone, parents who are entitled to maintenance come sixth, after spouses, children and grandchildren. Only more distant ancestors rank lower.",
+   "keywords": [
+    "elternunterhalt rang",
+    "parents rank sixth maintenance",
+    "own child before supporting my parents",
+    "unterhalt eltern nachrangig",
+    "1609 nr 6 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__1609.html"
+  },
+  "serious_wrong_against_parent_can_reduce_support": {
+   "area": "money",
+   "law": "§ 1611 Abs. 1 Satz 1 BGB",
+   "title": "Serious misconduct towards a parent can reduce your maintenance to a fair share",
+   "summary": "The liable person only has to pay a fair contribution if the claimant became needy through their own moral fault, grossly neglected their own maintenance duty to that person, or intentionally committed a serious wrong against them or a close relative. This does not apply to what parents owe their minor children.",
+   "keywords": [
+    "verwirkung unterhalt",
+    "schwere verfehlung unterhalt",
+    "insulted my father cut maintenance",
+    "bad behaviour lose maintenance",
+    "1611 abs 1 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__1611.html"
+  },
+  "maintenance_lost_entirely_only_if_grossly_unfair": {
+   "area": "money",
+   "law": "§ 1611 Abs. 1 Satz 2, Abs. 3 BGB",
+   "title": "For misconduct, maintenance falls away completely only if claiming it would be grossly unfair",
+   "summary": "Under the misconduct rule, the duty ends altogether only if making the liable person pay would be grossly unreasonable. Where a claim is reduced or lost for this reason, the claimant cannot turn to other liable relatives for the shortfall. The rule does not apply to what parents owe their minor children.",
+   "keywords": [
+    "unterhalt entfällt vollständig",
+    "grob unbillig",
+    "lose maintenance completely",
+    "ask grandparents after forfeiting maintenance",
+    "1611 abs 3 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__1611.html"
+  },
+  "misconduct_rule_does_not_cut_minor_childs_support": {
+   "area": "money",
+   "law": "§ 1611 Abs. 2 BGB",
+   "title": "A minor child's maintenance from parents cannot be cut for misconduct",
+   "summary": "The rules that reduce or remove maintenance for misconduct do not apply to what parents owe their minor children.",
+   "keywords": [
+    "minderjährige keine verwirkung",
+    "17 year old misbehaved maintenance",
+    "huge fight father stops child support as punishment",
+    "verwirkung minderjähriges kind",
+    "1611 abs 2 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__1611.html"
+  },
+  "maintenance_is_normally_paid_in_money": {
+   "area": "money",
+   "law": "§ 1612 Abs. 1 BGB",
+   "title": "Maintenance is normally paid as money",
+   "summary": "Maintenance is generally owed as a regular cash payment. The liable person can ask to provide it in another way if special reasons justify this. Parents of an unmarried child, including an adult child, have a wider right: they may decide the form of support, taking due account of the child's interests.",
+   "keywords": [
+    "geldrente unterhalt",
+    "unterhalt in geld statt naturalien",
+    "maintenance paid in cash not food",
+    "other form of support special reasons",
+    "1612 abs 1 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__1612.html"
+  },
+  "parents_may_decide_to_support_unmarried_child_in_kind": {
+   "area": "money",
+   "law": "§ 1612 Abs. 2 Satz 1 BGB",
+   "title": "Parents may decide how they support an unmarried child, for example room and board at home",
+   "summary": "Parents who owe an unmarried child maintenance can decide in what form and for which period in advance it is paid, as long as they take due account of the child's interests. This also applies to adult children.",
+   "keywords": [
+    "bestimmungsrecht eltern unterhalt",
+    "kost und logis statt geld",
+    "parents say live at home or no money",
+    "move out parents refuse to pay maintenance",
+    "1612 abs 2 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__1612.html"
+  },
+  "non_custodial_parent_can_set_in_kind_support_only_while_child_lives_there": {
+   "area": "money",
+   "law": "§ 1612 Abs. 2 Satz 2 BGB",
+   "title": "A parent without custody can decide the form of a minor's support only while the child lives with them",
+   "summary": "If the child is a minor, a parent who does not have custody may only decide how maintenance is provided for the time the child is taken into that parent's household.",
+   "keywords": [
+    "ohne sorgerecht bestimmungsrecht",
+    "parent without custody decides support form",
+    "minor visiting father maintenance in kind",
+    "haushalt aufgenommen unterhalt",
+    "1612 abs 2 satz 2 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__1612.html"
+  },
+  "maintenance_due_monthly_in_advance": {
+   "area": "money",
+   "law": "§ 1612 Abs. 3 BGB",
+   "title": "Maintenance is due monthly and in advance",
+   "summary": "A maintenance payment in money has to be paid each month in advance. The full month is owed even if the person receiving it dies during that month.",
+   "keywords": [
+    "unterhalt monatlich im voraus",
+    "by when in the month must maintenance arrive",
+    "maintenance due date beginning of month",
+    "fälligkeit unterhalt",
+    "1612 abs 3 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__1612.html"
+  },
+  "higher_child_maintenance_bracket_from_start_of_birthday_month": {
+   "area": "money",
+   "law": "§ 1612a Abs. 3 BGB",
+   "title": "Child maintenance moves up an age bracket from the start of the month in which the child completes that year of life",
+   "summary": "For minimum maintenance of minors, the higher age bracket applies from the beginning of the month in which the child completes the relevant year of life (6th or 12th).",
+   "keywords": [
+    "altersstufe mindestunterhalt",
+    "child turns 12 maintenance increase",
+    "unterhalt erhöhung geburtstag",
+    "age bracket child support",
+    "1612a abs 3 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__1612a.html"
+  },
+  "full_kindergeld_reduces_adult_students_maintenance_need": {
+   "area": "money",
+   "law": "§ 1612b Abs. 1 Satz 1 Nr. 2 BGB",
+   "title": "For adult students, the full Kindergeld is normally deducted from the maintenance need",
+   "summary": "Kindergeld for a child must be used for the child's cash needs and reduces them. Unless a parent meets the duty through day-to-day care (then only half counts), the full amount is deducted.",
+   "keywords": [
+    "kindergeld auf unterhalt anrechnen",
+    "kindergeld deducted from student maintenance",
+    "volles kindergeld anrechnung",
+    "is kindergeld subtracted from unterhalt",
+    "1612b abs 1 nr 2 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__1612b.html"
+  },
+  "half_kindergeld_counts_when_one_parent_cares_for_minor": {
+   "area": "money",
+   "law": "§ 1612b Abs. 1 Satz 1 Nr. 1 BGB",
+   "title": "Only half of Kindergeld is deducted when one parent looks after a minor child",
+   "summary": "If a parent fulfils their maintenance duty by caring for the minor child, only half of the Kindergeld is used to reduce the child's cash maintenance need.",
+   "keywords": [
+    "hälftiges kindergeld",
+    "half kindergeld child support",
+    "kindergeld halb anrechnen",
+    "single parent kindergeld maintenance deduction",
+    "1612b abs 1 nr 1 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__1612b.html"
+  },
+  "other_child_benefits_count_like_kindergeld_for_maintenance": {
+   "area": "money",
+   "law": "§ 1612c BGB",
+   "title": "Other regular child benefits that replace Kindergeld are deducted like Kindergeld",
+   "summary": "Regularly recurring child-related benefits that exclude a Kindergeld entitlement are offset against maintenance in the same way as Kindergeld.",
+   "keywords": [
+    "ausländisches kindergeld unterhalt",
+    "kindbezogene leistungen anrechnung",
+    "foreign child benefit maintenance",
+    "benefit instead of kindergeld maintenance",
+    "1612c bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__1612c.html"
+  },
+  "back_maintenance_only_from_request_for_information_or_default": {
+   "area": "money",
+   "law": "§ 1613 Abs. 1 BGB",
+   "title": "Back maintenance usually only from when you asked for income information, sent a demand or sued",
+   "summary": "For the past you can claim maintenance only from when the liable person was asked to disclose income and assets to claim maintenance, was in default, or was served with a lawsuit. It is then owed from the first day of that month, if the claim already existed then.",
+   "keywords": [
+    "unterhalt rückwirkend",
+    "backdated maintenance",
+    "claim maintenance for past months",
+    "inverzugsetzung unterhalt",
+    "1613 abs 1 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__1613.html"
+  },
+  "sonderbedarf_extra_one_off_maintenance_claim_one_year": {
+   "area": "money",
+   "law": "§ 1613 Abs. 2 Nr. 1 BGB",
+   "title": "Unusual one-off costs (Sonderbedarf) can be claimed afterwards, within limits after one year",
+   "summary": "Exceptionally high, irregular needs can be claimed for the past without the usual notice. After one year from when the need arose, this works only if the liable person was already in default or a lawsuit was pending.",
+   "keywords": [
+    "sonderbedarf unterhalt",
+    "irregular high costs parents extra",
+    "one off expense on top of maintenance",
+    "sonderbedarf ein jahr",
+    "1613 abs 2 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__1613.html"
+  },
+  "back_maintenance_possible_if_you_were_prevented_from_claiming": {
+   "area": "money",
+   "law": "§ 1613 Abs. 2 Nr. 2, Abs. 3 BGB",
+   "title": "Back maintenance is possible if legal reasons or the payer's side kept you from claiming it",
+   "summary": "Past maintenance can also be claimed for periods in which you were prevented from claiming for legal reasons or for reasons within the liable person's responsibility. If full or immediate payment would be unreasonably hard on them, instalments, deferral or reduction are possible.",
+   "keywords": [
+    "an geltendmachung gehindert",
+    "prevented from claiming maintenance earlier",
+    "paternity established late back payment",
+    "unterhalt nachzahlung vaterschaft",
+    "1613 abs 2 nr 2 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__1613.html"
+  },
+  "cannot_waive_future_maintenance": {
+   "area": "money",
+   "law": "§ 1614 Abs. 1 BGB",
+   "title": "You cannot give up your right to future maintenance",
+   "summary": "A waiver of maintenance between relatives for the future is not possible.",
+   "keywords": [
+    "unterhaltsverzicht",
+    "waive future maintenance",
+    "signed that i will not ask for money from parents",
+    "verzicht auf unterhalt ungültig",
+    "1614 abs 1 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__1614.html"
+  },
+  "lump_sum_advance_maintenance_only_covers_reasonable_period": {
+   "area": "money",
+   "law": "§ 1614 Abs. 2 BGB",
+   "title": "A big advance payment does not necessarily end maintenance if you need it again",
+   "summary": "If maintenance was paid in advance and the recipient becomes needy again, the payer is released only for the statutory advance period of three months (§ 760 Abs. 2 BGB) or, if the payer was the one to set the period, for a period that is reasonable in the circumstances.",
+   "keywords": [
+    "unterhalt vorauszahlung",
+    "lump sum maintenance in advance",
+    "parents paid a year upfront and money is gone",
+    "erneute bedürftigkeit vorausleistung eltern",
+    "1614 abs 2 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__1614.html"
+  },
+  "unmarried_mother_gets_support_six_weeks_before_eight_after_birth": {
+   "area": "money",
+   "law": "§ 1615l Abs. 1 BGB",
+   "title": "Pregnant and not married: the father must support you 6 weeks before to 8 weeks after birth",
+   "summary": "The father has to pay the mother maintenance for six weeks before and eight weeks after the birth, including costs caused by pregnancy or childbirth that arise outside this period.",
+   "keywords": [
+    "unterhalt mutter mutterschutz unverheiratet",
+    "pregnant unmarried student father must pay",
+    "birth costs father maintenance",
+    "6 weeks before 8 weeks after birth support",
+    "1615l abs 1 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__1615l.html"
+  },
+  "parent_caring_for_baby_unmarried_gets_support_three_years": {
+   "area": "money",
+   "law": "§ 1615l Abs. 2 BGB",
+   "title": "Unmarried and caring for your baby instead of working: maintenance from the father for at least three years",
+   "summary": "If the parents are not married and the mother does not work because pregnancy, or an illness caused by pregnancy or childbirth, makes her unable to, or because she cannot be expected to work while caring for the child, the father must pay beyond the 8 weeks after birth. The duty starts at the earliest four months before birth, lasts at least three years after it and is extended as long as fairness requires.",
+   "keywords": [
+    "betreuungsunterhalt unverheiratet",
+    "unmarried mother three years maintenance",
+    "stay home with baby never married how long father pays",
+    "betreuungsunterhalt drei jahre kind",
+    "1615l abs 2 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__1615l.html"
+  },
+  "unmarried_fathers_caring_for_child_can_claim_support_too": {
+   "area": "money",
+   "law": "§ 1615l Abs. 4 BGB",
+   "title": "Unmarried fathers who care for the child can claim maintenance from the mother",
+   "summary": "If the father looks after the child, he has the same childcare maintenance claim against the mother.",
+   "keywords": [
+    "betreuungsunterhalt vater",
+    "father raises baby mother must pay",
+    "unmarried dad childcare maintenance",
+    "vater betreut kind unterhalt mutter",
+    "1615l abs 4 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__1615l.html"
+  },
+  "childs_father_pays_your_support_before_your_parents_do": {
+   "area": "money",
+   "law": "§ 1615l Abs. 3 BGB",
+   "title": "Unmarried student mothers: the child's father is liable before your own parents",
+   "summary": "For the maintenance owed because of a birth, the father's duty comes before that of the mother's relatives. The relatives' maintenance rules apply otherwise, and the claim does not end when the father dies.",
+   "keywords": [
+    "vater haftet vor eltern der mutter",
+    "baby father or my parents must support me",
+    "claim survives death of father",
+    "unterhalt kindsmutter erben",
+    "1615l abs 3 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__1615l.html"
+  },
+  "birth_support_claims_apply_after_stillbirth_or_miscarriage": {
+   "area": "money",
+   "law": "§ 1615n BGB",
+   "title": "Support from the father can also apply after a stillbirth or miscarriage",
+   "summary": "The claims of an unmarried mother around the birth also exist if the child is stillborn or the father died before the birth, and apply by analogy after a miscarriage.",
+   "keywords": [
+    "totgeburt unterhalt",
+    "miscarriage support from father",
+    "fehlgeburt ansprüche mutter",
+    "stillbirth maintenance claim",
+    "1615n bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__1615n.html"
+  },
+  "one_parent_can_claim_child_support_where_child_lives": {
+   "area": "money",
+   "law": "§ 1629 Abs. 2 Satz 2 BGB",
+   "title": "With joint custody, the parent the child lives with can claim child support from the other",
+   "summary": "If parents share custody, the parent in whose care the child is can assert the child's maintenance claims against the other parent.",
+   "keywords": [
+    "gemeinsames sorgerecht kindesunterhalt einfordern",
+    "obhut unterhalt geltend machen",
+    "joint custody who can claim child support",
+    "parent child lives with claims maintenance",
+    "1629 abs 2 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__1629.html"
+  },
+  "bafoeg_payments_transfer_your_claim_against_parents_to_state": {
+   "area": "money",
+   "law": "§ 37 Abs. 1 BAföG",
+   "title": "If BAföG covers what your parents should pay, your claim against them passes to the state",
+   "summary": "If you have a maintenance claim against your parents for the BAföG period, it passes to the Land, including the right to information, up to the aid paid and only as far as parental income is counted against your need. This does not apply to aid paid as a bank loan under § 18c.",
+   "keywords": [
+    "anspruchsübergang bafög",
+    "state gets bafög money from parents",
+    "bafög office sues parents",
+    "unterhaltsanspruch geht auf das land",
+    "37 abs 1 bafög"
+   ],
+   "source": "https://www.gesetze-im-internet.de/baf_g/__37.html"
+  },
+  "bafoeg_parents_liable_for_past_only_from_knowledge_of_application": {
+   "area": "money",
+   "law": "§ 37 Abs. 4 BAföG",
+   "title": "BAföG office can charge parents for past periods only from certain points in time",
+   "summary": "The state can pursue parents for past periods only from when the civil-law conditions for maintenance were met, or from when they took part in the BAföG application or learned of it and were told when they can be held liable.",
+   "keywords": [
+    "eltern rückwirkend bafög amt",
+    "parents back pay after bafög application",
+    "inanspruchnahme eltern vergangenheit",
+    "when can bafög office charge parents",
+    "37 abs 4 bafög"
+   ],
+   "source": "https://www.gesetze-im-internet.de/baf_g/__37.html"
+  },
+  "bafoeg_transferred_claim_bears_six_percent_interest": {
+   "area": "money",
+   "law": "§ 37 Abs. 6 BAföG",
+   "title": "Parents who owe maintenance that passed to the BAföG office pay 6% interest",
+   "summary": "A maintenance claim that passed to the state under BAföG bears 6% interest from when it is due, but only from the start of the month after the BAföG office told the parents that it now holds the claim.",
+   "keywords": [
+    "zinsen übergegangener anspruch bafög",
+    "6 percent interest parents bafög office",
+    "verzinsung unterhalt bafög amt",
+    "interest on parents bafög debt",
+    "37 abs 6 bafög"
+   ],
+   "source": "https://www.gesetze-im-internet.de/baf_g/__37.html"
+  },
+  "deliberately_not_paying_maintenance_can_be_a_crime": {
+   "area": "money",
+   "law": "§ 170 Abs. 1 StGB",
+   "title": "Dodging a legal maintenance duty can be a criminal offence",
+   "summary": "Anyone who evades a legal maintenance obligation so that the dependant's basic needs are endangered, or would be without help from others, faces up to three years in prison or a fine.",
+   "keywords": [
+    "unterhaltspflichtverletzung",
+    "father refuses to pay child support crime",
+    "unterhaltsflucht strafbar",
+    "police report unpaid maintenance",
+    "170 stgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stgb/__170.html"
+  },
+  "advance_maintenance_from_state_shifts_claim_to_state": {
+   "area": "money",
+   "law": "§ 7 Abs. 1 und 2 UhVorschG",
+   "title": "If you get Unterhaltsvorschuss, the claim against the other parent passes to the state",
+   "summary": "Where the state pays advance maintenance, the child's claim against the parent living elsewhere passes to the Land up to the amount paid. For the past the parent can be pursued only from when the § 1613 BGB conditions were met or they knew of the application and were told they may have to repay.",
+   "keywords": [
+    "unterhaltsvorschuss rückforderung vater",
+    "state collects advance maintenance from parent",
+    "uhvorschg anspruchsübergang",
+    "my ex must repay unterhaltsvorschuss",
+    "7 uhvorschg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/uhvorschg/__7.html"
+  },
+  "court_interim_order_for_baby_support_before_birth": {
+   "area": "money",
+   "law": "§ 247 FamFG",
+   "title": "You can get an interim court order for maintenance even before the baby is born",
+   "summary": "Before the birth, the family court can order by interim order payment of the child's maintenance for the first three months and the mother's maintenance under § 1615l Abs. 1 BGB. The mother can apply for the child too, and deposit of the money before birth can be ordered.",
+   "keywords": [
+    "einstweilige anordnung vor der geburt",
+    "court order father to pay while still pregnant",
+    "secure baby maintenance during pregnancy",
+    "unterhalt vor geburt gericht",
+    "247 famfg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/famfg/__247.html"
+  },
+  "interim_support_order_possible_during_paternity_case": {
+   "area": "money",
+   "law": "§ 248 Abs. 1 und 5 FamFG",
+   "title": "During a paternity case the court can order interim maintenance from the alleged father",
+   "summary": "While proceedings to establish paternity are pending, an interim order can require a man who is not yet legally the father to pay maintenance for the child or mother. If the paternity application is withdrawn or finally rejected, the order ends and the applicant must compensate his damage from enforcement.",
+   "keywords": [
+    "unterhalt während vaterschaftsfeststellung",
+    "maintenance while paternity test case pending",
+    "alleged father interim payment",
+    "vaterschaftsverfahren einstweilige anordnung",
+    "248 famfg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/famfg/__248.html"
+  },
+  "simplified_procedure_for_minor_child_support_up_to_120_percent": {
+   "area": "money",
+   "law": "§ 249 FamFG",
+   "title": "Minor's child support can be fixed in a simplified court procedure up to 120% of the minimum",
+   "summary": "A minor who does not live with the liable parent can have maintenance set in a simplified procedure up to 1.2 times the minimum maintenance. It is not available if the court has already decided, a case is pending or an enforceable title exists.",
+   "keywords": [
+    "vereinfachtes unterhaltsverfahren",
+    "simplified child support procedure",
+    "child support without full lawsuit",
+    "1,2 faches mindestunterhalt",
+    "249 famfg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/famfg/__249.html"
+  },
+  "child_support_application_served_one_month_to_object": {
+   "area": "money",
+   "law": "§ 251 Abs. 1 FamFG",
+   "title": "Served with a simplified child support application? Object within one month",
+   "summary": "In the simplified procedure the court serves the application on the parent and warns that an order fixing maintenance can be issued and enforced if no objection is raised within one month. For service abroad, the court sets the period.",
+   "keywords": [
+    "unterhalt festsetzung einwendungen frist",
+    "court letter child support one month objection",
+    "vereinfachtes verfahren zustellung monat",
+    "served maintenance application deadline",
+    "251 famfg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/famfg/__251.html"
+  },
+  "objecting_you_cannot_pay_child_support_needs_income_proof": {
+   "area": "money",
+   "law": "§ 252 Abs. 2 und 4 FamFG",
+   "title": "Saying you cannot pay child support only counts with income disclosure and proof",
+   "summary": "In the simplified procedure, an objection of little or no ability to pay is admissible only if you disclose income and assets and prove income for the last twelve months. You must also state how much you are willing to pay and commit to it.",
+   "keywords": [
+    "einwendung leistungsunfähigkeit",
+    "i am a student and cannot pay child support objection",
+    "12 monate einkommen belegen unterhalt",
+    "unable to pay maintenance court objection",
+    "252 abs 4 famfg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/famfg/__252.html"
+  },
+  "court_can_get_income_data_from_employer_in_support_case": {
+   "area": "money",
+   "law": "§ 236 Abs. 1 und 2 FamFG",
+   "title": "In a maintenance case the court can get your parent's income details from the employer or tax office",
+   "summary": "If a party does not give the information the court required by the deadline, the court may ask employers, social benefit and pension bodies, insurers and tax offices for income information. It must do so if the conditions are met and the other side requests it.",
+   "keywords": [
+    "gericht auskunft arbeitgeber unterhalt",
+    "court asks employer for salary maintenance",
+    "finanzamt auskunft unterhaltsverfahren",
+    "parent refuses to disclose income in court",
+    "236 famfg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/famfg/__236.html"
+  },
+  "maintenance_judgment_can_be_changed_on_major_change": {
+   "area": "money",
+   "law": "§ 238 Abs. 1 bis 3 FamFG",
+   "title": "A court maintenance ruling can be changed if circumstances change substantially",
+   "summary": "A final maintenance decision ordering recurring future payments can be modified on application if the facts or law have changed significantly since the last hearing.",
+   "keywords": [
+    "abänderungsantrag unterhalt",
+    "change maintenance court order",
+    "wesentliche veränderung unterhaltstitel",
+    "increase maintenance after judgment",
+    "238 famfg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/famfg/__238.html"
+  },
+  "maintenance_reduction_not_backdated_more_than_one_year": {
+   "area": "money",
+   "law": "§ 238 Abs. 3 FamFG",
+   "title": "Lowering a court-ordered maintenance can reach back at most one year before filing",
+   "summary": "Changes to a maintenance ruling apply from when the application is served. An increase can also reach back as far as civil law allows back maintenance. A reduction can go back to the month after the other side was asked for information or a waiver, but not more than one year before filing.",
+   "keywords": [
+    "herabsetzung unterhalt rückwirkend",
+    "backdate reduction of maintenance",
+    "how far back can maintenance be lowered",
+    "abänderung ein jahr rückwirkend",
+    "238 abs 3 famfg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/famfg/__238.html"
+  },
+  "adult_child_maintenance_court_case_needs_a_lawyer": {
+   "area": "money",
+   "law": "§ 114 Abs. 1 und 4 FamFG",
+   "title": "A maintenance lawsuit in family court generally needs a lawyer, with exceptions such as interim orders",
+   "summary": "In independent family disputes such as maintenance cases, the parties must be represented by a lawyer before the family court. No lawyer is required for interim orders, for legal aid proceedings, or in maintenance matters for a party represented by the Jugendamt, for example as Beistand.",
+   "keywords": [
+    "anwaltszwang unterhalt",
+    "do i need a lawyer to sue my parents",
+    "family court maintenance lawyer required",
+    "unterhaltsklage ohne anwalt",
+    "114 famfg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/famfg/__114.html"
+  },
+  "jugendamt_advises_young_adults_up_to_21_on_maintenance": {
+   "area": "money",
+   "law": "§ 18 Abs. 4 SGB VIII",
+   "title": "Up to age 21 you can get Jugendamt advice and support to claim maintenance",
+   "summary": "Young adults up to age 21 are entitled to advice and support from youth welfare services when pursuing maintenance or maintenance-replacement claims.",
+   "keywords": [
+    "jugendamt beratung unterhalt volljährige",
+    "free help claiming maintenance from parents",
+    "youth office help under 21",
+    "unterhalt berechnen jugendamt bis 21",
+    "18 abs 4 sgb viii"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_8/__18.html"
+  },
+  "single_parent_can_get_jugendamt_help_with_maintenance_claims": {
+   "area": "money",
+   "law": "§ 18 Abs. 1 SGB VIII",
+   "title": "Single parents can get Jugendamt advice on child support and their own birth-related maintenance",
+   "summary": "Parents who care for a child alone are entitled to advice and support, including in claiming the child's maintenance and their own maintenance under § 1615l BGB.",
+   "keywords": [
+    "alleinerziehend jugendamt unterhalt beratung",
+    "single parent free advice child support",
+    "jugendamt hilfe betreuungsunterhalt",
+    "single student parent youth office",
+    "18 abs 1 sgb viii"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_8/__18.html"
+  },
+  "beistandschaft_free_jugendamt_assistant_collects_child_support": {
+   "area": "money",
+   "law": "§§ 1712, 1713, 1717 BGB",
+   "title": "A parent can ask the Jugendamt to act as assistant and pursue child support",
+   "summary": "On written application, the Jugendamt becomes the child's Beistand for establishing paternity, for pursuing maintenance claims, or both. A parent with sole custody can apply, or with joint custody the parent the child lives with. The child must be habitually resident in Germany.",
+   "keywords": [
+    "beistandschaft beantragen",
+    "jugendamt collects child support",
+    "beistand kindesunterhalt",
+    "youth office enforce maintenance for my child",
+    "1712 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__1712.html"
   }
  },
  "free_help": {
