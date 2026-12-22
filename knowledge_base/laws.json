@@ -6776,7 +6776,8 @@
     "schadensersatz diskriminierung",
     "refused service",
     "restaurant refused",
-    "disco entry"
+    "disco entry",
+    "club refused me entry"
    ],
    "source": "https://www.gesetze-im-internet.de/agg/__21.html"
   },
@@ -22927,7 +22928,8 @@
     "cannabis weitergeben verboten",
     "give cannabis to friend germany",
     "cannabis verkaufen strafbar",
-    "2 abs 1 kcang"
+    "2 abs 1 kcang",
+    "joint to my friend"
    ],
    "source": "https://www.gesetze-im-internet.de/kcang/__2.html"
   },
@@ -33240,7 +33242,8 @@
     "work permit germany employment agency consent",
     "zustimmung zur beschäftigung",
     "39 aufenthg",
-    "beschäftigungsverordnung zustimmung"
+    "beschäftigungsverordnung zustimmung",
+    "agency have to approve"
    ],
    "source": "https://www.gesetze-im-internet.de/aufenthg_2004/__39.html"
   },
@@ -44166,6 +44169,818 @@
     "art 83 abs 2 dsgvo"
    ],
    "source": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02016R0679-20160504"
+  },
+  "social_benefit_advance_payment_on_request_one_month": {
+   "area": "money",
+   "law": "§ 42 Abs. 1 SGB I",
+   "title": "Benefit owed but calculation takes long: you can demand an advance, paid within one month",
+   "summary": "If you are basically entitled to a social cash benefit but working out the amount will take a long time, the authority may pay an advance. If you ask for it, it must do so, and payment has to start at the latest one calendar month after your application arrives. The authority sets the amount; the advance is offset later and any excess must be repaid.",
+   "keywords": [
+    "social benefit advance payment",
+    "vorschuss sozialleistung beantragen",
+    "benefit calculation takes too long",
+    "advance while office calculates amount",
+    "42 sgb i"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_1/__42.html"
+  },
+  "social_benefit_provisional_payment_when_agencies_dispute": {
+   "area": "money",
+   "law": "§ 43 Abs. 1 SGB I",
+   "title": "Two social agencies argue over who must pay: the first one you asked can be made to pay provisionally",
+   "summary": "If you are owed a social benefit and the providers disagree about which of them is responsible, the one you approached first may pay provisionally. If you apply for this, it must pay, starting at the latest one calendar month after your application arrives.",
+   "keywords": [
+    "two agencies say not responsible for my benefit",
+    "vorläufige leistungen zuständigkeit streit",
+    "provisional social benefit",
+    "zuständigkeitsstreit sozialleistungsträger",
+    "43 sgb i"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_1/__43.html"
+  },
+  "social_benefit_late_payment_four_percent_interest": {
+   "area": "money",
+   "law": "§ 44 Abs. 1, 2 SGB I",
+   "title": "Social benefit paid very late: it earns 4 % interest, at the earliest six months after your full application",
+   "summary": "Social cash benefits that are paid late carry 4 % interest, starting once a full calendar month has passed after the month in which they fell due and running to the end of the month before payment. Interest starts at the earliest six calendar months after your complete application reaches the responsible agency; where no application is needed, one calendar month after the decision is announced.",
+   "keywords": [
+    "interest on late social benefit",
+    "nachzahlung sozialleistung zinsen",
+    "office paid my benefit months late interest",
+    "verzinsung sozialleistungen",
+    "44 sgb i"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_1/__44.html"
+  },
+  "social_benefit_claims_expire_after_four_years": {
+   "area": "money",
+   "law": "§ 45 Abs. 1 SGB I",
+   "title": "Unpaid social benefits: claims become time-barred four years after the year they arose",
+   "summary": "A claim to a social benefit expires (Verjährung) four years after the end of the calendar year in which it arose. Other rules can apply in particular benefit laws.",
+   "keywords": [
+    "old social benefit never paid",
+    "verjährung anspruch sozialleistungen",
+    "unpaid benefit from years ago",
+    "social benefit claim time barred after four years",
+    "45 sgb i"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_1/__45.html"
+  },
+  "social_application_or_objection_pauses_limitation": {
+   "area": "money",
+   "law": "§ 45 Abs. 3 SGB I",
+   "title": "A written benefit application or objection pauses the four-year limitation on your claim",
+   "summary": "Filing a written application for a social benefit, or a Widerspruch, suspends the limitation period for the claim. The suspension ends six months after the decision on it is announced.",
+   "keywords": [
+    "does applying stop the limitation period",
+    "hemmung der verjährung antrag widerspruch sozialrecht",
+    "limitation paused social benefit",
+    "benefit claim expiry while office decides",
+    "45 abs 3 sgb i"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_1/__45.html"
+  },
+  "social_benefit_waiver_can_be_revoked": {
+   "area": "money",
+   "law": "§ 46 SGB I",
+   "title": "You can waive a social benefit in writing, and take the waiver back for the future at any time",
+   "summary": "A claim to social benefits can be given up by written declaration to the authority, and you can revoke that waiver at any time with effect for the future. A waiver is invalid if it would burden other people or benefit providers or get around legal rules.",
+   "keywords": [
+    "waive social benefit",
+    "verzicht auf sozialleistungen widerrufen",
+    "give up my benefit claim",
+    "can i take back a benefit waiver",
+    "46 sgb i"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_1/__46.html"
+  },
+  "social_objection_one_month_three_abroad": {
+   "area": "money",
+   "law": "§ 84 Abs. 1 SGG",
+   "title": "Social benefit decision: file your Widerspruch within one month (three months if notified abroad)",
+   "summary": "Against a decision in social-law matters (for example from a Krankenkasse, pension insurer or the Jobcenter) the objection must reach the issuing authority within one month of notification, or three months if it was notified abroad. It must be in writing, in a permitted electronic form, or recorded orally at the authority.",
+   "keywords": [
+    "widerspruch sozialrecht frist ein monat",
+    "jobcenter bescheid widerspruch",
+    "krankenkasse bescheid widerspruch",
+    "widerspruchsfrist krankenkasse",
+    "84 sgg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgg/__84.html"
+  },
+  "social_objection_at_wrong_office_keeps_deadline": {
+   "area": "money",
+   "law": "§ 84 Abs. 2 SGG",
+   "title": "Sent your social-law objection to the wrong authority in Germany? The deadline is still met",
+   "summary": "For social-law objections, the deadline is also met if your Widerspruch reaches another domestic authority, a social insurance carrier or a German consulate in time. It must then be passed on without delay to the responsible body.",
+   "keywords": [
+    "objection sent to wrong office social law",
+    "widerspruch an falsche behörde sozialrecht",
+    "german consulate receives objection",
+    "social objection wrong office deadline",
+    "84 abs 2 sgg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgg/__84.html"
+  },
+  "social_court_lawsuit_one_month_after_objection_decision": {
+   "area": "money",
+   "law": "§ 87 SGG",
+   "title": "Objection rejected in a social-law case: you have one month to sue at the social court",
+   "summary": "A lawsuit at the social court must be filed within one month after notification; if there was an objection procedure, the month starts when the objection decision (Widerspruchsbescheid) is notified. If notified abroad, the period is three months.",
+   "keywords": [
+    "klage sozialgericht frist",
+    "take rejected objection to social court",
+    "widerspruchsbescheid sozialgericht klagefrist",
+    "social court lawsuit",
+    "87 sgg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgg/__87.html"
+  },
+  "social_hearing_before_adverse_decision": {
+   "area": "money",
+   "law": "§ 24 Abs. 1 SGB X",
+   "title": "Before a social authority cuts or claws back something, it must normally let you comment (Anhörung)",
+   "summary": "Before a social-law authority issues a decision that interferes with your rights, you must be given the chance to comment on the relevant facts. There are exceptions, for example urgent cases, adjusting income-dependent benefits to changed circumstances, enforcement measures, or set-offs under 70 euros.",
+   "keywords": [
+    "anhörung jobcenter before cutting benefit",
+    "anhörungsschreiben sozialleistung",
+    "comment before benefit is cut",
+    "reclaim benefit without asking me first",
+    "24 sgb x"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_10/__24.html"
+  },
+  "social_file_access_right_for_participants": {
+   "area": "money",
+   "law": "§ 25 Abs. 1, 5 SGB X",
+   "title": "You can inspect the social authority's file about your case and take copies",
+   "summary": "A social-law authority must let you inspect the files of your procedure as far as you need them to assert or defend your legal interests; draft decisions are excluded until the procedure ends. You may make notes or get copies, for which the authority can charge reasonable costs. Secrets of others can be withheld.",
+   "keywords": [
+    "akteneinsicht jobcenter",
+    "inspect my file at social office",
+    "copy of my benefit file",
+    "akteneinsicht sozialverfahren",
+    "25 sgb x"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_10/__25.html"
+  },
+  "social_review_request_for_final_wrong_decision": {
+   "area": "money",
+   "law": "§ 44 Abs. 1 SGB X",
+   "title": "Objection deadline missed on a wrong benefit refusal? The agency must still correct it (Überprüfung)",
+   "summary": "If a social agency applied the law wrongly or started from wrong facts and therefore withheld benefits or levied contributions, the decision must be withdrawn for the past, even after it has become final. This does not apply if it rested on information you deliberately gave wrongly or incompletely.",
+   "keywords": [
+    "überprüfungsantrag 44 sgb x",
+    "missed objection deadline wrong benefit decision",
+    "reopen final social benefit refusal",
+    "bestandskräftiger bescheid überprüfen",
+    "44 sgb x"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_10/__44.html"
+  },
+  "social_review_back_payment_limited_four_years": {
+   "area": "money",
+   "law": "§ 44 Abs. 4 SGB X",
+   "title": "Review of an old wrong decision: back payments go back at most four years",
+   "summary": "When a wrong social-law decision is withdrawn for the past, benefits are paid for at most four years. The period is counted from the start of the calendar year in which it is withdrawn, or in which you applied for the review. Some benefit laws set shorter periods.",
+   "keywords": [
+    "überprüfungsantrag nachzahlung wie weit zurück",
+    "back payment after review how far back",
+    "four year limit review social decision",
+    "rückwirkende nachzahlung sozialleistung",
+    "44 abs 4 sgb x"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_10/__44.html"
+  },
+  "social_wrong_grant_protected_if_money_spent_in_good_faith": {
+   "area": "money",
+   "law": "§ 45 Abs. 2 SGB X",
+   "title": "Agency granted a benefit by mistake and you spent it in good faith: it usually cannot be withdrawn",
+   "summary": "A wrongly granted benefit may not be withdrawn as far as you relied on it and that reliance deserves protection, which is usually the case if you have used up the money or made arrangements you cannot undo. No protection applies if you caused it by deception, gave wrong or incomplete information intentionally or with gross negligence, or knew (or grossly negligently did not know) it was wrong.",
+   "keywords": [
+    "vertrauensschutz sozialleistung",
+    "office mistake benefit already spent",
+    "benefit granted by mistake do i have to pay back",
+    "rücknahme bewilligungsbescheid vertrauen",
+    "45 sgb x"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_10/__45.html"
+  },
+  "social_retroactive_withdrawal_only_within_one_year_of_knowledge": {
+   "area": "money",
+   "law": "§ 45 Abs. 4 SGB X",
+   "title": "A social authority can withdraw a wrong grant for the past only within one year of learning the facts",
+   "summary": "A wrongly granted benefit can be withdrawn for the past only if you obtained it by deception, threat or bribery, it rests on materially wrong or incomplete information you gave intentionally or with gross negligence, you knew (or grossly negligently did not know) it was wrong, or there are grounds for reopening the case under § 580 ZPO. The authority must then act within one year of learning the facts that justify the retroactive withdrawal.",
+   "keywords": [
+    "one year deadline rücknahme sozialbescheid",
+    "withdraw benefit grant retroactively",
+    "jahresfrist 45 sgb x",
+    "retroactive withdrawal of benefit",
+    "45 abs 4 sgb x"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_10/__45.html"
+  },
+  "social_revocation_for_changed_circumstances_future": {
+   "area": "money",
+   "law": "§ 48 Abs. 1 Satz 1 SGB X",
+   "title": "Your situation changes substantially after a continuing benefit was granted: the decision must be changed for the future",
+   "summary": "If the facts or the law that a continuing social-law decision (such as an ongoing benefit) was based on change substantially, the authority must cancel it for the future to that extent.",
+   "keywords": [
+    "ongoing social benefit changed circumstances",
+    "aufhebung dauerverwaltungsakt sozialrecht",
+    "benefit decision cancelled because situation changed",
+    "aufhebungsbescheid sozialleistung",
+    "48 sgb x"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_10/__48.html"
+  },
+  "social_backdated_revocation_if_change_not_reported_or_income_gained": {
+   "area": "money",
+   "law": "§ 48 Abs. 1 Satz 2 SGB X",
+   "title": "Unreported change or new income: an ongoing benefit can be cancelled back to the date of the change",
+   "summary": "An ongoing benefit decision should be cancelled retroactively to the date of the change if you intentionally or grossly negligently failed to report a change against you that you had to report, if you received income or assets that would have removed or reduced the claim, or if you knew (or with particularly gross negligence did not know) the claim had lapsed. A change in your favour also applies from that date.",
+   "keywords": [
+    "forgot to report new job to benefit office",
+    "rückwirkende aufhebung einkommen nicht gemeldet",
+    "backdated cancellation of benefit",
+    "mitteilungspflicht verletzt rückforderung",
+    "48 abs 1 satz 2 sgb x"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_10/__48.html"
+  },
+  "social_lawful_grant_revocation_future_only_if_reserved_or_condition": {
+   "area": "money",
+   "law": "§ 47 Abs. 1 SGB X",
+   "title": "A correct benefit decision can only be revoked on specific grounds",
+   "summary": "A lawful decision granting you something can be revoked for the future if a law permits it, the decision itself reserved revocation, or you did not meet an attached condition (Auflage) or not in time. A grant of money or benefits in kind for a specific purpose can also be revoked for the past if it is not used, or not used promptly, for that purpose or a condition is not met, subject to protection of legitimate reliance. Changed circumstances are governed separately.",
+   "keywords": [
+    "widerrufsvorbehalt sozialbescheid",
+    "widerruf rechtmäßiger bewilligungsbescheid",
+    "condition attached to social benefit not met",
+    "auflage nicht erfüllt sozialleistung",
+    "47 sgb x"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_10/__47.html"
+  },
+  "social_repayment_after_revocation_and_services_in_money": {
+   "area": "money",
+   "law": "§ 50 Abs. 1, 3 SGB X",
+   "title": "After a benefit decision is cancelled you must repay what you got, set out in a written decision",
+   "summary": "Once a granting decision has been cancelled, benefits already provided have to be repaid; services and benefits in kind are repaid in money. The amount must be set by a written administrative decision (which you can challenge), ideally together with the cancellation.",
+   "keywords": [
+    "erstattungsbescheid sozialleistung",
+    "pay back benefit after cancellation",
+    "rückforderung bescheid schriftlich",
+    "social office demands repayment",
+    "50 abs 1 sgb x"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_10/__50.html"
+  },
+  "social_objection_costs_reimbursed_if_successful": {
+   "area": "money",
+   "law": "§ 63 Abs. 1, 2 SGB X",
+   "title": "Your social-law objection succeeds: the agency must reimburse your necessary costs, including a lawyer if needed",
+   "summary": "If your Widerspruch is successful, the authority's body must reimburse the costs that were necessary to pursue it. Fees of a lawyer or other representative are reimbursed if using one was necessary. Costs caused by your own fault are not covered.",
+   "keywords": [
+    "successful objection lawyer costs reimbursed",
+    "widerspruch erfolgreich anwaltskosten erstattung",
+    "who pays lawyer for objection social law",
+    "kostenerstattung vorverfahren",
+    "63 sgb x"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_10/__63.html"
+  },
+  "social_administrative_procedure_is_free_of_charge": {
+   "area": "money",
+   "law": "§ 64 Abs. 1 SGB X",
+   "title": "Social authority procedures are free: no fees for applications or objections before the authority",
+   "summary": "No fees or expenses are charged for procedures before social-law authorities under SGB X. One narrow exception concerns certain information requests to pension insurers.",
+   "keywords": [
+    "fees for social benefit application",
+    "kostenfreiheit sozialverwaltungsverfahren",
+    "does it cost money to apply for social benefit",
+    "objection fee social office",
+    "64 sgb x"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_10/__64.html"
+  },
+  "social_authorised_representative_and_companion": {
+   "area": "money",
+   "law": "§ 13 SGB X",
+   "title": "You may bring a representative or a companion (Beistand) to deal with a social authority",
+   "summary": "In a social-law procedure you can authorise someone to act for you; the authority may ask for written proof and must then turn to that person, although it may still contact you directly where you are obliged to cooperate. You can also attend meetings with a companion, whose statements count as yours unless you object immediately. Representatives can be rejected in certain cases, such as unauthorised legal services.",
+   "keywords": [
+    "bring a friend to jobcenter appointment",
+    "beistand mitnehmen behörde sozialrecht",
+    "authorise someone to deal with social office",
+    "vollmacht sozialverfahren",
+    "13 sgb x"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_10/__13.html"
+  },
+  "social_foreign_language_application_translation_and_deadlines": {
+   "area": "money",
+   "law": "§ 19 Abs. 2, 4 SGB X",
+   "title": "Writing to a social authority in another language: it may want a translation, and your deadline can still count",
+   "summary": "The official language is German. If you submit a request or document in another language that the authority cannot understand, it should ask for a translation within a set time. A filing meant to meet a deadline counts from the day it arrived if the authority can understand it or you supply the translation in time; otherwise only from when the translation arrives.",
+   "keywords": [
+    "english documents social office",
+    "amtssprache deutsch sozialverfahren",
+    "translation of documents for benefit office",
+    "foreign language filing social benefit",
+    "19 sgb x"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_10/__19.html"
+  },
+  "social_missed_statutory_deadline_reinstatement_two_weeks": {
+   "area": "money",
+   "law": "§ 27 SGB X",
+   "title": "Late with a social authority through no fault of yours? Apply within two weeks to be reinstated",
+   "summary": "If you could not meet a statutory deadline in a procedure before a social agency without fault (a representative's fault counts as yours), you can be reinstated. You must apply within two weeks after the obstacle ends and do the missed act in that time. More than one year after the missed deadline ended this is no longer possible, except in cases of force majeure. It is not available where a law excludes it.",
+   "keywords": [
+    "wiedereinsetzung 27 sgb x",
+    "missed social office deadline because i was ill",
+    "social benefit office late in hospital",
+    "two weeks reinstatement social procedure",
+    "27 sgb x"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_10/__27.html"
+  },
+  "social_decision_must_give_reasons": {
+   "area": "money",
+   "law": "§ 35 Abs. 1 SGB X",
+   "title": "A written social-law decision must explain the main facts and legal grounds",
+   "summary": "Written or electronic decisions of social-law authorities must state the essential factual and legal reasons; discretionary decisions must also show what the authority considered. There are exceptions, for example when your application is simply granted.",
+   "keywords": [
+    "begründungspflicht sozialbescheid",
+    "decision without explanation from office",
+    "office refused without reasons",
+    "ermessen begründung bescheid",
+    "35 abs 1 sgb x"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_10/__35.html"
+  },
+  "social_decision_by_post_deemed_received_fourth_day": {
+   "area": "money",
+   "law": "§ 37 Abs. 2 SGB X",
+   "title": "Social-law decision sent by post in Germany counts as received on the fourth day after posting",
+   "summary": "A written decision posted within Germany is deemed notified on the fourth day after it was posted, which starts your objection period. This does not apply if it did not arrive or arrived later; in case of doubt the authority has to prove that and when it arrived.",
+   "keywords": [
+    "bescheid per post vierter tag",
+    "when does objection period start for posted letter",
+    "social letter arrived late",
+    "bekanntgabefiktion sozialbescheid post",
+    "37 abs 2 sgb x"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_10/__37.html"
+  },
+  "social_obvious_errors_in_decision_corrected": {
+   "area": "money",
+   "law": "§ 38 SGB X",
+   "title": "Typo or calculation error in a social-law decision: you can insist it is corrected",
+   "summary": "The authority can correct spelling mistakes, calculation errors and similar obvious errors in a decision at any time. If you have a legitimate interest, it has to correct them.",
+   "keywords": [
+    "calculation error in benefit decision",
+    "rechenfehler bescheid berichtigen",
+    "typo in social decision",
+    "offenbare unrichtigkeit sozialverwaltung",
+    "38 sgb x"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_10/__38.html"
+  },
+  "social_missing_hearing_or_reasons_excuses_missed_objection": {
+   "area": "money",
+   "law": "§ 41 Abs. 3 SGB X",
+   "title": "Social decision without reasons or hearing made you miss the Widerspruch: that is not held against you",
+   "summary": "If a required statement of reasons or hearing was missing and that is why you did not challenge the decision in time, missing the deadline counts as without fault. The reinstatement period starts once the missing step has been made up.",
+   "keywords": [
+    "never heard me missed widerspruch",
+    "anhörung fehlt widerspruchsfrist sozialrecht",
+    "41 abs 3 sgb x",
+    "sozialbescheid ohne begründung frist verpasst",
+    "skipped hearing sgb x reinstatement"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_10/__41.html"
+  },
+  "social_court_one_year_if_appeal_instructions_missing_or_wrong": {
+   "area": "money",
+   "law": "§ 66 SGG",
+   "title": "Social-law decision without correct appeal instructions: you generally have one year to challenge it",
+   "summary": "The deadline for a legal remedy in social-law matters only starts once you have been told in writing or electronically which remedy to use, where and by when. If that information is missing or wrong, the remedy is generally possible for one year from service or notification, with exceptions such as force majeure.",
+   "keywords": [
+    "rechtsbehelfsbelehrung fehlt sozialrecht ein jahr",
+    "no appeal instructions on social decision",
+    "wrong rechtsbehelfsbelehrung krankenkasse",
+    "one year to object social law",
+    "66 sgg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgg/__66.html"
+  },
+  "social_court_reinstatement_one_month": {
+   "area": "money",
+   "law": "§ 67 SGG",
+   "title": "Late for the Sozialgericht through no fault of yours? Ask for reinstatement within one month",
+   "summary": "If you could not keep a statutory procedural deadline under the Social Courts Act through no fault of your own, you can apply for reinstatement within one month after the obstacle ends, give credible reasons and do the missed step. More than one year after the missed deadline ended this is no longer possible, unless force majeure prevented you from applying in time.",
+   "keywords": [
+    "wiedereinsetzung sozialgericht",
+    "missed social court deadline",
+    "klagefrist sozialgericht krankheit",
+    "reinstatement one month social court",
+    "67 sgg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgg/__67.html"
+  },
+  "social_court_you_can_represent_yourself": {
+   "area": "money",
+   "law": "§ 73 Abs. 1, 2 SGG",
+   "title": "You can run your own case at the social court without a lawyer",
+   "summary": "Before the social court and the regional social court you may conduct the case yourself. You can also be represented by a lawyer or certain others, for example adult family members acting without pay or your trade union. Before the Federal Social Court representation is compulsory.",
+   "keywords": [
+    "do i need a lawyer at the social court",
+    "sozialgericht ohne anwalt",
+    "family member represent me in social court",
+    "anwaltszwang sozialgericht",
+    "73 sgg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgg/__73.html"
+  },
+  "social_objection_suspends_effect_as_a_rule": {
+   "area": "money",
+   "law": "§ 86a Abs. 1 SGG",
+   "title": "In social law, a Widerspruch or lawsuit normally puts the decision on hold (with big exceptions)",
+   "summary": "In social-law matters a Widerspruch or a lawsuit to annul a decision generally has suspensive effect, so the decision does not take effect against you meanwhile. Important exceptions apply, for example contribution demands, some cuts to ongoing benefits, cases set by federal law and ordered immediate enforcement.",
+   "keywords": [
+    "widerspruch sozialrecht aufschiebende wirkung",
+    "social insurance decision on hold",
+    "social law suspensive effect",
+    "sozialbescheid vollzug während widerspruch",
+    "86a sgg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgg/__86a.html"
+  },
+  "social_no_suspensive_effect_for_contribution_demands": {
+   "area": "money",
+   "law": "§ 86a Abs. 2 Nr. 1, Abs. 3 SGG",
+   "title": "Objecting to a social insurance contribution demand does not stop it, but you can ask for suspension",
+   "summary": "A Widerspruch against decisions on insurance or contribution obligations and demands for contributions has no suspensive effect. The authority can suspend enforcement, and should do so if there are serious doubts about lawfulness or enforcement would cause unfair hardship.",
+   "keywords": [
+    "contribution demand objection still have to pay",
+    "krankenkasse beitragsbescheid aufschiebende wirkung",
+    "aussetzung der vollziehung beiträge",
+    "health contribution back payment objection",
+    "86a abs 2 sgg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgg/__86a.html"
+  },
+  "social_court_urgent_interim_order": {
+   "area": "money",
+   "law": "§ 86b Abs. 2, 3 SGG",
+   "title": "Urgently need a social benefit? The social court can issue an interim order, even before you sue",
+   "summary": "Where the matter is not one of suspending or enforcing an existing decision (for example when a benefit has been refused), the social court can on application make an interim order if a change in the situation could frustrate or seriously hinder your right, or to avert significant disadvantages through a provisional arrangement. The application is allowed even before a lawsuit is filed.",
+   "keywords": [
+    "urgent application social court benefit",
+    "einstweilige anordnung sozialgericht",
+    "eilantrag sozialleistung",
+    "benefit refused and no money urgent court",
+    "86b sgg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgg/__86b.html"
+  },
+  "social_court_inaction_lawsuit_after_six_months": {
+   "area": "money",
+   "law": "§ 88 Abs. 1 SGG",
+   "title": "Social authority has not decided your application after six months: you can sue for inaction",
+   "summary": "If your application for a social-law decision has not been decided on the merits within a reasonable time without sufficient reason, you can sue at the social court once six months have passed since the application. If there is a good reason for the delay, the court pauses the case for a set time.",
+   "keywords": [
+    "untätigkeitsklage sozialgericht sechs monate",
+    "office has not decided my application for months",
+    "sue for delay social benefit",
+    "no decision on application social court",
+    "88 sgg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgg/__88.html"
+  },
+  "social_court_inaction_lawsuit_objection_three_months": {
+   "area": "money",
+   "law": "§ 88 Abs. 2 SGG",
+   "title": "Social law: Widerspruch unanswered for three months? You can sue for inaction",
+   "summary": "If your Widerspruch has not been decided without sufficient reason, you can bring an action for inaction at the social court after three months.",
+   "keywords": [
+    "widerspruch sozialrecht keine antwort drei monate",
+    "social widerspruch not answered three months",
+    "untätigkeitsklage widerspruch",
+    "krankenkasse ignores my widerspruch",
+    "88 abs 2 sgg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgg/__88.html"
+  },
+  "social_duty_to_report_changes_without_delay": {
+   "area": "money",
+   "law": "§ 60 Abs. 1 Satz 1 Nr. 2 SGB I",
+   "title": "Getting or applying for a social benefit: report relevant changes without delay",
+   "summary": "Anyone who applies for or receives a social benefit must report without undue delay any change in circumstances that matter for the benefit, or that they made statements about in connection with it. The same duty applies to someone who has to repay a benefit.",
+   "keywords": [
+    "report change of circumstances benefit",
+    "änderungsmitteilung sozialleistung unverzüglich",
+    "do i have to tell the benefit office i moved",
+    "mitwirkungspflicht änderungen melden",
+    "report changes without delay sgb i",
+    "60 sgb i"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_1/__60.html"
+  },
+  "social_provide_facts_and_proof_on_request": {
+   "area": "money",
+   "law": "§ 60 Abs. 1 Satz 1 Nr. 1 und 3 SGB I",
+   "title": "Applying for a social benefit: you must give all relevant facts and submit proof when asked",
+   "summary": "Applicants and recipients must state all facts relevant to the benefit, name their evidence and, on request, submit documents or agree to their submission. On request they must also consent to third parties providing the necessary information.",
+   "keywords": [
+    "benefit office asks for documents",
+    "nachweise vorlegen sozialleistung",
+    "consent for third party information benefit",
+    "angabe von tatsachen antrag",
+    "submit proof for benefit application",
+    "60 abs 1 sgb i"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_1/__60.html"
+  },
+  "social_cooperation_limits_office_can_get_it_easier": {
+   "area": "money",
+   "law": "§ 65 Abs. 1 SGB I",
+   "title": "Cooperation duties have limits: not if disproportionate, unreasonable, or the office can find out more easily",
+   "summary": "You do not have to cooperate where the effort is out of proportion to the benefit, where it cannot reasonably be expected of you for an important reason, or where the benefit office can get the information itself with less effort than you.",
+   "keywords": [
+    "limits of mitwirkungspflicht",
+    "grenzen der mitwirkung sozialleistung",
+    "office can get the information itself",
+    "unreasonable document request benefit",
+    "65 abs 1 sgb i"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_1/__65.html"
+  },
+  "social_no_duty_to_incriminate_yourself_or_relatives": {
+   "area": "money",
+   "law": "§ 65 Abs. 3 SGB I",
+   "title": "You may withhold information that would expose you or close relatives to prosecution",
+   "summary": "In cooperating with a benefit office you may refuse information that would put you, or close relatives as defined for court witnesses, at risk of being prosecuted for a crime or administrative offence. This does not guarantee the benefit will still be granted.",
+   "keywords": [
+    "self incrimination benefit questions",
+    "auskunft verweigern sozialleistung straftat",
+    "refuse to answer because of prosecution risk",
+    "angehörige belasten mitwirkung",
+    "65 abs 3 sgb i"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_1/__65.html"
+  },
+  "social_may_refuse_risky_or_painful_examination": {
+   "area": "money",
+   "law": "§ 65 Abs. 2 SGB I",
+   "title": "Benefit medical checks or treatment: you may refuse risky, very painful or seriously invasive ones",
+   "summary": "Treatments and examinations requested in connection with a social benefit may be refused if harm to life or health cannot be ruled out with high probability, if they involve considerable pain, or if they are a significant intrusion into your physical integrity.",
+   "keywords": [
+    "refuse medical examination for social benefit",
+    "ärztliche untersuchung ablehnen sozialleistung",
+    "painful examination benefit claim",
+    "gutachten körperliche unversehrtheit mitwirkung",
+    "65 abs 2 sgb i"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_1/__65.html"
+  },
+  "social_travel_costs_for_requested_appearance_or_examination": {
+   "area": "money",
+   "law": "§ 65a SGB I",
+   "title": "Asked to appear or be examined for a benefit? You can apply to get your expenses and lost pay back",
+   "summary": "If you follow a benefit office's request to appear in person or be examined, you can apply for reasonable reimbursement of necessary expenses and lost earnings. For a mere personal appearance, reimbursement should only be given in hardship cases.",
+   "keywords": [
+    "travel costs for benefit office appointment",
+    "fahrtkosten untersuchung sozialleistung erstattung",
+    "lost wages medical examination benefit",
+    "aufwendungsersatz mitwirkung",
+    "65a sgb i"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_1/__65a.html"
+  },
+  "social_benefit_cut_needs_prior_written_warning_and_deadline": {
+   "area": "money",
+   "law": "§ 66 Abs. 3 SGB I",
+   "title": "No benefit refusal for non-cooperation without a written warning and a reasonable deadline first",
+   "summary": "A benefit may only be refused or withdrawn for lack of cooperation after you have been told in writing about this consequence and have not cooperated within a reasonable deadline set for you.",
+   "keywords": [
+    "written warning before benefit stopped",
+    "schriftlicher hinweis mitwirkung frist",
+    "benefit stopped without warning",
+    "versagungsbescheid ohne fristsetzung",
+    "nobody warned me in writing benefit",
+    "66 abs 3 sgb i"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_1/__66.html"
+  },
+  "social_late_cooperation_benefit_can_be_paid_afterwards": {
+   "area": "money",
+   "law": "§ 67 SGB I",
+   "title": "Refused for not cooperating? If you cooperate later, the withheld benefit can still be paid",
+   "summary": "If you make up the cooperation later and the conditions for the benefit are met, the benefit office may afterwards pay all or part of what it refused or withdrew. This is at its discretion.",
+   "keywords": [
+    "submit documents late after benefit refused",
+    "nachholung der mitwirkung",
+    "versagte leistung nachzahlen",
+    "hand in missing papers afterwards benefit",
+    "67 sgb i"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_1/__67.html"
+  },
+  "social_setoff_limited_to_half_and_not_into_neediness": {
+   "area": "money",
+   "law": "§ 51 Abs. 2 SGB I",
+   "title": "Repaying a benefit by deduction: at most half of an ongoing benefit, and not if it makes you needy",
+   "summary": "Claims to get back wrongly paid benefits, and contribution claims, can be offset against ongoing cash benefits up to half of them. This is not allowed if you prove it would make you need social assistance (SGB XII) or basic income support (SGB II).",
+   "keywords": [
+    "office deducts old debt from my benefit",
+    "aufrechnung sozialleistung hälfte",
+    "overpayment deducted from monthly benefit",
+    "verrechnung rückforderung hilfebedürftig",
+    "51 sgb i"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_1/__51.html"
+  },
+  "social_applications_from_age_fifteen": {
+   "area": "money",
+   "law": "§ 36 Abs. 1, 2 SGB I",
+   "title": "Social benefits: from age fifteen you can apply for and receive them yourself",
+   "summary": "Anyone who has turned 15 can file and pursue applications for social benefits and receive them; the office should inform the legal representative. The representative can restrict this in writing, and withdrawing applications, waiving benefits or taking loans needs their consent.",
+   "keywords": [
+    "sozialleistungen beantragen ab 15",
+    "apply for social benefits as a teenager",
+    "social benefit application without parents",
+    "handlungsfähigkeit sozialrecht",
+    "36 sgb i"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_1/__36.html"
+  },
+  "berlin_student_violence_disciplinary_offence": {
+   "area": "exams",
+   "law": "§ 16 Abs. 1 Satz 1 Nr. 1 BerlHG",
+   "title": "Berlin: using or threatening violence against a university member can lead to disciplinary measures",
+   "summary": "In Berlin, a student commits a disciplinary offence if, in a matter connected to the university, they considerably impair a university member in exercising their rights and duties by using physical violence, calling for it or threatening it. Honorary members, certain university affiliates (§ 43 Abs. 5) and people attending the university's public events are protected in the same way.",
+   "keywords": [
+    "berlin university violence disciplinary offence",
+    "threaten violence at university berlin",
+    "ordnungsverstoß gewalt hochschule berlin",
+    "drohung mit gewalt studierende berlin",
+    "16 abs 1 nr 1 berlhg"
+   ],
+   "source": "https://www.berlin.de/sen/justiz/service/gesetze-und-verordnungen/2024/ausgabe-nr-28-vom-2072024-s-457-484.pdf#page=5",
+   "region": "Berlin"
+  },
+  "berlin_sexual_harassment_disciplinary_offence": {
+   "area": "exams",
+   "law": "§ 16 Abs. 1 Satz 1 Nr. 4 BerlHG",
+   "title": "Berlin: a student who sexually harasses someone can face university disciplinary measures",
+   "summary": "Under Berlin university law it is a disciplinary offence if a student, in a matter connected to the university, intentionally violates another person's dignity through sexual harassment (as defined in § 4 Abs. 4 of the Berlin anti-discrimination law, LADG) and thereby considerably impairs a university member in exercising their rights and duties. Honorary members, certain university affiliates (§ 43 Abs. 5) and people attending the university's public events are protected in the same way.",
+   "keywords": [
+    "berlin sexual harassment by fellow student",
+    "university discipline for sexual harassment berlin",
+    "sexuelle belästigung studierende berlin hochschule",
+    "ordnungsmaßnahme belästigung berlin",
+    "16 abs 1 nr 4 berlhg"
+   ],
+   "source": "https://www.berlin.de/sen/justiz/service/gesetze-und-verordnungen/2024/ausgabe-nr-28-vom-2072024-s-457-484.pdf#page=5",
+   "region": "Berlin"
+  },
+  "berlin_discriminatory_humiliation_disciplinary_offence": {
+   "area": "exams",
+   "law": "§ 16 Abs. 1 Satz 1 Nr. 5 BerlHG",
+   "title": "Berlin: discriminatory insults or intimidation by a student can be a disciplinary offence",
+   "summary": "In Berlin it is a disciplinary offence if a student, in a matter connected to the university, acts with the aim or effect of violating a university member's dignity for a ground listed in § 2 of the Berlin anti-discrimination law (LADG), thereby creating an environment marked by intimidation, hostility, degradation, debasement or insults, so that the member's studies or other activity are threatened with being hindered. Honorary members, certain university affiliates (§ 43 Abs. 5) and people attending the university's public events are protected in the same way.",
+   "keywords": [
+    "berlin discriminatory insults by student",
+    "racist abuse fellow student berlin university",
+    "diskriminierende beleidigung studierende berlin",
+    "anfeindung hochschule ordnungsverstoß berlin",
+    "16 abs 1 nr 5 berlhg"
+   ],
+   "source": "https://www.berlin.de/sen/justiz/service/gesetze-und-verordnungen/2024/ausgabe-nr-28-vom-2072024-s-457-484.pdf#page=5",
+   "region": "Berlin"
+  },
+  "berlin_crimes_against_members_or_using_facilities": {
+   "area": "exams",
+   "law": "§ 16 Abs. 1 Satz 1 Nr. 2 und 3 BerlHG",
+   "title": "Berlin: certain crimes connected to the university are also disciplinary offences",
+   "summary": "A Berlin student commits a disciplinary offence if, in a matter connected to the university, they are finally convicted of an intentional crime against a university member and the nature of the crime threatens to hinder that member's studies or other activity. It is also an offence to use, or try to use, university facilities for intentional crimes that cause the university considerable damage.",
+   "keywords": [
+    "berlin student convicted of crime university discipline",
+    "using university facilities for a crime berlin",
+    "straftat gegen hochschulmitglied berlin",
+    "hochschuleinrichtungen für straftaten nutzen",
+    "16 abs 1 nr 2 berlhg"
+   ],
+   "source": "https://www.berlin.de/sen/justiz/service/gesetze-und-verordnungen/2024/ausgabe-nr-28-vom-2072024-s-457-484.pdf#page=5",
+   "region": "Berlin"
+  },
+  "berlin_five_disciplinary_measures": {
+   "area": "exams",
+   "law": "§ 16 Abs. 2 BerlHG",
+   "title": "Berlin: university penalties range from a reprimand to exmatriculation and must be proportionate",
+   "summary": "Berlin universities may respond to a student's disciplinary offence under § 16 Abs. 1 with a reprimand, a threat of exmatriculation, exclusion from certain facilities (including their digital infrastructure), exclusion from individual courses for up to one semester, or exmatriculation. Proportionality must be observed. The first four measures can be combined. Exmatriculation has limits: for offences under Nr. 1 to 4 it requires a final criminal conviction, and for discrimination offences under Nr. 5 neither exmatriculation nor the threat of it is allowed.",
+   "keywords": [
+    "berlin university disciplinary measures list",
+    "possible penalties for student misconduct berlin",
+    "ordnungsmaßnahmen berlin hochschule",
+    "rüge androhung der exmatrikulation berlin",
+    "16 abs 2 berlhg"
+   ],
+   "source": "https://www.berlin.de/sen/justiz/service/gesetze-und-verordnungen/2024/ausgabe-nr-28-vom-2072024-s-457-484.pdf#page=5",
+   "region": "Berlin"
+  },
+  "berlin_course_exclusion_max_one_semester": {
+   "area": "exams",
+   "law": "§ 16 Abs. 2 Satz 2 Nr. 4 BerlHG",
+   "title": "Berlin: a disciplinary ban from individual courses can last at most one semester",
+   "summary": "As a disciplinary measure, a Berlin university may exclude a student from individual courses (Lehrveranstaltungen) for no longer than one semester. The measure must be proportionate and requires a disciplinary offence listed in § 16 Abs. 1.",
+   "keywords": [
+    "banned from a course berlin university",
+    "excluded from seminar as punishment berlin",
+    "ausschluss von lehrveranstaltungen berlin",
+    "lehrveranstaltung ausschluss ein semester",
+    "16 abs 2 nr 4 berlhg"
+   ],
+   "source": "https://www.berlin.de/sen/justiz/service/gesetze-und-verordnungen/2024/ausgabe-nr-28-vom-2072024-s-457-484.pdf#page=5",
+   "region": "Berlin"
+  },
+  "berlin_exmatriculation_needs_criminal_conviction": {
+   "area": "exams",
+   "law": "§ 16 Abs. 2 Satz 4 BerlHG",
+   "title": "Berlin: exmatriculation for violence, harassment or crimes needs a final criminal conviction",
+   "summary": "For offences under § 16 Abs. 1 Satz 1 Nr. 1 to 4 (violence, certain crimes against members or using university facilities for crimes, and sexual harassment), a Berlin university may exmatriculate a student as a disciplinary measure only on the basis of a final criminal conviction. This particular condition applies to exmatriculation; note that the offence in Nr. 2 (crime against a member) itself already requires a final conviction.",
+   "keywords": [
+    "expelled without criminal conviction berlin",
+    "disciplinary expulsion requires final conviction",
+    "exmatrikulation rechtskräftige verurteilung berlin",
+    "zwangsexmatrikulation straftat berlin",
+    "16 abs 2 satz 4 berlhg"
+   ],
+   "source": "https://www.berlin.de/sen/justiz/service/gesetze-und-verordnungen/2024/ausgabe-nr-28-vom-2072024-s-457-484.pdf#page=5",
+   "region": "Berlin"
+  },
+  "berlin_no_expulsion_for_nr5_discrimination": {
+   "area": "exams",
+   "law": "§ 16 Abs. 2 Satz 5 BerlHG",
+   "title": "Berlin: for discriminatory insults under Nr. 5 there is no exmatriculation or threat of it",
+   "summary": "For the offence of violating someone's dignity on discriminatory grounds (§ 16 Abs. 1 Satz 1 Nr. 5 BerlHG), neither exmatriculation nor a threat of exmatriculation is allowed. A reprimand, exclusion from facilities or exclusion from individual courses remain possible.",
+   "keywords": [
+    "can a student be expelled for discriminatory insults berlin",
+    "no expulsion for discrimination offence berlin",
+    "exmatrikulation wegen diskriminierung berlin",
+    "androhung ausgeschlossen nummer 5",
+    "16 abs 2 satz 5 berlhg"
+   ],
+   "source": "https://www.berlin.de/sen/justiz/service/gesetze-und-verordnungen/2024/ausgabe-nr-28-vom-2072024-s-457-484.pdf#page=5",
+   "region": "Berlin"
+  },
+  "berlin_disciplinary_formal_procedure_appeal_info": {
+   "area": "exams",
+   "law": "§ 16 Abs. 3 BerlHG",
+   "title": "Berlin: disciplinary measures need a formal procedure and a decision with appeal instructions",
+   "summary": "Berlin universities must decide on disciplinary measures against students in a formal administrative procedure, and the final decision must include instructions on legal remedies. Each university also adopts its own statute on the disciplinary procedure.",
+   "keywords": [
+    "berlin disciplinary procedure student rights",
+    "appeal disciplinary decision berlin university",
+    "förmliches verfahren ordnungsmaßnahme berlin",
+    "rechtsbehelfsbelehrung ordnungsbescheid hochschule",
+    "16 abs 3 berlhg"
+   ],
+   "source": "https://www.berlin.de/sen/justiz/service/gesetze-und-verordnungen/2024/ausgabe-nr-28-vom-2072024-s-457-484.pdf#page=5",
+   "region": "Berlin"
+  },
+  "berlin_reenrolment_ban_two_years": {
+   "area": "exams",
+   "law": "§ 16 Abs. 4 BerlHG",
+   "title": "Berlin: after disciplinary exmatriculation you cannot re-enrol at that university for two years",
+   "summary": "If a Berlin student is exmatriculated as a disciplinary measure under § 16 BerlHG, re-enrolment at the same university is ruled out for two years. The text refers only to the same university.",
+   "keywords": [
+    "re-enrol after disciplinary expulsion berlin",
+    "two year ban after expulsion berlin university",
+    "sperrfrist exmatrikulation berlin",
+    "wieder immatrikulieren nach ordnungsmaßnahme",
+    "16 abs 4 berlhg"
+   ],
+   "source": "https://www.berlin.de/sen/justiz/service/gesetze-und-verordnungen/2024/ausgabe-nr-28-vom-2072024-s-457-484.pdf#page=5",
+   "region": "Berlin"
+  },
+  "berlin_presidium_disruption_measures_three_months": {
+   "area": "exams",
+   "law": "§ 16 Abs. 5 BerlHG",
+   "title": "Berlin: the university executive board can act against disruption for three months, in serious cases nine",
+   "summary": "The Präsidium of a Berlin university may take measures against students who disrupt the orderly operation of the university, after hearing those affected. The measures are limited to three months. The limit is nine months only for offences under § 16 Abs. 1 Satz 1 Nr. 1 (violence), Nr. 2 (certain crimes) or Nr. 4 (sexual harassment) that had serious health consequences for the injured person. Measures can be repeated if the disruption continues or recurs.",
+   "keywords": [
+    "presidium ban for disrupting university berlin",
+    "temporary campus ban student berlin",
+    "störung des hochschulbetriebs berlin studierende",
+    "präsidium maßnahmen drei monate hochschule",
+    "16 abs 5 berlhg"
+   ],
+   "source": "https://www.berlin.de/sen/justiz/service/gesetze-und-verordnungen/2024/ausgabe-nr-28-vom-2072024-s-457-484.pdf#page=5",
+   "region": "Berlin"
   }
  },
  "free_help": {
