@@ -11649,7 +11649,7 @@
   },
   "warning_fee_5_to_55_euro": {
    "area": "consumer",
-   "law": "§ 3 Abs. 3 BKatV",
+   "law": "§ 2 Abs. 2 und 3 BKatV",
    "title": "A traffic warning fee (Verwarnungsgeld) is a fixed amount between 5 and 55 euros",
    "summary": "The Verwarnungsgeld is set at 5, 10, 15, 20, 25, 30, 35, 40, 45, 50 or 55 euros. For trivial offences a warning without any fee is possible.",
    "keywords": [
@@ -11659,7 +11659,7 @@
     "verwarnung ohne verwarnungsgeld",
     "bkatv 3"
    ],
-   "source": "https://www.gesetze-im-internet.de/bkatv_2013/BKatV.pdf"
+   "source": "https://www.gesetze-im-internet.de/bkatv_2013/__2.html"
   },
   "penalty_points_count_from_offence_date_once_final": {
    "area": "consumer",
@@ -27172,7 +27172,8 @@
     "employer sensitive data employee",
     "besondere kategorien beschäftigtendatenschutz",
     "26 abs 3 bdsg",
-    "gewerkschaftszugehörigkeit arbeitgeber daten"
+    "gewerkschaftszugehörigkeit arbeitgeber daten",
+    "employer store my health"
    ],
    "source": "https://www.gesetze-im-internet.de/bdsg_2018/__26.html"
   },
@@ -39265,7 +39266,8 @@
     "verjährung verkehrsordnungswidrigkeit sechs monate",
     "fine letter arrives months later",
     "bußgeld verjährt blitzer",
-    "26 abs 3 stvg"
+    "26 abs 3 stvg",
+    "long do the authorities"
    ],
    "source": "https://www.gesetze-im-internet.de/stvg/__26.html"
   },
@@ -52642,6 +52644,1506 @@
     "12a abs 1 satz 2 aufenthg"
    ],
    "source": "https://www.gesetze-im-internet.de/aufenthg_2004/__12a.html"
+  },
+  "pregnant_hazardous_substances_cmr_lead": {
+   "area": "work",
+   "law": "§ 11 Abs. 1 MuSchG",
+   "title": "Pregnant: no work with unacceptable risk from hazardous substances such as lead or reproductive toxins",
+   "summary": "An employer may not expose a pregnant woman to hazardous substances in a way that creates an unacceptable risk. This includes substances classed as toxic for reproduction, certain mutagens and carcinogens, acutely toxic substances, and lead. Limited exceptions apply where a substance cannot harm the child, for example because workplace limits are met and it is rated safe at those limits.",
+   "keywords": [
+    "pregnant chemistry lab chemicals",
+    "hazardous substances pregnancy",
+    "schwanger gefahrstoffe",
+    "schwangerschaft chemikalien labor",
+    "11 abs 1 muschg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/muschg_2018/__11.html"
+  },
+  "screen_work_eye_exam_offered_by_employer": {
+   "area": "health",
+   "law": "Anhang Teil 4 Abs. 2 Nr. 1 ArbMedVV",
+   "title": "Screen job: your employer must offer you an eye and vision check",
+   "summary": "For work at display screens the employer has to offer occupational health precautions, which include an appropriate examination of eyes and eyesight. If an eye specialist is needed, this must be made possible. You do not have to accept the offer.",
+   "keywords": [
+    "eye test for screen work",
+    "employer eye exam computer job",
+    "bildschirmarbeit augenuntersuchung",
+    "angebotsvorsorge bildschirm",
+    "arbmedvv anhang teil 4"
+   ],
+   "source": "https://www.gesetze-im-internet.de/arbmedvv/anhang.html"
+  },
+  "screen_glasses_provided_by_employer": {
+   "area": "health",
+   "law": "Anhang Teil 4 Abs. 2 Nr. 1 ArbMedVV",
+   "title": "Special screen-work spectacles must be provided by your employer if the eye check calls for them",
+   "summary": "If the eye check for display screen work shows that special visual aids are required for the screen and ordinary ones are not suitable, the employer has to make such aids available to the necessary extent.",
+   "keywords": [
+    "bildschirmarbeitsbrille arbeitgeber",
+    "arbeitsplatzbrille kosten",
+    "computer glasses paid by employer",
+    "spezielle sehhilfe",
+    "arbmedvv screen work"
+   ],
+   "source": "https://www.gesetze-im-internet.de/arbmedvv/anhang.html"
+  },
+  "occupational_checks_during_working_time": {
+   "area": "health",
+   "law": "§ 3 Abs. 3 ArbMedVV",
+   "title": "Occupational health check-ups should take place during working hours",
+   "summary": "Under the occupational health ordinance, preventive check-ups arranged for your job should take place during working time. They should not be combined with a fitness-for-work examination unless operational reasons require it, and then the different purposes must be disclosed to you.",
+   "keywords": [
+    "betriebsarzt appointment working time",
+    "occupational health check in work hours",
+    "arbeitsmedizinische vorsorge arbeitszeit",
+    "betriebsarzt termin freizeit",
+    "3 abs 3 arbmedvv"
+   ],
+   "source": "https://www.gesetze-im-internet.de/arbmedvv/BJNR276810008.html"
+  },
+  "mandatory_occupational_check_before_task": {
+   "area": "work",
+   "law": "§ 4 Abs. 1, 2 ArbMedVV",
+   "title": "Mandatory occupational check-up: without attending you may not do that task",
+   "summary": "For particularly hazardous tasks listed in the annex, the employer must arrange a mandatory occupational health precaution before the work starts and at regular intervals. You may only do the task if you have attended.",
+   "keywords": [
+    "mandatory company doctor visit",
+    "pflichtvorsorge verweigert",
+    "pflichtvorsorge vor tätigkeitsbeginn",
+    "betriebsarzt pflicht hazardous job",
+    "4 arbmedvv"
+   ],
+   "source": "https://www.gesetze-im-internet.de/arbmedvv/BJNR276810008.html"
+  },
+  "company_doctor_no_physical_exam_against_will": {
+   "area": "health",
+   "law": "§ 6 Abs. 1 ArbMedVV",
+   "title": "The company doctor may not examine you physically against your will",
+   "summary": "At an occupational health precaution the doctor must first check whether a physical or clinical examination is needed and explain its content, purpose and risks. Such examinations may not be carried out against your will, and the doctor is bound by medical confidentiality.",
+   "keywords": [
+    "refuse blood test company doctor",
+    "betriebsarzt untersuchung ablehnen",
+    "körperliche untersuchung betriebsarzt",
+    "company doctor examination consent",
+    "6 abs 1 arbmedvv"
+   ],
+   "source": "https://www.gesetze-im-internet.de/arbmedvv/BJNR276810008.html"
+  },
+  "breaks_and_rest_possibility_pregnant": {
+   "area": "work",
+   "law": "§ 9 Abs. 3 MuSchG",
+   "title": "Pregnant or breastfeeding: you must be able to take short breaks and lie down or sit and rest",
+   "summary": "The employer must make sure that a pregnant or breastfeeding woman can briefly interrupt her work whenever necessary, and that she can lie down, sit and rest during breaks and interruptions.",
+   "keywords": [
+    "pregnant extra short breaks",
+    "sit down and rest while pregnant",
+    "schwanger arbeit kurz unterbrechen",
+    "liegen ausruhen schwangerschaft",
+    "9 abs 3 muschg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/muschg_2018/BJNR122810017.html"
+  },
+  "breastfeeding_no_piecework_lead_radiation": {
+   "area": "work",
+   "law": "§ 12 MuSchG",
+   "title": "Breastfeeding: certain hazardous work stays banned, such as lead, high-risk germs and piece-rate work",
+   "summary": "A breastfeeding woman may not be exposed to unacceptable risks from certain hazardous substances such as lead, biological agents, radiation or overpressure, may not work in underground mining, and may not do piece-rate or assembly-line work.",
+   "keywords": [
+    "breastfeeding dangerous work ban",
+    "stillzeit verbotene tätigkeiten",
+    "stillende gefahrstoffe blei",
+    "nursing mother lab work",
+    "12 muschg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/muschg_2018/BJNR122810017.html"
+  },
+  "heavy_loads_employer_must_use_aids": {
+   "area": "work",
+   "law": "§ 2 Abs. 1, 2 LasthandhabV",
+   "title": "Heavy lifting at work: the employer must try to avoid it, for example with lifting aids",
+   "summary": "Where manual handling of loads endangers health, especially the lower back, the employer must take organisational measures or use suitable equipment, particularly mechanical aids, to avoid it. If it cannot be avoided, the risk must be assessed and kept as low as possible. The ordinance names no fixed weight limit for adults in general.",
+   "keywords": [
+    "lifting heavy boxes at work rights",
+    "no lifting aids warehouse job",
+    "lastenhandhabung arbeitgeber hilfsmittel",
+    "schweres heben am arbeitsplatz",
+    "2 lasthandhabv"
+   ],
+   "source": "https://www.gesetze-im-internet.de/lasthandhabv/BJNR184200996.html"
+  },
+  "lifting_tasks_physical_fitness_and_instruction": {
+   "area": "work",
+   "law": "§§ 3, 4 LasthandhabV",
+   "title": "Lifting jobs: your physical fitness must be considered and you must be instructed on correct handling",
+   "summary": "When assigning risky manual load handling, the employer must take into account whether you are physically suited for it. In the safety instruction, you must as far as possible get precise information on handling loads correctly and on the dangers of doing it wrong.",
+   "keywords": [
+    "training how to lift correctly",
+    "unterweisung richtiges heben",
+    "körperliche eignung lasten",
+    "weak back lifting task employer",
+    "lasthandhabv 3 4"
+   ],
+   "source": "https://www.gesetze-im-internet.de/lasthandhabv/BJNR184200996.html"
+  },
+  "noise_hearing_protection_provided_from_80_db": {
+   "area": "work",
+   "law": "§ 8 Abs. 1 LärmVibrationsArbSchV",
+   "title": "Loud job: from 80 dB(A) your employer must provide suitable hearing protection",
+   "summary": "If the lower action values for noise (80 dB(A) daily exposure or 135 dB(C) peak) are not kept despite noise reduction measures, the employer has to make suitable personal hearing protection available to employees.",
+   "keywords": [
+    "loud workplace ear protection",
+    "earplugs provided by employer",
+    "lärm gehörschutz arbeitgeber",
+    "80 db arbeitsplatz",
+    "8 lärmvibrationsarbschv"
+   ],
+   "source": "https://www.gesetze-im-internet.de/l_rmvibrationsarbschv/BJNR026110007.html"
+  },
+  "noise_hearing_protection_must_be_worn_from_85_db": {
+   "area": "work",
+   "law": "§ 8 Abs. 3 LärmVibrationsArbSchV",
+   "title": "From 85 dB(A) at work, the employer must make sure hearing protection is actually worn",
+   "summary": "If the upper action values for noise (85 dB(A) daily exposure or 137 dB(C) peak) are reached or exceeded, the employer has to make sure employees use their hearing protection as intended.",
+   "keywords": [
+    "do i have to wear hearing protection at work",
+    "gehörschutz tragepflicht",
+    "85 db lärm arbeit",
+    "mandatory ear defenders",
+    "8 abs 3 lärmvibrationsarbschv"
+   ],
+   "source": "https://www.gesetze-im-internet.de/l_rmvibrationsarbschv/BJNR026110007.html"
+  },
+  "noise_reduce_at_source_before_earplugs": {
+   "area": "work",
+   "law": "§ 7 Abs. 1 LärmVibrationsArbSchV",
+   "title": "Workplace noise: the employer must tackle it at the source first, not just hand out earplugs",
+   "summary": "Employers have to remove or reduce noise hazards using state-of-the-art measures. Noise should be prevented or reduced at its source, technical measures come before organisational ones, and both come before personal hearing protection.",
+   "keywords": [
+    "employer only gives earplugs",
+    "noise reduction duty employer",
+    "lärmminderung arbeitgeber pflicht",
+    "lärm an der quelle",
+    "7 lärmvibrationsarbschv"
+   ],
+   "source": "https://www.gesetze-im-internet.de/l_rmvibrationsarbschv/BJNR026110007.html"
+  },
+  "noise_hearing_check_offered_above_80_db": {
+   "area": "health",
+   "law": "Anhang Teil 3 Abs. 2 Nr. 1 ArbMedVV",
+   "title": "Noisy job above 80 dB(A): your employer must offer you an occupational health check",
+   "summary": "Where noise at work exceeds a daily exposure of 80 dB(A) or a peak of 135 dB(C), the employer must offer occupational health precautions. From 85 dB(A) or 137 dB(C) the precaution is mandatory before you do the task. Hearing protection is not counted when measuring.",
+   "keywords": [
+    "hearing test because of noisy job",
+    "noise occupational health check",
+    "lärm vorsorge betriebsarzt",
+    "hörtest arbeit lärm",
+    "angebotsvorsorge lärm"
+   ],
+   "source": "https://www.gesetze-im-internet.de/arbmedvv/anhang.html"
+  },
+  "wet_work_health_check_offer_and_mandatory": {
+   "area": "health",
+   "law": "Anhang Teil 1 ArbMedVV",
+   "title": "Lots of wet work (dishwashing, cleaning): skin check offered from over 2 hours, mandatory from 4",
+   "summary": "For regular wet work of more than two hours a day the employer must offer an occupational health precaution. For regular wet work of four hours or more a day the precaution is mandatory before and during the job.",
+   "keywords": [
+    "wet hands job skin problems",
+    "dishwashing job skin eczema check",
+    "feuchtarbeit vorsorge",
+    "feuchtarbeit 4 stunden betriebsarzt",
+    "handekzem arbeit spülen"
+   ],
+   "source": "https://www.gesetze-im-internet.de/arbmedvv/anhang.html"
+  },
+  "outdoor_work_uv_checkup_offer": {
+   "area": "health",
+   "law": "Anhang Teil 3 Abs. 2 Nr. 5 ArbMedVV",
+   "title": "Outdoor job in strong sun: your employer must offer a preventive health check",
+   "summary": "For outdoor work with intense exposure to natural UV radiation from the sun, regularly for one hour or more per day, the employer has to offer occupational health precautions.",
+   "keywords": [
+    "outdoor work sun skin protection check",
+    "uv exposure job outdoors",
+    "sonne arbeit im freien vorsorge",
+    "hautkrebsvorsorge beruf uv",
+    "angebotsvorsorge uv strahlung"
+   ],
+   "source": "https://www.gesetze-im-internet.de/arbmedvv/anhang.html"
+  },
+  "screen_work_must_be_broken_up_by_breaks": {
+   "area": "work",
+   "law": "Anhang Nr. 6.1 Abs. 2 ArbStättV",
+   "title": "Screen work must be regularly interrupted by other tasks or recovery periods",
+   "summary": "Employers have to organise work at display screens so that it is interrupted regularly, either by other activities or by regular recovery periods. The ordinance does not fix a number of minutes.",
+   "keywords": [
+    "breaks from screen work",
+    "computer all day breaks right",
+    "bildschirmpause anspruch",
+    "bildschirmarbeit unterbrechung erholungszeiten",
+    "anhang 6 arbstättv pause"
+   ],
+   "source": "https://www.gesetze-im-internet.de/arbst_ttv_2004/BJNR217910004.html"
+  },
+  "clothes_hook_and_changing_room_at_work": {
+   "area": "work",
+   "law": "Anhang Nr. 4.1 Abs. 3 ArbStättV",
+   "title": "Work uniform required: the employer must provide changing rooms if changing elsewhere is unreasonable",
+   "summary": "Changing rooms have to be provided where employees must wear special work clothing and cannot reasonably be expected to change somewhere else. They must be screened, have seats and lockable storage.",
+   "keywords": [
+    "changing room for work uniform",
+    "nowhere to change at work",
+    "umkleideraum pflicht arbeitgeber",
+    "arbeitskleidung umziehen raum",
+    "anhang 4 1 umkleide"
+   ],
+   "source": "https://www.gesetze-im-internet.de/arbst_ttv_2004/BJNR217910004.html"
+  },
+  "workplace_instruction_yearly_and_understandable_language": {
+   "area": "work",
+   "law": "§ 6 Abs. 4 ArbStättV",
+   "title": "Workplace safety instruction must come before you start, yearly after that, and in understandable language",
+   "summary": "Instruction on the safe use of the workplace, emergency measures and fire safety must take place before you take up the job and then at least once a year, in an understandable form and language. It must be repeated immediately if significant changes create additional hazards.",
+   "keywords": [
+    "safety briefing in english at work",
+    "fire safety instruction new job",
+    "unterweisung verständliche sprache",
+    "jährliche unterweisung arbeitsstätte",
+    "6 abs 4 arbstättv"
+   ],
+   "source": "https://www.gesetze-im-internet.de/arbst_ttv_2004/BJNR217910004.html"
+  },
+  "company_doctor_confidentiality_and_no_sick_note_checks": {
+   "area": "health",
+   "law": "§§ 3 Abs. 3, 8 Abs. 1 ASiG",
+   "title": "The company doctor keeps medical confidentiality and does not check your sick notes",
+   "summary": "Company doctors are bound by medical confidentiality and are not subject to instructions when applying their medical expertise. It is not part of their tasks to check whether employees' sick notes are justified.",
+   "keywords": [
+    "betriebsarzt schweigepflicht",
+    "company doctor tell boss diagnosis",
+    "betriebsarzt krankmeldung überprüfen",
+    "can employer send me to company doctor sick note",
+    "8 asig"
+   ],
+   "source": "https://www.gesetze-im-internet.de/asig/BJNR018850973.html"
+  },
+  "company_doctor_results_on_request": {
+   "area": "health",
+   "law": "§ 3 Abs. 2 ASiG",
+   "title": "You can ask the company doctor for the results of your occupational medical examinations",
+   "summary": "If an employee wishes, the company doctor has to tell them the result of their occupational medical examinations.",
+   "keywords": [
+    "get my results from company doctor",
+    "betriebsarzt ergebnis mitteilen",
+    "untersuchungsergebnis betriebsarzt",
+    "company doctor exam results",
+    "3 abs 2 asig"
+   ],
+   "source": "https://www.gesetze-im-internet.de/asig/BJNR018850973.html"
+  },
+  "workrooms_fresh_air_ventilation": {
+   "area": "work",
+   "law": "Anhang Nr. 3.6 ArbStättV",
+   "title": "Stuffy office: workrooms must have enough healthy air to breathe",
+   "summary": "Workrooms and break or welfare rooms must have a sufficient amount of healthy breathing air, taking into account the work, the physical strain and the number of people. Required ventilation systems must work at all times and must not cause a disturbing draught.",
+   "keywords": [
+    "no fresh air at work",
+    "stuffy workplace ventilation right",
+    "lüftung arbeitsplatz pflicht",
+    "atemluft arbeitsraum",
+    "anhang 3 6 arbstättv"
+   ],
+   "source": "https://www.gesetze-im-internet.de/arbst_ttv_2004/BJNR217910004.html"
+  },
+  "minors_no_piecework": {
+   "area": "work",
+   "law": "§ 23 Abs. 1 JArbSchG",
+   "title": "Under 18: no piece-rate work or other work where going faster earns more",
+   "summary": "Young people may not do piece-rate work or other work where a faster pace raises the pay, may not work in a group with adults doing such work, and may not do work with a pace that is prescribed more than occasionally. Training-related exceptions exist for the group ban under expert supervision.",
+   "keywords": [
+    "under 18 piece rate work",
+    "piecework ban minors",
+    "jugendliche akkordarbeit",
+    "akkord unter 18",
+    "23 jarbschg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/jarbschg/BJNR009650976.html"
+  },
+  "minors_first_medical_exam_before_job": {
+   "area": "work",
+   "law": "§ 32 JArbSchG",
+   "title": "Under 18 starting work: you need a medical first examination from the last 14 months",
+   "summary": "A young person entering working life may only be employed if a doctor has examined them within the last 14 months and the employer has the certificate. This does not apply to employment that is only marginal or lasts no longer than two months and involves light work from which no health harm to the young person is to be expected.",
+   "keywords": [
+    "medical check before job under 18",
+    "erstuntersuchung jugendliche",
+    "ärztliche bescheinigung ausbildung minderjährig",
+    "doctor certificate 17 year old apprentice",
+    "32 jarbschg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/jarbschg/BJNR009650976.html"
+  },
+  "minors_first_follow_up_exam_after_one_year": {
+   "area": "work",
+   "law": "§ 33 JArbSchG",
+   "title": "Under 18: a follow-up medical exam is required after your first year of work",
+   "summary": "One year after starting work the employer must have a certificate of a follow-up examination that is no more than three months old. If it is not submitted, employment may not continue after 14 months from the start of work.",
+   "keywords": [
+    "follow up medical exam apprentice",
+    "nachuntersuchung jugendliche",
+    "erste nachuntersuchung ausbildung",
+    "nach einem jahr ärztliche untersuchung azubi",
+    "33 jarbschg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/jarbschg/BJNR009650976.html"
+  },
+  "minors_medical_exam_release_paid_and_free": {
+   "area": "work",
+   "law": "§§ 43, 44 JArbSchG",
+   "title": "Under 18: paid time off for the required medical exams, and the state bears the exam costs",
+   "summary": "The employer must release young people for the youth employment medical examinations without loss of pay. The costs of the examinations are borne by the federal state (Land).",
+   "keywords": [
+    "who pays youth medical examination",
+    "time off for jugendarbeitsschutz exam",
+    "kosten erstuntersuchung jugendliche",
+    "freistellung nachuntersuchung",
+    "43 jarbschg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/jarbschg/BJNR009650976.html"
+  },
+  "minors_hazard_instruction_every_six_months": {
+   "area": "work",
+   "law": "§ 29 JArbSchG",
+   "title": "Under 18: safety instruction before you start and repeated at least every six months",
+   "summary": "Employers must instruct young people about accident and health hazards and protective measures before they start and when conditions change significantly, and repeat this at suitable intervals, at least every six months.",
+   "keywords": [
+    "safety training minors how often",
+    "unterweisung jugendliche halbjährlich",
+    "gefahrenunterweisung minderjährige",
+    "under 18 machine safety briefing",
+    "29 jarbschg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/jarbschg/BJNR009650976.html"
+  },
+  "minors_no_corporal_punishment_alcohol_tobacco": {
+   "area": "work",
+   "law": "§ 31 JArbSchG",
+   "title": "Under 18: your boss may not hit you, must protect you from abuse and may not give you banned alcohol or tobacco",
+   "summary": "People who employ, supervise or train young people may not physically punish them. The employer must protect them from corporal punishment, abuse and moral harm by others at work, and may not give them alcohol or tobacco where the Youth Protection Act forbids supplying it.",
+   "keywords": [
+    "apprentice hit by trainer",
+    "züchtigungsverbot azubi",
+    "minor apprentice abused at work",
+    "alkohol an jugendliche im betrieb",
+    "31 jarbschg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/jarbschg/BJNR009650976.html"
+  },
+  "minors_new_employer_needs_exam_certificate": {
+   "area": "work",
+   "law": "§ 36 JArbSchG",
+   "title": "Under 18 changing employer: the new one needs your examination certificate first",
+   "summary": "If a young person changes employer, the new employer may only employ them once it has the certificate of the first examination and, if the first job began more than a year ago, the certificate of the first follow-up examination.",
+   "keywords": [
+    "change apprenticeship medical certificate",
+    "arbeitgeberwechsel jugendliche bescheinigung",
+    "new employer youth exam certificate",
+    "ausbildungsbetrieb wechseln untersuchung",
+    "36 jarbschg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/jarbschg/BJNR009650976.html"
+  },
+  "occupational_check_wish_on_request": {
+   "area": "health",
+   "law": "§ 5a ArbMedVV",
+   "title": "You can ask for an occupational health check even for risks not listed in the annex",
+   "summary": "Beyond the listed cases, the employer must enable employees on request to have regular occupational health precautions, unless the assessment of working conditions and protective measures shows that no health damage is to be expected.",
+   "keywords": [
+    "request company doctor appointment myself",
+    "wunschvorsorge",
+    "can i ask to see company doctor",
+    "betriebsarzt selbst verlangen",
+    "5a arbmedvv"
+   ],
+   "source": "https://www.gesetze-im-internet.de/arbmedvv/BJNR276810008.html"
+  },
+  "occupational_vaccination_offer_higher_infection_risk": {
+   "area": "health",
+   "law": "§ 6 Abs. 2 ArbMedVV",
+   "title": "Higher infection risk at work: vaccinations are part of occupational health care and must be offered",
+   "summary": "Vaccinations are part of occupational health precautions and have to be offered to employees where their risk of infection through work is higher than for the general population, unless they already have sufficient immunity.",
+   "keywords": [
+    "vaccination paid at work infection risk",
+    "hepatitis vaccine lab job",
+    "impfung arbeitsmedizinische vorsorge",
+    "impfangebot arbeitgeber infektionsrisiko",
+    "6 abs 2 arbmedvv"
+   ],
+   "source": "https://www.gesetze-im-internet.de/arbmedvv/BJNR276810008.html"
+  },
+  "occupational_check_written_results_and_certificate": {
+   "area": "health",
+   "law": "§ 6 Abs. 3 ArbMedVV",
+   "title": "After an occupational health check you get advice, results on request and a certificate",
+   "summary": "The doctor has to record the findings in writing and advise you about them, give you the results if you ask, and issue you and the employer a certificate saying that, when and why the precaution took place and when the next one is advisable.",
+   "keywords": [
+    "certificate after company doctor",
+    "vorsorgebescheinigung",
+    "what does employer receive from betriebsarzt",
+    "arbeitsmedizin bescheinigung nächste vorsorge",
+    "6 abs 3 arbmedvv"
+   ],
+   "source": "https://www.gesetze-im-internet.de/arbmedvv/BJNR276810008.html"
+  },
+  "occupational_record_copy_at_end_of_job": {
+   "area": "data",
+   "law": "§ 3 Abs. 4 ArbMedVV",
+   "title": "Leaving a job: you get a copy of your data from the employer's occupational health file",
+   "summary": "The employer keeps a record of whether, when and why occupational health precautions took place. When the employment ends, the employer must give you a copy of the entries about you and, as a rule, delete the record.",
+   "keywords": [
+    "vorsorgekartei kopie",
+    "health check records when leaving job",
+    "arbeitsverhältnis ende vorsorge daten",
+    "employer occupational health file",
+    "3 abs 4 arbmedvv"
+   ],
+   "source": "https://www.gesetze-im-internet.de/arbmedvv/BJNR276810008.html"
+  },
+  "nonsmoker_protection_at_workplace": {
+   "area": "health",
+   "law": "§ 5 Abs. 1 ArbStättV",
+   "title": "Smoke at work: your employer must protect non-smokers, including from e-cigarettes",
+   "summary": "Employers have to take measures so that non-smoking employees are effectively protected from health hazards caused by smoke and vapour from tobacco, cannabis products and e-cigarettes, and must where necessary ban smoking generally or in certain areas. Special rules apply in workplaces with public traffic.",
+   "keywords": [
+    "colleagues smoking at work",
+    "vaping in the office",
+    "nichtraucherschutz arbeitsplatz",
+    "rauchverbot arbeitgeber",
+    "5 arbstättv",
+    "coworkers vape in our"
+   ],
+   "source": "https://www.gesetze-im-internet.de/arbst_ttv_2004/BJNR217910004.html"
+  },
+  "serious_defect_at_workplace_stop_work": {
+   "area": "work",
+   "law": "§ 4 Abs. 1 ArbStättV",
+   "title": "Dangerous defect at work: if it cannot be fixed at once, affected staff must stop working",
+   "summary": "The employer must maintain the workplace and have defects removed without delay. If a defect creates an immediate and serious danger and cannot be fixed immediately, the employer has to make sure that the endangered employees stop their work at once.",
+   "keywords": [
+    "broken dangerous equipment in building work",
+    "mängel arbeitsstätte sofort beseitigen",
+    "arbeit einstellen erhebliche gefahr",
+    "defect workplace employer must stop work",
+    "4 abs 1 arbstättv"
+   ],
+   "source": "https://www.gesetze-im-internet.de/arbst_ttv_2004/BJNR217910004.html"
+  },
+  "escape_routes_and_exits_kept_clear": {
+   "area": "work",
+   "law": "§ 4 Abs. 4 ArbStättV",
+   "title": "Emergency exits and escape routes at work must always be kept clear",
+   "summary": "Traffic routes, escape routes and emergency exits must be kept permanently clear so they can be used at any time. Where the location and layout require it, the employer must post an escape and rescue plan and practise it at suitable intervals.",
+   "keywords": [
+    "blocked emergency exit at work",
+    "boxes blocking fire exit",
+    "notausgang zugestellt",
+    "fluchtwege freihalten arbeit",
+    "4 abs 4 arbstättv"
+   ],
+   "source": "https://www.gesetze-im-internet.de/arbst_ttv_2004/BJNR217910004.html"
+  },
+  "pregnant_work_8pm_to_10pm_needs_approval": {
+   "area": "work",
+   "law": "§ 28 Abs. 1 MuSchG",
+   "title": "Pregnant or breastfeeding: work from 8 pm to 10 pm needs your consent and an application to the authority",
+   "summary": "Work between 8 pm and 10 pm can be approved on the employer's application if you expressly agree, a medical certificate raises no objection and dangerous lone working is excluded. You can withdraw consent at any time. While a complete application is pending, the employer may already let you work unless the authority provisionally forbids it; after six weeks without refusal it counts as approved.",
+   "keywords": [
+    "pregnant evening shift until 10 pm",
+    "schwanger arbeiten bis 22 uhr genehmigung",
+    "einwilligung widerrufen spätschicht schwanger",
+    "breastfeeding late shift consent",
+    "28 muschg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/muschg_2018/BJNR122810017.html"
+  },
+  "vibration_action_values_instruction": {
+   "area": "health",
+   "law": "§ 11 Abs. 1 LärmVibrationsArbSchV",
+   "title": "Vibrating tools or loud work: you must get instruction on the health risks before you start",
+   "summary": "Where noise reaches the lower action value of 80 dB(A) or 135 dB(C), or vibration reaches the action values, the employer must instruct the affected employees about the health risks before they start, then regularly and after significant changes.",
+   "keywords": [
+    "power tool vibration safety training",
+    "hand arm vibration instruction",
+    "vibration arbeit unterweisung",
+    "lärm unterweisung vor beschäftigung",
+    "11 lärmvibrationsarbschv"
+   ],
+   "source": "https://www.gesetze-im-internet.de/l_rmvibrationsarbschv/BJNR026110007.html"
+  },
+  "safety_committee_more_than_20_employees": {
+   "area": "work",
+   "law": "§ 11 ASiG",
+   "title": "Workplaces with more than 20 employees need a health and safety committee",
+   "summary": "Unless another legal rule says otherwise, employers with more than 20 employees must set up an occupational safety committee including works council members, company doctors and safety specialists. It meets at least once a quarter. Part-timers count proportionally.",
+   "keywords": [
+    "health and safety committee at company",
+    "arbeitsschutzausschuss ab 20 beschäftigte",
+    "asa sitzung vierteljährlich",
+    "who handles safety at work committee",
+    "11 asig"
+   ],
+   "source": "https://www.gesetze-im-internet.de/asig/BJNR018850973.html"
+  },
+  "minors_hazard_note_on_certificate_bans_that_work": {
+   "area": "work",
+   "law": "§ 40 Abs. 1 JArbSchG",
+   "title": "Under 18: work that the medical certificate flags as risky for your health is off limits",
+   "summary": "If the certificate from a youth employment medical examination names work that the doctor considers a risk to the young person's health or development, the young person may not be employed in that work. The authority can allow exceptions in agreement with a doctor.",
+   "keywords": [
+    "doctor certificate says job harmful teenager",
+    "gefährdungsvermerk bescheinigung",
+    "jugendliche ärztlich verbotene arbeiten",
+    "medical certificate restricts minor work",
+    "40 jarbschg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/jarbschg/BJNR009650976.html"
+  },
+  "minors_medical_certificate_handed_over_when_leaving": {
+   "area": "data",
+   "law": "§ 41 Abs. 2 JArbSchG",
+   "title": "Under 18 leaving a job: the employer must hand you your medical certificates",
+   "summary": "The employer keeps the youth employment medical certificates during the employment, at the latest until the young person turns 18. If the young person leaves, the employer must give the certificates to them.",
+   "keywords": [
+    "get back youth medical certificate",
+    "ärztliche bescheinigung aushändigen ausscheiden",
+    "employer keeps my erstuntersuchung paper",
+    "jarbschg bescheinigung zurück",
+    "41 jarbschg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/jarbschg/BJNR009650976.html"
+  },
+  "occupational_check_offer_after_work_related_illness": {
+   "area": "health",
+   "law": "§ 5 Abs. 2 ArbMedVV",
+   "title": "Illness that may come from your work: the employer must offer you a health precaution at once",
+   "summary": "If the employer learns that an employee has an illness that may be connected with the work, it must offer occupational health precautions without delay. This also applies to colleagues with comparable tasks if there are signs they could be at risk.",
+   "keywords": [
+    "got sick because of my job check",
+    "illness caused by work employer duty",
+    "erkrankung durch arbeit angebotsvorsorge",
+    "berufsbedingte beschwerden betriebsarzt",
+    "5 abs 2 arbmedvv"
+   ],
+   "source": "https://www.gesetze-im-internet.de/arbmedvv/BJNR276810008.html"
+  },
+  "occupational_doctor_job_change_report_needs_consent": {
+   "area": "data",
+   "law": "§ 6 Abs. 4 ArbMedVV",
+   "title": "Company doctor: a job change needed for medical reasons purely about you is reported to the boss only with consent",
+   "summary": "If the occupational doctor sees signs that workplace protection measures are not enough, they tell the employer and propose measures. If the doctor considers a change of job necessary for medical reasons that lie solely in the employee personally, telling the employer this requires the employee's consent.",
+   "keywords": [
+    "betriebsarzt einwilligung",
+    "betriebsarzt tätigkeitswechsel",
+    "company doctor recommend job change consent",
+    "arbeitsmedizin mitteilung arbeitgeber zustimmung",
+    "6 abs 4 arbmedvv"
+   ],
+   "source": "https://www.gesetze-im-internet.de/arbmedvv/BJNR276810008.html"
+  },
+  "vibration_exposure_limits_hand_arm_whole_body": {
+   "area": "work",
+   "law": "§§ 9, 10 Abs. 3 LärmVibrationsArbSchV",
+   "title": "Vibrating tools or vehicles: there are daily vibration limits the employer must not exceed",
+   "summary": "For hand-arm vibration the daily exposure limit is A(8) = 5 m/s² and the action value 2.5 m/s². For whole-body vibration the limits are 1.15 m/s² (x and y direction) and 0.8 m/s² (z), with an action value of 0.5 m/s². The employer must ensure the limits are not exceeded.",
+   "keywords": [
+    "vibration limit at work",
+    "hand arm vibration limit",
+    "expositionsgrenzwert vibration",
+    "ganzkörper vibration arbeit",
+    "9 lärmvibrationsarbschv"
+   ],
+   "source": "https://www.gesetze-im-internet.de/l_rmvibrationsarbschv/BJNR026110007.html"
+  },
+  "workroom_temperature_healthy_and_sun_shading": {
+   "area": "work",
+   "law": "Anhang Nr. 3.5 ArbStättV",
+   "title": "Workrooms must have a healthy temperature, and windows must allow shading against strong sun",
+   "summary": "Workrooms without special process requirements, as well as break and sanitary rooms, must have a temperature that is not harmful to health while in use, taking the type of work and physical strain into account. Windows and glass walls must allow protection against excessive sunlight. The ordinance itself names no minimum degrees.",
+   "keywords": [
+    "freezing cold office employer",
+    "minimum temperature at work",
+    "raumtemperatur arbeitsplatz zu kalt",
+    "sonnenschutz fenster büro",
+    "anhang 3 5 arbstättv"
+   ],
+   "source": "https://www.gesetze-im-internet.de/arbst_ttv_2004/BJNR217910004.html"
+  },
+  "workplace_noise_as_low_as_possible": {
+   "area": "work",
+   "law": "Anhang Nr. 3.7 ArbStättV",
+   "title": "Noisy office or workplace: sound must be kept low enough that your health is not harmed",
+   "summary": "In workplaces the sound level has to be kept as low as the type of business allows. The noise at the workplace must be reduced, depending on the type of activity, so that employees' health is not impaired.",
+   "keywords": [
+    "open plan office too noisy",
+    "noise level at desk job",
+    "lärm im büro arbeitsstätte",
+    "schalldruckpegel arbeitsraum",
+    "anhang 3 7 arbstättv"
+   ],
+   "source": "https://www.gesetze-im-internet.de/arbst_ttv_2004/BJNR217910004.html"
+  },
+  "first_aid_equipment_checked_regularly": {
+   "area": "health",
+   "law": "§ 4 Abs. 5 ArbStättV",
+   "title": "The employer must provide first-aid supplies at work and have them checked regularly",
+   "summary": "Employers must make first-aid equipment available and have it checked regularly to make sure it is complete and usable.",
+   "keywords": [
+    "no first aid kit at work",
+    "verbandkasten arbeitsplatz pflicht",
+    "erste hilfe material arbeitgeber",
+    "first aid box empty job",
+    "4 abs 5 arbstättv"
+   ],
+   "source": "https://www.gesetze-im-internet.de/arbst_ttv_2004/BJNR217910004.html"
+  },
+  "shared_accommodation_promised_by_employer_must_be_provided": {
+   "area": "work",
+   "law": "Anhang Nr. 4.4 Abs. 1 ArbStättV",
+   "title": "Temporary job with promised shared accommodation that made you take it: the employer must provide accommodation",
+   "summary": "The employer must provide adequate accommodation where safety, health or humane working conditions require it. It is always required if, in connection with recruitment or posting for time-limited work, shared accommodation was held out or arranged for employees and they would not be expected to have taken on the work without it.",
+   "keywords": [
+    "employer promised housing seasonal job",
+    "gemeinschaftsunterkunft arbeitgeber zugesagt",
+    "seasonal work accommodation duty",
+    "saisonarbeit unterkunft anspruch",
+    "anhang 4 4 arbstättv"
+   ],
+   "source": "https://www.gesetze-im-internet.de/arbst_ttv_2004/BJNR217910004.html"
+  },
+  "disabled_employees_barrier_free_workplace": {
+   "area": "discrimination",
+   "law": "§ 3a Abs. 2 ArbStättV",
+   "title": "Employees with disabilities: the workplace must be set up to take their needs into account",
+   "summary": "If an employer employs people with disabilities, it must set up and run the workplace so that their special needs for safety and health are considered. This includes barrier-free design of the areas they use, including doors, routes, washing facilities and break and first-aid rooms.",
+   "keywords": [
+    "wheelchair accessible workplace",
+    "barrierefreie arbeitsstätte behinderung",
+    "disabled employee accessible workplace",
+    "rollstuhl arbeitsplatz türen",
+    "3a abs 2 arbstättv"
+   ],
+   "source": "https://www.gesetze-im-internet.de/arbst_ttv_2004/BJNR217910004.html"
+  },
+  "workplace_risk_assessment_covers_eye_and_mental_load": {
+   "area": "work",
+   "law": "§ 3 Abs. 1, 3 ArbStättV",
+   "title": "Workplace risk assessment must include eye strain at screens and mental stress, in writing",
+   "summary": "The employer's workplace risk assessment has to cover all possible hazards, including physical and psychological strain and, at screens, strain on the eyes. It must be documented before the work starts, with the hazards and protective measures.",
+   "keywords": [
+    "risk assessment eye strain screens",
+    "gefährdungsbeurteilung bildschirm augen",
+    "dokumentation gefährdungsbeurteilung arbeitsstätte",
+    "psychische belastung arbeitsstätte beurteilen",
+    "3 arbstättv"
+   ],
+   "source": "https://www.gesetze-im-internet.de/arbst_ttv_2004/BJNR217910004.html"
+  },
+  "road_users_basic_duty_of_care": {
+   "area": "consumer",
+   "law": "§ 1 StVO",
+   "title": "Basic road rule: stay careful and do not harm, endanger or needlessly bother others",
+   "summary": "Everyone taking part in road use, including cyclists and pedestrians, must be constantly careful and considerate. You must behave so that no one else is harmed, endangered, or obstructed or bothered more than the circumstances make unavoidable.",
+   "keywords": [
+    "basic rule of german road traffic",
+    "ständige vorsicht und gegenseitige rücksicht",
+    "general duty of care on the road",
+    "grundregel straßenverkehr",
+    "1 stvo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stvo_2013/__1.html"
+  },
+  "keep_as_far_right_as_possible": {
+   "area": "consumer",
+   "law": "§ 2 Abs. 2 StVO",
+   "title": "Drivers must keep as far right as possible, especially on bends, crests and with oncoming traffic",
+   "summary": "Vehicles must keep as far to the right as possible. This applies not only when there is oncoming traffic, when being overtaken, on crests, in bends or where the view is poor, but in general.",
+   "keywords": [
+    "rechtsfahrgebot",
+    "keep right rule germany",
+    "driving in the middle of the road",
+    "möglichst weit rechts fahren",
+    "2 abs 2 stvo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stvo_2013/__2.html"
+  },
+  "winter_tyres_required_on_ice_and_snow": {
+   "area": "consumer",
+   "law": "§ 2 Abs. 3a StVO",
+   "title": "On ice, snow or slush you may only drive with tyres that meet the winter tyre standard",
+   "summary": "In black ice, packed snow, slush, ice or frost a motor vehicle may only be driven if all its wheels have tyres meeting the winter standard of § 36 Abs. 4 StVZO. The rule depends on road conditions, not on fixed calendar dates. There are exceptions, for example for motorcycles.",
+   "keywords": [
+    "winterreifen pflicht",
+    "winter tyres mandatory germany",
+    "summer tyres on snow",
+    "glatteis schneematsch reifen",
+    "2 abs 3a stvo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stvo_2013/__2.html"
+  },
+  "cyclists_side_by_side_if_no_obstruction": {
+   "area": "consumer",
+   "law": "§ 2 Abs. 4 Satz 1 StVO",
+   "title": "You may cycle side by side if you do not obstruct other traffic",
+   "summary": "Cyclists may ride next to each other if this does not obstruct traffic. Otherwise they have to ride one behind the other.",
+   "keywords": [
+    "cycle side by side",
+    "nebeneinander radfahren",
+    "two bikes next to each other on the road",
+    "cycling two abreast",
+    "2 abs 4 stvo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stvo_2013/__2.html"
+  },
+  "cycle_path_only_compulsory_with_blue_sign": {
+   "area": "consumer",
+   "law": "§ 2 Abs. 4 Satz 2 ff. StVO",
+   "title": "You only have to use a cycle path if a cycle path sign (237, 240 or 241) orders it",
+   "summary": "Cyclists are obliged to use a cycle path in their direction only where sign 237, 240 or 241 is posted. Right-hand cycle paths without these signs may be used but need not be. Left-hand cycle paths without them may be used only where the supplementary sign 'Radverkehr frei' allows it.",
+   "keywords": [
+    "radwegbenutzungspflicht",
+    "do i have to use the bike lane",
+    "compulsory cycle path blue sign",
+    "cycle path on the left side",
+    "2 abs 4 stvo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stvo_2013/__2.html"
+  },
+  "children_cycle_on_pavement_age_rules": {
+   "area": "consumer",
+   "law": "§ 2 Abs. 5 StVO",
+   "title": "Children under 8 cycle on the pavement or a separated cycle path; under-10s may use the pavement",
+   "summary": "Children up to their 8th birthday have to ride their bikes on the pavement, and children up to their 10th birthday may do so. A structurally separated cycle path may also be used by children under 8. They must take particular care of pedestrians and dismount to cross a road.",
+   "keywords": [
+    "child cycling on pavement age",
+    "kinder gehweg fahrrad",
+    "until what age can kids bike on sidewalk",
+    "radfahren auf dem gehweg kind",
+    "2 abs 5 stvo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stvo_2013/__2.html"
+  },
+  "adult_may_cycle_on_pavement_with_child": {
+   "area": "consumer",
+   "law": "§ 2 Abs. 5 Satz 3 StVO",
+   "title": "One supervisor may cycle on the pavement while accompanying a child under 8",
+   "summary": "While accompanying a child under 8 who is cycling on the pavement, a suitable supervisor may also ride there. A person aged at least 16 is in particular considered suitable. Pedestrians must not be endangered or obstructed.",
+   "keywords": [
+    "parent cycling on pavement with child",
+    "babysitter bike sidewalk with kid",
+    "aufsichtsperson gehweg radfahren",
+    "accompany child on bicycle pavement",
+    "2 abs 5 satz 3 stvo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stvo_2013/__2.html"
+  },
+  "speed_limit_100_outside_towns_cars": {
+   "area": "consumer",
+   "law": "§ 3 Abs. 3 Nr. 2 Buchst. c StVO",
+   "title": "Outside built-up areas cars may generally drive at most 100 km/h",
+   "summary": "Outside built-up areas the general maximum for cars and other motor vehicles up to 3.5 t without a trailer is 100 km/h; with a trailer, lower limits apply. This general limit does not apply on the Autobahn, or on roads with structurally separated carriageways or at least two marked lanes in each direction. Signs can set lower limits.",
+   "keywords": [
+    "speed limit country road germany",
+    "landstraße höchstgeschwindigkeit pkw",
+    "how fast outside town",
+    "außerorts 100 kmh",
+    "3 abs 3 nr 2 stvo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stvo_2013/__3.html"
+  },
+  "car_with_trailer_80_outside_towns": {
+   "area": "consumer",
+   "law": "§ 3 Abs. 3 Nr. 2 Buchst. a StVO",
+   "title": "A car towing a trailer may generally drive at most 80 km/h outside built-up areas",
+   "summary": "Outside built-up areas the general maximum for a passenger car with a trailer is 80 km/h. The 80 km/h limit also applies on the Autobahn (§ 18 Abs. 5 StVO). Different limits can apply under special exemption rules or signs.",
+   "keywords": [
+    "car with trailer speed limit",
+    "anhänger tempo 80 landstraße",
+    "towing a trailer how fast",
+    "pkw mit anhänger geschwindigkeit",
+    "3 abs 3 nr 2a stvo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stvo_2013/__3.html"
+  },
+  "extra_care_around_children_and_elderly": {
+   "area": "consumer",
+   "law": "§ 3 Abs. 2a StVO",
+   "title": "Around children, people needing help and older people you must slow down and be ready to brake",
+   "summary": "Drivers must behave towards children, people in need of help and older people in such a way that endangering them is ruled out, in particular by reducing speed and being ready to brake.",
+   "keywords": [
+    "children near the road driver duty",
+    "bremsbereitschaft kinder senioren",
+    "slow down for elderly pedestrians",
+    "rücksicht auf hilfsbedürftige",
+    "3 abs 2a stvo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stvo_2013/__3.html"
+  },
+  "no_driving_needlessly_slowly": {
+   "area": "consumer",
+   "law": "§ 3 Abs. 2 StVO",
+   "title": "You may not drive so slowly without good reason that you hold up traffic",
+   "summary": "Without a valid reason, motor vehicles must not be driven so slowly that they obstruct the flow of traffic.",
+   "keywords": [
+    "driving too slowly illegal",
+    "zu langsam fahren verkehrsfluss",
+    "minimum speed holding up traffic",
+    "crawling and blocking cars",
+    "3 abs 2 stvo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stvo_2013/__3.html"
+  },
+  "keep_distance_no_brake_checking": {
+   "area": "consumer",
+   "law": "§ 4 Abs. 1 StVO",
+   "title": "Keep enough distance to stop behind the car ahead, and do not brake hard without reason",
+   "summary": "The distance to the vehicle in front must as a rule be large enough to stop behind it even if it brakes suddenly. The driver in front must not brake sharply without a compelling reason.",
+   "keywords": [
+    "tailgating rule",
+    "sicherheitsabstand auffahren",
+    "brake checking illegal",
+    "grundlos stark bremsen",
+    "4 abs 1 stvo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stvo_2013/__4.html"
+  },
+  "right_before_left_at_unsigned_junctions": {
+   "area": "consumer",
+   "law": "§ 8 Abs. 1 StVO",
+   "title": "At junctions without priority signs, the vehicle coming from the right goes first",
+   "summary": "At intersections and junctions, traffic from the right has right of way unless signs (205, 206, 301 or 306) regulate priority differently. The right-before-left rule also does not protect vehicles coming out of a field or forest track onto another road.",
+   "keywords": [
+    "rechts vor links",
+    "right of way at junction without signs",
+    "who goes first at intersection",
+    "vorfahrt ohne schilder",
+    "8 abs 1 stvo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stvo_2013/__8.html"
+  },
+  "roundabout_priority_no_indicator_on_entry": {
+   "area": "consumer",
+   "law": "§ 8 Abs. 1a StVO",
+   "title": "At a signed roundabout, traffic already in it has priority and you must not indicate on entry",
+   "summary": "Where the roundabout sign 215 is posted together with the give-way sign 205, vehicles on the roundabout have priority. Using the indicator when entering the roundabout is not allowed.",
+   "keywords": [
+    "roundabout indicator germany",
+    "kreisverkehr blinken beim einfahren",
+    "who has priority in a roundabout",
+    "vorfahrt im kreisel",
+    "8 abs 1a stvo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stvo_2013/__8.html"
+  },
+  "signal_turns_with_indicator": {
+   "area": "consumer",
+   "law": "§ 9 Abs. 1 StVO",
+   "title": "Before turning you must indicate in good time and check behind you",
+   "summary": "Anyone turning must announce it clearly and in good time with the indicator, move into the proper position, and watch following traffic before getting into position and again before turning. The second check is only unnecessary if following traffic cannot possibly be endangered.",
+   "keywords": [
+    "blinker setzen beim abbiegen",
+    "forgot to use indicator",
+    "shoulder check before turning",
+    "rückschaupflicht",
+    "9 abs 1 stvo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stvo_2013/__9.html"
+  },
+  "turning_let_cyclists_and_pedestrians_pass": {
+   "area": "consumer",
+   "law": "§ 9 Abs. 3 StVO",
+   "title": "When turning, let oncoming traffic and cyclists going straight pass, and wait for pedestrians if needed",
+   "summary": "A turning driver must let oncoming vehicles pass, as well as bicycles, small electric vehicles and trams, even when these travel in the same direction on or beside the road. Particular care is required towards pedestrians, and the driver must wait if necessary.",
+   "keywords": [
+    "right turn cyclist priority",
+    "abbiegen radfahrer geradeaus vorrang",
+    "turning car hits bike going straight",
+    "fußgänger beim abbiegen warten",
+    "9 abs 3 stvo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stvo_2013/__9.html"
+  },
+  "reversing_u_turn_highest_care": {
+   "area": "consumer",
+   "law": "§ 9 Abs. 5 StVO",
+   "title": "When reversing, making a U-turn or turning into a property, you must rule out endangering others",
+   "summary": "When turning into a property, making a U-turn or reversing, you must behave so that endangering other road users is ruled out. If necessary, you have to get someone to guide you.",
+   "keywords": [
+    "reversing accident duty of care",
+    "rückwärtsfahren wenden sorgfalt",
+    "u turn rules",
+    "einweisen lassen beim rückwärtsfahren",
+    "9 abs 5 stvo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stvo_2013/__9.html"
+  },
+  "pulling_out_must_not_endanger_and_indicate": {
+   "area": "consumer",
+   "law": "§ 10 StVO",
+   "title": "Pulling out from the kerb or a driveway, you must not endanger anyone and must indicate",
+   "summary": "Anyone entering the road from a property, pedestrian zone, traffic-calmed area from other parts of the road or over a lowered kerb, or starting off from the roadside, must rule out endangering other road users, getting guidance if needed. The move must be announced clearly and in good time with the indicator.",
+   "keywords": [
+    "pulling out of parking space",
+    "ausfahrt grundstück anfahren vom fahrbahnrand",
+    "leaving a driveway who has priority",
+    "ausparken blinken",
+    "10 stvo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stvo_2013/__10.html"
+  },
+  "do_not_enter_blocked_junction": {
+   "area": "consumer",
+   "law": "§ 11 Abs. 1 StVO",
+   "title": "Do not drive into a junction if traffic is backed up and you would get stuck in it",
+   "summary": "If vehicles are backed up, you must not enter an intersection or junction where you would have to wait, even if you have priority or a green light.",
+   "keywords": [
+    "blocking the intersection",
+    "kreuzung blockieren stau",
+    "green light but traffic jam in junction",
+    "stockender verkehr kreuzung",
+    "11 abs 1 stvo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stvo_2013/__11.html"
+  },
+  "emergency_corridor_when_traffic_crawls": {
+   "area": "consumer",
+   "law": "§ 11 Abs. 2 StVO",
+   "title": "In a jam on a motorway you must form an emergency lane between the far-left lane and the one next to it",
+   "summary": "As soon as traffic on a motorway or a rural road with at least two lanes per direction slows to walking pace or stops, drivers must keep a corridor free for police and emergency vehicles. It is formed between the leftmost lane and the lane immediately to its right.",
+   "keywords": [
+    "rettungsgasse bilden",
+    "emergency corridor autobahn jam",
+    "where to move for ambulance in traffic jam",
+    "stau autobahn rettungswagen",
+    "11 abs 2 stvo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stvo_2013/__11.html"
+  },
+  "no_parking_at_lowered_kerb": {
+   "area": "consumer",
+   "law": "§ 12 Abs. 3 Nr. 5 StVO",
+   "title": "You may not park in front of a lowered kerb",
+   "summary": "Parking is prohibited in front of lowered kerbs (Bordsteinabsenkungen).",
+   "keywords": [
+    "abgesenkter bordstein parken",
+    "parking at dropped kerb",
+    "lowered curb no parking",
+    "parkverbot bordsteinabsenkung",
+    "12 abs 3 nr 5 stvo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stvo_2013/__12.html"
+  },
+  "trailer_without_car_parking_max_two_weeks": {
+   "area": "consumer",
+   "law": "§ 12 Abs. 3b StVO",
+   "title": "A trailer without a towing vehicle may not be parked for longer than two weeks",
+   "summary": "Trailers not coupled to a towing vehicle may not be parked for more than two weeks. This does not apply in parking areas marked accordingly.",
+   "keywords": [
+    "anhänger ohne zugfahrzeug parken",
+    "how long can a trailer be parked on the street",
+    "trailer parking two weeks",
+    "anhänger länger als zwei wochen",
+    "12 abs 3b stvo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stvo_2013/__12.html"
+  },
+  "park_on_right_side_left_only_one_way": {
+   "area": "consumer",
+   "law": "§ 12 Abs. 4 StVO",
+   "title": "Park on the right-hand side; parking on the left is allowed only in one-way streets or where rails run on the right",
+   "summary": "You have to use an adequately paved verge or parking strip on the right for parking, otherwise park at the right edge of the road. Stopping and parking on the left is allowed in one-way streets and on roads with tram rails on the right.",
+   "keywords": [
+    "parking against direction of travel",
+    "auf der linken seite parken",
+    "park facing oncoming traffic",
+    "einbahnstraße links parken",
+    "12 abs 4 stvo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stvo_2013/__12.html"
+  },
+  "first_at_parking_space_has_priority": {
+   "area": "consumer",
+   "law": "§ 12 Abs. 5 StVO",
+   "title": "The driver who reaches a free parking space first has priority for it",
+   "summary": "Priority for a parking space belongs to whoever reaches it first and directly. It is not lost if that driver drives past in order to reverse in. The same applies to someone waiting for a space that is just being vacated.",
+   "keywords": [
+    "who gets the parking space",
+    "parklücke vorrang",
+    "someone stole my parking spot",
+    "rückwärts einparken vorrang",
+    "12 abs 5 stvo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stvo_2013/__12.html"
+  },
+  "phone_allowed_when_engine_fully_off": {
+   "area": "consumer",
+   "law": "§ 23 Abs. 1b StVO",
+   "title": "As a driver, you may hold your phone in a stopped car only if the engine is completely switched off",
+   "summary": "For the driver, the handheld phone ban does not apply in a stationary motor vehicle whose engine is fully switched off. An automatic start-stop system or a resting electric drive does not count as switching off.",
+   "keywords": [
+    "phone at red light start stop",
+    "handy an der ampel motor aus",
+    "engine off use phone in car",
+    "start stopp automatik handy",
+    "23 abs 1b stvo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stvo_2013/__23.html"
+  },
+  "radar_warning_apps_banned_for_driver": {
+   "area": "consumer",
+   "law": "§ 23 Abs. 1c StVO",
+   "title": "Drivers may not use radar detectors or speed camera warning functions while driving",
+   "summary": "A driver may not operate, or carry ready for use, a device intended to show or disrupt traffic monitoring, such as radar warning or laser jamming devices. On devices with other uses, such as phones or satnavs, the warning or jamming functions must not be used.",
+   "keywords": [
+    "blitzer app verboten",
+    "speed camera warning app driver",
+    "radarwarner im auto",
+    "radar detector legal germany",
+    "23 abs 1c stvo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stvo_2013/__23.html"
+  },
+  "serious_defect_take_vehicle_off_road": {
+   "area": "consumer",
+   "law": "§ 23 Abs. 2 StVO",
+   "title": "If a serious safety defect appears on the way and is not fixed quickly, you must take the vehicle off the road",
+   "summary": "If defects that substantially impair road safety arise during a journey and are not remedied promptly, the vehicle has to be taken out of traffic by the shortest route. Motorcycles and bicycles may then be pushed.",
+   "keywords": [
+    "brakes broke while driving may i continue",
+    "verkehrssicherheit mangel unterwegs",
+    "defective car drive home",
+    "defektes fahrrad schieben",
+    "23 abs 2 stvo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stvo_2013/__23.html"
+  },
+  "no_riding_no_hands_or_hanging_on": {
+   "area": "consumer",
+   "law": "§ 23 Abs. 3 StVO",
+   "title": "Cycling without hands or holding on to another vehicle is not allowed",
+   "summary": "Cyclists and motorcyclists must not hang on to vehicles or ride hands-free. They may take their feet off the pedals or footrests only if road conditions require it.",
+   "keywords": [
+    "freihändig fahrrad fahren",
+    "cycling without hands illegal",
+    "hold on to a car while cycling",
+    "an fahrzeuge anhängen",
+    "23 abs 3 stvo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stvo_2013/__23.html"
+  },
+  "driver_must_not_cover_face": {
+   "area": "consumer",
+   "law": "§ 23 Abs. 4 StVO",
+   "title": "A car driver may not cover the face so much that they are no longer recognisable",
+   "summary": "Whoever drives a motor vehicle must not cover or hide their face so that they can no longer be recognised. There is an exception for cases where a helmet has to be worn.",
+   "keywords": [
+    "face covering while driving",
+    "gesicht verhüllen am steuer",
+    "mask while driving car germany",
+    "niqab or mask behind the wheel",
+    "23 abs 4 stvo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stvo_2013/__23.html"
+  },
+  "number_plates_readable_lights_working": {
+   "area": "consumer",
+   "law": "§ 23 Abs. 1 StVO",
+   "title": "The driver must keep number plates readable and the required lights working, even in daytime",
+   "summary": "The driver is responsible for number plates being legible at all times and for the required lighting on motor vehicles and trailers being fitted and working, also during the day.",
+   "keywords": [
+    "dirty number plate",
+    "kennzeichen lesbar halten",
+    "broken headlight during the day",
+    "beleuchtung betriebsbereit",
+    "23 abs 1 stvo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stvo_2013/__23.html"
+  },
+  "only_as_many_passengers_as_belted_seats": {
+   "area": "consumer",
+   "law": "§ 21 Abs. 1 StVO",
+   "title": "You may not carry more people in a car than it has seats with seat belts",
+   "summary": "A motor vehicle may not carry more people than there are seats fitted with seat belts. Where belts are not required for all seats, up to the number of seats may be carried. Special rules apply to buses with standing room.",
+   "keywords": [
+    "too many people in the car",
+    "mehr personen als sitzplätze",
+    "five seats six friends",
+    "überbesetztes auto",
+    "21 abs 1 stvo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stvo_2013/__21.html"
+  },
+  "child_seat_under_12_and_150cm": {
+   "area": "consumer",
+   "law": "§ 21 Abs. 1a StVO",
+   "title": "Children under 12 and shorter than 150 cm need a suitable child seat",
+   "summary": "Children under 12 who are smaller than 150 cm may only be carried on seats with belts if an approved child restraint suitable for them is used. There are limited exceptions, for example for buses over 3.5 t and in certain cases in taxis.",
+   "keywords": [
+    "kindersitz pflicht",
+    "child car seat rules germany",
+    "until what height booster seat",
+    "kind unter 150 cm",
+    "21 abs 1a stvo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stvo_2013/__21.html"
+  },
+  "carrying_children_on_bicycle_rider_16": {
+   "area": "consumer",
+   "law": "§ 21 Abs. 3 StVO",
+   "title": "You must be at least 16 to carry a child on your bike, and need a proper child seat or trailer",
+   "summary": "Riders aged at least 16 may carry children under 7 (until their 7th birthday) if the bicycle has special seats and protection keeping the feet out of the spokes, and up to two such children in a trailer built for this. The child age limit of 7 does not apply to a child with a disability.",
+   "keywords": [
+    "child on bicycle carry",
+    "kind auf dem fahrrad mitnehmen",
+    "bike trailer for children rules",
+    "fahrradanhänger kinder",
+    "21 abs 3 stvo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stvo_2013/__21.html"
+  },
+  "second_person_on_bike_only_if_built_for_it": {
+   "area": "consumer",
+   "law": "§ 21 Abs. 3 Satz 1 StVO",
+   "title": "You may only give someone a lift on your bike if it is built and equipped to carry passengers",
+   "summary": "Persons aged at least 16 may carry people on a bicycle only if the bicycle is built and equipped for passenger transport. Special rules apply to carrying young children.",
+   "keywords": [
+    "friend on luggage rack",
+    "jemanden auf dem gepäckträger mitnehmen",
+    "giving a lift on a bicycle",
+    "zwei personen auf einem fahrrad",
+    "21 abs 3 satz 1 stvo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stvo_2013/__21.html"
+  },
+  "seat_belts_must_be_worn": {
+   "area": "consumer",
+   "law": "§ 21a Abs. 1 StVO",
+   "title": "Seat belts must be worn while driving, with only narrow exceptions",
+   "summary": "Required seat belts have to be fastened during the journey. Exceptions include driving at walking pace such as reversing or in car parks, door-to-door delivery with frequent short stops, and buses where standing passengers are allowed.",
+   "keywords": [
+    "anschnallpflicht",
+    "do back seat passengers need seatbelt",
+    "gurtpflicht ausnahmen",
+    "seatbelt while parking",
+    "21a abs 1 stvo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stvo_2013/__21a.html"
+  },
+  "helmet_compulsory_on_motorcycles": {
+   "area": "consumer",
+   "law": "§ 21a Abs. 2 StVO",
+   "title": "On motorcycles and similar open vehicles faster than 20 km/h, riders and passengers need a helmet",
+   "summary": "Anyone driving or riding on a motorcycle, or an open motor vehicle with three or more wheels, with a design speed above 20 km/h must wear a suitable protective helmet. No helmet is needed if required seat belts are fastened.",
+   "keywords": [
+    "motorcycle helmet law",
+    "helmpflicht motorrad roller",
+    "moped passenger helmet",
+    "schutzhelm kraftrad",
+    "21a abs 2 stvo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stvo_2013/__21a.html"
+  },
+  "accident_stop_secure_help_exchange_details": {
+   "area": "consumer",
+   "law": "§ 34 Abs. 1 StVO",
+   "title": "After an accident you must stop, secure the scene, help anyone hurt and give your details",
+   "summary": "Everyone involved in an accident must stop at once, secure traffic, check what happened and help anyone who is hurt. On request you must give your name and address, show your licence and vehicle papers and state your liability insurance as far as you know it. With minor damage, vehicles must be moved aside immediately.",
+   "keywords": [
+    "what to do after a car crash germany",
+    "unfall pflichten personalien austauschen",
+    "exchange insurance details after crash",
+    "unfallstelle sichern",
+    "34 abs 1 stvo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stvo_2013/__34.html"
+  },
+  "accident_nobody_there_wait_and_report": {
+   "area": "consumer",
+   "law": "§ 34 Abs. 1 Nr. 6 und 7 StVO",
+   "title": "If nobody is there after you damage something, wait, leave your name and then report it without delay",
+   "summary": "You must wait an appropriate time if no one is there to take your details, and leave your name and address at the scene. After leaving you must promptly enable the findings, at least by telling the entitled person or a nearby police station your involvement, address, number plate and where the vehicle is, and keeping the vehicle available for findings for a reasonable time. A note alone is not enough.",
+   "keywords": [
+    "hit a parked car nobody there",
+    "zettel an der windschutzscheibe reicht nicht",
+    "scratched parked car note",
+    "parkrempler warten",
+    "34 stvo wartepflicht"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stvo_2013/__34.html"
+  },
+  "accident_traces_must_not_be_removed": {
+   "area": "consumer",
+   "law": "§ 34 Abs. 2 und 3 StVO",
+   "title": "Do not remove accident traces before the necessary facts have been recorded",
+   "summary": "Traces of an accident must not be removed until the necessary findings have been made. Anyone whose behaviour may have contributed to the accident counts as involved, not only the person at fault.",
+   "keywords": [
+    "unfallspuren beseitigen",
+    "may i clean up after the accident",
+    "who counts as involved in an accident",
+    "unfallbeteiligter definition",
+    "34 abs 3 stvo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stvo_2013/__34.html"
+  },
+  "lights_required_at_dusk_dark_poor_visibility": {
+   "area": "consumer",
+   "law": "§ 17 Abs. 1 und 2 StVO",
+   "title": "Use your lights at dusk, in the dark and in poor visibility; driving on side lights only is banned",
+   "summary": "Prescribed lights must be used at dusk, in darkness and whenever visibility requires it, and must not be covered or dirty. Driving with only side (parking) lights is not allowed, and high beam is banned on continuously well-lit roads.",
+   "keywords": [
+    "beleuchtungspflicht dämmerung",
+    "driving with only parking lights",
+    "standlicht fahren verboten",
+    "high beam in town",
+    "17 stvo licht"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stvo_2013/__17.html"
+  },
+  "rear_fog_light_only_below_50_metres": {
+   "area": "consumer",
+   "law": "§ 17 Abs. 3 StVO",
+   "title": "The rear fog light may only be used when fog cuts visibility to under 50 metres",
+   "summary": "Rear fog lights may be switched on only if fog reduces visibility to less than 50 m. Front fog lights may only be used when fog, snow or rain significantly impair visibility, and in such weather dipped headlights are needed even by day.",
+   "keywords": [
+    "nebelschlussleuchte 50 meter",
+    "when can i use rear fog light",
+    "nebelscheinwerfer regen",
+    "fog lights germany",
+    "17 abs 3 stvo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stvo_2013/__17.html"
+  },
+  "towing_hazard_lights_leave_autobahn": {
+   "area": "consumer",
+   "law": "§ 15a StVO",
+   "title": "When towing a broken-down car, both need hazard lights and you must leave the Autobahn at the next exit",
+   "summary": "While towing, both vehicles must switch on their hazard warning lights. A car that broke down on the Autobahn must be towed off at the next exit, a car that broke down elsewhere may not be towed onto the Autobahn, and motorcycles may not be towed.",
+   "keywords": [
+    "abschleppen autobahn regeln",
+    "towing a friend's car",
+    "tow rope hazard lights",
+    "motorrad abschleppen",
+    "15a stvo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stvo_2013/__15a.html"
+  },
+  "pedestrians_walk_left_outside_towns": {
+   "area": "consumer",
+   "law": "§ 25 Abs. 1 StVO",
+   "title": "Pedestrians must use the pavement; without one, walk on the left edge outside towns",
+   "summary": "Pedestrians must use the pavement and may walk on the road only if there is neither a pavement nor a verge strip. In built-up areas they may walk at either edge, outside them on the left edge where reasonable. In darkness or poor visibility they walk in single file.",
+   "keywords": [
+    "walking on road without pavement",
+    "fußgänger linker fahrbahnrand",
+    "which side of road to walk",
+    "gehweg benutzen pflicht",
+    "25 abs 1 stvo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stvo_2013/__25.html"
+  },
+  "crossing_road_quickly_use_nearby_crossings": {
+   "area": "consumer",
+   "law": "§ 25 Abs. 3 StVO",
+   "title": "Cross the road quickly and by the shortest route, using zebra crossings or lights at junctions",
+   "summary": "Pedestrians must cross quickly, by the shortest route, at right angles and mind vehicles. Where traffic conditions require it they may cross only at junctions, light-controlled crossings, islands or zebra crossings. When crossing at a junction, existing crossings or light markings must be used.",
+   "keywords": [
+    "jaywalking germany",
+    "straße überqueren zebrastreifen",
+    "crossing the street not at crossing",
+    "fußgänger ampel in der nähe",
+    "25 abs 3 stvo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stvo_2013/__25.html"
+  },
+  "licence_withdrawn_at_eight_points": {
+   "area": "consumer",
+   "law": "§ 4 Abs. 5 Satz 1 Nr. 3 und Abs. 9 StVG",
+   "title": "At 8 points in the Flensburg register your driving licence is withdrawn",
+   "summary": "If a licence holder reaches 8 or more points, the law treats them as unfit to drive and the licence is withdrawn. An objection or court action against this withdrawal has no suspensive effect.",
+   "keywords": [
+    "8 punkte führerschein weg",
+    "how many points until i lose my licence",
+    "punkte in flensburg maximum",
+    "fahrerlaubnis entziehung punkte",
+    "4 abs 5 stvg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stvg/__4.html"
+  },
+  "points_warning_stages_four_and_six": {
+   "area": "consumer",
+   "law": "§ 4 Abs. 5 Satz 1 Nr. 1 und 2 StVG",
+   "title": "At 4 or 5 points you are cautioned, at 6 or 7 points formally warned",
+   "summary": "With 4 or 5 points the licensing authority issues a caution (Ermahnung), with 6 or 7 points a formal warning (Verwarnung). Both refer to the voluntary driving aptitude seminar.",
+   "keywords": [
+    "ermahnung verwarnung punkte",
+    "warning letter for penalty points",
+    "6 punkte verwarnung",
+    "4 points letter from licensing office",
+    "4 abs 5 nr 1 stvg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stvg/__4.html"
+  },
+  "points_one_two_or_three_per_offence": {
+   "area": "consumer",
+   "law": "§ 4 Abs. 2 StVG",
+   "title": "A road offence counts 1, 2 or 3 points depending on how serious it is",
+   "summary": "Road crimes where the court withdraws the licence or bars the issue of one count 3 points, other road crimes and especially serious regulatory offences 2 points, and other safety-relevant regulatory offences 1 point. If one act covers several offences, only the highest number counts.",
+   "keywords": [
+    "flensburg points per violation",
+    "punkte bewertung verstoß",
+    "drei punkte straftat",
+    "two points serious offence",
+    "4 abs 2 satz 2 stvg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stvg/__4.html"
+  },
+  "new_licence_after_points_withdrawal_six_months": {
+   "area": "consumer",
+   "law": "§ 4 Abs. 10 StVG",
+   "title": "After losing your licence through points you can get a new one after six months at the earliest",
+   "summary": "Following a withdrawal because of 8 points, a new licence may be granted no sooner than six months later. Where you have to hand in your licence, the six months start only when you do; otherwise they start when the withdrawal takes effect. The authority usually requires a medical-psychological assessment first.",
+   "keywords": [
+    "sperrfrist nach punkten",
+    "get licence back after 8 points",
+    "mpu nach punkteentzug",
+    "neuerteilung fahrerlaubnis sechs monate",
+    "withdrawn for too many points apply again",
+    "4 abs 10 stvg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stvg/__4.html"
+  },
+  "driving_ban_one_to_three_months": {
+   "area": "consumer",
+   "law": "§ 25 Abs. 1 Satz 1 StVG",
+   "title": "A driving ban for gross or persistent violations of driver duties lasts one to three months",
+   "summary": "If a fine is imposed for an offence committed through gross or persistent breach of a driver's duties, the authority or court can additionally ban you from driving for one to three months, for all or certain kinds of motor vehicles.",
+   "keywords": [
+    "how long is a fahrverbot",
+    "driving ban length germany",
+    "fahrverbot ein bis drei monate",
+    "grobe oder beharrliche pflichtverletzung",
+    "25 abs 1 stvg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stvg/__25.html"
+  },
+  "first_driving_ban_choose_start_within_four_months": {
+   "area": "consumer",
+   "law": "§ 25 Abs. 3 StVG",
+   "title": "With no ban in the previous two years, you can choose when your driving ban starts, within four months",
+   "summary": "If no driving ban against you became final in the two years before the offence, and none became final before the new decision either, the ban need not start after one month: you may hand in your licence at any time up to four months after the decision becomes final.",
+   "keywords": [
+    "fahrverbot schonfrist vier monate",
+    "can i choose when my driving ban starts",
+    "postpone driving ban to semester break",
+    "fahrverbot verschieben",
+    "25 abs 3 stvg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stvg/__25.html"
+  },
+  "ban_takes_effect_at_latest_one_month": {
+   "area": "consumer",
+   "law": "§ 25 Abs. 2 StVG",
+   "title": "A driving ban takes effect when you hand in your licence, at the latest one month after the decision is final",
+   "summary": "A driving ban becomes effective when the licence is taken into official custody after the fine decision is final, and no later than one month after that. The longer four-month window applies only if you had no ban in the previous two years.",
+   "keywords": [
+    "when does the fahrverbot start",
+    "fahrverbot wirksam nach einem monat",
+    "ban effective one month after final",
+    "fahrverbot wirksam",
+    "25 abs 2 stvg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stvg/__25.html"
+  },
+  "ban_period_counts_from_licence_handover": {
+   "area": "consumer",
+   "law": "§ 25 Abs. 6 StVG",
+   "title": "The ban period only counts from the day your licence is handed into custody",
+   "summary": "Where the licence has to be taken into official custody, the length of the driving ban is counted from the day this happens. Keeping the licence after the ban has taken effect therefore only delays the end of the ban.",
+   "keywords": [
+    "fahrverbot fristbeginn abgabe",
+    "ban period start counting",
+    "hand in licence late ban period",
+    "verbotsfrist berechnung",
+    "25 abs 6 stvg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stvg/__25.html"
+  },
+  "second_speeding_26_kmh_within_year_ban": {
+   "area": "consumer",
+   "law": "§ 4 Abs. 2 Satz 2 BKatV",
+   "title": "Speeding by 26 km/h or more twice within a year usually leads to a driving ban",
+   "summary": "A ban for persistent violation is usually considered if you already have a final fine for speeding by at least 26 km/h and speed by at least 26 km/h again within one year of that decision becoming final.",
+   "keywords": [
+    "26 km/h twice within a year",
+    "wiederholungstäter geschwindigkeit fahrverbot",
+    "second speeding ticket driving ban",
+    "zweimal geblitzt",
+    "4 abs 2 bkatv"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bkatv_2013/__4.html"
+  },
+  "fine_catalogue_amounts_assume_negligence": {
+   "area": "consumer",
+   "law": "§ 1 Abs. 2 BKatV",
+   "title": "Fine catalogue amounts are standard rates for ordinary cases, assuming negligence or intent depending on the section",
+   "summary": "The fines in the traffic fine catalogue are standard rates. They assume ordinary circumstances and, for the main section of the catalogue, negligent conduct, so the actual fine can differ in unusual cases.",
+   "keywords": [
+    "regelsatz bußgeld",
+    "are the fine catalogue amounts fixed",
+    "bußgeldkatalog fahrlässig",
+    "standard traffic fine",
+    "1 abs 2 bkatv"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bkatv_2013/__1.html"
+  },
+  "intentional_traffic_offence_doubles_fine": {
+   "area": "consumer",
+   "law": "§ 3 Abs. 4a BKatV",
+   "title": "Intentionally committing a negligence-section offence doubles a fine over 55 euros",
+   "summary": "Where an offence from the negligence section of the catalogue with a fine above 55 euros is committed intentionally, the standard rate is doubled and rounded down to a full euro.",
+   "keywords": [
+    "vorsatz bußgeld verdoppelt",
+    "deliberate speeding double fine",
+    "vorsätzlich geblitzt",
+    "intentional violation penalty",
+    "3 abs 4a bkatv"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bkatv_2013/__3.html"
+  },
+  "cyclists_pedestrians_fines_over_55_halved": {
+   "area": "consumer",
+   "law": "§ 3 Abs. 6 BKatV",
+   "title": "For cyclists and pedestrians, a catalogue fine over 55 euros is generally halved",
+   "summary": "For offences by people not using a motor vehicle, a standard fine above 55 euros is halved unless the catalogue has its own rate for them. If the halved amount is below 60 euros, a fine is only to be imposed if a warning fee cannot be issued.",
+   "keywords": [
+    "fine for cyclist halved",
+    "fußgänger radfahrer bußgeld hälfte",
+    "bicycle offence cheaper than car",
+    "nicht motorisierte verkehrsteilnehmer",
+    "3 abs 6 bkatv"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bkatv_2013/__3.html"
+  },
+  "endangering_or_damage_raises_fine": {
+   "area": "consumer",
+   "law": "§ 3 Abs. 3 BKatV",
+   "title": "A road fine over 55 euros goes up if you endangered someone or damaged property",
+   "summary": "If the standard fine is more than 55 euros, it is increased according to Table 4 of the catalogue where others were endangered or property was damaged, unless the offence description already includes this.",
+   "keywords": [
+    "fine higher with damage",
+    "gefährdung sachbeschädigung bußgeld erhöhung",
+    "fine increased after a crash",
+    "tabelle 4 bkat",
+    "3 abs 3 bkatv erhöhung"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bkatv_2013/__3.html"
   }
  },
  "free_help": {
