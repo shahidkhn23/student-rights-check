@@ -28390,7 +28390,9 @@
     "15 abs 2 agg",
     "angemessene entschädigung in geld",
     "immaterieller schaden diskriminierung arbeit",
-    "money for discrimination without financial loss"
+    "money for discrimination without financial loss",
+    "even if i lost no income",
+    "money for discrimination at work"
    ],
    "source": "https://www.gesetze-im-internet.de/agg/__15.html"
   },
@@ -36147,7 +36149,9 @@
     "betriebsrat behinderung verboten",
     "betriebsratsmitglied benachteiligung begünstigung",
     "obstruct works council",
-    "78 betrvg"
+    "78 betrvg",
+    "treat me worse because i am on the works council",
+    "worse because i am on the works council"
    ],
    "source": "https://www.gesetze-im-internet.de/betrvg/__78.html"
   },
@@ -37766,6 +37770,2256 @@
     "1712 bgb"
    ],
    "source": "https://www.gesetze-im-internet.de/bgb/__1712.html"
+  },
+  "entrepreneur_for_vat_is_sustained_independent_income_activity": {
+   "area": "money",
+   "law": "§ 2 Abs. 1 UStG",
+   "title": "For VAT you are a business once you regularly earn money independently, even without aiming at profit",
+   "summary": "Anyone who independently carries on a commercial or professional activity is an entrepreneur for VAT purposes. The activity counts if it is sustained and aimed at earning income, even without an intention to make a profit. All your independent activities together form one business.",
+   "keywords": [
+    "am i a business for vat",
+    "unternehmereigenschaft umsatzsteuer",
+    "regular side income counts as business",
+    "nachhaltige tätigkeit zur erzielung von einnahmen",
+    "2 abs 1 ustg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ustg_1980/__2.html"
+  },
+  "small_business_waiver_deadline_end_february_second_year": {
+   "area": "money",
+   "law": "§ 19 Abs. 3 UStG",
+   "title": "You can still opt out of the small-business VAT exemption until the end of February two years later",
+   "summary": "A small business may tell the tax office that it waives the VAT exemption for a year until the last day of February of the second calendar year after it. The waiver applies from the start of that year and binds you for at least five calendar years.",
+   "keywords": [
+    "deadline to waive kleinunternehmerregelung",
+    "verzicht kleinunternehmer frist februar",
+    "opt for regular vat retroactively",
+    "option zur regelbesteuerung",
+    "19 abs 3 ustg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ustg_1980/__19.html"
+  },
+  "small_business_no_vat_returns": {
+   "area": "money",
+   "law": "§ 19 Abs. 1 UStG",
+   "title": "As a Kleinunternehmer you are generally freed from filing VAT advance returns and the annual VAT return",
+   "summary": "For supplies covered by the small-business exemption, the VAT filing duties of § 18 Abs. 1 to 4 UStG do not apply. Exceptions remain: you must still file if the tax office asks you to, and in certain special cases of § 18 Abs. 4a.",
+   "keywords": [
+    "does kleinunternehmer file vat return",
+    "umsatzsteuererklärung kleinunternehmer",
+    "no voranmeldung small business",
+    "umsatzsteuervoranmeldung befreit",
+    "19 abs 1 satz 2 ustg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ustg_1980/__19.html"
+  },
+  "small_business_no_input_vat_deduction": {
+   "area": "money",
+   "law": "§ 15 Abs. 2 UStG",
+   "title": "Exempt turnover, such as under the small-business rule, means you cannot reclaim VAT on purchases",
+   "summary": "Input VAT on goods and services that you use for tax-exempt turnover generally cannot be deducted (exceptions such as for exports do not apply to small businesses). Because a Kleinunternehmer's sales are tax-exempt, VAT paid on the laptop or software used for them cannot be claimed back.",
+   "keywords": [
+    "reclaim vat on laptop kleinunternehmer",
+    "vorsteuerabzug kleinunternehmer",
+    "get vat back on business purchases",
+    "vorsteuer steuerfreie umsätze",
+    "15 abs 2 ustg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ustg_1980/__15.html"
+  },
+  "input_vat_needs_invoice_and_ten_percent_business_use": {
+   "area": "money",
+   "law": "§ 15 Abs. 1 UStG",
+   "title": "Reclaiming input VAT needs a proper invoice and at least 10 percent business use of the item",
+   "summary": "A VAT-paying business can deduct VAT charged by other businesses for its own business if it holds an invoice meeting §§ 14 and 14a UStG. Something used less than 10 percent for the business is not treated as bought for the business.",
+   "keywords": [
+    "input tax deduction conditions",
+    "vorsteuer rechnung voraussetzung",
+    "mostly private use phone vat",
+    "10 prozent unternehmerische nutzung",
+    "15 abs 1 ustg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ustg_1980/__15.html"
+  },
+  "invoice_to_business_due_within_six_months": {
+   "area": "money",
+   "law": "§ 14 Abs. 2 Satz 2 UStG",
+   "title": "When you do work for another business, you must issue the invoice within six months",
+   "summary": "A business that supplies another business for its enterprise (or a legal entity that is not a business) must issue an invoice within six months of performing. This does not apply to turnover exempt under § 4 Nr. 8 to 29 UStG.",
+   "keywords": [
+    "how long do i have to send an invoice",
+    "rechnung stellen frist sechs monate",
+    "freelancer invoice client deadline",
+    "pflicht zur rechnungsausstellung",
+    "14 abs 2 ustg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ustg_1980/__14.html"
+  },
+  "self_billing_credit_note_loses_effect_on_objection": {
+   "area": "money",
+   "law": "§ 14 Abs. 2 Satz 5, 6 UStG",
+   "title": "If a client writes your bill for you (Gutschrift), it must be agreed first and your objection voids it",
+   "summary": "The customer may issue the invoice as a self-billed credit note (Gutschrift) if this was agreed in advance. The credit note stops counting as an invoice once the recipient of the document objects to it.",
+   "keywords": [
+    "client pays me by gutschrift",
+    "self billing agreement freelancer",
+    "gutschrift widersprechen",
+    "abrechnung durch den auftraggeber",
+    "14 abs 2 satz 5 ustg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ustg_1980/__14.html"
+  },
+  "einvoice_transition_2027_small_businesses": {
+   "area": "money",
+   "law": "§ 14 Abs. 1 UStG; § 27 Abs. 38 UStG",
+   "title": "In 2027 smaller businesses may still bill on paper where an e-invoice is otherwise required",
+   "summary": "Between businesses based in Germany, § 14 UStG generally requires structured e-invoices. For supplies made in 2027, a business whose total turnover in the previous year was at most 800,000 euros may still use paper or, with the recipient's consent, another electronic format until 31 December 2027.",
+   "keywords": [
+    "do i need e invoices in 2027",
+    "e rechnung pflicht übergangsfrist",
+    "paper invoice still allowed freelancer",
+    "elektronische rechnung 800000 euro",
+    "27 abs 38 ustg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ustg_1980/__27.html"
+  },
+  "small_business_may_always_send_non_e_invoice": {
+   "area": "money",
+   "law": "§ 34a Satz 4 UStDV",
+   "title": "Kleinunternehmer may send ordinary invoices instead of e-invoices (PDF only if the recipient agrees)",
+   "summary": "An invoice for turnover exempt under the small-business rule may always be issued as an \"other invoice\" (for example on paper), even where an e-invoice would otherwise be required between businesses. A non-paper electronic format needs the recipient's consent.",
+   "keywords": [
+    "kleinunternehmer e rechnung ausnahme",
+    "small business pdf invoice allowed",
+    "must kleinunternehmer issue xrechnung",
+    "sonstige rechnung kleinunternehmer",
+    "34a ustdv"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ustdv_1980/__34a.html"
+  },
+  "invoices_keep_eight_years": {
+   "area": "money",
+   "law": "§ 14b Abs. 1 UStG",
+   "title": "Keep copies of the invoices you send and all invoices you receive for eight years",
+   "summary": "A business must keep a copy of every invoice it issued and every invoice it received for eight years. The period starts at the end of the calendar year in which the invoice was issued. Longer retention duties under tax procedure law remain unaffected.",
+   "keywords": [
+    "how many years store freelance invoices",
+    "rechnungen aufbewahren acht jahre",
+    "aufbewahrungsfrist rechnungen selbstständig",
+    "can i delete old business invoices",
+    "14b abs 1 ustg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ustg_1980/__14b.html"
+  },
+  "private_customer_keeps_property_invoice_two_years": {
+   "area": "consumer",
+   "law": "§ 14b Abs. 1 Satz 5 UStG",
+   "title": "Private customers must keep bills for work on a property for two years",
+   "summary": "For taxable work supplies and property-related services, a recipient who is not a business (or uses the service privately) must keep the invoice, proof of payment or another document for two years, counted from the end of the year the invoice was issued.",
+   "keywords": [
+    "keep tradesman invoice as tenant",
+    "handwerkerrechnung aufbewahren zwei jahre",
+    "private person keep bill for repairs",
+    "aufbewahrungspflicht privatperson grundstück",
+    "14b abs 1 satz 5 ustg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ustg_1980/__14b.html"
+  },
+  "charging_too_much_vat_you_owe_it": {
+   "area": "money",
+   "law": "§ 14c Abs. 1 UStG",
+   "title": "If your invoice shows more VAT than the law requires, you owe the extra amount to the tax office",
+   "summary": "A business that separately shows a higher tax amount on an invoice than it legally owes for that supply also owes the excess. If it corrects the amount towards the customer, the rules for adjusting the tax base apply.",
+   "keywords": [
+    "too high vat rate on my invoice",
+    "pay the difference vat too high",
+    "zu hohe umsatzsteuer ausgewiesen",
+    "unrichtiger steuerausweis",
+    "14c abs 1 ustg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ustg_1980/__14c.html"
+  },
+  "showing_vat_without_right_you_owe_it": {
+   "area": "money",
+   "law": "§ 14c Abs. 2 UStG",
+   "title": "Putting VAT on an invoice when you are not allowed to means you must pay it",
+   "summary": "Anyone who shows a tax amount on an invoice without being entitled to owes that amount. It can only be corrected once the risk to tax revenue is removed, meaning the customer did not deduct it or has repaid it, and the correction must be requested in writing from the tax office.",
+   "keywords": [
+    "accidentally added mehrwertsteuer to a bill",
+    "not allowed to charge vat but did",
+    "unberechtigter steuerausweis",
+    "steuer ohne berechtigung ausgewiesen",
+    "14c abs 2 ustg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ustg_1980/__14c.html"
+  },
+  "vat_advance_return_due_10th_day": {
+   "area": "money",
+   "law": "§ 18 Abs. 1 UStG",
+   "title": "VAT advance returns and the payment are due by the 10th day after each period",
+   "summary": "Businesses that have to file VAT advance returns must submit them electronically by the 10th day after the end of the period, calculate the tax themselves and pay it by the same date. The tax office can allow paper forms to avoid undue hardship. On application the tax office can also extend these deadlines by one month (Dauerfristverlängerung, §§ 46 to 48 UStDV).",
+   "keywords": [
+    "when is umsatzsteuervoranmeldung due",
+    "vat advance return deadline",
+    "voranmeldung bis zum 10",
+    "umsatzsteuer vorauszahlung frist",
+    "18 abs 1 ustg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ustg_1980/__18.html"
+  },
+  "vat_filing_period_quarterly_monthly_or_waived": {
+   "area": "money",
+   "law": "§ 18 Abs. 2 UStG",
+   "title": "VAT advance returns are quarterly by default, monthly above 9,000 euros, and can be waived up to 2,000",
+   "summary": "The VAT filing period is the calendar quarter. It becomes the month if the tax for the previous year was more than 9,000 euros. If it was 2,000 euros or less, the tax office can release the business from advance returns and payments. New businesses have special rules.",
+   "keywords": [
+    "monthly or quarterly vat return",
+    "voranmeldungszeitraum 9000 euro",
+    "befreiung von der voranmeldung 2000 euro",
+    "how often do i file vat returns",
+    "18 abs 2 ustg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ustg_1980/__18.html"
+  },
+  "vat_final_balance_due_one_month_after_annual_return": {
+   "area": "money",
+   "law": "§ 18 Abs. 4 UStG",
+   "title": "A VAT back payment from the annual return is due one month after you file it",
+   "summary": "If the annual VAT return shows a different amount from the advance payments already made, the difference is due one month after the return is received by the tax office. If the office assesses a different amount, the difference is due one month after the notice.",
+   "keywords": [
+    "umsatzsteuer nachzahlung jahreserklärung fällig",
+    "vat back payment after annual return",
+    "abschlusszahlung umsatzsteuer",
+    "when to pay remaining vat",
+    "18 abs 4 ustg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ustg_1980/__18.html"
+  },
+  "cash_accounting_vat_on_application": {
+   "area": "money",
+   "law": "§ 20 UStG",
+   "title": "Freelancers can apply to pay VAT only once the customer has actually paid",
+   "summary": "On application the tax office may allow VAT to be calculated on money actually received instead of on the agreed fees. This is possible if last year's total turnover was at most 800,000 euros, for turnover from a liberal profession, and in certain other cases.",
+   "keywords": [
+    "pay vat only when client pays",
+    "ist versteuerung antrag",
+    "besteuerung nach vereinnahmten entgelten",
+    "client has not paid but vat due",
+    "20 ustg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ustg_1980/__20.html"
+  },
+  "reverse_charge_services_from_foreign_provider": {
+   "area": "money",
+   "law": "§ 13b Abs. 2 Nr. 1, Abs. 5 UStG",
+   "title": "A business buying services from a provider based abroad may have to pay the German VAT itself",
+   "summary": "For taxable services and work supplies of a business based abroad, the tax is owed by the recipient if the recipient is a business (reverse charge). The tax arises when the invoice is issued, at the latest at the end of the month after the service. Special rules apply to EU services under § 13b Abs. 1. This also applies if the recipient is a Kleinunternehmer.",
+   "keywords": [
+    "reverse charge foreign software service freelancer",
+    "steuerschuldnerschaft des leistungsempfängers",
+    "vat on services from abroad",
+    "13b leistung aus dem ausland",
+    "13b abs 5 ustg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ustg_1980/__13b.html"
+  },
+  "standard_vat_rate_19_percent": {
+   "area": "money",
+   "law": "§ 12 Abs. 1 UStG",
+   "title": "The standard VAT rate you add to your invoices is 19 percent unless a reduced rate or exemption applies",
+   "summary": "VAT is 19 percent of the tax base for each taxable supply. A reduced rate of 7 percent or a tax exemption applies only to the cases the law lists.",
+   "keywords": [
+    "regelsteuersatz 19 prozent",
+    "standard vat rate germany",
+    "default mehrwertsteuer percentage",
+    "allgemeiner steuersatz umsatzsteuer",
+    "12 abs 1 ustg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ustg_1980/__12.html"
+  },
+  "copyright_licences_reduced_vat_7_percent": {
+   "area": "money",
+   "law": "§ 12 Abs. 2 Nr. 7 Buchst. c UStG",
+   "title": "Granting copyright usage rights is taxed at the reduced VAT rate of 7 percent",
+   "summary": "The reduced rate of 7 percent applies to granting, transferring and administering rights that arise under the Copyright Act. Whether a particular job is mainly a transfer of such rights depends on what was agreed.",
+   "keywords": [
+    "license my photos 19 or 7 percent",
+    "ermäßigter steuersatz nutzungsrechte urheber",
+    "vat rate licensing my text or photos",
+    "7 prozent mehrwertsteuer urheberrecht",
+    "12 abs 2 nr 7 ustg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ustg_1980/__12.html"
+  },
+  "private_tuition_school_university_vat_exempt": {
+   "area": "money",
+   "law": "§ 4 Nr. 21 UStG",
+   "title": "School and university tutoring given by a private tutor is exempt from VAT",
+   "summary": "Teaching of school and university content given by private teachers (Privatlehrer) is VAT-exempt. Teaching by self-employed teachers at universities, public schools and certified educational institutions is also exempt under the conditions of the law.",
+   "keywords": [
+    "vat on private tutoring",
+    "nachhilfe umsatzsteuerfrei",
+    "tutor student charge mehrwertsteuer",
+    "privatlehrer steuerbefreiung",
+    "4 nr 21 ustg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ustg_1980/__4.html"
+  },
+  "vat_id_on_written_application_bzst": {
+   "area": "money",
+   "law": "§ 27a Abs. 1 UStG",
+   "title": "You get a VAT ID number (USt-IdNr.) only if you apply to the Federal Central Tax Office",
+   "summary": "The Bundeszentralamt für Steuern issues a VAT identification number to businesses on application. The application must be in writing and state your name, address and the tax number under which you are registered for VAT.",
+   "keywords": [
+    "how to get a vat id number",
+    "umsatzsteuer identifikationsnummer beantragen",
+    "ust idnr freelancer",
+    "bundeszentralamt für steuern vat number",
+    "27a ustg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ustg_1980/__27a.html"
+  },
+  "business_must_keep_vat_records": {
+   "area": "money",
+   "law": "§ 22 Abs. 1, 2 UStG; § 65 UStDV",
+   "title": "Businesses must keep VAT records of fees, payments and input VAT; Kleinunternehmer keep simpler ones",
+   "summary": "A business must keep records from which the VAT and its basis can be worked out. They have to show, among other things, agreed fees split by tax rate and exempt turnover, advance payments received, and purchases for the business with the input tax. A Kleinunternehmer instead mainly has to record the amounts actually received for their supplies and services (plus certain special items listed in § 65 UStDV).",
+   "keywords": [
+    "vat record keeping freelancer",
+    "aufzeichnungspflichten umsatzsteuer",
+    "what bookkeeping for vat",
+    "umsätze aufzeichnen selbstständig",
+    "22 ustg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ustg_1980/__22.html"
+  },
+  "trade_registration_due_when_you_start": {
+   "area": "money",
+   "law": "§ 14 Abs. 1 GewO",
+   "title": "You must report a new trade (Gewerbe) to the authority at the same time as you start it",
+   "summary": "Anyone who starts an independent fixed-location trade, a branch or a dependent branch office must notify the competent authority at the same time. The same duty applies to moving the business, changing or extending its line of goods or services, changing your name and closing it.",
+   "keywords": [
+    "when to do gewerbeanmeldung",
+    "gewerbe anmelden beginn",
+    "register my trade before or after starting",
+    "anzeige eines gewerbes",
+    "14 abs 1 gewo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/gewo/__14.html"
+  },
+  "closing_a_side_business_must_be_deregistered": {
+   "area": "money",
+   "law": "§ 14 Abs. 1 Satz 2 Nr. 3 GewO",
+   "title": "If you stop your side business you must file a deregistration (Gewerbeabmeldung)",
+   "summary": "Giving up a registered trade must be reported to the competent authority. If you close because you move the business to another registration district, you only report at the new place. If a closure is clearly certain and no notice comes, the authority can deregister the business itself.",
+   "keywords": [
+    "gewerbeabmeldung when i stop",
+    "gewerbe abmelden nebengewerbe",
+    "closing my small business registration",
+    "betriebsaufgabe melden",
+    "14 gewo abmeldung"
+   ],
+   "source": "https://www.gesetze-im-internet.de/gewo/__14.html"
+  },
+  "trade_office_confirms_registration_in_three_days": {
+   "area": "money",
+   "law": "§ 15 Abs. 1 GewO",
+   "title": "The trade office must confirm that it received your business registration within three days",
+   "summary": "The authority confirms receipt of a trade notification within three days.",
+   "keywords": [
+    "gewerbeschein how long does it take",
+    "empfangsbescheinigung gewerbeanmeldung",
+    "confirmation of business registration",
+    "gewerbeamt bestätigung drei tage",
+    "15 abs 1 gewo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/gewo/__15.html"
+  },
+  "missing_trade_notification_fine_up_to_1000": {
+   "area": "money",
+   "law": "§ 146 Abs. 2 Nr. 2, Abs. 3 GewO",
+   "title": "Not registering your trade, or registering late or wrongly, can be fined up to 1,000 euros",
+   "summary": "Failing to file the trade notification under § 14, or filing it incorrectly, incompletely or late, is an administrative offence with a fine of up to 1,000 euros.",
+   "keywords": [
+    "fine for not registering gewerbe",
+    "forgot gewerbeanmeldung penalty",
+    "bußgeld gewerbe nicht angemeldet",
+    "late business registration fine",
+    "146 gewo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/gewo/__146.html"
+  },
+  "travelling_trade_needs_reisegewerbekarte": {
+   "area": "money",
+   "law": "§ 55 Abs. 1, 2 GewO",
+   "title": "Selling or offering services on the move without prior orders usually needs a Reisegewerbekarte",
+   "summary": "A travelling trade is commercial activity without a prior order, carried out outside your business premises or without having any, such as selling goods or offering services. It requires a permit, the Reisegewerbekarte. § 55a lists exceptions.",
+   "keywords": [
+    "door to door selling permit",
+    "reisegewerbekarte student",
+    "sell at doorsteps without appointment",
+    "ambulanter handel erlaubnis",
+    "55 gewo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/gewo/__55.html"
+  },
+  "occasional_market_stall_no_reisegewerbekarte_with_permission": {
+   "area": "money",
+   "law": "§ 55a Abs. 1 Nr. 1 GewO",
+   "title": "Selling occasionally at festivals or fairs needs no Reisegewerbekarte if the authority permits it",
+   "summary": "No travelling-trade card is needed for occasionally selling goods at trade fairs, exhibitions, public festivals or special occasions with the permission of the competent authority.",
+   "keywords": [
+    "stall at christmas market occasionally",
+    "verkaufsstand volksfest ohne reisegewerbekarte",
+    "sell crafts at a festival once",
+    "gelegentliches feilbieten messe",
+    "55a gewo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/gewo/__55a.html"
+  },
+  "new_trade_report_to_municipality_within_one_month": {
+   "area": "money",
+   "law": "§ 138 Abs. 1, 1a, 4 AO",
+   "title": "A new trade must be reported for tax purposes within one month, via the municipality",
+   "summary": "Anyone opening a commercial business or branch must tell the municipality on the official form, which informs the tax office. Moving or closing it must be reported too. The deadline is one month from the event. VAT entrepreneurs also have the option of making these notifications electronically to the tax office responsible for VAT.",
+   "keywords": [
+    "tax notification new gewerbe one month",
+    "anzeige der betriebseröffnung finanzamt",
+    "tell the tax office i opened a business",
+    "steuerliche anzeigepflicht gewerbe frist",
+    "138 abs 4 ao"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ao_1977/__138.html"
+  },
+  "freelancer_reports_start_to_tax_office_within_month": {
+   "area": "money",
+   "law": "§ 138 Abs. 1, 4 AO",
+   "title": "Freelancers (Freiberufler) report the start of their work directly to the tax office within one month",
+   "summary": "Starting a freelance professional activity must be notified to the tax office, not to the municipality. Moving or ending it must be reported as well. The deadline is one month from the event.",
+   "keywords": [
+    "freiberufler anmelden finanzamt",
+    "start freelancing as a translator whom to inform",
+    "register as freelancer tax office germany",
+    "freiberufliche tätigkeit anzeigen",
+    "138 ao freiberuflich"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ao_1977/__138.html"
+  },
+  "tax_registration_questionnaire_sent_electronically": {
+   "area": "money",
+   "law": "§ 138 Abs. 1b AO",
+   "title": "New self-employed people must send the tax registration questionnaire electronically",
+   "summary": "People who have to report opening a business or starting freelance work must also give the tax office further information relevant for tax, electronically in the official data format. The tax office can waive electronic filing on application to avoid undue hardship.",
+   "keywords": [
+    "fragebogen zur steuerlichen erfassung elster",
+    "tax registration questionnaire freelancer",
+    "how to get a tax number for self employment",
+    "steuerliche erfassung elektronisch",
+    "138 abs 1b ao"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ao_1977/__138.html"
+  },
+  "gewerbe_definition_sustained_profit_motive": {
+   "area": "money",
+   "law": "§ 15 Abs. 2 EStG",
+   "title": "An independent, sustained, profit-seeking market activity is a trade for tax, unless it is freelance or farming",
+   "summary": "A commercial business is a self-employed, sustained activity carried out with the intention to make a profit and participating in general economic dealings, unless it is farming, a liberal profession or other self-employed work. The profit intention may be a secondary purpose.",
+   "keywords": [
+    "when is my hobby a business for tax",
+    "gewerbebetrieb definition gewinnerzielungsabsicht",
+    "selling online regularly counts as gewerbe",
+    "nachhaltige betätigung steuer",
+    "15 abs 2 estg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/estg/__15.html"
+  },
+  "which_jobs_count_as_freelance_profession": {
+   "area": "money",
+   "law": "§ 18 Abs. 1 Nr. 1 EStG",
+   "title": "Teaching, writing, artistic, scientific and certain professional work counts as freelance, not as a trade",
+   "summary": "Freelance income includes independent scientific, artistic, writing, teaching or educational work, and the independent practice of listed professions such as doctors, lawyers, engineers, architects, tax advisers, journalists, interpreters and translators, plus similar professions.",
+   "keywords": [
+    "occupations that count as freiberuflich",
+    "is my job freiberuflich or gewerblich",
+    "katalogberufe freiberufler",
+    "freelance professions list germany",
+    "18 abs 1 nr 1 estg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/estg/__18.html"
+  },
+  "surplus_method_for_small_self_employed": {
+   "area": "money",
+   "law": "§ 4 Abs. 3 EStG",
+   "title": "If you neither have to nor choose to keep books, you can use income minus expenses as your profit (EÜR)",
+   "summary": "Taxpayers who are not legally required to keep books and do not do so voluntarily may calculate profit as the surplus of business receipts over business expenses. Rules on depreciation and low-value assets still apply.",
+   "keywords": [
+    "einnahmenüberschussrechnung who can use",
+    "eür instead of bookkeeping",
+    "subtract my expenses from my income",
+    "instead of double entry bookkeeping",
+    "4 abs 3 estg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/estg/__4.html"
+  },
+  "eur_must_be_filed_electronically": {
+   "area": "money",
+   "law": "§ 60 Abs. 4 EStDV",
+   "title": "The income-surplus calculation (Anlage EÜR) must be transmitted electronically",
+   "summary": "If profit is calculated as income minus expenses, the calculation must be sent in the official electronic data format. On application the tax office can waive this to avoid undue hardship, and then the official paper form is used.",
+   "keywords": [
+    "anlage eür elster pflicht",
+    "submit eür on paper",
+    "eür elektronisch übermitteln",
+    "electronic profit calculation freelancer",
+    "60 abs 4 estdv"
+   ],
+   "source": "https://www.gesetze-im-internet.de/estdv_1955/__60.html"
+  },
+  "income_counts_in_year_money_arrives": {
+   "area": "money",
+   "law": "§ 11 Abs. 1, 2 EStG",
+   "title": "With cash-based accounting, income counts in the year you get paid and expenses in the year you pay",
+   "summary": "Receipts are taxed in the calendar year in which you receive them and expenses are deducted in the year you pay them. Regular recurring payments made shortly before or after the turn of the year count for the year they belong to.",
+   "keywords": [
+    "invoice paid in january which tax year",
+    "zufluss abflussprinzip",
+    "client pays next year freelance tax",
+    "zehn tage regel jahreswechsel",
+    "11 estg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/estg/__11.html"
+  },
+  "work_equipment_up_to_800_euro_written_off_at_once": {
+   "area": "money",
+   "law": "§ 6 Abs. 2 EStG",
+   "title": "Business equipment costing up to 800 euros net can be deducted fully in the year you buy it",
+   "summary": "Movable fixed assets that can be used on their own may be fully deducted in the year of purchase if the cost without input VAT does not exceed 800 euros (2026). Items above 250 euros must be recorded in a running list with date and cost. A pool option exists for items up to 1,000 euros.",
+   "keywords": [
+    "monitor for freelance work deduct all this year",
+    "geringwertige wirtschaftsgüter 800 euro",
+    "gwg grenze selbstständige",
+    "write off new laptop immediately self employed",
+    "6 abs 2 estg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/estg/__6.html"
+  },
+  "business_gifts_deductible_up_to_50_euro": {
+   "area": "money",
+   "law": "§ 4 Abs. 5 Satz 1 Nr. 1 EStG",
+   "title": "Gifts to business contacts are only deductible if they stay within 50 euros per person a year",
+   "summary": "Gifts to people who are not your employees are not deductible as business expenses, unless the cost of all gifts to one recipient in a business year is no more than 50 euros in total. They must be recorded separately.",
+   "keywords": [
+    "deduct christmas gift to client",
+    "geschenke an kunden 50 euro",
+    "client present business expense limit",
+    "werbegeschenke absetzen",
+    "4 abs 5 nr 1 estg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/estg/__4.html"
+  },
+  "business_meals_only_70_percent_deductible": {
+   "area": "money",
+   "law": "§ 4 Abs. 5 Satz 1 Nr. 2 EStG",
+   "title": "Only 70 percent of the cost of a business meal with clients can be deducted",
+   "summary": "For entertaining for business reasons, 30 percent of the reasonable cost is not deductible. You must record in writing the place, date, participants, occasion and amount. For a restaurant, the occasion and participants are enough if the bill is attached.",
+   "keywords": [
+    "restaurant bill with client deductible",
+    "bewirtungskosten 70 prozent",
+    "bewirtungsbeleg angaben",
+    "business lunch expense freelancer",
+    "4 abs 5 nr 2 estg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/estg/__4.html"
+  },
+  "trade_tax_not_deductible_but_credited": {
+   "area": "money",
+   "law": "§ 35 Abs. 1 EStG; § 4 Abs. 5b EStG",
+   "title": "Trade tax is not a business expense, but it reduces your income tax",
+   "summary": "Gewerbesteuer cannot be deducted as a business expense. Instead, income tax on trading income is reduced by four times the trade tax base amount (Messbetrag), limited to the tax on that income and to the trade tax actually payable.",
+   "keywords": [
+    "gewerbesteuer anrechnung einkommensteuer",
+    "can i deduct trade tax",
+    "trade tax credit against income tax",
+    "steuerermäßigung bei gewerblichen einkünften",
+    "35 estg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/estg/__35.html"
+  },
+  "trade_tax_prepayments_four_dates": {
+   "area": "money",
+   "law": "§ 19 Abs. 1, 5 GewStG",
+   "title": "Trade tax prepayments are due on 15 February, May, August and November",
+   "summary": "Trade tax prepayments are normally due on 15 February, 15 May, 15 August and 15 November. A single prepayment is only set if it is at least 50 euros.",
+   "keywords": [
+    "gewerbesteuer vorauszahlung termine",
+    "when is trade tax due",
+    "gewerbesteuervorauszahlung 15 februar",
+    "quarterly trade tax payments",
+    "19 gewstg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/gewstg/__19.html"
+  },
+  "trade_tax_return_electronic": {
+   "area": "money",
+   "law": "§ 14a GewStG; § 25 Abs. 1 GewStDV",
+   "title": "A required trade tax return must be filed electronically; small sole traders often need not file one",
+   "summary": "A trade tax return has to be filed electronically. Sole traders and partnerships must file one if their trade earnings (Gewerbeertrag) exceed 24,500 euros, if a trade tax loss carryforward was determined at the end of the previous period, or if the tax office asks; companies such as a GmbH or UG have to file regardless of the amount. The tax office can allow a signed paper form on application to avoid undue hardship.",
+   "keywords": [
+    "gewerbesteuererklärung elster",
+    "do i file a trade tax return",
+    "gewerbesteuererklärung pflicht",
+    "trade tax declaration online",
+    "14a gewstg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/gewstg/__14a.html"
+  },
+  "income_tax_prepayments_quarterly_minimum_400": {
+   "area": "money",
+   "law": "§ 37 Abs. 1, 5 EStG",
+   "title": "The tax office can set quarterly income tax prepayments once they reach 400 euros a year",
+   "summary": "Income tax prepayments are due on 10 March, 10 June, 10 September and 10 December. They are only set if they total at least 400 euros a year and at least 100 euros per due date (2026).",
+   "keywords": [
+    "why do i have to prepay income tax freelancer",
+    "einkommensteuer vorauszahlung termine",
+    "vorauszahlungsbescheid 400 euro",
+    "quarterly income tax self employed",
+    "37 estg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/estg/__37.html"
+  },
+  "self_employed_only_must_file_above_basic_allowance": {
+   "area": "money",
+   "law": "§ 56 Satz 1 Nr. 2 EStDV",
+   "title": "Single and earning only self-employed income: you must file once your total income tops the basic allowance",
+   "summary": "An unmarried person (or one not assessed jointly) whose income includes no wages taxed at source must file an income tax return if total income exceeds the basic tax-free allowance (Grundfreibetrag). With wage income, the rules of § 46 EStG decide.",
+   "keywords": [
+    "only freelance earnings no payslip",
+    "steuererklärungspflicht selbstständige grundfreibetrag",
+    "no job just self employed obliged to file",
+    "abgabepflicht ohne lohnsteuer",
+    "56 estdv"
+   ],
+   "source": "https://www.gesetze-im-internet.de/estdv_1955/__56.html"
+  },
+  "cash_takings_recorded_daily": {
+   "area": "money",
+   "law": "§ 146 Abs. 1 AO",
+   "title": "Cash you take in and pay out in your business has to be recorded every day",
+   "summary": "Business records must be made individually, completely, correctly, promptly and in order. Cash receipts and payments are to be recorded daily. Individual recording is not required when goods are sold for cash to many unknown people, unless an electronic recording system is used.",
+   "keywords": [
+    "kassenbuch täglich führen",
+    "write down cash takings how often",
+    "kasseneinnahmen aufzeichnen",
+    "sell for cash at markets record",
+    "146 abs 1 ao"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ao_1977/__146.html"
+  },
+  "business_letters_six_years_books_ten": {
+   "area": "money",
+   "law": "§ 147 Abs. 3, 4 AO",
+   "title": "Business records: 10 years for books and annual accounts, 8 for vouchers, 6 for business letters",
+   "summary": "Books, inventories and annual accounts must be kept for ten years, booking vouchers for eight years, and business letters and other tax-relevant documents for six years. The period starts at the end of the calendar year in which the document was created or received.",
+   "keywords": [
+    "how long keep bookkeeping records germany",
+    "aufbewahrungsfrist buchungsbelege geschäftsbriefe",
+    "keep business emails how many years",
+    "aufbewahrungsfristen selbstständige",
+    "147 abs 3 ao"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ao_1977/__147.html"
+  },
+  "bookkeeping_duty_only_above_800000_or_80000": {
+   "area": "money",
+   "law": "§ 141 Abs. 1, 2 AO",
+   "title": "Tax law only makes a small trader keep full books above 800,000 euros turnover or 80,000 euros profit",
+   "summary": "A commercial business must keep books for tax purposes if the tax office finds turnover above 800,000 euros in a year or trade profit above 80,000 euros. The duty starts with the business year after the tax office has notified it. Duties under other laws are separate.",
+   "keywords": [
+    "when do i need double entry bookkeeping",
+    "buchführungspflicht grenze gewerbe",
+    "80000 euro gewinn bilanz",
+    "do small traders have to do accounts",
+    "141 ao"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ao_1977/__141.html"
+  },
+  "ihk_fee_free_small_trader_up_to_5200": {
+   "area": "money",
+   "law": "§ 3 Abs. 3 IHKG",
+   "title": "Small traders not in the commercial register pay no IHK fee if trade profit is up to 5,200 euros",
+   "summary": "Individuals and partnerships not entered in the commercial register are exempt from the chamber of commerce contribution if their trade earnings (or, without a trade tax assessment, trade profit) do not exceed 5,200 euros.",
+   "keywords": [
+    "ihk bill for my small gewerbe",
+    "ihk beitrag befreiung 5200",
+    "chamber of commerce fee student business",
+    "kleingewerbetreibende ihk freistellung",
+    "3 abs 3 ihkg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ihkg/__3.html"
+  },
+  "ihk_fee_relief_for_founders": {
+   "area": "money",
+   "law": "§ 3 Abs. 3 IHKG",
+   "title": "First-time founders can be free of IHK contributions in their first two years",
+   "summary": "A natural person not entered in the commercial register who had no income from farming, trade or self-employment in the five business years before opening (and no more than a tenth share in a corporation (Kapitalgesellschaft)) pays no IHK levy or basic fee in the first and second year, and no levy in years three and four, if trade earnings or profit do not exceed 25,000 euros.",
+   "keywords": [
+    "ihk exemption for founders",
+    "existenzgründer ihk beitragsfrei",
+    "neue gründung kammerbeitrag erstes jahr",
+    "first year chamber fee startup",
+    "3 ihkg existenzgründer"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ihkg/__3.html"
+  },
+  "self_employed_teachers_compulsory_pension": {
+   "area": "money",
+   "law": "§ 2 Satz 1 Nr. 1 SGB VI; § 5 Abs. 2 SGB VI",
+   "title": "Self-employed tutors and teachers without insured staff are pension insured, unless the work is only marginal",
+   "summary": "Self-employed teachers and educators who regularly employ no one subject to insurance in connection with that work are compulsorily insured in the statutory pension scheme. Exception: a marginal self-employed activity (geringfügig, § 8 SGB IV) is insurance-free; this covers in particular work whose income regularly does not exceed the marginal earnings limit (603 euros a month in 2026).",
+   "keywords": [
+    "tutor self employed pension contributions",
+    "selbstständige lehrer rentenversicherungspflicht",
+    "freelance language teacher must pay pension",
+    "honorarlehrer rentenversicherung",
+    "2 sgb vi lehrer"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_6/__2.html"
+  },
+  "self_employed_one_client_pension_insurance": {
+   "area": "money",
+   "law": "§ 2 Satz 1 Nr. 9 SGB VI; § 5 Abs. 2 SGB VI",
+   "title": "Self-employed with essentially one client and no insured staff: pension insurance, unless the work is marginal",
+   "summary": "Self-employed people who regularly employ no one subject to insurance and who work permanently and essentially for only one client are compulsorily insured in the statutory pension scheme. A marginal self-employed activity (geringfügig, § 8 SGB IV), in particular with income regularly up to 603 euros a month (2026), is insurance-free.",
+   "keywords": [
+    "freelance work comes from a single company pension insurance",
+    "arbeitnehmerähnliche selbstständige rentenversicherung",
+    "only one client self employed pension",
+    "nur ein auftraggeber rentenpflicht",
+    "2 nr 9 sgb vi"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_6/__2.html"
+  },
+  "compulsorily_insured_self_employed_register_within_three_months": {
+   "area": "money",
+   "law": "§ 190a Abs. 1 SGB VI",
+   "title": "Compulsorily insured self-employed teachers and one-client freelancers must register within three months",
+   "summary": "Self-employed people insured as teachers, carers, midwives or one-client freelancers must report to the pension insurance provider within three months of taking up the self-employed activity. This concerns people who are actually insured: marginal self-employment (for example income regularly up to 603 euros a month in 2026) is insurance-free.",
+   "keywords": [
+    "notify the rentenversicherung after starting freelance tutoring",
+    "meldepflicht selbstständige rentenversicherung drei monate",
+    "how soon register with pension insurance self employed",
+    "tutor report to pension insurance deadline",
+    "190a sgb vi"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_6/__190a.html"
+  },
+  "one_client_founders_pension_exemption_three_years": {
+   "area": "money",
+   "law": "§ 6 Abs. 1a, 4 SGB VI",
+   "title": "One-client founders can get exempted from compulsory pension insurance for their first three years",
+   "summary": "People insured only because they work essentially for one client can be released for three years after first starting such a self-employment (this also covers a second new one), or if they have turned 58 and newly caught after earlier self-employment. Apply within three months to have it apply from the start.",
+   "keywords": [
+    "exemption pension insurance new freelancer one client",
+    "befreiung rentenversicherung existenzgründer drei jahre",
+    "opt out of pension as founder",
+    "befreiungsantrag arbeitnehmerähnlich",
+    "6 abs 1a sgb vi"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_6/__6.html"
+  },
+  "business_clients_default_interest_nine_points": {
+   "area": "money",
+   "law": "§ 288 Abs. 2 BGB",
+   "title": "If a business client pays your invoice late, you can charge 9 points above the base rate",
+   "summary": "For payment claims from transactions in which no consumer is involved, default interest is nine percentage points above the base interest rate per year.",
+   "keywords": [
+    "company paying my freelance invoice late interest",
+    "verzugszinsen b2b 9 prozentpunkte",
+    "late payment interest business client",
+    "zinssatz unternehmer zahlungsverzug",
+    "288 abs 2 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__288.html"
+  },
+  "business_clients_late_payment_40_euro_flat_fee": {
+   "area": "money",
+   "law": "§ 288 Abs. 5, 6 BGB",
+   "title": "You can claim a 40 euro flat fee when a business client is in default on your invoice",
+   "summary": "A creditor of a payment claim against a debtor who is not a consumer gets a flat 40 euros on default, also for late instalments. It is set off against legal costs claimed as damages. A clause excluding it in advance is presumed grossly unfair.",
+   "keywords": [
+    "40 euro fee on late invoice to company",
+    "verzugspauschale 40 euro selbstständig",
+    "charge a business for paying late",
+    "mahnpauschale geschäftskunde",
+    "288 abs 5 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__288.html"
+  },
+  "foreign_licence_extension_up_to_six_months": {
+   "area": "international",
+   "law": "§ 29 Abs. 1 Satz 5 FeV",
+   "title": "Staying 12 months at most? You can apply to extend your non-EU licence by up to six more months",
+   "summary": "If you hold a non-EU/EEA driving licence and have moved your ordinary residence to Germany, the licensing authority can, on application, extend the six-month period of use by up to six months. You must credibly show that you will not have your ordinary residence in Germany for longer than twelve months.",
+   "keywords": [
+    "extend foreign driving licence another six months",
+    "führerschein drittstaat fristverlängerung",
+    "staying only one year in germany driving licence",
+    "ausländische fahrerlaubnis verlängerung antrag",
+    "29 abs 1 satz 5 fev",
+    "extension for my non-eu driving licence",
+    "only stay in germany for one year"
+   ],
+   "source": "https://www.gesetze-im-internet.de/fev_2010/__29.html"
+  },
+  "foreign_licence_translation_requirement": {
+   "area": "international",
+   "law": "§ 29 Abs. 2 FeV",
+   "title": "A non-EU licence that is not in German generally needs a translation to prove it",
+   "summary": "A licence from outside the EU/EEA and Switzerland must be accompanied by a translation if it is not in German or does not match Annex 6 of the 1968 Vienna Convention on Road Traffic, unless Germany has waived the translation for it. The translation must come from an internationally recognised automobile club of the issuing state or a body named by the federal transport ministry.",
+   "keywords": [
+    "translation of my foreign driving licence",
+    "übersetzung führerschein pflicht",
+    "licence not in german translate",
+    "who can translate driving licence adac",
+    "29 abs 2 fev"
+   ],
+   "source": "https://www.gesetze-im-internet.de/fev_2010/__29.html"
+  },
+  "foreign_learner_licence_not_valid_in_germany": {
+   "area": "international",
+   "law": "§ 29 Abs. 3 Satz 1 Nr. 1, 1a FeV",
+   "title": "A foreign learner's permit or provisional licence does not let you drive in Germany",
+   "summary": "The right to drive on a foreign licence does not apply if you only hold a learner's licence or another provisional licence. It also does not apply if you have not reached the German minimum age for that vehicle class, unless the licence was issued by an EU or EEA state.",
+   "keywords": [
+    "learner permit valid in germany",
+    "lernführerschein ausland in deutschland fahren",
+    "provisional licence drive germany",
+    "foreign licence below german minimum age",
+    "29 abs 3 fev"
+   ],
+   "source": "https://www.gesetze-im-internet.de/fev_2010/__29.html"
+  },
+  "foreign_licence_obtained_while_living_in_germany_invalid": {
+   "area": "international",
+   "law": "§ 29 Abs. 3 Satz 1 Nr. 2, 2a FeV",
+   "title": "A licence you got abroad while you were already living in Germany may not be valid here",
+   "summary": "A non-EU/EEA licence does not entitle you to drive in Germany if you had your ordinary residence here when it was issued. For EU/EEA licences the same applies if the licence or undisputed information from the issuing state shows German residence, except for students and pupils who got it during a stay of at least six months.",
+   "keywords": [
+    "got licence on holiday back home while living in germany",
+    "führerschein im ausland gemacht wohnsitz in deutschland",
+    "licence issued during german residence",
+    "drivers licence during semester break abroad",
+    "29 abs 3 nr 2 fev"
+   ],
+   "source": "https://www.gesetze-im-internet.de/fev_2010/__29.html"
+  },
+  "driving_ban_blocks_foreign_licence_use": {
+   "area": "international",
+   "law": "§ 29 Abs. 3 Satz 1 Nr. 3, 5, Abs. 4 FeV",
+   "title": "After a German licence withdrawal or during a driving ban, your foreign licence does not help you",
+   "summary": "You may not drive on a foreign licence in Germany if a German court or authority has withdrawn your licence or refused you one, or while you are under a driving ban in Germany, in the issuing state or in your state of residence, or while the licence is seized. After a withdrawal or refusal, the right to use the foreign licence in Germany can be granted again on application once the reasons for it no longer exist.",
+   "keywords": [
+    "foreign licence during driving ban in germany",
+    "fahrverbot ausländischer führerschein",
+    "licence withdrawn use home country licence",
+    "entzug der fahrerlaubnis ausländische lizenz",
+    "29 abs 3 nr 3 fev"
+   ],
+   "source": "https://www.gesetze-im-internet.de/fev_2010/__29.html"
+  },
+  "ordinary_residence_185_days": {
+   "area": "international",
+   "law": "§ 7 Abs. 1 FeV",
+   "title": "For driving licence purposes you normally \"live\" in Germany if you stay at least 185 days a year",
+   "summary": "A German licence is only issued to people with ordinary residence in Germany. That is assumed if, because of personal and professional ties (or, without professional ties, close personal ties), you usually live in Germany for at least 185 days a year. Special rules apply to students from other EU/EEA states.",
+   "keywords": [
+    "185 days ordinary residence driving licence",
+    "ordentlicher wohnsitz führerschein",
+    "when am i resident for licence rules",
+    "185 tage regel fahrerlaubnis",
+    "7 abs 1 fev"
+   ],
+   "source": "https://www.gesetze-im-internet.de/fev_2010/__7.html"
+  },
+  "eu_student_in_germany_keeps_home_residence": {
+   "area": "international",
+   "law": "§ 7 Abs. 3 Satz 1 FeV",
+   "title": "EU students who are in Germany only to study do not move their residence here for licence law",
+   "summary": "If you lived in another EU or EEA state before and are in Germany solely to attend a university or school, this does not establish ordinary residence in Germany for driving licence purposes.",
+   "keywords": [
+    "erasmus student residence driving licence germany",
+    "eu student only studying keeps home residence",
+    "student aus eu wohnsitz fahrerlaubnis",
+    "studienaufenthalt kein ordentlicher wohnsitz",
+    "7 abs 3 fev"
+   ],
+   "source": "https://www.gesetze-im-internet.de/fev_2010/__7.html"
+  },
+  "eu_student_can_get_german_licence_after_six_months": {
+   "area": "international",
+   "law": "§ 7 Abs. 3 Satz 2 FeV",
+   "title": "EU exchange students can get a German driving licence if they stay at least six months",
+   "summary": "Although studying here does not move their residence, students and pupils from other EU/EEA states can be granted a German driving licence if their stay in Germany lasts at least six months.",
+   "keywords": [
+    "eu exchange student get german driving licence",
+    "austauschstudent führerschein in deutschland machen",
+    "take driving test in germany as erasmus student",
+    "six months study stay licence",
+    "7 abs 3 satz 2 fev"
+   ],
+   "source": "https://www.gesetze-im-internet.de/fev_2010/__7.html"
+  },
+  "german_student_abroad_keeps_german_residence": {
+   "area": "international",
+   "law": "§ 7 Abs. 2 FeV",
+   "title": "Studying in another EU country only? You keep your German residence for driving licence law",
+   "summary": "If you had your ordinary residence in Germany and stay in another EU or EEA state solely to attend a university or school, you keep your German ordinary residence for driving licence purposes.",
+   "keywords": [
+    "studying abroad keep german residence driving licence",
+    "auslandssemester wohnsitz führerschein",
+    "erasmus abroad german licence residence",
+    "studium im eu ausland wohnsitz behalten",
+    "7 abs 2 fev"
+   ],
+   "source": "https://www.gesetze-im-internet.de/fev_2010/__7.html"
+  },
+  "eu_licence_valid_after_moving_to_germany": {
+   "area": "international",
+   "law": "§ 28 Abs. 1 FeV",
+   "title": "An EU or EEA driving licence stays valid after you move to Germany",
+   "summary": "Holders of a valid EU or EEA driving licence with ordinary residence in Germany may drive here within the scope of their licence, subject to the exceptions in § 28. Conditions attached to the licence also apply in Germany. There is no six-month limit as for non-EU licences.",
+   "keywords": [
+    "eu driving licence moving to germany exchange needed",
+    "eu führerschein umtausch pflicht nach umzug",
+    "italian polish french licence valid in germany",
+    "eea licence after anmeldung",
+    "28 abs 1 fev"
+   ],
+   "source": "https://www.gesetze-im-internet.de/fev_2010/__28.html"
+  },
+  "eu_licence_excluded_if_german_licence_already_held": {
+   "area": "international",
+   "law": "§ 28 Abs. 4 Satz 1 Nr. 6 bis 8 FeV",
+   "title": "Some EU licences do not count: forged basis, second licence, or a swapped non-EU licence",
+   "summary": "An EU/EEA licence does not entitle you to drive in Germany if you already held a German licence when you got it, if it was issued on the basis of a forged third-country licence, or if you lived in Germany when it was issued in exchange for a non-EU licence (except students and pupils who swapped it during a stay of at least six months).",
+   "keywords": [
+    "exchanged non eu licence in another eu country while living in germany",
+    "drittstaat führerschein in eu land umgetauscht",
+    "eu licence based on fake licence",
+    "already had german licence got eu licence",
+    "28 abs 4 fev"
+   ],
+   "source": "https://www.gesetze-im-internet.de/fev_2010/__28.html"
+  },
+  "eu_truck_bus_licence_five_year_validity": {
+   "area": "international",
+   "law": "§ 28 Abs. 3 FeV",
+   "title": "EU truck or bus licences are limited to German validity periods after you move here",
+   "summary": "The German time limits for classes C, C1, CE, C1E, D, D1, DE and D1E also apply to the matching EU/EEA classes, counted from the foreign issue date. If more than five years have passed since issue when you move to Germany, you may keep driving those classes for six months from the start of your residence.",
+   "keywords": [
+    "eu truck licence validity after moving",
+    "eu lkw führerschein gültigkeit umzug deutschland",
+    "bus licence from another eu country expire",
+    "class c licence older than five years",
+    "28 abs 3 fev"
+   ],
+   "source": "https://www.gesetze-im-internet.de/fev_2010/__28.html"
+  },
+  "exchange_annex_11_licence_no_driving_test": {
+   "area": "international",
+   "law": "§ 31 Abs. 1 FeV",
+   "title": "Licence from an Annex 11 state: you can swap it for a German one with fewer or no tests",
+   "summary": "For holders of a licence from a state and class listed in Annex 11 FeV, the usual rules on the driving test (as set out in Annex 11), eyesight test, first aid course, driving school training and certain medical examinations do not apply when they apply for the German licence. A test can still be ordered if facts suggest the skills are missing.",
+   "keywords": [
+    "exchange foreign driving licence without test annex 11",
+    "umschreibung führerschein ohne prüfung",
+    "anlage 11 fev länderliste",
+    "convert licence to german licence reciprocity state",
+    "31 abs 1 fev",
+    "country on the list",
+    "convert my driving licence without taking a test"
+   ],
+   "source": "https://www.gesetze-im-internet.de/fev_2010/__31.html"
+  },
+  "exchange_non_annex_11_licence_tests_no_lessons": {
+   "area": "international",
+   "law": "§ 31 Abs. 2 FeV",
+   "title": "Licence from a non-listed country: you must take the tests, but no compulsory driving lessons",
+   "summary": "If your non-EU licence is from a state not listed in Annex 11, the rules on compulsory driving school training do not apply when you apply for a German licence under the conditions of § 31. The other exemptions for Annex 11 states, such as skipping the driving test, do not apply.",
+   "keywords": [
+    "convert licence country not on anlage 11 list",
+    "umschreibung drittstaat prüfung ohne pflichtstunden",
+    "do i need driving lessons to convert my licence",
+    "theory and practical test foreign licence holder",
+    "31 abs 2 fev"
+   ],
+   "source": "https://www.gesetze-im-internet.de/fev_2010/__31.html"
+  },
+  "exchange_surrender_of_foreign_licence": {
+   "area": "international",
+   "law": "§ 31 Abs. 4 FeV",
+   "title": "To get the German licence after conversion you must hand in your foreign licence",
+   "summary": "A German licence issued by conversion under § 31 is handed over only against surrender of the foreign licence. The authority sends it back to the issuing state if an agreement exists, and otherwise keeps it; it is released again only against surrender of the German licence. The authority may make exceptions in justified cases.",
+   "keywords": [
+    "give up foreign licence when converting",
+    "ausländischen führerschein abgeben umschreibung",
+    "can i keep my home country licence after exchange",
+    "verwahrung ausländischer führerschein",
+    "31 abs 4 fev"
+   ],
+   "source": "https://www.gesetze-im-internet.de/fev_2010/__31.html"
+  },
+  "exchange_application_proof_and_validity_declaration": {
+   "area": "international",
+   "law": "§ 31 Abs. 3 FeV",
+   "title": "Applying to convert a non-EU licence: show the licence and declare that it is still valid",
+   "summary": "To apply under § 31 you must prove your foreign driving licence with the national licence document and declare in the application that it is still valid. The authority may check that declaration.",
+   "keywords": [
+    "documents to apply for licence conversion",
+    "antrag umschreibung gültigkeit erklärung",
+    "declare foreign licence still valid",
+    "führerschein umschreiben nachweis",
+    "31 abs 3 fev"
+   ],
+   "source": "https://www.gesetze-im-internet.de/fev_2010/__31.html"
+  },
+  "automatic_only_licence_restriction_on_exchange": {
+   "area": "international",
+   "law": "§ 31 Abs. 1 Satz 4 FeV",
+   "title": "If your foreign licence is automatic-only, the converted German licence is too",
+   "summary": "When a foreign licence limited to vehicles without a clutch pedal (or, for motorcycle classes A, A1 and A2, without a gear lever) is converted, the German licence must carry the same restriction.",
+   "keywords": [
+    "automatic only licence conversion germany",
+    "automatikbeschränkung umschreibung führerschein",
+    "foreign automatic licence drive manual",
+    "schaltgetriebe mit ausländischem automatik führerschein",
+    "31 abs 1 satz 3 fev"
+   ],
+   "source": "https://www.gesetze-im-internet.de/fev_2010/__31.html"
+  },
+  "carry_driving_licence_and_show_on_request": {
+   "area": "consumer",
+   "law": "§ 4 Abs. 2 FeV",
+   "title": "You must carry your driving licence while driving and show it when asked",
+   "summary": "While driving a vehicle that needs a licence, you must carry the licence document and hand it to authorised persons for inspection on request. A foreign or international licence and any required translation must be carried too. A digital licence under § 2d StVG can replace the card within Germany.",
+   "keywords": [
+    "forgot driving licence at home",
+    "führerschein mitführen pflicht",
+    "driving licence with me when i drive",
+    "führerschein vergessen kontrolle",
+    "show licence to police",
+    "4 abs 2 fev"
+   ],
+   "source": "https://www.gesetze-im-internet.de/fev_2010/__4.html"
+  },
+  "vehicles_you_may_drive_without_licence_25_kmh": {
+   "area": "consumer",
+   "law": "§ 4 Abs. 1 Satz 2, § 5 Abs. 1 FeV",
+   "title": "No driving licence for mofas up to 25 km/h or e-scooters, but mofas usually need a test certificate",
+   "summary": "No driving licence is needed for mofas (single-track bicycles with an auxiliary motor limited to 25 km/h), for electric micro-mobility vehicles such as e-scooters, or for certain two- and three-wheeled L-class vehicles limited to 25 km/h. However, for a mofa or one of those L-class vehicles you must have passed a test and carry the resulting certificate (Prüfbescheinigung) unless you hold a driving licence, including a foreign one that is valid in Germany. Age and insurance rules also apply.",
+   "keywords": [
+    "25 kmh moped without licence",
+    "mofa ohne führerschein",
+    "which motor vehicles need no driving licence",
+    "kleinkraftrad bis 25 kmh fahrerlaubnisfrei",
+    "4 abs 1 fev"
+   ],
+   "source": "https://www.gesetze-im-internet.de/fev_2010/__4.html"
+  },
+  "minimum_age_car_licence_18_accompanied_17": {
+   "area": "consumer",
+   "law": "§ 10 Abs. 1 FeV",
+   "title": "Car licence: from 18, or from 17 with accompanied driving (valid only in Germany until 18)",
+   "summary": "The minimum age for classes B and BE is 18. It is 17 for accompanied driving (§ 48a) and for certain recognised professional driver apprenticeships. Until 18 such a licence may be used only within Germany.",
+   "keywords": [
+    "minimum age car driving licence",
+    "mindestalter führerschein klasse b",
+    "begleitetes fahren ab 17 ausland",
+    "drive at 17 outside germany",
+    "10 abs 1 fev",
+    "how old to get a car licence",
+    "old do i have to be"
+   ],
+   "source": "https://www.gesetze-im-internet.de/fev_2010/__10.html"
+  },
+  "minimum_age_motorcycle_licence": {
+   "area": "consumer",
+   "law": "§ 10 Abs. 1 FeV",
+   "title": "Motorcycle licence ages: AM 15, A1 16, A2 18, A 24 direct or 20 after two years of A2",
+   "summary": "Minimum ages are 15 for class AM (only in Germany until 16), 16 for A1, 18 for A2 and 24 for direct access to class A. Class A is possible from 20 if you have held A2 for at least two years; for three-wheelers over 15 kW the age is 21.",
+   "keywords": [
+    "minimum age motorcycle licence",
+    "motorradführerschein alter a1 a2 a",
+    "am licence at 15",
+    "stufenführerschein a2 to a",
+    "10 fev motorrad"
+   ],
+   "source": "https://www.gesetze-im-internet.de/fev_2010/__10.html"
+  },
+  "failed_driving_test_two_week_wait": {
+   "area": "consumer",
+   "law": "§ 18 Abs. 1 FeV",
+   "title": "Failed your theory or practical driving test? You usually wait at least two weeks to retake",
+   "summary": "A failed driving licence test may be repeated only after a suitable period, usually at least two weeks. If you cheat, the test counts as failed and the waiting period can be extended to up to nine months.",
+   "keywords": [
+    "failed driving test when can i retake",
+    "fahrprüfung durchgefallen wartezeit",
+    "cheating in theory test germany",
+    "täuschung theorieprüfung sperre",
+    "18 abs 1 fev"
+   ],
+   "source": "https://www.gesetze-im-internet.de/fev_2010/__18.html"
+  },
+  "practical_test_within_twelve_months_of_theory": {
+   "area": "consumer",
+   "law": "§ 18 Abs. 2 FeV",
+   "title": "Pass the practical test within 12 months of the theory test or the theory result expires",
+   "summary": "The practical driving test must be taken within twelve months after passing the theory test, otherwise the theory test loses its validity. Also, no more than two years may pass between finishing the test and receiving the licence, or the whole test lapses.",
+   "keywords": [
+    "theory test expires after 12 months",
+    "theorieprüfung gültigkeit ein jahr",
+    "how long is the theory test valid",
+    "praktische prüfung frist nach theorie",
+    "18 abs 2 fev"
+   ],
+   "source": "https://www.gesetze-im-internet.de/fev_2010/__18.html"
+  },
+  "driving_test_location_residence_or_study_place": {
+   "area": "consumer",
+   "law": "§ 17 Abs. 3 FeV",
+   "title": "You can take the practical driving test where you live or where you study or work",
+   "summary": "The practical driving test is taken where you have your main residence or where you attend school, university, training or work. If there is no test site there, the licensing authority assigns a nearby one, and it may allow a different site.",
+   "keywords": [
+    "practical driving test in university town",
+    "fahrprüfung am studienort",
+    "take driving test where i study not where registered",
+    "prüfort führerschein hauptwohnsitz",
+    "17 abs 3 fev"
+   ],
+   "source": "https://www.gesetze-im-internet.de/fev_2010/__17.html"
+  },
+  "eye_test_certificate_max_two_years_old": {
+   "area": "consumer",
+   "law": "§ 12 Abs. 7 FeV",
+   "title": "For a licence application your eye test may be at most two years old",
+   "summary": "Applicants for a car licence (class B) need an eye test at a recognised testing centre or an ophthalmologist certificate. The certificate must not be more than two years old when the application is filed. A failed eye test leads to an examination by an ophthalmologist.",
+   "keywords": [
+    "eye test for driving licence how old",
+    "sehtest führerschein gültigkeit",
+    "sehtestbescheinigung zwei jahre",
+    "optician test before licence application",
+    "12 abs 7 fev"
+   ],
+   "source": "https://www.gesetze-im-internet.de/fev_2010/__12.html"
+  },
+  "first_aid_course_for_licence_nine_units": {
+   "area": "consumer",
+   "law": "§ 19 FeV",
+   "title": "For a driving licence you need a first aid course of at least nine 45-minute units",
+   "summary": "Applicants for a driving licence must complete first aid training of at least nine teaching units of 45 minutes with a certificate from a recognised provider. People with certain medical or first aid qualifications, for example doctors, dentists or nursing assistants, are exempt.",
+   "keywords": [
+    "first aid course for driving licence",
+    "erste hilfe kurs führerschein",
+    "medical students exempt first aid licence",
+    "schulung in erster hilfe fahrerlaubnis",
+    "19 fev"
+   ],
+   "source": "https://www.gesetze-im-internet.de/fev_2010/__19.html"
+  },
+  "foreign_licence_withdrawn_abroad_blocks_german_licence": {
+   "area": "international",
+   "law": "§ 22 Abs. 2a FeV",
+   "title": "Licence withdrawn in another country? Germany will not issue you one while the reasons last",
+   "summary": "A German driving licence is not granted to someone whose licence has been withdrawn in another state by a court or by an enforceable or final authority decision. This no longer applies once the reasons for the withdrawal have ceased, proven by a certificate from the issuing body in that state.",
+   "keywords": [
+    "licence revoked abroad apply in germany",
+    "fahrerlaubnis im ausland entzogen neuerteilung",
+    "foreign revocation german driving licence",
+    "entziehung in anderem staat",
+    "22 abs 2a fev"
+   ],
+   "source": "https://www.gesetze-im-internet.de/fev_2010/__22.html"
+  },
+  "car_licence_no_expiry_truck_five_years": {
+   "area": "consumer",
+   "law": "§ 23 Abs. 1, § 24a FeV",
+   "title": "Car and motorcycle entitlement has no time limit, but the licence card expires; truck and bus classes last five years",
+   "summary": "The right to drive in classes AM, A1, A2, A, B, BE, L and T is granted without a time limit. The licence card itself is different: cards issued from 19 January 2013 are valid for 15 years, and older licences must be exchanged by set deadlines, after which they lose their validity. Truck and bus classes (C1, C1E, C, CE, D1, D1E, D, DE) are granted for at most five years at a time.",
+   "keywords": [
+    "does a german car licence expire",
+    "fahrerlaubnis klasse b befristet",
+    "truck licence renewal five years",
+    "führerschein ablaufdatum pkw berechtigung",
+    "23 abs 1 fev",
+    "car driving licence ever expire",
+    "does my german licence expire"
+   ],
+   "source": "https://www.gesetze-im-internet.de/fev_2010/__23.html"
+  },
+  "car_tax_paid_yearly_in_advance": {
+   "area": "money",
+   "law": "§ 11 Abs. 1 KraftStG",
+   "title": "Car tax (Kfz-Steuer) is paid one year in advance",
+   "summary": "Motor vehicle tax is in principle paid for one year at a time, in advance. Shorter payment periods are only possible for higher amounts and with a surcharge.",
+   "keywords": [
+    "car tax paid monthly or yearly",
+    "kfz steuer jährlich im voraus",
+    "when is vehicle tax due germany",
+    "kraftfahrzeugsteuer zahlungsweise",
+    "11 abs 1 kraftstg",
+    "pay car tax every month",
+    "once a year car tax"
+   ],
+   "source": "https://www.gesetze-im-internet.de/kraftstg/__11.html"
+  },
+  "car_tax_instalments_only_above_500_euro": {
+   "area": "money",
+   "law": "§ 11 Abs. 2 KraftStG",
+   "title": "Paying car tax in instalments needs over 500 euro a year and costs a surcharge",
+   "summary": "Half-yearly payment is allowed only if the annual vehicle tax exceeds 500 euro (with a 3% surcharge), quarterly payment only if it exceeds 1,000 euro (with a 6% surcharge). A change of payment period must be notified in writing by the due date of the newly payable tax.",
+   "keywords": [
+    "pay car tax in instalments",
+    "kfz steuer halbjährlich vierteljährlich aufgeld",
+    "split vehicle tax payments surcharge",
+    "kfz steuer ratenzahlung",
+    "11 abs 2 kraftstg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/kraftstg/__11.html"
+  },
+  "car_tax_at_least_one_month": {
+   "area": "money",
+   "law": "§ 5 Abs. 1 Nr. 1 KraftStG",
+   "title": "Car tax runs as long as the car is registered, and for at least one month",
+   "summary": "For a German-registered vehicle, tax liability lasts as long as the vehicle is registered for road use, but at least one month. Deregistration ends the liability; simply not driving the car does not.",
+   "keywords": [
+    "car tax if i am not driving the car",
+    "kfz steuer mindestdauer ein monat",
+    "sell car after two weeks tax",
+    "steuerpflicht solange zugelassen",
+    "5 abs 1 kraftstg",
+    "car is registered but i never drive it",
+    "still pay car tax"
+   ],
+   "source": "https://www.gesetze-im-internet.de/kraftstg/__5.html"
+  },
+  "car_tax_end_date_backdating_on_deregistration": {
+   "area": "money",
+   "law": "§ 5 Abs. 4 KraftStG",
+   "title": "Car tax can end earlier if you show the car went unused and the late deregistration was not your fault",
+   "summary": "If deregistration and removal of the plate happen on different days, the last day counts. The authority may set an earlier end date for the tax if the owner credibly shows that the vehicle has not been used since then and was not culpably late in deregistering it.",
+   "keywords": [
+    "backdate end of car tax",
+    "kfz steuer rückwirkend beenden abmeldung",
+    "late deregistration vehicle tax",
+    "stilllegung früherer zeitpunkt steuer",
+    "5 abs 4 kraftstg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/kraftstg/__5.html"
+  },
+  "car_tax_disabled_full_exemption_h_bl_ag": {
+   "area": "money",
+   "law": "§ 3a Abs. 1 KraftStG",
+   "title": "Severely disabled with mark H, Bl or aG: your car is fully exempt from vehicle tax",
+   "summary": "A vehicle registered for a severely disabled person who proves the mark H (helpless), Bl (blind) or aG (exceptional walking disability) in the disability pass is exempt from motor vehicle tax. The benefit is granted for one vehicle per person and only on written application.",
+   "keywords": [
+    "disabled person car tax exemption",
+    "schwerbehinderte kfz steuer befreiung merkzeichen",
+    "blind or wheelchair user vehicle tax",
+    "merkzeichen ag h bl steuerfrei auto",
+    "3a abs 1 kraftstg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/kraftstg/__3a.html"
+  },
+  "car_tax_disabled_half_reduction_orange": {
+   "area": "money",
+   "law": "§ 3a Abs. 2 KraftStG",
+   "title": "Orange-marked disability pass: 50% off car tax if you do not use free public transport",
+   "summary": "Car tax is halved for a vehicle registered for a severely disabled person whose pass has the orange area print. The reduction does not apply while the person uses the free public transport entitlement.",
+   "keywords": [
+    "half car tax disability orange pass",
+    "schwerbehindertenausweis orangefarbener flächenaufdruck kfz steuer",
+    "50 percent vehicle tax reduction disabled",
+    "freifahrt oder steuerermäßigung",
+    "3a abs 2 kraftstg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/kraftstg/__3a.html"
+  },
+  "car_tax_disabled_benefit_lost_if_others_use": {
+   "area": "money",
+   "law": "§ 3a Abs. 3 KraftStG",
+   "title": "Disability car tax relief is lost if others use the car for unrelated trips",
+   "summary": "The disability tax benefit lapses if the vehicle is used to carry goods (other than hand luggage), for paid passenger transport (apart from occasional lifts), or by other people for trips unrelated to the disabled person's mobility or household.",
+   "keywords": [
+    "family member drives disabled persons tax free car",
+    "steuerbefreites auto von angehörigen nutzen",
+    "lose disability vehicle tax exemption",
+    "zweckfremde benutzung schwerbehinderte",
+    "3a abs 3 kraftstg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/kraftstg/__3a.html"
+  },
+  "electric_car_tax_exemption_until_2035": {
+   "area": "money",
+   "law": "§ 3d Abs. 1 KraftStG",
+   "title": "Electric cars first registered by end of 2030 are car-tax free for up to 10 years, at most until 2035",
+   "summary": "Purely electric vehicles first registered between 18 May 2011 and 31 December 2030 are exempt from motor vehicle tax for ten years from first registration, but no later than 31 December 2035.",
+   "keywords": [
+    "electric car tax exemption germany",
+    "elektroauto kfz steuer befreiung 2035",
+    "ev vehicle tax free ten years",
+    "e auto steuerfrei erstzulassung 2030",
+    "3d kraftstg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/kraftstg/__3d.html"
+  },
+  "electric_car_tax_exemption_passes_to_buyer": {
+   "area": "money",
+   "law": "§ 3d Abs. 2 KraftStG",
+   "title": "Buying a used electric car? The remaining tax exemption passes to you",
+   "summary": "The electric vehicle tax exemption is granted once per vehicle. If it has not run out when the keeper changes, the rest of it passes to the new keeper.",
+   "keywords": [
+    "used electric car tax exemption transfers",
+    "gebrauchtes elektroauto steuerbefreiung halterwechsel",
+    "second hand ev remaining tax free period",
+    "befreiung geht auf neuen halter über",
+    "3d abs 2 kraftstg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/kraftstg/__3d.html"
+  },
+  "car_tax_direct_debit_required_for_registration": {
+   "area": "money",
+   "law": "§ 13 Abs. 1 KraftStG",
+   "title": "To register a car you must give a direct debit mandate for the vehicle tax",
+   "summary": "For a taxable vehicle, registration requires a written SEPA direct debit authorisation for an account of the keeper or a third person, or a certificate that the tax office waives this because of considerable hardship.",
+   "keywords": [
+    "register car sepa mandate tax",
+    "zulassung lastschriftmandat kfz steuer",
+    "car registration needs bank account",
+    "einzugsermächtigung zulassungsstelle",
+    "13 abs 1 kraftstg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/kraftstg/__13.html"
+  },
+  "car_registration_refused_with_tax_arrears": {
+   "area": "money",
+   "law": "§ 13 Abs. 2 KraftStG",
+   "title": "Unpaid car tax can block you from registering another vehicle",
+   "summary": "A vehicle may be registered only if the person it is registered for has no motor vehicle tax arrears. Arrears under 5 euro do not block registration, and exceptions are possible in justified cases with the tax office agreeing.",
+   "keywords": [
+    "cannot register car because of tax debt",
+    "kfz steuer rückstand zulassung verweigert",
+    "outstanding vehicle tax new registration",
+    "steuerschulden auto anmelden",
+    "13 abs 2 kraftstg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/kraftstg/__13.html"
+  },
+  "unpaid_car_tax_forced_deregistration": {
+   "area": "money",
+   "law": "§ 14 Abs. 1 KraftStG",
+   "title": "If you do not pay car tax, the car can be officially deregistered",
+   "summary": "If motor vehicle tax has not been paid, the registration authority, at the request of the tax authority, must withdraw the registration certificate and cancel the number plate (compulsory deregistration).",
+   "keywords": [
+    "what happens if i do not pay car tax",
+    "zwangsabmeldung auto steuer nicht bezahlt",
+    "außerbetriebsetzung von amts wegen",
+    "number plate cancelled unpaid tax",
+    "14 kraftstg",
+    "never pay car tax",
+    "car tax direct debit fails"
+   ],
+   "source": "https://www.gesetze-im-internet.de/kraftstg/__14.html"
+  },
+  "foreign_car_tax_free_up_to_one_year": {
+   "area": "international",
+   "law": "§ 3 Nr. 13 KraftStG",
+   "title": "A foreign-registered car temporarily in Germany is tax-free for up to one year",
+   "summary": "Foreign-registered passenger cars and trailers that are in Germany temporarily are exempt from German motor vehicle tax for up to one year. The exemption ends if the vehicle carries passengers or goods for payment or has a regular base in Germany. This concerns tax only, not the registration rules.",
+   "keywords": [
+    "foreign number plate car in germany tax",
+    "ausländisches kennzeichen kfz steuer befreiung",
+    "bring my car from home country to germany as student",
+    "vorübergehend in deutschland ausländisches fahrzeug steuer",
+    "3 nr 13 kraftstg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/kraftstg/__3.html"
+  },
+  "car_tax_motorcycle_rate_per_25_ccm": {
+   "area": "money",
+   "law": "§ 9 Abs. 1 Nr. 1, § 3 Nr. 1 KraftStG",
+   "title": "Motorcycle tax is 1.84 euro per year for every started 25 cc; light motorcycles up to 125 cc are normally tax-free",
+   "summary": "The annual vehicle tax for a motorcycle with a piston engine is 1.84 euro for each 25 cubic centimetres of engine displacement or part of it. Vehicles that do not have to be registered are exempt, including light motorcycles (Leichtkrafträder, up to 125 cc and 11 kW) and two- or three-wheeled small mopeds (Kleinkrafträder).",
+   "keywords": [
+    "motorcycle tax germany how much",
+    "motorrad steuer hubraum",
+    "kfz steuer kraftrad 25 ccm",
+    "bike displacement yearly tax",
+    "9 kraftstg kraftrad"
+   ],
+   "source": "https://www.gesetze-im-internet.de/kraftstg/__9.html"
+  },
+  "car_tax_passenger_car_2021_formula": {
+   "area": "money",
+   "law": "§ 9 Abs. 1 Nr. 2 KraftStG",
+   "title": "Cars first registered from 2021 are taxed by engine size plus CO2 above 95 g/km",
+   "summary": "For cars first registered from 1 January 2021, the yearly tax is 2 euro (petrol) or 9.50 euro (diesel) per started 100 cc, plus an amount for CO2 emissions above 95 g/km that rises in bands from 2 euro to 4 euro per gram.",
+   "keywords": [
+    "how is car tax calculated germany co2 cubic capacity",
+    "kfz steuer berechnung hubraum co2 ausstoß",
+    "diesel vs petrol vehicle tax",
+    "steuersatz pkw erstzulassung ab 2021",
+    "9 kraftstg pkw"
+   ],
+   "source": "https://www.gesetze-im-internet.de/kraftstg/__9.html"
+  },
+  "car_tax_payer_is_registered_keeper": {
+   "area": "money",
+   "law": "§ 7 KraftStG",
+   "title": "Car tax is owed by the person the car is registered to, not by whoever drives it",
+   "summary": "For a German-registered vehicle, the person it is registered for owes the motor vehicle tax. For a foreign vehicle it is the person using it in Germany, and for unlawful use the person using it unlawfully.",
+   "keywords": [
+    "who pays car tax owner or driver",
+    "kfz steuer wer zahlt halter",
+    "car registered in parents name tax",
+    "steuerschuldner fahrzeug zugelassen auf",
+    "7 kraftstg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/kraftstg/__7.html"
+  },
+  "driving_without_licence_is_a_crime": {
+   "area": "consumer",
+   "law": "§ 21 Abs. 1 Nr. 1, Abs. 2 Nr. 1 StVG",
+   "title": "Driving without the required licence or during a driving ban is a criminal offence",
+   "summary": "Anyone who drives a motor vehicle without the required licence, or despite a driving ban, faces up to one year in prison or a fine. If done through negligence, the maximum is six months in prison or a fine of up to 180 day-rates.",
+   "keywords": [
+    "driving without a licence penalty germany",
+    "fahren ohne fahrerlaubnis strafe",
+    "drove during driving ban",
+    "foreign licence no longer valid caught driving",
+    "21 stvg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stvg/__21.html"
+  },
+  "lending_car_to_unlicensed_driver_is_a_crime": {
+   "area": "consumer",
+   "law": "§ 21 Abs. 1 Nr. 2, Abs. 2 Nr. 1 StVG",
+   "title": "Letting a friend without a licence drive your car is a criminal offence for you too",
+   "summary": "A vehicle keeper who orders or allows someone to drive who does not have the required licence, or who is under a driving ban, faces up to one year in prison or a fine. Negligently allowing it is also punishable, with a lower maximum.",
+   "keywords": [
+    "lend car to someone without a licence",
+    "without a driving licence use my car",
+    "auto verleihen ohne führerschein",
+    "halter strafbar fahren ohne fahrerlaubnis",
+    "keeper lets unlicensed person drive",
+    "21 abs 1 nr 2 stvg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stvg/__21.html"
+  },
+  "keeper_pays_costs_if_parking_offender_unknown": {
+   "area": "consumer",
+   "law": "§ 25a Abs. 1 StVG",
+   "title": "Parking ticket and the driver cannot be identified: the keeper can be charged the procedural costs",
+   "summary": "If the driver responsible for a stopping or parking offence cannot be identified before the limitation period ends, or only with disproportionate effort, the vehicle keeper has to bear the costs of the proceedings and their own expenses, unless that would be unfair.",
+   "keywords": [
+    "parking ticket i was not the driver",
+    "halterhaftung parkverstoß kostenbescheid",
+    "friend parked my car wrongly who pays",
+    "kostentragungspflicht des halters",
+    "25a stvg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stvg/__25a.html"
+  },
+  "keeper_cost_decision_hearing_and_two_week_challenge": {
+   "area": "consumer",
+   "law": "§ 25a Abs. 2, 3 StVG",
+   "title": "Keeper cost notice for a parking offence: you must be heard first and have two weeks to challenge it",
+   "summary": "Before a keeper is ordered to pay the costs of a parking or stopping proceeding, they must be heard. A court decision against the cost notice can be requested within two weeks of service; the court decision cannot be appealed.",
+   "keywords": [
+    "challenge kostenbescheid parking",
+    "antrag auf gerichtliche entscheidung kostenbescheid halter",
+    "deadline against keeper cost notice",
+    "anhörung vor kostenbescheid",
+    "25a abs 3 stvg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stvg/__25a.html"
+  },
+  "traffic_offence_limitation_six_months": {
+   "area": "consumer",
+   "law": "§ 26 Abs. 3 StVG, § 33 OWiG",
+   "title": "Speeding and other ordinary traffic offences have a six-month limitation period, but it can restart",
+   "summary": "For administrative offences under § 24 Abs. 1 StVG, which covers ordinary breaches of road traffic rules, the limitation period for prosecution is six months. Certain official steps interrupt it, for example the first questioning of the accused, notice that an investigation has been opened or a penalty notice, and the period then starts again, so more than six months can pass without the case being time-barred. A two-year period applies to certain offences about vehicles or vehicle parts that need type approval.",
+   "keywords": [
+    "speeding ticket limitation period",
+    "verjährung verkehrsordnungswidrigkeit sechs monate",
+    "fine letter arrives months later",
+    "bußgeld verjährt blitzer",
+    "26 abs 3 stvg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stvg/__26.html"
+  },
+  "accompanied_driving_only_with_named_companion": {
+   "area": "consumer",
+   "law": "§ 48a Abs. 2, 3 FeV",
+   "title": "Accompanied driving (BF17): you may only drive with a companion named on your certificate",
+   "summary": "With a licence for accompanied driving you may only drive if at least one of the named accompanying persons is with you. You must carry the examination certificate and show it on request; it counts as proof in Germany until three months after your 18th birthday. The restriction ends when you turn 18.",
+   "keywords": [
+    "bf17 drive alone not allowed",
+    "begleitetes fahren ohne begleitperson",
+    "prüfungsbescheinigung accompanied driving",
+    "b17 certificate valid after 18th birthday",
+    "48a fev"
+   ],
+   "source": "https://www.gesetze-im-internet.de/fev_2010/__48a.html"
+  },
+  "accompanying_person_requirements_bf17": {
+   "area": "consumer",
+   "law": "§ 48a Abs. 5 FeV",
+   "title": "Accompanying a 17-year-old driver: at least 30, five years of licence, at most one point",
+   "summary": "An accompanying person for accompanied driving must be at least 30 years old, must have held a class B (or equivalent German, EU/EEA or Swiss) licence for at least five years, and must have no more than one point in the driver fitness register when the application is made.",
+   "keywords": [
+    "who can be begleitperson bf17",
+    "be my accompanying person",
+    "sister or brother as accompanying person",
+    "begleitperson 30 jahre ein punkt",
+    "accompanying driver age requirement",
+    "48a abs 5 fev"
+   ],
+   "source": "https://www.gesetze-im-internet.de/fev_2010/__48a.html"
+  },
+  "accompanying_person_alcohol_and_drug_limits": {
+   "area": "consumer",
+   "law": "§ 48a Abs. 6 FeV",
+   "title": "The BF17 companion may not accompany with 0.5 per mille or more, or under drug influence",
+   "summary": "An accompanying person may not accompany the driver with 0.25 mg/l or more alcohol in breath or 0.5 per mille or more in blood, with 3.5 ng/ml or more THC in blood serum, or under the influence of a substance listed for § 24a StVG (prescribed medication used properly is excepted).",
+   "keywords": [
+    "accompanying person had some beers",
+    "begleitperson alkohol promille",
+    "companion drank alcohol",
+    "begleitperson cannabis thc",
+    "drunk passenger bf17",
+    "48a abs 6 fev"
+   ],
+   "source": "https://www.gesetze-im-internet.de/fev_2010/__48a.html"
+  },
+  "modernisation_what_counts_as_modernisation_list": {
+   "area": "housing",
+   "law": "§ 555b BGB",
+   "title": "What counts as modernisation: energy, water, comfort, fibre, new living space and more",
+   "summary": "Modernisation means structural changes that, for example, lastingly save energy, protect the climate, reduce water use, raise the usable value of the flat, connect the building to a public fibre network, improve general living conditions, or create new living space. Mere maintenance and repair is not modernisation.",
+   "keywords": [
+    "was zählt als modernisierung",
+    "what counts as modernisation",
+    "landlord calls repair a modernisation",
+    "modernisierungsmaßnahme definition",
+    "new windows insulation modernisation",
+    "555b bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__555b.html"
+  },
+  "modernisation_announcement_must_state_scope_start_duration_costs": {
+   "area": "housing",
+   "law": "§ 555c Abs. 1 BGB",
+   "title": "A modernisation letter must state what will be done, when, how long, and the expected rent increase",
+   "summary": "The modernisation announcement must be in text form and state the type and rough scope of the work, the expected start and duration, and, if the landlord intends to raise the rent for it, the expected rent increase and expected future operating costs.",
+   "keywords": [
+    "modernisation announcement contents",
+    "modernisierungsankündigung inhalt",
+    "letter about renovation must include",
+    "expected duration of works",
+    "announced rent increase amount",
+    "555c abs 1 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__555c.html"
+  },
+  "modernisation_minor_measures_need_no_formal_announcement": {
+   "area": "housing",
+   "law": "§ 555c Abs. 4 BGB",
+   "title": "Minor modernisation with a tiny rent effect needs no three-month announcement",
+   "summary": "The formal announcement rules do not apply to modernisation measures that affect the flat only insignificantly and lead to only an insignificant rent increase. Both conditions must be met.",
+   "keywords": [
+    "minor modernisation without notice",
+    "small renovation no announcement",
+    "bagatellmaßnahme ankündigung",
+    "unerhebliche modernisierung",
+    "insignificant works no three months notice",
+    "555c abs 4 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__555c.html"
+  },
+  "modernisation_announcement_should_point_to_hardship_objection": {
+   "area": "housing",
+   "law": "§ 555c Abs. 2, § 555d Abs. 5 BGB",
+   "title": "No hint about hardship objections in the modernisation letter: your objection is not tied to the form and deadline",
+   "summary": "The landlord should point out in the modernisation announcement the form and deadline for a hardship objection. Without that hint, your hardship notice need not meet that form or deadline; hardship concerning only the rent increase must still be reported by the start of the works.",
+   "keywords": [
+    "no hardship information in modernisation letter",
+    "härteeinwand hinweis fehlt",
+    "landlord did not mention objection deadline",
+    "hardship notice without deadline",
+    "fehlender hinweis modernisierungsankündigung",
+    "555d abs 5 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__555d.html"
+  },
+  "modernisation_you_must_tolerate_unless_hardship": {
+   "area": "housing",
+   "law": "§ 555d Abs. 1 und 2 BGB",
+   "title": "You must tolerate modernisation works unless they are an unjustified hardship for you or your household",
+   "summary": "Tenants must tolerate modernisation measures. The duty does not apply if the work would be a hardship for you, your family or a household member that cannot be justified, weighing the interests of the landlord and other tenants and energy saving and climate protection. The expected rent increase is not considered at this stage.",
+   "keywords": [
+    "can i refuse modernisation works",
+    "duldungspflicht modernisierung",
+    "härtefall bauarbeiten wohnung",
+    "refuse modernisation works altogether",
+    "modernisierung verweigern",
+    "555d abs 2 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__555d.html"
+  },
+  "modernisation_late_hardship_notice_if_not_at_fault": {
+   "area": "housing",
+   "law": "§ 555d Abs. 4 BGB",
+   "title": "Modernisation hardship deadline missed without fault: you can still report it without delay",
+   "summary": "After the deadline, hardship is still considered if you were prevented from meeting it through no fault of your own and report the circumstances and the reasons for the delay in text form without undue delay. Hardship relating only to the rent increase must be reported by the start of the works at the latest.",
+   "keywords": [
+    "missed modernisation hardship deadline",
+    "frist härteeinwand versäumt",
+    "hospital stay hardship deadline modernisation",
+    "late modernisation hardship notice",
+    "unverschuldet verspätet modernisierung",
+    "555d abs 4 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__555d.html"
+  },
+  "modernisation_expenses_you_have_are_reimbursed": {
+   "area": "housing",
+   "law": "§ 555d Abs. 6 BGB",
+   "title": "Costs you have because of modernisation works: the landlord reimburses them and advances them on request",
+   "summary": "The repair-work rule applies to modernisation too: the landlord must reimburse reasonable expenses you have to incur because of the works, and pay an advance if you ask.",
+   "keywords": [
+    "modernisation costs reimbursement tenant",
+    "aufwendungsersatz modernisierung",
+    "vorschuss handwerker kosten modernisierung",
+    "moving furniture costs modernisation",
+    "cleaning costs after modernisation",
+    "555d abs 6 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__555d.html"
+  },
+  "modernisation_special_termination_deadline_end_of_next_month": {
+   "area": "housing",
+   "law": "§ 555e Abs. 1 BGB",
+   "title": "Modernisation announced (not a minor one): you can terminate by the end of the following month",
+   "summary": "After receiving a modernisation announcement you may give extraordinary notice. It must be given by the end of the month following receipt and ends the lease at the end of the second month after receipt. This right does not apply to measures that affect the flat only insignificantly and lead to only an insignificant rent increase.",
+   "keywords": [
+    "sonderkündigungsrecht modernisierung frist",
+    "leave flat because of announced renovation",
+    "special termination modernisation announcement deadline",
+    "kündigen wegen modernisierungsankündigung",
+    "move out before works start",
+    "555e abs 1 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__555e.html"
+  },
+  "modernisation_agreement_with_landlord_possible": {
+   "area": "housing",
+   "law": "§ 555f BGB",
+   "title": "You and your landlord can agree your own terms for repair or modernisation works",
+   "summary": "After signing the lease, landlord and tenant may agree on maintenance or modernisation measures, especially their timing and execution, your warranty rights and expense reimbursement, and the future rent.",
+   "keywords": [
+    "modernisierungsvereinbarung mieter vermieter",
+    "agreement with landlord about renovation",
+    "negotiate modernisation terms",
+    "compensation agreement during works",
+    "vereinbarung über erhaltungsmaßnahmen",
+    "555f bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__555f.html"
+  },
+  "lease_contractual_penalty_against_tenant_void": {
+   "area": "housing",
+   "law": "§ 555 BGB",
+   "title": "A contractual penalty (Vertragsstrafe) your landlord makes you promise in a residential lease is void",
+   "summary": "In a residential lease, any agreement by which the landlord has the tenant promise a contractual penalty is invalid.",
+   "keywords": [
+    "vertragsstrafe mietvertrag",
+    "penalty clause in lease",
+    "fine for breaking house rules landlord",
+    "landlord charges penalty fee",
+    "strafzahlung vermieter",
+    "555 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__555.html"
+  },
+  "furnished_room_exception_not_if_let_to_family_or_shared_household": {
+   "area": "housing",
+   "law": "§ 549 Abs. 2 Nr. 2 BGB",
+   "title": "Furnished room in the landlord's flat: full tenant protection applies again if let for lasting use to your family or household",
+   "summary": "The exception for furnished rooms inside the landlord's own flat does not apply if the room is given to the tenant for lasting use with the tenant's family or with persons with whom the tenant keeps a permanent shared household.",
+   "keywords": [
+    "furnished room with partner in landlord flat",
+    "möbliertes zimmer mit familie vermieterwohnung",
+    "dauerhafter gemeinsamer haushalt ausnahme",
+    "living with my partner in furnished landlord room protection",
+    "möblierter wohnraum familie kündigungsschutz",
+    "549 abs 2 nr 2 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__549.html"
+  },
+  "housing_from_welfare_body_for_urgent_need_fewer_protections": {
+   "area": "housing",
+   "law": "§ 549 Abs. 2 Nr. 3 BGB",
+   "title": "Flat rented from a charity or public body to house you in urgent need: less tenant protection if you were told",
+   "summary": "If a public-law body or recognised private welfare organisation rented the flat to pass it to people with urgent housing need, the rent brake, rent-increase rules and key termination protections do not apply, provided you were told about the purpose and this exception when signing.",
+   "keywords": [
+    "flat sublet by welfare organisation",
+    "wohlfahrtspflege wohnung untervermietet",
+    "emergency housing from charity tenant rights",
+    "dringender wohnungsbedarf mietvertrag",
+    "municipality rented flat to refugees protection",
+    "549 abs 2 nr 3 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__549.html"
+  },
+  "tenant_in_condo_must_tolerate_maintenance_of_common_property": {
+   "area": "housing",
+   "law": "§ 15 Nr. 1 WEG",
+   "title": "Renting a condominium flat: you must tolerate maintenance ordered by the owners if announced in time",
+   "summary": "Someone who uses a condominium unit without owning it, such as a tenant, must tolerate, towards the owners' community and other owners, maintenance of the common and separate property if it was announced in good time. No advance announcement is needed if the work affects the unit only insignificantly or must be carried out immediately.",
+   "keywords": [
+    "weg maintenance tenant must allow",
+    "mieter eigentumswohnung instandhaltung dulden",
+    "owners association works rented condo",
+    "hausverwaltung handwerker gemeinschaftseigentum mieter",
+    "owners community repairs tenant access",
+    "15 nr 1 weg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/woeigg/__15.html"
+  },
+  "tenant_in_condo_structural_works_need_three_months_notice": {
+   "area": "housing",
+   "law": "§ 15 Nr. 2 WEG",
+   "title": "Owners' association works beyond maintenance: tenants generally get three months' notice in text form",
+   "summary": "A tenant of a condominium flat must tolerate the owners' measures that go beyond maintenance if they were announced in text form at least three months before they begin. The formal announcement is not required for measures that affect the flat only insignificantly and lead to only an insignificant rent increase. The hardship rules for modernisation apply accordingly.",
+   "keywords": [
+    "weg bauliche maßnahmen mieter ankündigung",
+    "condo association renovation three months notice",
+    "eigentümergemeinschaft umbau mieter frist",
+    "tenant condo structural works notice",
+    "wohnungseigentum modernisierung mieter dulden",
+    "15 nr 2 weg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/woeigg/__15.html"
+  },
+  "owner_may_rent_out_condo_and_use_freely": {
+   "area": "housing",
+   "law": "§ 13 Abs. 1 WEG",
+   "title": "Condo owners may generally live in their flat or rent it out, within the law and the community's rules",
+   "summary": "Each condominium owner may use their separate property as they wish, including living in it, renting or leasing it, and keeping others from interfering, unless the law says otherwise. Owners must also comply with the community's agreements and resolutions (§ 14 Abs. 1 WEG), which can set limits.",
+   "keywords": [
+    "can i rent out my condo",
+    "eigentumswohnung vermieten erlaubt",
+    "owner right to let apartment",
+    "sondereigentum nutzen",
+    "owners association forbids renting",
+    "13 abs 1 weg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/woeigg/BJNR001750951.html"
+  },
+  "condo_owner_can_demand_barrier_free_ev_solar_changes": {
+   "area": "housing",
+   "law": "§ 20 Abs. 2 WEG",
+   "title": "Condo owners can demand changes for accessibility, EV charging, anti-burglary, fast internet or plug-in solar",
+   "summary": "Every condominium owner may demand appropriate structural changes that serve accessibility for people with disabilities, charging electric vehicles, burglary protection, connection to a very high-capacity telecom network, or plug-in solar power. The community decides how it is done.",
+   "keywords": [
+    "wohnungseigentümer anspruch wallbox",
+    "condo owner right to charging point",
+    "eigentümer balkonkraftwerk weg",
+    "owner demand ramp accessibility association",
+    "privilegierte bauliche veränderung",
+    "20 abs 2 weg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/woeigg/BJNR001750951.html"
+  },
+  "condo_owner_may_inspect_management_records": {
+   "area": "housing",
+   "law": "§ 18 Abs. 4 WEG",
+   "title": "Condo owners have the right to inspect the property manager's administration records",
+   "summary": "Every condominium owner may demand to inspect the administration documents from the owners' community.",
+   "keywords": [
+    "einsicht verwaltungsunterlagen eigentümer",
+    "inspect condo administration records",
+    "hausverwaltung unterlagen einsehen eigentümer",
+    "owner access to manager documents",
+    "weg belege einsehen",
+    "18 abs 4 weg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/woeigg/BJNR001750951.html"
+  },
+  "condo_resolution_challenge_one_month_two_months": {
+   "area": "housing",
+   "law": "§ 45 WEG",
+   "title": "Challenge a condo owners' resolution in court within one month and give reasons within two months",
+   "summary": "An action to set aside a resolution of the owners' meeting must be filed within one month after the resolution was passed and be justified within two months after it.",
+   "keywords": [
+    "anfechtungsklage eigentümerversammlung frist",
+    "challenge owners meeting resolution",
+    "weg beschluss anfechten",
+    "contest condo association decision deadline",
+    "beschluss eigentümer klage",
+    "45 weg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/woeigg/BJNR001750951.html"
+  },
+  "condo_owners_meeting_three_weeks_invitation": {
+   "area": "housing",
+   "law": "§ 24 Abs. 1 und 4 WEG",
+   "title": "Condo owners' meeting invitations should arrive in text form at least three weeks in advance",
+   "summary": "The invitation to the owners' meeting is made in text form, and the notice period should be at least three weeks unless the matter is especially urgent. The administrator must call a meeting at least once a year.",
+   "keywords": [
+    "einladungsfrist eigentümerversammlung",
+    "how much notice condo owners meeting",
+    "owners meeting invitation three weeks",
+    "eigentümerversammlung einmal im jahr",
+    "weg ladungsfrist",
+    "24 abs 4 weg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/woeigg/BJNR001750951.html"
+  },
+  "heating_ordinance_overrides_lease_except_two_unit_owner_house": {
+   "area": "housing",
+   "law": "§ 2 HeizkostenV",
+   "title": "Lease clauses cannot override the heating cost rules, except in a two-flat house where the landlord lives",
+   "summary": "The Heating Costs Ordinance takes priority over contract terms. The exception is a building with no more than two flats, one of which the landlord occupies.",
+   "keywords": [
+    "heizkosten pauschale trotz heizkostenverordnung",
+    "two flat house landlord lives heating flat rate",
+    "zweifamilienhaus heizkosten vereinbarung",
+    "lease heating lump sum allowed",
+    "vorrang heizkostenverordnung mietvertrag",
+    "2 heizkostenv"
+   ],
+   "source": "https://www.gesetze-im-internet.de/heizkostenv/BJNR002610981.html"
+  },
+  "heating_meters_tenant_must_allow_installation": {
+   "area": "housing",
+   "law": "§ 4 Abs. 2 HeizkostenV",
+   "title": "You must allow the landlord to install heat and hot water meters in your flat",
+   "summary": "The building owner must equip rooms with devices to record heat and hot water use, and users must tolerate this. If the owner wants to rent the devices, users must be told the costs first, and renting is not allowed if the majority objects within one month.",
+   "keywords": [
+    "heizkostenverteiler einbauen dulden",
+    "must i let them install heat meters",
+    "wärmezähler miete mehrheit widerspricht",
+    "installation of hot water meter tenant",
+    "messgeräte heizung mieter widerspruch",
+    "4 abs 2 heizkostenv"
+   ],
+   "source": "https://www.gesetze-im-internet.de/heizkostenv/BJNR002610981.html"
+  },
+  "heating_tenant_can_demand_consumption_recording": {
+   "area": "housing",
+   "law": "§ 4 Abs. 4 HeizkostenV",
+   "title": "You can demand that your landlord meets the metering duties for heating and hot water",
+   "summary": "Users are entitled to demand that the building owner fulfils the duties to record heat and hot water consumption.",
+   "keywords": [
+    "demand heat meters from landlord",
+    "anspruch auf verbrauchserfassung",
+    "no heating meters in my flat",
+    "keine heizkostenverteiler mieter verlangen",
+    "require consumption based heating bill",
+    "4 abs 4 heizkostenv"
+   ],
+   "source": "https://www.gesetze-im-internet.de/heizkostenv/BJNR002610981.html"
+  },
+  "heating_old_meters_must_be_remote_readable_by_end_2026": {
+   "area": "housing",
+   "law": "§ 5 Abs. 3 HeizkostenV",
+   "title": "Old heating meters must be retrofitted or replaced with remote-readable ones by 31 December 2026",
+   "summary": "Metering devices that are not remotely readable must be retrofitted or replaced by 31 December 2026 so that they are remotely readable and meet the interoperability rules. This does not apply where it is technically impossible or would cause undue hardship through unreasonable cost or otherwise.",
+   "keywords": [
+    "remote readable heating meters 2026 deadline",
+    "fernablesbare zähler frist 2026",
+    "funkzähler nachrüsten pflicht",
+    "replace old heat cost allocators",
+    "fernablesbarkeit heizkostenverteiler",
+    "5 abs 3 heizkostenv"
+   ],
+   "source": "https://www.gesetze-im-internet.de/heizkostenv/BJNR002610981.html"
+  },
+  "heating_reading_results_within_one_month": {
+   "area": "housing",
+   "law": "§ 6 Abs. 1 HeizkostenV",
+   "title": "Non-remote heating meters: you should generally get the reading results within one month",
+   "summary": "For devices that cannot be read remotely, the reading result should normally be communicated to the user within one month. A separate notice is not needed if the result stays stored in your rooms for a long time and you can retrieve it yourself.",
+   "keywords": [
+    "ablesergebnis mitteilung frist",
+    "meter reading results not sent",
+    "heating reading result within one month",
+    "ablesewerte heizung erhalten",
+    "reading technician did not tell me values",
+    "6 abs 1 heizkostenv"
+   ],
+   "source": "https://www.gesetze-im-internet.de/heizkostenv/BJNR002610981.html"
+  },
+  "heating_high_share_consumption_old_uninsulated_building_70_percent": {
+   "area": "housing",
+   "law": "§ 7 Abs. 1 Satz 2 HeizkostenV",
+   "title": "Older oil or gas heated building with mostly insulated exposed pipes: 70 percent billed by consumption",
+   "summary": "In buildings that do not meet the 1994 insulation standard, are heated with oil or gas and have mostly insulated exposed heating pipes, 70 percent of the central heating costs must be split by recorded consumption.",
+   "keywords": [
+    "70 percent consumption old building heating",
+    "wärmeschutzverordnung 1994 heizkosten 70 prozent",
+    "altbau öl gas heizung verbrauchsanteil",
+    "uninsulated old building heating split",
+    "gedämmte leitungen 70 prozent",
+    "7 abs 1 satz 2 heizkostenv"
+   ],
+   "source": "https://www.gesetze-im-internet.de/heizkostenv/BJNR002610981.html"
+  },
+  "heating_cost_items_allowed_in_heating_bill": {
+   "area": "housing",
+   "law": "§ 7 Abs. 2 HeizkostenV",
+   "title": "What can be in your heating bill: fuel, power, operation, maintenance, cleaning, emission checks, metering and billing",
+   "summary": "Central heating costs that may be allocated include electricity used to generate heat, fuel and its delivery, operating electricity, operation, monitoring and maintenance of the system, regular checks, cleaning, emission measurements, rental or other use and calibration of metering devices, and the costs of billing and consumption information. Repairs are not listed.",
+   "keywords": [
+    "what costs belong in heating bill",
+    "which heating costs can landlord charge",
+    "heizkostenabrechnung welche kosten umlagefähig",
+    "heating repair costs on bill",
+    "wartung heizung umlegen",
+    "7 abs 2 heizkostenv"
+   ],
+   "source": "https://www.gesetze-im-internet.de/heizkostenv/BJNR002610981.html"
+  },
+  "heating_student_dorm_exempt_from_consumption_billing": {
+   "area": "housing",
+   "law": "§ 11 Abs. 1 Nr. 2 HeizkostenV",
+   "title": "Student and apprentice hostels are exempt from consumption-based heating and hot water billing",
+   "summary": "The duties to meter and bill heating and hot water by consumption do not apply to rooms in retirement and care homes or in student and apprentice hostels.",
+   "keywords": [
+    "studentenwohnheim heizkosten verbrauchsabhängig",
+    "student dorm heating not metered",
+    "wohnheim pauschale heizung",
+    "no heat meters in student residence",
+    "lehrlingsheim heizkostenverordnung ausnahme",
+    "11 heizkostenv"
+   ],
+   "source": "https://www.gesetze-im-internet.de/heizkostenv/BJNR002610981.html"
+  },
+  "heating_tenant_moves_out_interim_meter_reading": {
+   "area": "housing",
+   "law": "§ 9b Abs. 1 und 2 HeizkostenV",
+   "title": "Moving in or out mid-year: the landlord generally has to take an interim heating meter reading",
+   "summary": "If the tenant changes during a billing period, the building owner must take an interim reading. Consumption-based costs follow that reading; the other heating costs are split by degree-day figures or time, and other hot water costs by time. If an interim reading is impossible, or too imprecise because of the timing of the move, all costs are split by degree-day figures or time (hot water by time). Deviating contract terms remain valid.",
+   "keywords": [
+    "zwischenablesung auszug",
+    "interim meter reading moving out",
+    "mieterwechsel heizkostenabrechnung",
+    "heating bill moved out mid year",
+    "gradtagszahlen aufteilung",
+    "9b heizkostenv"
+   ],
+   "source": "https://www.gesetze-im-internet.de/heizkostenv/BJNR002610981.html"
+  },
+  "heating_estimate_when_meter_fails": {
+   "area": "housing",
+   "law": "§ 9a Abs. 1 HeizkostenV",
+   "title": "Broken heating meter: your consumption may be estimated from comparable periods or rooms",
+   "summary": "If a user's consumption cannot be properly recorded because a device failed or for another compelling reason, the owner estimates it from comparable earlier periods, comparable rooms, or the average of the building or user group.",
+   "keywords": [
+    "defekter heizkostenverteiler schätzung",
+    "broken heat meter estimate",
+    "heating consumption estimated",
+    "zähler ausgefallen abrechnung schätzen",
+    "meter failure heating bill",
+    "9a abs 1 heizkostenv"
+   ],
+   "source": "https://www.gesetze-im-internet.de/heizkostenv/BJNR002610981.html"
+  },
+  "heating_estimates_over_25_percent_area_split_by_area": {
+   "area": "housing",
+   "law": "§ 9a Abs. 2 HeizkostenV",
+   "title": "Too many estimates: if more than 25% of the area is affected, costs are not split by consumption",
+   "summary": "If the floor area or volume affected by estimated readings exceeds 25 percent of the total relevant for the cost split, the costs are allocated only by the fixed criteria such as living area instead of consumption.",
+   "keywords": [
+    "more than 25 percent estimated heating",
+    "25 prozent schätzung heizkosten",
+    "too many estimated meter values",
+    "abrechnung nur nach wohnfläche",
+    "estimated readings whole building",
+    "9a abs 2 heizkostenv"
+   ],
+   "source": "https://www.gesetze-im-internet.de/heizkostenv/BJNR002610981.html"
+  },
+  "heating_monthly_consumption_information_remote_meters": {
+   "area": "housing",
+   "law": "§ 6a Abs. 1 HeizkostenV",
+   "title": "Remote-readable heating meters: you are entitled to consumption information every month",
+   "summary": "Where remotely readable devices are installed, the building owner must give users heating and hot water consumption information monthly (since 1 January 2022).",
+   "keywords": [
+    "monatliche verbrauchsinformation heizung",
+    "monthly heating consumption information",
+    "uvi unterjährige verbrauchsinformation",
+    "landlord must send monthly usage",
+    "remote meters monthly report",
+    "6a abs 1 heizkostenv"
+   ],
+   "source": "https://www.gesetze-im-internet.de/heizkostenv/__6a.html"
+  },
+  "heating_monthly_information_required_contents": {
+   "area": "housing",
+   "law": "§ 6a Abs. 2 HeizkostenV",
+   "title": "Monthly heating info must show your kWh, a comparison with earlier months and with an average user",
+   "summary": "The monthly information must at least show your consumption of the last month in kilowatt hours, a comparison with your previous month and the same month last year (if data was collected), and a comparison with a standardised average user.",
+   "keywords": [
+    "what must monthly heating report contain",
+    "verbrauchsinformation inhalt kwh",
+    "comparison previous month last year heating",
+    "durchschnittsnutzer vergleich",
+    "heating report average user",
+    "6a abs 2 heizkostenv"
+   ],
+   "source": "https://www.gesetze-im-internet.de/heizkostenv/__6a.html"
+  },
+  "heating_annual_bill_must_show_energy_mix_taxes_fees": {
+   "area": "housing",
+   "law": "§ 6a Abs. 3 HeizkostenV",
+   "title": "Heating bills must also show the energy mix, taxes and charges, metering fees and a consumption comparison",
+   "summary": "With consumption-based bills the owner must provide, among other things, the share of energy sources used, taxes and levies charged, fees for the metering devices, reading and billing, advice contacts, a comparison with an average user and a graph comparing weather-adjusted consumption with the previous period.",
+   "keywords": [
+    "heating bill missing energy mix",
+    "heizkostenabrechnung pflichtangaben",
+    "graph comparing consumption previous year",
+    "energieträger anteil abrechnung",
+    "required information on heating statement",
+    "6a abs 3 heizkostenv"
+   ],
+   "source": "https://www.gesetze-im-internet.de/heizkostenv/__6a.html"
+  },
+  "heating_cut_3_percent_if_consumption_information_missing": {
+   "area": "housing",
+   "law": "§ 12 Abs. 1 Satz 3 HeizkostenV",
+   "title": "Missing or incomplete consumption information: you may cut your heating bill share by 3 percent",
+   "summary": "If the building owner does not give the consumption information required by § 6a, or gives it incompletely, the user may reduce their share of the costs by 3 percent. This does not apply between a single condominium owner and the owners' community.",
+   "keywords": [
+    "no monthly information cut 3 percent",
+    "fehlende verbrauchsinformation kürzung",
+    "incomplete heating information reduce bill",
+    "kürzungsrecht uvi",
+    "never received consumption information heating",
+    "12 abs 1 satz 3 heizkostenv"
+   ],
+   "source": "https://www.gesetze-im-internet.de/heizkostenv/BJNR002610981.html"
+  },
+  "heating_meter_data_only_for_billing_and_information": {
+   "area": "housing",
+   "law": "§ 6b HeizkostenV",
+   "title": "Data from remote heating meters may only be used for billing and consumption information",
+   "summary": "Data from remotely readable devices may be collected, stored or used only by the building owner or a commissioned third party, and only as far as needed for consumption-based billing or for the required consumption information.",
+   "keywords": [
+    "smart heating meter data privacy",
+    "funkzähler datenschutz mieter",
+    "can landlord use meter data to monitor me",
+    "fernablesbare zähler daten verwendung",
+    "heating data only for billing",
+    "6b heizkostenv"
+   ],
+   "source": "https://www.gesetze-im-internet.de/heizkostenv/BJNR002610981.html"
+  },
+  "tap_water_quality_information_passed_on_yearly": {
+   "area": "housing",
+   "law": "§ 45 Abs. 1 TrinkwV",
+   "title": "Tap water quality information must be passed on to you in text form, at least once a year",
+   "summary": "Water suppliers with central or decentralised systems must send connection holders understandable information on drinking water quality at least once a year in text form. The connection holder, for example your landlord, must pass it on to the consumers they supply without delay.",
+   "keywords": [
+    "landlord forward water quality information",
+    "trinkwasser information an mieter weitergeben",
+    "yearly tap water quality letter",
+    "jährliche trinkwasserinformation vermieter",
+    "water supplier information tenants",
+    "45 abs 1 trinkwv"
+   ],
+   "source": "https://www.gesetze-im-internet.de/trinkwv_2023/__45.html"
+  },
+  "tap_water_individual_test_results_on_request": {
+   "area": "housing",
+   "law": "§ 45 Abs. 3 TrinkwV",
+   "title": "You can ask the water operator to see the individual drinking water test results",
+   "summary": "On request, the operator of the water supply system must give connection holders and consumers access to the individual test results, even if they already received the regular information.",
+   "keywords": [
+    "see tap water test results",
+    "trinkwasser untersuchungsergebnisse einsehen",
+    "request legionella lab results",
+    "water analysis results tenant access",
+    "einsicht wasserprobe mieter",
+    "45 abs 3 trinkwv"
+   ],
+   "source": "https://www.gesetze-im-internet.de/trinkwv_2023/__45.html"
+  },
+  "tap_water_disinfection_start_must_be_notified": {
+   "area": "housing",
+   "law": "§ 26 Abs. 1 TrinkwV",
+   "title": "If chemicals or disinfection are newly used on your tap water, the operator must tell you in writing",
+   "summary": "The operator of a water supply system must immediately notify affected connection holders and consumers in writing when it starts using a treatment substance or disinfection procedure, and state the concentration of an added substance. Public notices are allowed in some cases.",
+   "keywords": [
+    "chlorine suddenly in building tap water",
+    "trinkwasser desinfektion information mieter",
+    "chemicals added to water notification",
+    "aufbereitungsstoff zugabe mitteilen",
+    "water smells of chlorine landlord",
+    "26 trinkwv"
+   ],
+   "source": "https://www.gesetze-im-internet.de/trinkwv_2023/__26.html"
+  },
+  "lead_water_pipes_had_to_be_removed_by_january_2026": {
+   "area": "housing",
+   "law": "§ 17 Abs. 1 bis 3 TrinkwV",
+   "title": "Lead drinking water pipes had to be removed or shut down by 12 January 2026",
+   "summary": "Operators of water systems with lead pipes or lead pipe sections had to remove or decommission them by the end of 12 January 2026. The health office can grant extensions in limited cases, for example if a specialist firm was commissioned in time but lacks capacity.",
+   "keywords": [
+    "bleirohre im mietshaus frist",
+    "lead pipes in old building tenant",
+    "bleileitungen austauschen pflicht vermieter",
+    "lead drinking water pipe deadline",
+    "old flat lead plumbing illegal",
+    "17 trinkwv"
+   ],
+   "source": "https://www.gesetze-im-internet.de/trinkwv_2023/__17.html"
+  },
+  "lead_pipes_consumers_must_be_informed": {
+   "area": "housing",
+   "law": "§ 17 Abs. 5 TrinkwV",
+   "title": "If there are lead water pipes, the operator must promptly inform the consumers supplied",
+   "summary": "Once an operator knows that lead pipes are present, or must be assumed, it must promptly inform supplied consumers. This covers central and decentralised suppliers, and building systems such as a landlord's where water is supplied commercially or publicly. From 13 January 2026 the operator must also confirm to affected consumers in text form that the pipes were removed or shut down as required, or that an extension for lack of installer capacity was granted.",
+   "keywords": [
+    "informed about lead pipes",
+    "vermieter information bleileitungen",
+    "landlord must tell me about lead plumbing",
+    "nachweis bleirohre entfernt mieter",
+    "lead found in tap water inform tenants",
+    "17 abs 5 trinkwv"
+   ],
+   "source": "https://www.gesetze-im-internet.de/trinkwv_2023/__17.html"
+  },
+  "legionella_testing_duty_rented_apartment_building": {
+   "area": "housing",
+   "law": "§ 31 Abs. 1 TrinkwV",
+   "title": "Legionella tests: required in rented buildings with large hot water systems and showers, not 1-2 family houses",
+   "summary": "Building water systems that supply water commercially or publicly must be tested for Legionella if they have a large water heater (storage or central flow heater over 400 litres, or more than 3 litres in a pipe to a tap), have showers or other spray fixtures, and are not in a one- or two-family house.",
+   "keywords": [
+    "legionellenprüfung mietshaus pflicht",
+    "legionella test apartment building",
+    "central hot water legionella testing",
+    "legionellen untersuchungspflicht vermieter",
+    "400 litre boiler legionella",
+    "31 abs 1 trinkwv"
+   ],
+   "source": "https://www.gesetze-im-internet.de/trinkwv_2023/__31.html"
+  },
+  "legionella_testing_every_three_years_rented_housing": {
+   "area": "housing",
+   "law": "§ 31 Abs. 2 bis 4 TrinkwV",
+   "title": "How often legionella tests are due: every three years for commercial, non-public supply such as letting",
+   "summary": "Where testing is required, building systems that supply water commercially but not publicly must be tested at least every three years, other building systems at least once a year (the health office can allow up to three years under certain conditions). A newly started system must first be tested within three to twelve months.",
+   "keywords": [
+    "how often legionella test",
+    "legionellenprüfung alle drei jahre",
+    "turnus legionellenuntersuchung",
+    "frequency of legionella sampling rental",
+    "new building first legionella test",
+    "31 abs 2 trinkwv"
+   ],
+   "source": "https://www.gesetze-im-internet.de/trinkwv_2023/__31.html"
+  },
+  "legionella_limit_reached_operator_must_act_immediately": {
+   "area": "housing",
+   "law": "§ 51 Abs. 1 TrinkwV",
+   "title": "Legionella action value reached: the operator must report it, find the cause and protect residents at once",
+   "summary": "If the technical action value for Legionella is reached in a drinking water installation, the operator must immediately notify the health office (unless the lab already did), investigate the cause with an on-site inspection, write a risk assessment and take the necessary measures to protect consumers.",
+   "keywords": [
+    "legionellen im haus gefunden was muss vermieter tun",
+    "legionella found in building",
+    "technischer maßnahmenwert überschritten",
+    "gefährdungsanalyse legionellen",
+    "high legionella value landlord duties",
+    "51 trinkwv"
+   ],
+   "source": "https://www.gesetze-im-internet.de/trinkwv_2023/__51.html"
+  },
+  "legionella_residents_must_be_informed_of_assessment": {
+   "area": "housing",
+   "law": "§ 52 Abs. 3 TrinkwV",
+   "title": "After a legionella risk assessment, residents must be told the result and any usage restrictions",
+   "summary": "Once the operator has the result of the Legionella risk assessment and any use restrictions or recommendations for consumers, it must immediately inform the affected consumers.",
+   "keywords": [
+    "tell tenants legionella results",
+    "information mieter legionellen ergebnis",
+    "shower ban legionella notice",
+    "duschverbot legionellen information",
+    "risk assessment result residents",
+    "52 abs 3 trinkwv"
+   ],
+   "source": "https://www.gesetze-im-internet.de/trinkwv_2023/__52.html"
+  },
+  "condo_owner_compensation_for_unreasonable_impact": {
+   "area": "housing",
+   "law": "§ 14 Abs. 3 WEG",
+   "title": "Condo owners who must tolerate more than is reasonable can claim money compensation",
+   "summary": "If a condominium owner has to tolerate an effect that goes beyond what is reasonable, they may claim appropriate compensation in money.",
+   "keywords": [
+    "entschädigung wohnungseigentümer einwirkung",
+    "condo owner compensation works",
+    "zumutbare maß überschritten ausgleich geld",
+    "money for disruption in my own condo",
+    "owners association damage to my unit use",
+    "14 abs 3 weg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/woeigg/BJNR001750951.html"
+  },
+  "condo_costs_shared_by_ownership_share": {
+   "area": "housing",
+   "law": "§ 16 Abs. 2 WEG",
+   "title": "Condo community costs are split by ownership share unless a different allocation was agreed or resolved",
+   "summary": "By law each condominium owner bears the community's costs in proportion to their share. An agreement among the owners can provide otherwise, and the owners may resolve a different allocation for particular costs or types of cost.",
+   "keywords": [
+    "hausgeld verteilung miteigentumsanteile",
+    "how condo fees are split",
+    "kostenverteilung eigentümer beschluss",
+    "condo owner share of building costs",
+    "anderer verteilungsschlüssel weg",
+    "16 abs 2 weg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/woeigg/BJNR001750951.html"
+  },
+  "condo_owner_liable_to_creditors_by_share": {
+   "area": "housing",
+   "law": "§ 9a Abs. 4 WEG",
+   "title": "Condo owners are liable for the community's debts in proportion to their ownership share",
+   "summary": "Each owner is liable to creditors of the owners' community, in proportion to their co-ownership share, for obligations that arose or fell due while they belonged to it.",
+   "keywords": [
+    "haftung wohnungseigentümer schulden gemeinschaft",
+    "am i liable for owners association debts",
+    "außenhaftung miteigentumsanteil",
+    "condo owner liability creditors",
+    "eigentümer haftet für verbindlichkeiten",
+    "9a abs 4 weg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/woeigg/BJNR001750951.html"
+  },
+  "condo_virtual_owners_meeting_three_quarters": {
+   "area": "housing",
+   "law": "§ 23 Abs. 1a WEG",
+   "title": "Online-only condo owners' meetings need a three-quarters majority, approved for at most three years",
+   "summary": "The owners may decide with at least three quarters of the votes cast that meetings are or can be held virtually for a period of up to three years. The virtual meeting must be comparable to an in-person one. If this is resolved before 2028, at least one in-person meeting must still be held each year up to and including 2028, unless all owners agree by resolution to waive it (§ 48 Abs. 6 WEG).",
+   "keywords": [
+    "virtuelle eigentümerversammlung mehrheit",
+    "online only owners meeting condo",
+    "reine online versammlung weg",
+    "drei viertel beschluss virtuell",
+    "virtual condo association meeting",
+    "23 abs 1a weg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/woeigg/BJNR001750951.html"
   }
  },
  "free_help": {
