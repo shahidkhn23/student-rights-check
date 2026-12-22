@@ -12823,9 +12823,9 @@
   },
   "product_maker_liable_for_defect_injury": {
    "area": "consumer",
-   "law": "§ 1 ProdHaftG",
+   "law": "§ 1 ProdHaftG (1989); § 1 ProdHaftG (2026)",
    "title": "Producer liability for defective products",
-   "summary": "If a product defect kills or injures someone or damages property, the producer must pay compensation. For property damage it applies only to another item normally meant for private use, and the injured person has to prove the defect, the damage and the link.",
+   "summary": "If a product defect kills or injures someone or damages property, the manufacturer must pay compensation. For products placed on the market before 9 December 2026 the 1989 Act applies: property damage counts only for an item other than the product itself that is normally meant for private use and was mainly used privately. For products placed on the market or put into use from 9 December 2026 the new Act applies: it includes medically recognised mental health harm, damage to property other than the defective product that is not used exclusively professionally, and destroyed or damaged non-professional data.",
    "keywords": [
     "product liability defective product injury",
     "Produkthaftung Hersteller",
@@ -12833,33 +12833,33 @@
     "Akku explodiert Schaden",
     "defect caused harm producer"
    ],
-   "source": "https://www.gesetze-im-internet.de/prodhaftg/__1.html"
+   "source": "https://www.gesetze-im-internet.de/prodhaftg_2026/ProdHaftG.pdf"
   },
   "product_liability_property_damage_500_euro_excess": {
    "area": "consumer",
-   "law": "§ 11 ProdHaftG",
-   "title": "Your own share for property damage under product liability",
-   "summary": "In the case of damage to property, the injured party bears the first 500 euros of the damage themselves.",
+   "law": "§ 11 ProdHaftG (1989)",
+   "title": "Older products: you bear the first 500 euros of property damage",
+   "summary": "For products placed on the market before 9 December 2026, the 1989 Product Liability Act applies and the injured person bears the first 500 euros of property damage themselves. For products placed on the market or put into use from 9 December 2026, the new Product Liability Act applies and has no such excess.",
    "keywords": [
     "500 euro deductible product liability",
     "Selbstbeteiligung Sachbeschädigung",
     "Produkthaftungsgesetz 500 Euro",
     "own share property damage"
    ],
-   "source": "https://www.gesetze-im-internet.de/prodhaftg/BJNR021980989.html"
+   "source": "https://www.gesetze-im-internet.de/englisch_prodhaftg/englisch_prodhaftg.pdf"
   },
   "product_liability_claim_negotiations_pause_limitation": {
    "area": "consumer",
-   "law": "§ 12 ProdHaftG",
+   "law": "§ 12 ProdHaftG (1989); § 16 ProdHaftG (2026), § 203 BGB",
    "title": "Limitation in product liability claims",
-   "summary": "While the parties negotiate about the damages, the limitation period is paused until one side refuses to continue. Otherwise the BGB limitation rules apply.",
+   "summary": "Product liability claims become time-barred after three years, counted from when you know or should know of the damage or defect and who is liable. Negotiations about the damages pause the period until one side refuses to continue: for products placed on the market before 9 December 2026 under § 12 of the 1989 Act, and for later products under § 203 BGB, which also keeps the period open for at least three months after the pause ends.",
    "keywords": [
     "product liability limitation negotiations",
     "Verjährung Produkthaftung",
     "Verhandlungen Hemmung Hersteller",
     "Hemmung bis Fortsetzung verweigert"
    ],
-   "source": "https://www.gesetze-im-internet.de/prodhaftg/__12.html"
+   "source": "https://www.gesetze-im-internet.de/prodhaftg_2026/ProdHaftG.pdf"
   },
   "insurance_contract_basic_duties": {
    "area": "consumer",
@@ -17735,9 +17735,9 @@
   },
   "product_liability_burden_of_proof": {
    "area": "consumer",
-   "law": "§ 1 Abs. 4 ProdHaftG",
+   "law": "§ 1 Abs. 4 ProdHaftG (1989); §§ 19, 20 ProdHaftG (2026)",
    "title": "Who must prove what in a product liability claim",
-   "summary": "The injured person must prove the defect, the damage and that the defect caused the damage. If it is disputed whether the producer is excluded from liability, the producer must prove it.",
+   "summary": "For products placed on the market before 9 December 2026 (1989 Act), the injured person must prove the defect, the damage and that the defect caused it, and the producer must prove a disputed exclusion from liability. For products placed on the market or put into use from 9 December 2026 (new Act), proof is eased: a court can order evidence to be disclosed, and a defect or the causal link is presumed in certain cases, for example after an obvious malfunction.",
    "keywords": [
     "beweislast",
     "produkthaftung",
@@ -17747,13 +17747,13 @@
     "kausalität",
     "must prove the defect"
    ],
-   "source": "https://www.gesetze-im-internet.de/prodhaftg/__1.html"
+   "source": "https://www.gesetze-im-internet.de/prodhaftg_2026/ProdHaftG.pdf"
   },
   "product_liability_exclusions": {
    "area": "consumer",
-   "law": "§ 1 Abs. 2 ProdHaftG",
+   "law": "§ 1 Abs. 2 ProdHaftG (1989); § 9 ProdHaftG (2026)",
    "title": "When a producer is not liable for a defective product",
-   "summary": "The producer is not liable if they did not put the product into circulation, if the defect probably did not exist when it was put into circulation, if it was not made for sale or professional use, if the defect results from mandatory legal rules, or if the defect could not be detected by the state of science and technology at that time.",
+   "summary": "For products placed on the market before 9 December 2026 (1989 Act), the producer is not liable if they did not put the product into circulation, the defect probably did not exist at that time, the product was made neither for any commercial purpose nor in the course of their business, the defect results from complying with mandatory legal rules, or it could not be detected with the science and technology of the time. For later products (new Act), the defences are: not placing it on the market or into use, the defect resulting from compliance with legal requirements, the defect being scientifically undetectable, or the defect probably not existing at the relevant time. The last one does not apply to defects from software, updates, missing safety updates, connected services or substantial changes while the maker still has control.",
    "keywords": [
     "haftungsausschluss",
     "entwicklungsrisiko",
@@ -17762,13 +17762,13 @@
     "zwingende rechtsvorschriften",
     "producer exempt"
    ],
-   "source": "https://www.gesetze-im-internet.de/prodhaftg/BJNR021980989.html"
+   "source": "https://www.gesetze-im-internet.de/prodhaftg_2026/ProdHaftG.pdf"
   },
   "product_liability_own_fault_reduces_claim": {
    "area": "consumer",
-   "law": "§ 6 ProdHaftG",
+   "law": "§ 6 ProdHaftG (1989); § 14 Abs. 2 ProdHaftG (2026)",
    "title": "Your own fault reduces a product liability claim",
-   "summary": "If the injured person's own fault contributed to the damage, § 254 BGB applies. For property damage, the fault of the person who has control of the item counts as the injured person's fault. A third party's act does not reduce the producer's liability.",
+   "summary": "If the injured person's own fault contributed to the damage, § 254 BGB applies and the claim can be reduced. For property damage, the fault of whoever has actual control of the item counts as the injured person's fault. The maker's liability is not reduced just because a third party also contributed to damage caused by the product defect. This is the same for products placed on the market before 9 December 2026 (§ 6 of the 1989 Act) and from that date (§ 14 of the new Act).",
    "keywords": [
     "mitverschulden",
     "haftungsminderung",
@@ -17777,7 +17777,7 @@
     "produkthaftung eigenes verschulden",
     "contributory fault product"
    ],
-   "source": "https://www.gesetze-im-internet.de/prodhaftg/__6.html"
+   "source": "https://www.gesetze-im-internet.de/prodhaftg_2026/ProdHaftG.pdf"
   },
   "car_holder_liable_for_accident_damage_without_fault": {
    "area": "consumer",
@@ -44981,6 +44981,2265 @@
    ],
    "source": "https://www.berlin.de/sen/justiz/service/gesetze-und-verordnungen/2024/ausgabe-nr-28-vom-2072024-s-457-484.pdf#page=5",
    "region": "Berlin"
+  },
+  "new_product_liability_law_only_for_products_from_9_december_2026": {
+   "area": "consumer",
+   "law": "§ 23 ProdHaftG (2026)",
+   "title": "New product liability law applies only to products placed on the market from 9 December 2026",
+   "summary": "A new Product Liability Act has been in force since 9 December 2026. For products that were placed on the market or put into use up to and including 8 December 2026, the old Act of 1989 continues to apply. So the date the product reached the market decides which rules count.",
+   "keywords": [
+    "new product liability law 2026",
+    "neues produkthaftungsgesetz",
+    "old or new product liability rules",
+    "product bought before 9 december 2026",
+    "übergangsvorschrift produkthaftung",
+    "23 prodhaftg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/prodhaftg_2026/ProdHaftG.pdf"
+  },
+  "software_counts_as_product_for_liability_from_december_2026": {
+   "area": "consumer",
+   "law": "§ 2 ProdHaftG (2026)",
+   "title": "Faulty software or an app can trigger product liability under the new law",
+   "summary": "Under the new Product Liability Act, software counts as a product, as do electricity, movable items and digital design files for machine control. Free and open-source software developed or supplied outside a business activity is excluded. Applies to products placed on the market or put into use from 9 December 2026.",
+   "keywords": [
+    "software product liability",
+    "defective app caused damage",
+    "software haftung produkthaftung",
+    "open source software liability",
+    "ist software ein produkt",
+    "2 prodhaftg 2026"
+   ],
+   "source": "https://www.gesetze-im-internet.de/prodhaftg_2026/ProdHaftG.pdf"
+  },
+  "destroyed_private_data_compensable_under_product_liability": {
+   "area": "data",
+   "law": "§ 1 Abs. 1 ProdHaftG (2026)",
+   "title": "A defective product destroyed or corrupted your private files: the maker can be liable",
+   "summary": "The new Product Liability Act covers damage a natural person suffers because a product defect destroys or damages data that is not used for professional purposes, alongside injury, death and damage to private property. Applies to products placed on the market or put into use from 9 December 2026.",
+   "keywords": [
+    "product deleted my private files",
+    "data loss caused by defective device",
+    "datenverlust produkthaftung",
+    "lost photos faulty product compensation",
+    "corrupted data manufacturer liability",
+    "1 abs 1 prodhaftg data"
+   ],
+   "source": "https://www.gesetze-im-internet.de/prodhaftg_2026/__1.html"
+  },
+  "psychological_harm_from_defective_product_counts_as_health_injury": {
+   "area": "health",
+   "law": "§ 1 Abs. 1 Nr. 1 ProdHaftG (2026)",
+   "title": "Medically recognised mental health harm from a defective product counts as health damage",
+   "summary": "Under the new Product Liability Act, injury to health includes medically recognised impairments of mental health. A manufacturer whose defective product causes such harm to a person must compensate the resulting damage. Applies to products placed on the market or put into use from 9 December 2026.",
+   "keywords": [
+    "psychological harm defective product",
+    "mental health damage product liability",
+    "psychische gesundheit produkthaftung",
+    "anxiety disorder caused by product",
+    "gesundheitsschaden psyche hersteller"
+   ],
+   "source": "https://www.gesetze-im-internet.de/prodhaftg_2026/__1.html"
+  },
+  "substantial_modifier_of_product_becomes_manufacturer": {
+   "area": "consumer",
+   "law": "§ 5 ProdHaftG (2026)",
+   "title": "Whoever substantially rebuilds a product and supplies it again in business counts as its manufacturer",
+   "summary": "Under the new Product Liability Act, anyone who substantially modifies a product already on the market without the manufacturer's consent, and then supplies it or puts it into use in a business context, counts as the manufacturer of the modified product. Product safety rules decide what is substantial; without such a rule, the change must alter the original performance, purpose or type in a way the original risk assessment did not foresee and create a new or greater risk. The modifier is not liable for defects in parts the change did not affect. Applies to products placed on the market or put into use from 9 December 2026.",
+   "keywords": [
+    "refurbished product liability",
+    "substantially modified product",
+    "wesentliche änderung produkt hersteller",
+    "rebuilt e bike who is liable",
+    "umgebautes produkt haftung",
+    "5 prodhaftg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/prodhaftg_2026/ProdHaftG.pdf"
+  },
+  "importer_liable_if_maker_is_outside_the_eu": {
+   "area": "consumer",
+   "law": "§ 10 ProdHaftG (2026)",
+   "title": "Manufacturer sits outside the EU: the importer and the EU representative are liable too",
+   "summary": "If the manufacturer of a defective product or component is based outside the EU, the importer who brought it into the EU and the manufacturer's authorised representative in the EU are liable like the manufacturer. Applies to products placed on the market or put into use from 9 December 2026.",
+   "keywords": [
+    "manufacturer outside eu who is liable",
+    "importer liability defective product",
+    "hersteller außerhalb der eu haftung",
+    "importeur produkthaftung",
+    "chinese product caused damage",
+    "10 prodhaftg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/prodhaftg_2026/ProdHaftG.pdf"
+  },
+  "fulfilment_provider_liable_without_eu_importer": {
+   "area": "consumer",
+   "law": "§ 11 ProdHaftG (2026)",
+   "title": "Maker outside the EU, no EU importer or representative: the fulfilment warehouse can be liable",
+   "summary": "If the manufacturer is based outside the EU and there is no importer or authorised representative in the EU, a fulfilment service provider is liable like the manufacturer. That means a business offering at least two of storing, packing, addressing and shipping goods it does not own. Postal, parcel delivery and freight services do not count. Applies to products placed on the market or put into use from 9 December 2026.",
+   "keywords": [
+    "fulfilment service provider liability",
+    "fulfillment warehouse liable",
+    "fulfilment dienstleister haftung",
+    "no eu importer defective product",
+    "versanddienstleister produkthaftung",
+    "11 prodhaftg 2026"
+   ],
+   "source": "https://www.gesetze-im-internet.de/prodhaftg_2026/ProdHaftG.pdf"
+  },
+  "seller_must_name_manufacturer_within_one_month_or_is_liable": {
+   "area": "consumer",
+   "law": "§ 12 Abs. 1 ProdHaftG (2026)",
+   "title": "Maker unknown: ask the seller to name it, or the seller is liable after one month",
+   "summary": "If no manufacturer, importer, representative or fulfilment provider based in the EU can be identified, every supplier is liable like the manufacturer if you ask it to name one of them or its own supplier and it fails to do so within one month. Applies to products placed on the market or put into use from 9 December 2026.",
+   "keywords": [
+    "seller must name manufacturer",
+    "unknown manufacturer defective product",
+    "lieferant haftet hersteller benennen",
+    "supplier liability one month",
+    "hersteller unbekannt produkthaftung",
+    "12 prodhaftg 2026"
+   ],
+   "source": "https://www.gesetze-im-internet.de/prodhaftg_2026/ProdHaftG.pdf"
+  },
+  "online_marketplace_can_be_liable_like_a_supplier": {
+   "area": "consumer",
+   "law": "§ 13 ProdHaftG (2026)",
+   "title": "An online marketplace can be liable for a defective product in certain cases",
+   "summary": "An online platform that lets consumers buy from traders can be liable like a supplier if it makes the offer look as if it, or a trader under its control, supplies the product (Article 6(3) Digital Services Act) and has no other role in the supply chain. As for suppliers, this applies only if no EU-based manufacturer or other responsible business can be identified and the platform, when asked, does not name one, or its own supplier, within one month. Applies to products placed on the market or put into use from 9 December 2026.",
+   "keywords": [
+    "online marketplace product liability",
+    "platform liable for third party seller",
+    "online plattform haftung produkt",
+    "marketplace defective product from trader",
+    "digital services act product liability",
+    "13 prodhaftg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/prodhaftg_2026/ProdHaftG.pdf"
+  },
+  "product_liability_no_waiver_in_advance": {
+   "area": "consumer",
+   "law": "§ 18 ProdHaftG (2026)",
+   "title": "Terms of use cannot exclude a maker's product liability to your disadvantage",
+   "summary": "The liability rules of the new Product Liability Act cannot be contracted away to the disadvantage of the injured person or their legal successors. A clause excluding or limiting them therefore does not help the manufacturer. Applies to products placed on the market or put into use from 9 December 2026.",
+   "keywords": [
+    "exclude product liability in terms",
+    "haftungsausschluss produkthaftung",
+    "warranty card excludes product liability",
+    "unabdingbarkeit produkthaftung",
+    "manufacturer disclaimer defective product",
+    "18 prodhaftg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/prodhaftg_2026/ProdHaftG.pdf"
+  },
+  "product_claims_end_ten_years_after_marketing_25_for_latent_injury": {
+   "area": "consumer",
+   "law": "§ 17 ProdHaftG (2026)",
+   "title": "Product liability ends 10 years after the product reached the market, 25 years for slow-appearing injuries",
+   "summary": "Claims under the new Product Liability Act expire 10 years after the product was placed on the market or put into use, unless proceedings were started before. If a physical or health injury stayed hidden so that you could not act in time, the period is 25 years. Applies to products placed on the market or put into use from 9 December 2026.",
+   "keywords": [
+    "product liability 10 years",
+    "25 years latent injury",
+    "erlöschen produkthaftung zehn jahre",
+    "old product long stop period",
+    "injury appears years later product",
+    "17 prodhaftg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/prodhaftg_2026/ProdHaftG.pdf"
+  },
+  "product_liability_three_year_limitation_new_law": {
+   "area": "consumer",
+   "law": "§ 16 ProdHaftG (2026)",
+   "title": "Product liability claims under the new law become time-barred after three years",
+   "summary": "Claims under the new Product Liability Act expire after three years. The period starts once you know, or should know, of the defect, the damage and who is liable. Otherwise the limitation rules of the Civil Code apply. Applies to products placed on the market or put into use from 9 December 2026.",
+   "keywords": [
+    "product liability three years",
+    "verjährung produkthaftung neu",
+    "deadline to sue manufacturer",
+    "limitation period defective product claim",
+    "frist produkthaftung kenntnis",
+    "16 prodhaftg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/prodhaftg_2026/ProdHaftG.pdf"
+  },
+  "court_can_order_manufacturer_to_disclose_evidence": {
+   "area": "consumer",
+   "law": "§ 19 ProdHaftG (2026)",
+   "title": "In a product liability case the court can order the manufacturer to hand over evidence",
+   "summary": "If you sue and present facts and evidence that make your product liability claim plausible, the court must on your request order the defendant or a third party to disclose relevant evidence; third parties with a right to refuse testimony are exempt. The defendant can also obtain such an order against you if it shows it needs the evidence for its defence. Disclosure is limited to what is necessary and proportionate, and trade secrets can be protected. Applies to products placed on the market or put into use from 9 December 2026.",
+   "keywords": [
+    "manufacturer must disclose evidence",
+    "offenlegung von beweismitteln produkthaftung",
+    "access to manufacturer documents court",
+    "product liability disclosure order",
+    "herausgabe beweise hersteller",
+    "19 prodhaftg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/prodhaftg_2026/ProdHaftG.pdf"
+  },
+  "defect_presumed_if_evidence_withheld_or_obvious_malfunction": {
+   "area": "consumer",
+   "law": "§ 20 Abs. 1 ProdHaftG (2026)",
+   "title": "A product defect is presumed in some cases, for example after an obvious malfunction",
+   "summary": "A defect is presumed if the defendant does not disclose evidence despite a court order, if you prove the product breached binding safety requirements meant to prevent that risk, or if you prove the harm came from an obvious malfunction during foreseeable or normal use. Applies to products placed on the market or put into use from 9 December 2026.",
+   "keywords": [
+    "presumption of product defect",
+    "obvious malfunction proof",
+    "vermutung produktfehler",
+    "offensichtliche fehlfunktion beweislast",
+    "do i have to prove the technical defect",
+    "20 prodhaftg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/prodhaftg_2026/ProdHaftG.pdf"
+  },
+  "complex_product_cases_probability_of_defect_is_enough": {
+   "area": "consumer",
+   "law": "§ 20 Abs. 3 ProdHaftG (2026)",
+   "title": "Technically very complex product: showing a defect or cause is probable can be enough",
+   "summary": "The defect, the causal link or both are presumed if, despite disclosure and all circumstances, proof is excessively difficult for you because of technical or scientific complexity and you show that the defect or the causation is probable. Applies to products placed on the market or put into use from 9 December 2026.",
+   "keywords": [
+    "complex technology proof difficulty",
+    "technische komplexität beweisschwierigkeiten",
+    "probability of defect enough",
+    "prove ai system caused damage",
+    "excessively difficult to prove defect",
+    "20 abs 3 prodhaftg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/prodhaftg_2026/ProdHaftG.pdf"
+  },
+  "false_facts_harming_credit_or_career_must_be_compensated": {
+   "area": "consumer",
+   "law": "§ 824 BGB",
+   "title": "Someone spreads false facts that hurt your career or credit: they can owe compensation",
+   "summary": "Anyone who asserts or spreads an untrue fact that can endanger your credit or harm your earnings or career must compensate the damage, if they knew or should have known it was untrue. A speaker unaware of the falsity is not liable if they or the recipient had a legitimate interest.",
+   "keywords": [
+    "false statements damaged my career",
+    "spreading lies about me to employer",
+    "kreditgefährdung",
+    "unwahre tatsachen verbreitet schadensersatz",
+    "rumours cost me a job compensation",
+    "824 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__824.html"
+  },
+  "intentional_immoral_harm_must_be_compensated": {
+   "area": "consumer",
+   "law": "§ 826 BGB",
+   "title": "Deliberately harmed in a way that offends good morals: you can claim damages",
+   "summary": "A person who intentionally causes damage to someone else in a manner contrary to public policy (gute Sitten) must compensate that damage. Both intent to harm and conduct against good morals are required.",
+   "keywords": [
+    "intentional immoral damage",
+    "sittenwidrige vorsätzliche schädigung",
+    "deliberately deceived and lost money",
+    "contrary to good morals compensation",
+    "scammed on purpose claim damages",
+    "826 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__826.html"
+  },
+  "drunk_damage_liability_like_negligence": {
+   "area": "consumer",
+   "law": "§ 827 Satz 2, 3 BGB",
+   "title": "Damage caused while blackout drunk: you are still liable if you got drunk through your own fault",
+   "summary": "If you put yourself into a temporary state that excludes free will with alcohol or similar substances, you are liable for unlawful damage you cause in that state as if you had been negligent. This does not apply if you got into that state without fault.",
+   "keywords": [
+    "damaged something while drunk",
+    "blackout drunk broke property",
+    "im rausch sachschaden haftung",
+    "alcohol liability for damage",
+    "betrunken etwas kaputt gemacht",
+    "827 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__827.html"
+  },
+  "no_liability_when_unconscious_or_mentally_disturbed": {
+   "area": "health",
+   "law": "§ 827 Satz 1 BGB",
+   "title": "Damage caused while unconscious or without free will is generally not your liability",
+   "summary": "A person who causes damage while unconscious, or in a state of pathological mental disturbance that excludes free will, is not responsible for it. Self-induced intoxication is treated differently, and in some cases fairness can still require payment.",
+   "keywords": [
+    "damage caused while unconscious",
+    "fainted and damaged property",
+    "seizure caused damage liability",
+    "bewusstlos schaden verursacht",
+    "mental illness not liable for damage",
+    "827 satz 1 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__827.html"
+  },
+  "person_without_capacity_may_still_pay_for_fairness": {
+   "area": "consumer",
+   "law": "§ 829 BGB",
+   "title": "Even someone not legally responsible may have to pay compensation if fairness requires it",
+   "summary": "If a person is not liable because of age or mental state, and the victim cannot get compensation from someone with a duty of supervision, the person must still pay as far as fairness requires, especially given both sides' finances. They keep what they need for living costs and maintenance duties.",
+   "keywords": [
+    "fairness liability child has money",
+    "billigkeitshaftung",
+    "child not liable and parents not liable",
+    "nobody liable for damage caused by child",
+    "equity liability mentally ill person",
+    "829 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__829.html"
+  },
+  "group_damage_each_participant_liable_even_if_unclear_who": {
+   "area": "consumer",
+   "law": "§ 830 Abs. 1 BGB",
+   "title": "A group damaged your things: each can owe the full amount, even if it is unclear who did it",
+   "summary": "If several people cause damage through a tort committed together, each of them is responsible for it. The same applies if it cannot be determined which of several participants actually caused the damage through their act.",
+   "keywords": [
+    "group damaged my bike",
+    "unclear who caused the damage",
+    "mittäter beteiligte haftung",
+    "several people involved who pays",
+    "gemeinschaftlich begangene handlung",
+    "830 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__830.html"
+  },
+  "pet_sitter_liable_for_animal_damage_unless_careful": {
+   "area": "consumer",
+   "law": "§ 834 BGB",
+   "title": "Pet sitting by agreement: you can be liable for harm the animal causes",
+   "summary": "Whoever takes over by contract the supervision of an animal for its keeper can be liable for harm the animal causes to third parties. There is no liability if the supervisor used the care required, or if the harm would have happened even with that care.",
+   "keywords": [
+    "pet sitting liability",
+    "pet sitter liability",
+    "tieraufseher haftung",
+    "hundesitter haftpflicht",
+    "animal supervision by agreement",
+    "834 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__834.html"
+  },
+  "several_tortfeasors_liable_jointly_victim_can_choose": {
+   "area": "consumer",
+   "law": "§ 840 Abs. 1 BGB",
+   "title": "Several people caused the same damage: you can claim the full amount from any one of them",
+   "summary": "If several people are side by side responsible for damage from a tort, they are liable as Gesamtschuldner (co-debtors). You can therefore demand the whole compensation from any one of them, but you receive it only once in total.",
+   "keywords": [
+    "full amount from any one of several wrongdoers",
+    "gesamtschuldner unerlaubte handlung",
+    "claim full damages from one person",
+    "two people responsible for same damage",
+    "mehrere schädiger haftung",
+    "840 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__840.html"
+  },
+  "bereavement_money_for_close_relatives_after_wrongful_death": {
+   "area": "money",
+   "law": "§ 844 Abs. 3 BGB",
+   "title": "A person close to you died through another's wrongdoing: you may claim bereavement money",
+   "summary": "Whoever is liable for a death must pay an appropriate sum for emotional suffering to a surviving person who had a particularly close personal relationship with the deceased. Such closeness is presumed for a spouse, life partner, parent or child of the deceased.",
+   "keywords": [
+    "bereavement money",
+    "hinterbliebenengeld",
+    "money for grief and mourning",
+    "emotional suffering of surviving relatives",
+    "seelisches leid angehörige",
+    "844 abs 3 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__844.html"
+  },
+  "official_liability_lost_if_you_skipped_appeal": {
+   "area": "consumer",
+   "law": "§ 839 Abs. 3 BGB",
+   "title": "No state liability claim if you culpably failed to appeal against the wrong decision",
+   "summary": "Damages for breach of official duty are excluded if the injured person intentionally or negligently failed to avert the damage by using a legal remedy. So challenge a wrong official decision in time rather than only claiming compensation later.",
+   "keywords": [
+    "did not appeal wrong authority decision",
+    "amtshaftung rechtsmittel versäumt",
+    "compensation from government office mistake",
+    "widerspruch nicht eingelegt schadensersatz",
+    "state liability after missed objection",
+    "839 abs 3 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__839.html"
+  },
+  "interest_on_compensation_for_taken_or_damaged_item": {
+   "area": "money",
+   "law": "§ 849 BGB",
+   "title": "Compensation for a taken or damaged item can include interest from the valuation date",
+   "summary": "If you are owed compensation for the value of an item taken from you, or for the loss in value of a damaged item, you can claim interest on that sum from the point in time used to determine the value.",
+   "keywords": [
+    "interest on damages amount",
+    "zinsen auf schadensersatz",
+    "stolen item compensation interest",
+    "wertersatz verzinsung entzogene sache",
+    "interest from date of damage",
+    "849 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__849.html"
+  },
+  "gain_from_tort_must_be_returned_after_limitation": {
+   "area": "money",
+   "law": "§ 852 BGB",
+   "title": "Damages claim time-barred: the wrongdoer may still have to hand back what they gained",
+   "summary": "If someone obtained something at your expense through a tort, they must return it under unjust enrichment rules even after your damages claim has become time-barred. This claim ends 10 years after it arose, and at the latest 30 years after the harmful act.",
+   "keywords": [
+    "claim time barred but they profited",
+    "restschadensersatz",
+    "herausgabe nach verjährung",
+    "wrongdoer kept money after limitation",
+    "10 years surrender claim tort",
+    "852 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__852.html"
+  },
+  "repair_deadline_then_money_instead": {
+   "area": "consumer",
+   "law": "§ 250 BGB",
+   "title": "Someone must fix the damage but does not: set a deadline, then demand money",
+   "summary": "You can set the person liable a reasonable deadline to restore things, declaring that you will refuse restoration afterwards. If it expires without restoration, you can demand compensation in money and can no longer demand restoration.",
+   "keywords": [
+    "deadline to repair damage then money",
+    "frist zur herstellung schadensersatz",
+    "they promised to fix it but did not",
+    "ablehnungsandrohung geldersatz",
+    "switch from repair to payment",
+    "250 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__250.html"
+  },
+  "vet_costs_above_animal_value_not_automatically_disproportionate": {
+   "area": "consumer",
+   "law": "§ 251 Abs. 2 BGB",
+   "title": "Hurt pet: vet bills far above the animal's value are not automatically refused",
+   "summary": "The liable person may pay money instead of restoring the previous state only if restoring it is disproportionately expensive. For a hurt animal, vet costs are not disproportionate merely because they considerably exceed the animal's value.",
+   "keywords": [
+    "vet bill higher than pet value",
+    "vet costs for hurt cat",
+    "tierarztkosten über wert des tieres",
+    "someone hurt my pet vet bill",
+    "verletztes tier kosten unverhältnismäßig",
+    "251 abs 2 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__251.html"
+  },
+  "money_compensation_if_restoration_impossible_or_disproportionate": {
+   "area": "consumer",
+   "law": "§ 251 BGB",
+   "title": "Damaged item cannot be restored, or only at excessive cost: compensation is in money",
+   "summary": "If restoration is impossible or not sufficient to compensate you, the liable person must pay compensation in money. If restoration is only possible at disproportionate expense, the liable person may choose to pay money instead.",
+   "keywords": [
+    "item cannot be repaired compensation",
+    "totalschaden geldersatz",
+    "repair far more expensive than item",
+    "unverhältnismäßige aufwendungen wiederherstellung",
+    "irreparable damage money",
+    "251 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__251.html"
+  },
+  "lost_profit_is_part_of_damages": {
+   "area": "money",
+   "law": "§ 252 BGB",
+   "title": "Damages include lost earnings you would probably have made",
+   "summary": "Compensation also covers lost profit. Profit counts as lost if it could probably have been expected in the normal course of events or given the particular circumstances, such as arrangements you had already made.",
+   "keywords": [
+    "lost income because of damage",
+    "entgangener gewinn",
+    "could not work freelance gig lost money",
+    "lost earnings from broken laptop",
+    "verdienstausfall wahrscheinlich",
+    "252 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__252.html"
+  },
+  "thirty_years_for_intentional_injury_claims": {
+   "area": "consumer",
+   "law": "§ 197 Abs. 1 Nr. 1 BGB",
+   "title": "Intentionally injured: damages claims have a 30-year limitation period",
+   "summary": "Damages claims for intentional injury to life, body, health, freedom or sexual self-determination become time-barred only after 30 years, instead of the ordinary three-year period.",
+   "keywords": [
+    "limitation intentional assault",
+    "vorsätzliche körperverletzung verjährung 30 jahre",
+    "how long to claim damages after being attacked",
+    "deliberate injury limitation period",
+    "sexual assault damages time limit",
+    "197 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__197.html"
+  },
+  "damaging_the_thing_that_threatens_you_is_allowed_if_proportionate": {
+   "area": "consumer",
+   "law": "§ 228 BGB",
+   "title": "Damaging something that endangers you is allowed if necessary and proportionate",
+   "summary": "Someone who damages or destroys another's property to avert a danger arising from that property acts lawfully if this is necessary and the damage is not out of proportion to the danger. If the danger was their own fault, they must pay compensation.",
+   "keywords": [
+    "damaged dog that attacked me",
+    "defensiver notstand",
+    "sachgefahr abwehren beschädigung",
+    "kicked attacking dog liability",
+    "destroy object to avert danger",
+    "228 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__228.html"
+  },
+  "emergency_use_of_others_property_owner_gets_compensation": {
+   "area": "consumer",
+   "law": "§ 904 BGB",
+   "title": "Breaking someone's property to prevent much greater harm is allowed, but the owner is compensated",
+   "summary": "An owner cannot forbid interference with their property if it is necessary to avert a present danger and the threatened harm is disproportionately greater than the damage to the owner. The owner can demand compensation for their damage.",
+   "keywords": [
+    "broke a window to save someone",
+    "aggressiver notstand",
+    "fremdes eigentum im notfall beschädigen",
+    "emergency damaged neighbours door",
+    "took fire extinguisher or blanket in emergency",
+    "904 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__904.html"
+  },
+  "self_help_only_if_authorities_cannot_help_in_time": {
+   "area": "consumer",
+   "law": "§§ 229, 230 BGB",
+   "title": "Taking someone's things to secure your claim is allowed only in a real emergency",
+   "summary": "Self-help, such as taking another's item to secure your claim, is lawful only if official help cannot be obtained in time and without immediate action the claim would be frustrated or much harder to enforce. It must go no further than necessary, and seized items require a court attachment application.",
+   "keywords": [
+    "take their things because they owe me money",
+    "selbsthilfe bgb",
+    "seize roommates property for debt",
+    "keep their laptop until they pay",
+    "eigenmächtig sache wegnehmen forderung",
+    "229 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__229.html"
+  },
+  "mistaken_self_help_liability_even_without_fault": {
+   "area": "consumer",
+   "law": "§ 231 BGB",
+   "title": "Wrongly thinking self-help was allowed: you pay the damage even without fault",
+   "summary": "Whoever takes a self-help measure because they mistakenly believe the legal conditions are met must compensate the other person for the damage, even if the mistake was not due to negligence.",
+   "keywords": [
+    "mistaken self help",
+    "irrtümliche selbsthilfe",
+    "wrongly believed self help was allowed",
+    "putativselbsthilfe schadensersatz",
+    "selbsthilfe irrtum haftung",
+    "231 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__231.html"
+  },
+  "private_liability_insurer_also_defends_unfounded_claims": {
+   "area": "consumer",
+   "law": "§ 100 VVG",
+   "title": "Liability insurance pays justified claims and also fends off unjustified ones",
+   "summary": "In liability insurance the insurer must release you from claims a third party makes against you for something that happened during the insured period that you are responsible for, and it must defend you against unfounded claims.",
+   "keywords": [
+    "what does haftpflicht do",
+    "liability insurer defends unfounded claim",
+    "haftpflichtversicherung unbegründete ansprüche abwehren",
+    "someone demands money i think unjustified insurance",
+    "passiver rechtsschutz haftpflicht",
+    "100 vvg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/vvg_2008/__100.html"
+  },
+  "liability_insurer_pays_defence_costs_and_advances_them": {
+   "area": "consumer",
+   "law": "§ 101 Abs. 1 VVG",
+   "title": "Liability insurance also covers the costs of defending the claim, with advances on request",
+   "summary": "The insurance covers reasonable court and out-of-court costs of defending against a third party's claim. Costs of criminal defence are covered if the insurer instructed you to incur them. You can ask the insurer to advance these costs.",
+   "keywords": [
+    "who pays lawyer if sued liability insurance",
+    "abwehrkosten haftpflicht vorschuss",
+    "defence costs covered by insurer",
+    "rechtsschutz in der haftpflicht",
+    "lawyer costs advance from insurer",
+    "101 vvg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/vvg_2008/__101.html"
+  },
+  "liability_insurance_does_not_cover_intentional_damage": {
+   "area": "consumer",
+   "law": "§ 103 VVG",
+   "title": "Liability insurance does not pay for damage you cause intentionally and unlawfully",
+   "summary": "The liability insurer does not have to pay if the policyholder intentionally and unlawfully caused the damage suffered by the third party.",
+   "keywords": [
+    "intentional damage liability insurance",
+    "vorsatz haftpflicht leistungsfrei",
+    "did it on purpose will haftpflicht pay",
+    "deliberate damage insurance cover",
+    "vorsätzlich verursachter schaden versicherung",
+    "103 vvg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/vvg_2008/__103.html"
+  },
+  "report_liability_incident_to_insurer_within_one_week": {
+   "area": "consumer",
+   "law": "§ 104 Abs. 1, 2 VVG",
+   "title": "Caused damage? Tell your liability insurer within one week",
+   "summary": "You must notify your liability insurer within one week of facts that could make you liable to someone, and within one week if a claim is made against you. A lawsuit, legal aid application, third-party notice or investigation must be reported without delay. Sending the notice in time is enough.",
+   "keywords": [
+    "how fast report damage to haftpflicht",
+    "schadenmeldung eine woche haftpflicht",
+    "notify liability insurer deadline",
+    "broke a phone when to tell insurance",
+    "anzeigepflicht haftpflichtversicherung",
+    "104 vvg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/vvg_2008/__104.html"
+  },
+  "admitting_fault_cannot_by_clause_void_your_cover": {
+   "area": "consumer",
+   "law": "§ 105 VVG",
+   "title": "A policy clause cannot strip your liability cover just because you admitted fault",
+   "summary": "A term that releases the liability insurer from paying if you acknowledge or settle a third party's claim without its consent is void. The insurer still only has to pay what you are legally liable for.",
+   "keywords": [
+    "i admitted fault to the other person insurance",
+    "anerkenntnisverbot haftpflicht",
+    "said it was my fault will insurer refuse",
+    "schuldanerkenntnis ohne zustimmung versicherer",
+    "settled claim without insurer consent",
+    "105 vvg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/vvg_2008/__105.html"
+  },
+  "direct_claim_against_liability_insurer_in_three_cases": {
+   "area": "consumer",
+   "law": "§ 115 Abs. 1 VVG",
+   "title": "You can claim directly from the other side's liability insurer only in certain cases",
+   "summary": "An injured person can claim damages straight from the liability insurer only if it is compulsory insurance under the Compulsory Insurance Act (such as car liability), if insolvency proceedings over the policyholder's assets have been opened or refused for lack of assets or a provisional insolvency administrator has been appointed, or if the policyholder's whereabouts are unknown.",
+   "keywords": [
+    "claim directly from other drivers insurer",
+    "direktanspruch versicherer",
+    "can i contact their insurance myself",
+    "car accident other insurance direct claim",
+    "person who damaged disappeared insurance",
+    "115 vvg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/vvg_2008/__115.html"
+  },
+  "insurer_cannot_recover_from_household_member_unless_intentional": {
+   "area": "consumer",
+   "law": "§ 86 Abs. 3 VVG",
+   "title": "Someone in your household damaged your insured things: the insurer cannot recover from them",
+   "summary": "Normally your claim against the person who caused a loss moves to your insurer once it pays. If that person lived in your household when the damage happened, the insurer cannot enforce the claim against them unless they caused it intentionally.",
+   "keywords": [
+    "flatmate damaged my insured item insurer recourse",
+    "häusliche gemeinschaft regress",
+    "will insurance sue my family member",
+    "insurer recover from roommate",
+    "mitbewohner schaden versicherung rückgriff",
+    "86 abs 3 vvg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/vvg_2008/__86.html"
+  },
+  "do_not_give_up_claims_your_insurer_can_recover": {
+   "area": "consumer",
+   "law": "§ 86 Abs. 2 VVG",
+   "title": "Do not waive your claim against the person at fault: your insurer may cut the payout",
+   "summary": "You must preserve your claim against whoever caused the loss and help the insurer enforce it. Deliberately breaching this can cost you the payout to the extent the insurer loses recovery, and gross negligence allows a proportionate reduction.",
+   "keywords": [
+    "waived claim against person who damaged it",
+    "regressanspruch wahren versicherung",
+    "told him he does not need to pay then claimed insurance",
+    "obliegenheit ersatzanspruch sichern",
+    "recourse claim insurer cooperate",
+    "86 abs 2 vvg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/vvg_2008/__86.html"
+  },
+  "component_maker_and_product_maker_both_liable": {
+   "area": "consumer",
+   "law": "§ 4 ProdHaftG (2026)",
+   "title": "A faulty built-in part or connected service: product maker and component maker are both liable",
+   "summary": "If a defective component that the manufacturer built in or connected, or allowed a third party to, makes the product defective, both the product manufacturer and the component manufacturer are liable. A digital service without which a product function would not work counts as a component. The component maker is not liable if the defect stems from the product's design or the product maker's instructions, or for free open-source software developed or supplied outside a business. Applies to products placed on the market or put into use from 9 December 2026.",
+   "keywords": [
+    "faulty component who is liable",
+    "zulieferer komponente haftung",
+    "connected service failure product",
+    "battery from supplier defective",
+    "verbundener digitaler dienst produkthaftung",
+    "4 prodhaftg 2026"
+   ],
+   "source": "https://www.gesetze-im-internet.de/prodhaftg_2026/ProdHaftG.pdf"
+  },
+  "cybersecurity_and_updates_count_when_judging_product_defect": {
+   "area": "data",
+   "law": "§ 7 ProdHaftG (2026)",
+   "title": "Weak cybersecurity can make a product defective under the new liability law",
+   "summary": "A product is defective if it lacks the safety that is required by law or may reasonably be expected. Relevant factors include presentation and instructions, foreseeable use, self-learning functions, connected products and safety requirements including cybersecurity. Applies to products placed on the market or put into use from 9 December 2026.",
+   "keywords": [
+    "cybersecurity defect smart device",
+    "hacked smart device manufacturer liability",
+    "cybersicherheit produktfehler",
+    "self learning product defect",
+    "when is a product defective",
+    "7 prodhaftg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/prodhaftg_2026/ProdHaftG.pdf"
+  },
+  "missing_security_updates_maker_cannot_say_defect_came_later": {
+   "area": "data",
+   "law": "§§ 8, 9 Abs. 2 ProdHaftG (2026)",
+   "title": "Maker still controls the software: missing security updates can make it liable for later defects",
+   "summary": "Normally a maker is not liable if the defect probably did not exist when the product was marketed. That defence does not apply where, while the maker still has control, the defect stems from a connected service, software or updates, missing safety-necessary updates, or a substantial modification. Applies to products placed on the market or put into use from 9 December 2026.",
+   "keywords": [
+    "missing security updates liability",
+    "fehlende sicherheitsupdates haftung",
+    "defect caused by software update",
+    "faulty firmware update broke device harm",
+    "defect appeared after purchase manufacturer",
+    "9 abs 2 prodhaftg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/prodhaftg_2026/ProdHaftG.pdf"
+  },
+  "maker_not_liable_if_defect_was_scientifically_undetectable_new_law": {
+   "area": "consumer",
+   "law": "§ 9 Abs. 1 Nr. 3 ProdHaftG (2026)",
+   "title": "Defect that science could not detect at the time: no product liability under the new law",
+   "summary": "A manufacturer is not liable if, according to the objective state of science and technology at the relevant time, the defect could not be detected. Liability is also excluded if it did not place the product on the market or the defect is due to complying with legal requirements. Applies to products placed on the market or put into use from 9 December 2026.",
+   "keywords": [
+    "undetectable defect defence",
+    "development risk defence",
+    "entwicklungsrisiko produkthaftung",
+    "stand der wissenschaft fehler nicht erkennbar",
+    "manufacturer could not have known",
+    "9 abs 1 prodhaftg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/prodhaftg_2026/ProdHaftG.pdf"
+  },
+  "causation_presumed_if_damage_is_typical_for_the_defect": {
+   "area": "consumer",
+   "law": "§ 20 Abs. 2 ProdHaftG (2026)",
+   "title": "Defect proven and the harm is typical for it: the causal link is presumed",
+   "summary": "Under the new Product Liability Act, causation between the defect and the injury is presumed if the defect is established and the damage is of a kind typically caused by that defect. Applies to products placed on the market or put into use from 9 December 2026.",
+   "keywords": [
+    "causation presumption product",
+    "kausalität vermutet produktfehler",
+    "typical harm from defect",
+    "prove defect caused my injury",
+    "ursachenzusammenhang produkthaftung",
+    "20 abs 2 prodhaftg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/prodhaftg_2026/ProdHaftG.pdf"
+  },
+  "medicine_injuries_covered_by_drug_law_not_product_liability": {
+   "area": "health",
+   "law": "§ 21 ProdHaftG (2026)",
+   "title": "Harmed by a medicine: the Product Liability Act generally does not apply, the Medicines Act does",
+   "summary": "The Product Liability Act generally does not apply to death or injury caused by a human medicine supplied to a consumer in Germany under the Medicines Act that needs marketing authorisation or is exempt from it by regulation. It does apply to the extent the Medicines Act's own liability rule (§ 84 AMG) is excluded or restricted by law. Liability under other laws remains. Applies to products placed on the market or put into use from 9 December 2026.",
+   "keywords": [
+    "injured by medication product liability",
+    "arzneimittel produkthaftung",
+    "side effects who is liable pharma",
+    "medicine harmed me claim law",
+    "arzneimittelgesetz haftung 84",
+    "21 prodhaftg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/prodhaftg_2026/ProdHaftG.pdf"
+  },
+  "duty_of_care_toward_contract_partner": {
+   "area": "consumer",
+   "law": "§ 241 Abs. 2 BGB",
+   "title": "A contract partner must also look out for your rights and interests, not only deliver",
+   "summary": "Besides the main performance, a contractual or similar obligation can require each side, depending on its content, to take the other party's rights, legal interests and other interests into account.",
+   "keywords": [
+    "nebenpflichten rücksichtnahme",
+    "contract partner careless with my belongings",
+    "duty to consider the other side",
+    "secondary duties under a contract",
+    "241 abs 2 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__241.html"
+  },
+  "good_faith_in_performance": {
+   "area": "consumer",
+   "law": "§ 242 BGB",
+   "title": "Contracts must be performed in good faith (Treu und Glauben)",
+   "summary": "Whoever owes something must perform it in the way good faith requires, taking customary practice into account.",
+   "keywords": [
+    "treu und glauben",
+    "good faith when performing a contract",
+    "leistung nach treu und glauben",
+    "fair dealing german civil code",
+    "242 bgb",
+    "what does good faith mean for fulfilling a contract",
+    "treu und glauben bei vertragserfüllung"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__242.html"
+  },
+  "generic_goods_medium_quality": {
+   "area": "consumer",
+   "law": "§ 243 Abs. 1 BGB",
+   "title": "Ordered something described only by type: you are owed average kind and quality",
+   "summary": "If something is owed that is defined only by its type (a Gattungsschuld), the debtor has to deliver goods of medium kind and quality.",
+   "keywords": [
+    "gattungsschuld mittlere art und güte",
+    "only the type of item was agreed",
+    "average quality must be delivered",
+    "seller gives me the worst one of the batch",
+    "243 abs 1 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__243.html"
+  },
+  "foreign_currency_debt_payable_in_euro": {
+   "area": "consumer",
+   "law": "§ 244 Abs. 1, 2 BGB",
+   "title": "A debt in a foreign currency payable in Germany can usually be paid in euros",
+   "summary": "If a money debt in a currency other than the euro is to be paid in Germany, payment may be made in euros unless payment in the foreign currency was expressly agreed. The exchange rate at the time and place of payment applies.",
+   "keywords": [
+    "fremdwährungsschuld",
+    "pay a dollar debt in euros",
+    "foreign currency debt in germany",
+    "exchange rate on the day of payment",
+    "244 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__244.html"
+  },
+  "no_partial_payment_without_agreement": {
+   "area": "consumer",
+   "law": "§ 266 BGB",
+   "title": "You have no right to pay or deliver in instalments unless that was agreed",
+   "summary": "A debtor is not entitled to perform in parts. The creditor can insist on the whole amount at once unless instalments or partial performance have been agreed or another rule allows them.",
+   "keywords": [
+    "teilleistungen ratenzahlung",
+    "pay in instalments without agreement",
+    "can the creditor refuse partial payment",
+    "teilzahlung ablehnen",
+    "266 bgb",
+    "monthly instalments company never agreed",
+    "pay my bill in small instalments"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__266.html"
+  },
+  "someone_else_may_pay_your_debt": {
+   "area": "consumer",
+   "law": "§ 267 BGB",
+   "title": "Someone else, for example your parents, can usually pay your debt for you",
+   "summary": "If you don't have to perform in person, a third party can perform for you without needing your consent. The creditor may reject it if you object.",
+   "keywords": [
+    "leistung durch dritte",
+    "parents pay my bill for me",
+    "someone else pays my debt",
+    "third party payment consent",
+    "267 bgb",
+    "my mum pay my outstanding invoice",
+    "refuse money from my mum"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__267.html"
+  },
+  "place_of_performance_is_debtors_home": {
+   "area": "consumer",
+   "law": "§ 269 Abs. 1, 2 BGB",
+   "title": "If nothing else is agreed, an obligation is performed where the debtor lived when it arose",
+   "summary": "Unless an agreement or the circumstances fix another place, performance is due at the debtor's residence at the time the obligation arose. For business obligations, the debtor's business premises count if they are elsewhere.",
+   "keywords": [
+    "leistungsort holschuld",
+    "where does the item have to be handed over",
+    "place of performance not agreed",
+    "do i have to pick it up or must they bring it",
+    "269 bgb",
+    "never agreed where the handover happens",
+    "collect the thing or seller bring it"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__269.html"
+  },
+  "paying_shipping_does_not_move_place_of_performance": {
+   "area": "consumer",
+   "law": "§ 269 Abs. 3 BGB",
+   "title": "A seller paying the shipping costs does not make your address the place of performance",
+   "summary": "The mere fact that the debtor bears the shipping costs does not mean that the destination of the shipment is the place where performance is owed.",
+   "keywords": [
+    "versandkosten leistungsort",
+    "seller pays postage place of performance",
+    "schickschuld bringschuld",
+    "free shipping does not mean delivery is owed at my door",
+    "269 abs 3 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__269.html"
+  },
+  "money_sent_at_payer_risk_and_cost": {
+   "area": "consumer",
+   "law": "§ 270 Abs. 1 BGB",
+   "title": "When you pay money you owe, getting it to the creditor is at your risk and cost",
+   "summary": "Unless otherwise agreed, the debtor has to transmit money to the creditor's residence (or business premises for business claims) at the debtor's own risk and expense.",
+   "keywords": [
+    "geldschuld zahlungsort",
+    "transfer got lost who bears the risk",
+    "schickschuld geld übermitteln",
+    "270 abs 1 bgb",
+    "money i sent to pay a debt never arrived",
+    "transfer to my creditor went missing"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__270.html"
+  },
+  "creditor_moved_bears_extra_transfer_costs": {
+   "area": "consumer",
+   "law": "§ 270 Abs. 3 BGB",
+   "title": "If your creditor moves and paying gets more expensive, they bear the extra cost",
+   "summary": "If the creditor moves residence or business after the debt arose and this increases the costs or risk of sending the money, the creditor bears the additional costs or the risk.",
+   "keywords": [
+    "creditor moved abroad extra transfer fees",
+    "gläubiger umzug mehrkosten überweisung",
+    "higher cost to pay because they moved",
+    "zahlungsort after relocation",
+    "270 abs 3 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__270.html"
+  },
+  "when_no_date_agreed_performance_due_at_once": {
+   "area": "consumer",
+   "law": "§ 271 Abs. 1, 2 BGB",
+   "title": "No date agreed: performance can be demanded at once, and you may also perform at once",
+   "summary": "If no time for performance is fixed or evident from the circumstances, the creditor may demand it immediately. If a date is set, it is presumed that the creditor cannot demand it earlier, but the debtor may perform earlier.",
+   "keywords": [
+    "leistungszeit fälligkeit ohne termin",
+    "no due date agreed when must i pay",
+    "can i pay before the due date",
+    "when can the creditor demand performance",
+    "271 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__271.html"
+  },
+  "payment_term_over_60_days_needs_express_agreement": {
+   "area": "consumer",
+   "law": "§ 271a Abs. 1, 2, 5 BGB",
+   "title": "Freelancing for a business: payment terms over 60 days are only valid under strict conditions",
+   "summary": "An agreement letting a business pay more than 60 days after receiving your work is valid only if expressly agreed and not grossly unfair to you. If the invoice arrives after the work, the period runs from receipt of the invoice. Public contracting authorities face stricter rules: more than 30 days needs express agreement and an objective reason, and more than 60 days is void. The rule does not apply to instalments or where a consumer owes the money.",
+   "keywords": [
+    "zahlungsfrist 60 tage",
+    "client wants 90 days payment term",
+    "freelance invoice long payment deadline",
+    "zahlungsziel unternehmer",
+    "271a bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__271a.html"
+  },
+  "retention_for_expenses_on_item": {
+   "area": "consumer",
+   "law": "§ 273 Abs. 2, 3 BGB",
+   "title": "Handing something back: you can sometimes hold it until your expenses on it are paid",
+   "summary": "Someone who has to hand back an item can withhold it if they have a due claim for expenses on that item or for damage it caused them. This does not apply if they got the item through an intentional unlawful act, and the other side can prevent it by providing security (a guarantor is not enough). Tenants cannot use this to keep a rented home or item from the landlord (§ 570 BGB).",
+   "keywords": [
+    "herausgabe verweigern verwendungen",
+    "keep the item until repair costs are refunded",
+    "damage caused by the thing i am holding",
+    "zurückbehaltungsrecht an einer sache",
+    "273 abs 2 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__273.html"
+  },
+  "court_orders_exchange_step_by_step": {
+   "area": "consumer",
+   "law": "§ 274 Abs. 1 BGB",
+   "title": "Sued although you may withhold: you are ordered to perform only in exchange (Zug um Zug)",
+   "summary": "If a creditor sues and you rely on a right of retention, the claim is not dismissed. The court orders you to perform in exchange for receiving what is owed to you.",
+   "keywords": [
+    "zug um zug verurteilung",
+    "court case right of retention",
+    "sued while withholding performance",
+    "klage zurückbehaltungsrecht folge",
+    "274 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__274.html"
+  },
+  "impossible_performance_cannot_be_demanded": {
+   "area": "consumer",
+   "law": "§ 275 Abs. 1 BGB",
+   "title": "If performance is impossible, it can no longer be demanded",
+   "summary": "The claim to performance is excluded as far as it is impossible for the debtor or for anyone. Other remedies, such as damages, may still apply under separate conditions.",
+   "keywords": [
+    "unmöglichkeit der leistung",
+    "thing sold to me was destroyed before handover",
+    "can they be forced to do the impossible",
+    "performance has become impossible",
+    "275 abs 1 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__275.html"
+  },
+  "grossly_disproportionate_effort_may_be_refused": {
+   "area": "consumer",
+   "law": "§ 275 Abs. 2 BGB",
+   "title": "A debtor may refuse if performing would take grossly disproportionate effort",
+   "summary": "The debtor can refuse performance if it needs effort grossly out of proportion to the creditor's interest, judged by the contract and good faith. Whether the debtor caused the obstacle is taken into account.",
+   "keywords": [
+    "unverhältnismäßiger aufwand leistungsverweigerung",
+    "absurdly expensive to deliver",
+    "refuse because effort out of proportion",
+    "faktische unmöglichkeit",
+    "275 abs 2 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__275.html"
+  },
+  "liable_for_intent_and_negligence": {
+   "area": "consumer",
+   "law": "§ 276 Abs. 1, 2 BGB",
+   "title": "By default you are liable for intent and also for ordinary carelessness",
+   "summary": "Unless a stricter or milder standard is set or follows from the obligation, a debtor answers for intent and negligence. Negligence means failing to take the care required in everyday dealings.",
+   "keywords": [
+    "fahrlässigkeit definition",
+    "am i liable for an honest careless mistake",
+    "vorsatz und fahrlässigkeit haftung",
+    "standard of fault under a contract",
+    "276 bgb",
+    "broke my side of a contract through carelessness",
+    "careless breach counts as my fault"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__276.html"
+  },
+  "no_advance_waiver_of_intentional_liability": {
+   "area": "consumer",
+   "law": "§ 276 Abs. 3 BGB",
+   "title": "A debtor cannot be excused in advance for their own deliberate wrongdoing",
+   "summary": "A debtor cannot be released in advance from liability for their own intentional conduct. This ban does not automatically extend to intentional acts of their helpers or legal representatives (§ 278 sentence 2 BGB), although other rules, such as those on standard terms, can still limit such a clause.",
+   "keywords": [
+    "haftungsausschluss vorsatz unwirksam",
+    "waiver excludes even deliberate damage",
+    "i signed away all liability claims",
+    "vorsatz im voraus nicht erlassbar",
+    "276 abs 3 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__276.html"
+  },
+  "liable_for_helpers_used_to_perform": {
+   "area": "consumer",
+   "law": "§ 278 BGB",
+   "title": "A business or person is responsible for mistakes of the helpers they use",
+   "summary": "A debtor answers for the fault of legal representatives and of people used to fulfil the obligation to the same extent as for their own fault.",
+   "keywords": [
+    "erfüllungsgehilfe haftung",
+    "subcontractor damaged my things who is liable",
+    "company blames its own helper",
+    "fault of employees under my contract",
+    "278 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__278.html"
+  },
+  "damages_instead_of_performance_after_deadline": {
+   "area": "consumer",
+   "law": "§ 281 Abs. 1 BGB",
+   "title": "Usually set a reasonable deadline before claiming damages instead of the service",
+   "summary": "If a due performance is not made or not made properly, you can claim damages instead of performance once a reasonable deadline for performance or cure has passed without success. The other side must also be responsible for the breach, and in some cases no deadline is needed. You cannot claim damages for the whole performance if the defect is only minor, or, after partial performance, unless the part is of no interest to you.",
+   "keywords": [
+    "schadensersatz statt der leistung fristsetzung",
+    "set a deadline then hire someone else",
+    "they never did the job i want damages instead",
+    "nachfrist setzen",
+    "281 abs 1 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__281.html"
+  },
+  "no_deadline_needed_if_seriously_refused": {
+   "area": "consumer",
+   "law": "§ 281 Abs. 2 BGB",
+   "title": "No deadline needed for damages if the other side seriously and finally refuses",
+   "summary": "Setting a deadline is unnecessary if the debtor seriously and definitively refuses to perform, or if special circumstances justify claiming damages immediately after weighing both sides' interests.",
+   "keywords": [
+    "ernsthafte endgültige verweigerung",
+    "they flatly said they will never do it",
+    "fristsetzung entbehrlich",
+    "damages without giving a deadline",
+    "281 abs 2 bgb",
+    "told me clearly they will never do it",
+    "still set a deadline after clear refusal"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__281.html"
+  },
+  "wasted_expenses_instead_of_damages": {
+   "area": "consumer",
+   "law": "§ 284 BGB",
+   "title": "You may be able to claim money you spent in vain relying on the promised performance",
+   "summary": "Where you could claim damages instead of performance (the other side is responsible for the breach and, usually, a deadline has passed), you may instead claim reimbursement of expenses you reasonably made in reliance on receiving the performance, unless their purpose would have failed even without the breach.",
+   "keywords": [
+    "ersatz vergeblicher aufwendungen",
+    "spent money preparing for a cancelled service",
+    "wasted costs because they did not perform",
+    "frustrated expenses claim",
+    "284 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__284.html"
+  },
+  "court_claim_or_mahnbescheid_counts_as_reminder": {
+   "area": "consumer",
+   "law": "§ 286 Abs. 1 Satz 2 BGB",
+   "title": "A lawsuit or a Mahnbescheid from the court has the same effect as a Mahnung",
+   "summary": "Filing an action for performance or serving a payment order (Mahnbescheid) in the court dunning procedure has the same legal effect as a Mahnung sent by the creditor.",
+   "keywords": [
+    "mahnbescheid statt mahnung",
+    "klage ersetzt mahnung",
+    "286 abs 1 satz 2 bgb",
+    "mahnbescheid arrived first",
+    "court payment order instead of mahnung"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__286.html"
+  },
+  "no_default_if_not_responsible_for_delay": {
+   "area": "consumer",
+   "law": "§ 286 Abs. 4 BGB",
+   "title": "No default while the delay is due to something you are not responsible for (lack of money does not count)",
+   "summary": "A debtor does not fall into default as long as performance fails to happen because of a circumstance they are not responsible for. Being short of money is generally not such a circumstance, even if it is not your fault (Federal Court of Justice, VIII ZR 175/14).",
+   "keywords": [
+    "verzug ohne verschulden",
+    "late through no fault of my own",
+    "delay not my responsibility default",
+    "kein verzug nicht zu vertreten",
+    "286 abs 4 bgb",
+    "late for a reason i could not help",
+    "still legally in default"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__286.html"
+  },
+  "no_interest_on_default_interest": {
+   "area": "consumer",
+   "law": "§ 289 BGB",
+   "title": "No compound interest: default interest does not earn interest itself",
+   "summary": "Default interest must not be charged with further interest. The creditor can still claim other damage caused by the delay.",
+   "keywords": [
+    "zinseszins verzugszinsen",
+    "interest on late interest",
+    "compound interest on my debt",
+    "zinsen auf verzugszinsen verboten",
+    "289 bgb",
+    "interest on top of late payment interest",
+    "charge interest on interest"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__289.html"
+  },
+  "new_obligation_does_not_erase_old_debt": {
+   "area": "consumer",
+   "law": "§ 364 Abs. 2 BGB",
+   "title": "Taking on a new obligation to your creditor does not by itself cancel the old debt",
+   "summary": "If a debtor takes on a new obligation toward the creditor in order to satisfy them, it is presumed that this does not replace the original performance.",
+   "keywords": [
+    "leistung erfüllungshalber",
+    "signed a new iou does the old debt disappear",
+    "new promise instead of paying",
+    "an erfüllungs statt vermutung",
+    "364 abs 2 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__364.html"
+  },
+  "substitute_performance_accepted_ends_debt": {
+   "area": "consumer",
+   "law": "§ 364 Abs. 1 BGB",
+   "title": "Creditor accepts something else in place of what you owe: the debt ends",
+   "summary": "The obligation ends when the creditor accepts a different performance in place of the one owed (an Erfüllungs statt).",
+   "keywords": [
+    "annahme an erfüllungs statt",
+    "364 abs 1 bgb",
+    "creditor accepts a different thing instead",
+    "erfüllung durch andere leistung"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__364.html"
+  },
+  "payment_order_several_debts_you_choose": {
+   "area": "consumer",
+   "law": "§ 366 Abs. 1 BGB",
+   "title": "Paying only part to one creditor: you may designate which bill is settled",
+   "summary": "If your payment does not cover all your similar debts to one creditor, it settles the one you name when paying (Tilgungsbestimmung). Special rules apply to costs and interest.",
+   "keywords": [
+    "tilgungsbestimmung",
+    "two unpaid bills same company part payment",
+    "designate the bill when paying",
+    "verwendungszweck welche rechnung",
+    "366 abs 1 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__366.html"
+  },
+  "payment_without_designation_order": {
+   "area": "consumer",
+   "law": "§ 366 Abs. 2 BGB",
+   "title": "No purpose stated: your payment goes first to the due, least secured, most burdensome debt",
+   "summary": "Without a designation, payment goes to the debt that is due, among due ones to the less secured, then to the more burdensome for the debtor, then the older one, and otherwise proportionally.",
+   "keywords": [
+    "anrechnung ohne verwendungszweck",
+    "paid without saying which debt",
+    "order in which payments are applied",
+    "oldest debt first rule",
+    "366 abs 2 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__366.html"
+  },
+  "part_payment_goes_to_costs_then_interest": {
+   "area": "consumer",
+   "law": "§ 367 BGB",
+   "title": "A part payment counts first against costs, then interest, and last the actual debt",
+   "summary": "If you owe costs and interest on top of the main debt and pay only part, the money is generally applied to costs first, then interest, then the principal. If you direct otherwise, the creditor may refuse the payment. Consumer loans in default are different (§ 497 Abs. 3 BGB; not real estate loans): payments go to legal enforcement costs first, then the other amounts owed, and default interest last.",
+   "keywords": [
+    "anrechnung kosten zinsen hauptforderung",
+    "partial payment only reduced fees not my debt",
+    "collection costs paid first",
+    "tilgungsreihenfolge inkasso",
+    "367 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__367.html"
+  },
+  "get_iou_back_when_you_repay": {
+   "area": "consumer",
+   "law": "§ 371 BGB",
+   "title": "Paid off a debt: you can demand your signed IOU (Schuldschein) back",
+   "summary": "If a written debt note exists, you can demand its return along with the receipt. If the creditor says they cannot return it, you can require a publicly certified acknowledgment that the debt is extinguished.",
+   "keywords": [
+    "schuldschein zurückfordern",
+    "want my signed iou back after repaying",
+    "lost promissory note after payment",
+    "rückgabe schuldschein",
+    "371 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__371.html"
+  },
+  "receipt_costs_paid_by_the_payer": {
+   "area": "consumer",
+   "law": "§ 369 Abs. 1 BGB",
+   "title": "If a receipt costs something, the person paying the debt normally bears that cost",
+   "summary": "The debtor has to bear and advance the costs of the receipt, unless the relationship with the creditor provides otherwise.",
+   "keywords": [
+    "quittungskosten",
+    "who pays for issuing a receipt",
+    "fee charged for a receipt",
+    "kosten der quittung vorschießen",
+    "369 abs 1 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__369.html"
+  },
+  "bearer_of_receipt_may_collect_payment": {
+   "area": "consumer",
+   "law": "§ 370 BGB",
+   "title": "Someone who brings the creditor's receipt is treated as allowed to collect the money",
+   "summary": "A person presenting a receipt counts as authorised to receive the performance, unless the payer knows circumstances that speak against this.",
+   "keywords": [
+    "überbringer der quittung",
+    "someone else collects money with a receipt",
+    "messenger shows receipt may i pay them",
+    "empfangsberechtigung",
+    "370 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__370.html"
+  },
+  "set_off_needs_declaration_without_conditions": {
+   "area": "consumer",
+   "law": "§ 388 BGB",
+   "title": "Set-off only works if you declare it to the other side, without conditions",
+   "summary": "Set-off (Aufrechnung) is made by declaration to the other party. A declaration subject to a condition or a time limit is invalid.",
+   "keywords": [
+    "aufrechnung erklären",
+    "do i have to announce a set off",
+    "conditional set off invalid",
+    "offsetting does not happen automatically",
+    "388 bgb",
+    "debts offset each other automatically",
+    "tell the other person i am offsetting"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__388.html"
+  },
+  "set_off_takes_effect_backwards": {
+   "area": "consumer",
+   "law": "§ 389 BGB",
+   "title": "A declared set-off cancels the debts from the time they could first be offset",
+   "summary": "Set-off extinguishes both claims as far as they match, as of the moment they first stood against each other ready for set-off.",
+   "keywords": [
+    "rückwirkung der aufrechnung",
+    "interest after i declare set off",
+    "when are offset debts extinguished",
+    "erlöschen rückwirkend",
+    "389 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__389.html"
+  },
+  "claim_with_a_defence_cannot_be_set_off": {
+   "area": "consumer",
+   "law": "§ 390 BGB",
+   "title": "You usually cannot set off a claim that the other side has a legal defence against",
+   "summary": "A claim that is opposed by a defence (Einrede) cannot be used for set-off. An important exception applies to limitation: a time-barred claim can still be set off if it was not yet time-barred when set-off was first possible (§ 215 BGB).",
+   "keywords": [
+    "einrede aufrechnung ausgeschlossen",
+    "offset with a disputed defence claim",
+    "claim subject to an objection",
+    "390 bgb",
+    "aufrechnung mit einredebehafteter forderung",
+    "offset with a claim"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__390.html"
+  },
+  "no_set_off_against_claim_from_intentional_tort": {
+   "area": "consumer",
+   "law": "§ 393 BGB",
+   "title": "No offsetting against a claim for harm you caused on purpose",
+   "summary": "Set-off is not allowed against a claim that arises from an intentionally committed unlawful act (vorsätzliche unerlaubte Handlung).",
+   "keywords": [
+    "aufrechnungsverbot vorsätzliche unerlaubte handlung",
+    "i damaged something on purpose and they owe me money",
+    "offset against intentional damage claim",
+    "deliberate tort no set off",
+    "393 bgb",
+    "offset the two after deliberate damage",
+    "set off after damaging it on purpose"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__393.html"
+  },
+  "no_set_off_against_unattachable_claim": {
+   "area": "consumer",
+   "law": "§ 394 BGB",
+   "title": "Money protected from seizure, such as protected wages, cannot be offset against you",
+   "summary": "As far as a claim cannot be seized (not pfändbar), nobody can set off against it. The law makes a narrow exception for contributions owed to certain health and relief funds.",
+   "keywords": [
+    "unpfändbare forderung aufrechnung",
+    "employer offsets my whole salary",
+    "protected income set off ban",
+    "pfändungsfreigrenze aufrechnen lohn",
+    "394 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__394.html"
+  },
+  "debt_forgiveness_needs_agreement": {
+   "area": "consumer",
+   "law": "§ 397 Abs. 1 BGB",
+   "title": "A debt is forgiven when creditor and debtor agree to waive it",
+   "summary": "The obligation ends if the creditor releases the debtor from the debt by contract, so it needs the agreement of both sides.",
+   "keywords": [
+    "erlassvertrag schulden erlassen",
+    "friend said forget the money",
+    "debt forgiven by creditor",
+    "forderungsverzicht",
+    "397 bgb",
+    "friend told me i need not pay them back",
+    "is the debt legally gone"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__397.html"
+  },
+  "consumer_gift_of_digital_content_for_data": {
+   "area": "consumer",
+   "law": "§ 516a BGB",
+   "title": "Free app or digital content from a company in exchange for your data: special defect rules apply",
+   "summary": "If a business gives a consumer digital products as a gift and the consumer provides or promises personal data, the lenient gift rules on defects do not apply; the consumer rules on digital products apply instead.",
+   "keywords": [
+    "free app paid with personal data defect",
+    "digitale produkte geschenkt gegen daten",
+    "free digital content from a company is faulty",
+    "verbrauchervertrag schenkung digitale produkte",
+    "516a bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__516a.html"
+  },
+  "not_taking_something_is_not_a_gift": {
+   "area": "consumer",
+   "law": "§ 517 BGB",
+   "title": "Giving up a chance to get something, or refusing an inheritance, is not a gift",
+   "summary": "It is not a gift if someone, to benefit another, passes up acquiring an asset, gives up a right not yet finally acquired, or disclaims an inheritance or legacy.",
+   "keywords": [
+    "erbausschlagung keine schenkung",
+    "refusing an inheritance counts as gift",
+    "waiving an opportunity for someone",
+    "unterlassener vermögenserwerb",
+    "517 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__517.html"
+  },
+  "gift_promise_can_be_refused_in_hardship": {
+   "area": "consumer",
+   "law": "§ 519 Abs. 1 BGB",
+   "title": "A promised gift may be refused if giving it would endanger the giver's own livelihood",
+   "summary": "A donor can refuse to fulfil a gift promise as far as, considering their other obligations, fulfilling it would endanger their own reasonable upkeep or their legal duties to support others.",
+   "keywords": [
+    "einrede des notbedarfs",
+    "promised gift but now cannot afford it",
+    "schenkungsversprechen verweigern",
+    "519 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__519.html"
+  },
+  "promised_recurring_support_ends_with_donor_death": {
+   "area": "consumer",
+   "law": "§ 520 BGB",
+   "title": "A promised regular gift payment usually ends when the giver dies",
+   "summary": "If someone promises support in recurring payments as a gift, the obligation ends with their death unless the promise indicates otherwise.",
+   "keywords": [
+    "wiederkehrende leistungen schenkung tod",
+    "grandparent promised monthly money and died",
+    "monthly gift support after death",
+    "unterstützungsversprechen erlischt",
+    "520 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__520.html"
+  },
+  "giver_liable_only_for_intent_or_gross_negligence": {
+   "area": "consumer",
+   "law": "§ 521 BGB",
+   "title": "Someone giving you a gift is only liable for intent or gross negligence",
+   "summary": "The donor answers only for intentional conduct and gross negligence, not for ordinary carelessness.",
+   "keywords": [
+    "haftung des schenkers",
+    "free present caused damage who pays",
+    "gift giver liability standard",
+    "schenker grobe fahrlässigkeit",
+    "521 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__521.html"
+  },
+  "no_late_interest_on_gifts": {
+   "area": "consumer",
+   "law": "§ 522 BGB",
+   "title": "A promised gift that comes late does not earn you default interest",
+   "summary": "Someone who owes you a gift does not have to pay default interest (Verzugszinsen) on it, unlike an ordinary late payer.",
+   "keywords": [
+    "schenker verzugszinsen",
+    "promised money gift paid late interest",
+    "no interest on late gift",
+    "keine verzugszinsen schenkung",
+    "522 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__522.html"
+  },
+  "defective_gift_liability_only_for_fraudulent_concealment": {
+   "area": "consumer",
+   "law": "§ 524 Abs. 1 BGB",
+   "title": "A gift turns out defective: the giver pays damages only if they fraudulently hid the defect",
+   "summary": "If a donor fraudulently conceals a defect of the gifted item, they must compensate the resulting damage. Special rules apply to promised items the donor still had to buy.",
+   "keywords": [
+    "geschenk defekt gewährleistung",
+    "present is broken can i claim from giver",
+    "hidden defect in a free item",
+    "arglistig verschwiegener mangel schenkung",
+    "524 abs 1 bgb",
+    "friend gave me something for free and it is faulty",
+    "gift giver compensate defect"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__524.html"
+  },
+  "gift_with_a_condition_can_be_enforced": {
+   "area": "consumer",
+   "law": "§ 525 Abs. 1 BGB",
+   "title": "Accepted a gift with a condition attached: the giver can demand you fulfil it",
+   "summary": "A donor who makes a gift subject to a condition (Auflage) can demand its fulfilment once they have performed their part.",
+   "keywords": [
+    "schenkung unter auflage",
+    "present with strings attached",
+    "giver demands i use money for studies",
+    "auflage vollziehen",
+    "525 abs 1 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__525.html"
+  },
+  "gift_back_if_condition_not_fulfilled": {
+   "area": "consumer",
+   "law": "§ 527 BGB",
+   "title": "If you ignore a gift's condition, the giver can reclaim what was meant for it",
+   "summary": "If the condition is not carried out, the donor can demand the gift back under the legal conditions for withdrawal, as far as it should have been used for the condition. Not if a third party is entitled to demand the condition.",
+   "keywords": [
+    "nichtvollziehung der auflage rückforderung",
+    "return gift money not used as agreed",
+    "conditional gift taken back",
+    "herausgabe des geschenks auflage",
+    "527 bgb",
+    "gift money for a specific purpose spent otherwise",
+    "can the giver ask for it back"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__527.html"
+  },
+  "no_reclaim_after_ten_years_or_own_fault": {
+   "area": "consumer",
+   "law": "§ 529 Abs. 1 BGB",
+   "title": "A giver who became poor cannot reclaim a gift after 10 years or if it is their own gross fault",
+   "summary": "Reclaiming a gift for impoverishment is excluded if the donor caused the need intentionally or by gross negligence, or if ten years had passed since the gift when the need arose.",
+   "keywords": [
+    "rückforderung schenkung 10 jahre",
+    "parent became needy years after giving me money",
+    "donor caused own poverty",
+    "ausschluss rückforderungsanspruch",
+    "529 abs 1 bgb",
+    "gave me money twelve years ago",
+    "gift claimed back after ten years"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__529.html"
+  },
+  "gift_revocation_time_limit_one_year": {
+   "area": "consumer",
+   "law": "§ 532 BGB",
+   "title": "Taking back a gift for ingratitude: not after forgiveness, after one year, or once the recipient died",
+   "summary": "Revocation is excluded if the giver forgave the recipient or one year has passed since the entitled person learned of the grounds. It is also no longer possible after the recipient's death.",
+   "keywords": [
+    "widerruf der schenkung frist ein jahr",
+    "how long to revoke a gift for ingratitude",
+    "forgave them now want gift back",
+    "grober undank verzeihung",
+    "532 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__532.html"
+  },
+  "no_advance_waiver_of_gift_revocation": {
+   "area": "consumer",
+   "law": "§ 533 BGB",
+   "title": "A giver cannot waive the right to revoke for ingratitude before knowing of it",
+   "summary": "The right of revocation can only be waived once the donor knows about the ingratitude.",
+   "keywords": [
+    "verzicht auf widerrufsrecht schenkung",
+    "clause saying gift can never be revoked",
+    "advance waiver of revocation ingratitude",
+    "533 bgb",
+    "widerruf schenkung verzichten",
+    "giver gives up right to revoke in advance",
+    "gift document waives future revocation"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__533.html"
+  },
+  "club_volunteer_board_member_liable_only_gross_negligence": {
+   "area": "consumer",
+   "law": "§ 31a Abs. 1 Satz 1, 2 BGB",
+   "title": "Unpaid association board member: liable to the association only for intent or gross negligence",
+   "summary": "A board member or special representative of an association who works unpaid, or for no more than 3,300 euros a year, is liable to the association and its members for damage caused while performing their duties only in case of intent or gross negligence.",
+   "keywords": [
+    "vorstand haftung ehrenamtlich",
+    "unpaid board member liability verein",
+    "grobe fahrlässigkeit vorstand verein",
+    "volunteer treasurer mistake liable",
+    "3300 euro ehrenamt haftung",
+    "31a abs 1 satz 1 2 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__31a.html"
+  },
+  "club_board_liability_burden_of_proof_on_club": {
+   "area": "consumer",
+   "law": "§ 31a Abs. 1 Satz 3 BGB",
+   "title": "Claim against a volunteer board member: the association has to prove intent or gross negligence",
+   "summary": "If it is disputed whether an unpaid or low-paid board member (up to 3,300 euros a year) caused damage intentionally or through gross negligence, the association or the member bringing the claim has to prove it.",
+   "keywords": [
+    "beweislast vorstand verein",
+    "who has to prove gross negligence board member",
+    "burden of proof verein board claim",
+    "vorstandshaftung beweis",
+    "verein sues former board member",
+    "31a abs 1 satz 3 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__31a.html"
+  },
+  "club_board_can_demand_release_from_third_party_claims": {
+   "area": "consumer",
+   "law": "§ 31a Abs. 2 BGB",
+   "title": "Unpaid board member owes a third party damages: the association may have to take over the liability",
+   "summary": "An unpaid or low-paid board member (up to 3,300 euros a year) who has to compensate a third party for damage caused while performing association duties can demand that the association release them from that liability. This does not apply to intentional or grossly negligent damage.",
+   "keywords": [
+    "freistellung vorstand verein",
+    "third party sues board member of verein",
+    "release from liability association board",
+    "verein muss schaden übernehmen vorstand",
+    "indemnify volunteer board member",
+    "31a abs 2 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__31a.html"
+  },
+  "club_volunteer_member_damage_to_club_gross_negligence_only": {
+   "area": "consumer",
+   "law": "§ 31b Abs. 1 BGB",
+   "title": "Helping your association for free: you owe it damages only for intent or gross negligence",
+   "summary": "An association member who carries out tasks assigned to them under the association's statutes, unpaid or for no more than 3,300 euros a year, is liable to the association for damage caused in doing so only in case of intent or gross negligence. The association has to prove that fault if it is disputed.",
+   "keywords": [
+    "vereinsmitglied haftung ehrenamtliche hilfe",
+    "volunteer helper damaged verein property",
+    "member helping at verein event liability",
+    "haftung mitglied verein schaden",
+    "grobe fahrlässigkeit mitglied verein",
+    "31b abs 1 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__31b.html"
+  },
+  "club_volunteer_member_release_from_third_party_damage": {
+   "area": "consumer",
+   "law": "§ 31b Abs. 2 BGB",
+   "title": "Damaged someone else's property while volunteering for your association: it may have to cover this unless you were grossly negligent",
+   "summary": "If a member working unpaid or for up to 3,300 euros a year on assigned association tasks has to compensate a third party for damage caused in that work, they can demand that the association release them from the liability, unless they acted intentionally or with gross negligence.",
+   "keywords": [
+    "freistellung vereinsmitglied",
+    "volunteering accident damaged third party property",
+    "verein covers damage caused by volunteer",
+    "ehrenamt schaden dritter verein zahlt",
+    "helper liability outsider verein",
+    "31b abs 2 bgb",
+    "damaged a stranger's car"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__31b.html"
+  },
+  "club_liable_for_harm_caused_by_its_board": {
+   "area": "consumer",
+   "law": "§ 31 BGB",
+   "title": "Harmed by an association's board member doing association business: the association itself is liable",
+   "summary": "An association is liable for damage that its board, a board member or another representative appointed under its statutes causes to another person through an act carried out in performing their duties, where that act gives rise to a duty to compensate.",
+   "keywords": [
+    "verein haftet für vorstand",
+    "claim damages against association itself",
+    "organhaftung verein",
+    "verein board member caused me damage",
+    "sue the verein not the person",
+    "31 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__31.html"
+  },
+  "club_resolution_needs_item_in_invitation": {
+   "area": "consumer",
+   "law": "§ 32 Abs. 1 Satz 2 BGB",
+   "title": "Association vote on a topic not named in the invitation: generally not valid unless the statutes say otherwise",
+   "summary": "A resolution of an association's general meeting is only valid if its subject was named in the invitation. The statutes of an association can set different rules.",
+   "keywords": [
+    "tagesordnung mitgliederversammlung einladung",
+    "vote not on agenda verein meeting",
+    "beschluss ungültig nicht angekündigt",
+    "agenda item missing invitation association",
+    "surprise motion members meeting",
+    "32 abs 1 satz 2 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__32.html"
+  },
+  "club_hybrid_meeting_online_participation_allowed": {
+   "area": "consumer",
+   "law": "§ 32 Abs. 2 BGB",
+   "title": "Your association may let members join the general meeting online, and the invitation must explain how",
+   "summary": "The convening notice may allow members to attend a general meeting electronically without being there in person (hybrid meeting). Members can also resolve that future meetings may be held purely virtually. In both cases the invitation must say how members can exercise their rights electronically.",
+   "keywords": [
+    "virtuelle mitgliederversammlung",
+    "hybrid verein meeting online attendance",
+    "online teilnehmen vereinsversammlung",
+    "join association meeting by video",
+    "digitale hauptversammlung verein",
+    "32 abs 2 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__32.html"
+  },
+  "club_statute_change_three_quarters": {
+   "area": "consumer",
+   "law": "§ 33 Abs. 1 Satz 1 BGB",
+   "title": "Changing an association's statutes needs three quarters of the votes cast, unless the statutes say otherwise",
+   "summary": "A resolution that changes an association's statutes (Satzung) needs a majority of three quarters of the votes cast, unless the statutes themselves provide a different rule.",
+   "keywords": [
+    "satzungsänderung mehrheit",
+    "change verein statutes votes needed",
+    "drei viertel mehrheit verein",
+    "amend association articles",
+    "satzung ändern verein",
+    "33 abs 1 satz 1 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__33.html"
+  },
+  "club_purpose_change_needs_all_members": {
+   "area": "consumer",
+   "law": "§ 33 Abs. 1 Satz 2 BGB",
+   "title": "Changing what the association is for needs every member's consent, unless the statutes say otherwise",
+   "summary": "Changing the purpose of an association requires the consent of all members. Members who did not attend the meeting have to consent in text form. The statutes can set a different rule.",
+   "keywords": [
+    "zweckänderung verein alle mitglieder",
+    "change purpose of association consent",
+    "vereinszweck ändern zustimmung",
+    "verein changes its mission without me",
+    "absent members consent purpose",
+    "33 abs 1 satz 2 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__33.html"
+  },
+  "club_statute_amendment_effective_only_after_registration": {
+   "area": "consumer",
+   "law": "§ 71 Abs. 1 BGB",
+   "title": "Registered association: a change to the statutes only takes effect once it is in the register",
+   "summary": "For a registered association, amendments to the statutes become effective only when entered in the register of associations. The board has to file the change with a copy of the resolution and the full wording of the statutes.",
+   "keywords": [
+    "satzungsänderung eintragung vereinsregister wirksam",
+    "when does new verein statute take effect",
+    "amendment registration association register",
+    "neue satzung gilt ab",
+    "board must file amendment",
+    "71 abs 1 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__71.html"
+  },
+  "club_member_no_vote_on_own_deal_or_dispute": {
+   "area": "consumer",
+   "law": "§ 34 BGB",
+   "title": "You cannot vote in your association on a deal with yourself or a legal dispute with you",
+   "summary": "A member has no voting right when the resolution concerns a legal transaction with that member, or starting or settling a legal dispute between that member and the association.",
+   "keywords": [
+    "stimmrechtsausschluss verein",
+    "vote on my own contract with verein",
+    "conflict of interest member voting",
+    "befangenheit abstimmung mitglied",
+    "excluded from voting association",
+    "34 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__34.html"
+  },
+  "club_special_member_rights_need_consent": {
+   "area": "consumer",
+   "law": "§ 35 BGB",
+   "title": "A special right you hold in your association cannot be taken away by a majority vote without your consent",
+   "summary": "Special rights of a member (Sonderrechte) cannot be impaired by a resolution of the general meeting without that member's consent.",
+   "keywords": [
+    "sonderrechte verein mitglied",
+    "special membership right removed by vote",
+    "majority takes away my privilege verein",
+    "vorrecht mitglied zustimmung",
+    "impair special rights member",
+    "35 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__35.html"
+  },
+  "club_meeting_must_be_called_when_interest_requires": {
+   "area": "consumer",
+   "law": "§ 36 BGB",
+   "title": "When an association has to call a general meeting",
+   "summary": "An association's general meeting must be convened in the cases set out in the statutes and whenever the interest of the association requires it.",
+   "keywords": [
+    "mitgliederversammlung einberufen pflicht",
+    "when must a verein call a meeting",
+    "board never holds members meeting",
+    "vorstand beruft keine versammlung ein",
+    "association general meeting obligation",
+    "36 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__36.html"
+  },
+  "club_one_tenth_of_members_can_demand_meeting": {
+   "area": "consumer",
+   "law": "§ 37 Abs. 1 BGB",
+   "title": "A minority of members (by default one tenth) can force an association to call a general meeting",
+   "summary": "The general meeting must be convened if the share of members named in the statutes, or otherwise one tenth of the members, demands it in writing, stating the purpose and the reasons.",
+   "keywords": [
+    "minderheitenverlangen mitgliederversammlung",
+    "one tenth of members demand meeting",
+    "außerordentliche mitgliederversammlung beantragen",
+    "members petition extraordinary meeting verein",
+    "zehntel der mitglieder",
+    "37 abs 1 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__37.html"
+  },
+  "club_court_can_authorise_members_to_call_meeting": {
+   "area": "consumer",
+   "law": "§ 37 Abs. 2 BGB",
+   "title": "Board ignores your demand for a meeting: the local court can let the members call it themselves",
+   "summary": "If a valid minority demand for a general meeting is not met, the local court (Amtsgericht) that keeps the register for the association's seat can authorise the members who made the demand to convene the meeting and can make rules on who chairs it.",
+   "keywords": [
+    "amtsgericht ermächtigung einberufung verein",
+    "board refuses to call meeting court",
+    "members convene meeting themselves",
+    "gericht mitgliederversammlung erzwingen",
+    "court authorisation association meeting",
+    "37 abs 2 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__37.html"
+  },
+  "club_statutes_can_override_many_default_rules": {
+   "area": "consumer",
+   "law": "§ 40 BGB",
+   "title": "Check your association's statutes: they can replace many of the legal default rules",
+   "summary": "Several BGB rules on associations apply only if the statutes say nothing else, among them those on appointing the board, general meeting resolutions, statute changes and transferring membership. The voting ban for conflicts of interest in § 34 cannot be removed, also not for board decisions.",
+   "keywords": [
+    "satzung abweichende regelung bgb verein",
+    "can statutes override the law verein",
+    "dispositives vereinsrecht",
+    "default rules association bylaws",
+    "satzung geht vor gesetz verein",
+    "40 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__40.html"
+  },
+  "club_can_be_dissolved_by_three_quarters_vote": {
+   "area": "consumer",
+   "law": "§ 41 BGB",
+   "title": "Dissolving an association needs a three-quarters majority unless the statutes say otherwise",
+   "summary": "An association can be dissolved by resolution of its general meeting. This needs a majority of three quarters of the votes cast, unless the statutes provide otherwise.",
+   "keywords": [
+    "verein auflösen mehrheit",
+    "dissolve our association votes",
+    "auflösungsbeschluss mitgliederversammlung",
+    "close down student verein",
+    "drei viertel auflösung",
+    "41 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__41.html"
+  },
+  "club_board_must_file_insolvency_and_is_liable_for_delay": {
+   "area": "consumer",
+   "law": "§ 42 Abs. 2 BGB",
+   "title": "Association cannot pay its debts: the board must file for insolvency without delaying",
+   "summary": "If an association is unable to pay or over-indebted, the board has to apply for insolvency proceedings. If it delays the application, board members at fault are liable to the creditors for the resulting damage jointly and severally.",
+   "keywords": [
+    "insolvenzantragspflicht verein vorstand",
+    "verein broke board duty",
+    "zahlungsunfähigkeit verein",
+    "association over-indebted board liability",
+    "delayed insolvency filing verein",
+    "42 abs 2 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__42.html"
+  },
+  "dissolved_club_assets_shared_among_members_or_state": {
+   "area": "consumer",
+   "law": "§ 45 Abs. 1-3 BGB",
+   "title": "Who gets the money when an association is dissolved",
+   "summary": "On dissolution the association's assets go to the persons named in the statutes; the statutes may also let the general meeting or another body choose them. The general meeting of a non-commercial association may assign the assets to a public foundation or institution even without such a clause. If no recipient is determined, the assets of an association that exclusively served its members' interests go in equal shares to the members at that time, otherwise to the treasury of the federal state where the association had its seat.",
+   "keywords": [
+    "vereinsvermögen nach auflösung",
+    "who gets verein money after dissolution",
+    "anfallberechtigte satzung",
+    "members share assets dissolved association",
+    "geld bei vereinsauflösung",
+    "45 abs 1 3 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__45.html"
+  },
+  "club_liquidation_one_year_blocking_period_before_payout": {
+   "area": "consumer",
+   "law": "§ 51 BGB",
+   "title": "After an association is dissolved, the remaining assets may only be paid out after one year",
+   "summary": "In a liquidation, the association's assets may not be handed out to those entitled before one year has gone by since the dissolution was publicly announced.",
+   "keywords": [
+    "sperrjahr verein liquidation",
+    "one year waiting period dissolved verein money",
+    "auszahlung nach auflösung verein",
+    "when can assets be distributed association",
+    "liquidation blocking year",
+    "51 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__51.html"
+  },
+  "unregistered_club_person_acting_personally_liable": {
+   "area": "consumer",
+   "law": "§ 54 Abs. 2 BGB",
+   "title": "Signing something for an unregistered association can make you personally liable",
+   "summary": "Anyone who enters into a transaction with a third party on behalf of an association without legal personality (for example an unregistered association) is personally liable for it. If several people act, they are liable jointly and severally.",
+   "keywords": [
+    "nicht eingetragener verein haftung",
+    "unregistered verein sign contract personally liable",
+    "handelndenhaftung verein",
+    "student group not registered debt",
+    "booked venue for informal verein liable",
+    "54 abs 2 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__54.html"
+  },
+  "registered_club_needs_at_least_seven_members": {
+   "area": "consumer",
+   "law": "§ 56, § 59 Abs. 3 BGB",
+   "title": "Founding a registered association (e.V.) takes at least seven members",
+   "summary": "A non-commercial association should only be entered in the register if it has at least seven members, and the statutes should be signed by at least seven members and state the date they were drawn up.",
+   "keywords": [
+    "verein gründen sieben mitglieder",
+    "how many people to found an e.v.",
+    "start registered association as students",
+    "mindestmitgliederzahl verein eintragung",
+    "seven founding members",
+    "56 59 abs 3 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__56.html"
+  },
+  "club_statutes_minimum_content_purpose_name_seat": {
+   "area": "consumer",
+   "law": "§ 57 BGB",
+   "title": "What an association's statutes must contain before it can be registered",
+   "summary": "The statutes of an association seeking registration must state its purpose, its name and its seat and show that the association is to be registered. The name should clearly differ from those of registered associations already in the same place.",
+   "keywords": [
+    "mindestinhalt satzung verein",
+    "what must verein statutes contain",
+    "vereinsname unterscheiden",
+    "write a satzung requirements",
+    "statutes purpose name seat",
+    "57 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__57.html"
+  },
+  "club_statutes_should_regulate_dues_and_joining": {
+   "area": "consumer",
+   "law": "§ 58 BGB",
+   "title": "A registered association's statutes should say how you join and leave and whether fees are due",
+   "summary": "The statutes should contain rules on joining and leaving, on whether members pay contributions and what kind, on how the board is formed, and on when and how the general meeting is called and its resolutions are recorded.",
+   "keywords": [
+    "vereinsbeitrag satzung regeln",
+    "where are membership fees of a verein fixed",
+    "beitragspflicht verein satzung",
+    "verein dues rules in statutes",
+    "aufnahme und austritt satzung",
+    "58 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__58.html"
+  },
+  "club_registration_application_by_board": {
+   "area": "consumer",
+   "law": "§ 59 Abs. 1, 2 BGB",
+   "title": "Registering an association: the board applies and attaches the statutes and the board appointment",
+   "summary": "The board has to apply for the association to be entered in the register. Copies of the statutes and of the documents on the appointment of the board must be attached to the application.",
+   "keywords": [
+    "vereinsregister anmeldung unterlagen",
+    "how to register our verein documents",
+    "eintragung e.v. beantragen",
+    "who files verein registration",
+    "registration application association board",
+    "59 abs 1 2 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__59.html"
+  },
+  "registered_club_name_gets_ev_suffix": {
+   "area": "consumer",
+   "law": "§ 65 BGB",
+   "title": "Once registered, an association's name carries the addition 'eingetragener Verein'",
+   "summary": "When an association is entered in the register, its name receives the addition 'eingetragener Verein' (registered association, usually shortened to e.V.).",
+   "keywords": [
+    "eingetragener verein namenszusatz",
+    "what does e.v. mean after verein name",
+    "abkürzung ev bedeutung",
+    "registered association suffix",
+    "name after registration verein",
+    "65 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__65.html"
+  },
+  "club_old_board_change_must_be_registered_to_protect": {
+   "area": "consumer",
+   "law": "§ 68 BGB",
+   "title": "Dealing with an association's former board: an unregistered board change cannot be used against you if you did not know",
+   "summary": "If you make a transaction with a former board member and the change of board has not been entered in the register, the association can rely on the change against you only if you knew of it. Once the change is registered, you do not have to accept it only if you did not know of it and your not knowing was not due to negligence.",
+   "keywords": [
+    "vereinsregister vertrauensschutz",
+    "former chairman signed contract with me",
+    "vorstandswechsel nicht eingetragen",
+    "unregistered board change third party",
+    "register reliance association",
+    "68 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__68.html"
+  },
+  "club_register_court_removes_legal_capacity_below_three_members": {
+   "area": "consumer",
+   "law": "§ 73 BGB",
+   "title": "A registered association that falls below three members loses its legal capacity",
+   "summary": "If the number of members of a registered association drops below three, the local court withdraws its legal capacity, on the board's application or, if none is filed within three months, on its own initiative after hearing the board.",
+   "keywords": [
+    "verein weniger als drei mitglieder",
+    "verein shrinking too few members",
+    "entziehung rechtsfähigkeit amtsgericht",
+    "only two members left association",
+    "mitgliederschwund verein",
+    "73 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__73.html"
+  },
+  "anyone_can_inspect_register_of_associations": {
+   "area": "consumer",
+   "law": "§ 79 Abs. 1 BGB",
+   "title": "You may look up any association in the register of associations and get copies of the entries",
+   "summary": "Anyone is allowed to inspect the register of associations and the documents the association has filed with the local court. You can also request a copy of the register entries, which is certified on request.",
+   "keywords": [
+    "vereinsregister einsehen",
+    "look up who is on a verein board",
+    "check registered association documents",
+    "registerauszug verein kopie",
+    "public inspection association register",
+    "79 abs 1 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__79.html"
+  },
+  "club_appointment_of_board_revocable_anytime": {
+   "area": "consumer",
+   "law": "§ 27 Abs. 2 BGB",
+   "title": "Association members can remove the board at any time unless the statutes require an important reason",
+   "summary": "The appointment of an association's board can be revoked at any time, without affecting contractual pay claims. The statutes may limit removal to cases of an important reason, such as a gross breach of duty or inability to manage properly.",
+   "keywords": [
+    "vorstand abwählen verein",
+    "remove verein president",
+    "abberufung vorstand wichtiger grund",
+    "members vote out board",
+    "recall association chairperson",
+    "27 abs 2 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__27.html"
+  },
+  "club_board_members_unpaid_by_default": {
+   "area": "consumer",
+   "law": "§ 27 Abs. 3 Satz 2 BGB",
+   "title": "Association board members work unpaid unless the statutes provide for pay",
+   "summary": "By law the members of an association's board work without pay. Because this rule can be changed by the statutes, payment of the board needs a corresponding provision there.",
+   "keywords": [
+    "vorstand unentgeltlich verein",
+    "can the board pay itself",
+    "vergütung vorstand satzung",
+    "verein chair salary allowed",
+    "board remuneration association",
+    "27 abs 3 satz 2 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__27.html"
+  },
+  "club_majority_of_board_represents_association": {
+   "area": "consumer",
+   "law": "§ 26 Abs. 2 BGB",
+   "title": "Several board members: a majority of them acts for the association, one is enough to receive a notice",
+   "summary": "If the board has several people, the association is represented by a majority of the board members, unless the statutes provide otherwise. A declaration addressed to the association, such as a resignation from membership, is effective if made to any one board member.",
+   "keywords": [
+    "austrittserklärung an ein vorstandsmitglied",
+    "who do i send my verein resignation to",
+    "vertretung verein mehrheit vorstand",
+    "can one board member sign for verein",
+    "deliver notice to association",
+    "26 abs 2 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__26.html"
+  },
+  "warning_or_cure_deadline_before_ending_contract_for_breach": {
+   "area": "consumer",
+   "law": "§ 314 Abs. 2 BGB",
+   "title": "Other side breaks an ongoing contract: usually warn or set a deadline before ending it at once",
+   "summary": "If the important reason for ending an ongoing contract is a breach of a contractual duty, termination is only allowed after a deadline for remedy has run out without success or after a warning (Abmahnung). Exceptions apply, for example where special circumstances justify immediate termination after weighing both sides' interests.",
+   "keywords": [
+    "abmahnung dauerschuldverhältnis",
+    "warning letter cancelling subscription",
+    "abhilfefrist vertragsverletzung",
+    "provider breaches contract terminate immediately",
+    "cure deadline breach of duty",
+    "314 abs 2 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__314.html"
+  },
+  "important_reason_termination_within_reasonable_time": {
+   "area": "consumer",
+   "law": "§ 314 Abs. 3 BGB",
+   "title": "Ending an ongoing contract for an important reason: do it within a reasonable time",
+   "summary": "The right to terminate an ongoing contract for an important reason can only be used within a reasonable period after the entitled person has learned of the reason. The general rule sets no fixed number of days, but employment and other service contracts have their own rule: two weeks (§ 626 Abs. 2 BGB).",
+   "keywords": [
+    "angemessene frist kündigung wichtiger grund",
+    "how long can i wait to cancel for good cause",
+    "sonderkündigung zu spät",
+    "delay extraordinary termination subscription",
+    "kenntnis kündigungsgrund frist",
+    "314 abs 3 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__314.html"
+  },
+  "damages_still_possible_after_important_reason_termination": {
+   "area": "consumer",
+   "law": "§ 314 Abs. 4 BGB",
+   "title": "Cancelling an ongoing contract for cause does not stop you claiming damages",
+   "summary": "Ending an ongoing contract for an important reason does not exclude the right to claim damages.",
+   "keywords": [
+    "schadensersatz nach außerordentlicher kündigung",
+    "claim damages after cancelling for cause",
+    "cancel and still get compensation",
+    "kündigung und schadensersatz dauerschuldverhältnis",
+    "losses after terminating contract",
+    "314 abs 4 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__314.html"
+  },
+  "service_contract_for_fixed_term_ends_automatically": {
+   "area": "consumer",
+   "law": "§ 620 Abs. 1 BGB",
+   "title": "A service contract agreed for a fixed time ends by itself when that time is over",
+   "summary": "A service relationship ends when the time for which it was agreed expires, without any notice being needed. Fixed-term employment contracts are governed by the Part-Time and Fixed-Term Employment Act (TzBfG).",
+   "keywords": [
+    "befristeter dienstvertrag endet automatisch",
+    "fixed period service contract ends without notice",
+    "tutoring course ends on date cancel needed",
+    "vertragslaufzeit abgelaufen dienstleistung",
+    "do i need to cancel a fixed course",
+    "620 abs 1 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__620.html"
+  },
+  "digital_service_contract_extra_termination_rights": {
+   "area": "consumer",
+   "law": "§ 620 Abs. 4 BGB",
+   "title": "Digital service subscription: extra rights to end it under the digital products rules",
+   "summary": "A consumer contract for a digital service can also be ended under the BGB rules on digital products, namely §§ 327c, 327m and 327r Abs. 3 and 4, which cover among other things a service that is not provided or is defective, and changes to it.",
+   "keywords": [
+    "digitale dienstleistung vertrag beenden",
+    "end digital service contract",
+    "app service defective terminate",
+    "327m kündigung digitaler dienst",
+    "online service subscription not provided",
+    "620 abs 4 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__620.html"
+  },
+  "service_paid_per_day_can_end_daily": {
+   "area": "consumer",
+   "law": "§ 621 Nr. 1 BGB",
+   "title": "Service paid by the day: it can be ended any day with effect at the end of the next day",
+   "summary": "For a service relationship that is not employment, has no agreed or evident end date and has no other agreed notice rule, if pay is measured by the day, notice can be given on any day to take effect at the end of the following day.",
+   "keywords": [
+    "tagessatz dienstvertrag",
+    "day rate service notice",
+    "paid by the day service end",
+    "tageweise vergütung",
+    "day rate next day",
+    "621 nr 1 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__621.html"
+  },
+  "service_paid_per_week_notice_first_working_day": {
+   "area": "consumer",
+   "law": "§ 621 Nr. 2 BGB",
+   "title": "Service paid by the week: notice by the first working day of a week, ending that Saturday",
+   "summary": "For a non-employment service relationship with no agreed or evident end date and no agreed notice rule, if pay is measured by the week, notice has to be given no later than the first working day of a week to take effect at the end of the following Saturday.",
+   "keywords": [
+    "wochenvergütung dienstvertrag",
+    "weekly paid service notice",
+    "paid by the week first working day",
+    "erster werktag der woche",
+    "end of following saturday",
+    "621 nr 2 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__621.html"
+  },
+  "service_paid_quarterly_or_longer_six_weeks_notice": {
+   "area": "consumer",
+   "law": "§ 621 Nr. 4 BGB",
+   "title": "Service paid per quarter or longer: six weeks' notice to the end of a calendar quarter",
+   "summary": "For a non-employment service relationship with no agreed or evident end date and no agreed notice rule, if pay is measured by quarters or longer periods, the notice period is six weeks to the end of a calendar quarter.",
+   "keywords": [
+    "quartalsvergütung",
+    "paid per quarter notice period",
+    "service paid quarterly six weeks",
+    "sechs wochen zum quartalsende",
+    "calendar quarter notice service",
+    "621 nr 4 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__621.html"
+  },
+  "service_not_paid_by_time_can_end_anytime": {
+   "area": "consumer",
+   "law": "§ 621 Nr. 5 BGB",
+   "title": "Open-ended service not paid by time period: it can generally be ended at any time",
+   "summary": "For a non-employment service with no agreed or evident end date and no agreed notice rule, if pay is not measured by periods of time, the relationship can be terminated at any time. Where it takes up all or most of the person's working capacity, a notice period of two weeks applies.",
+   "keywords": [
+    "stückvergütung dienstvertrag jederzeit kündigen",
+    "paid per piece of work terminate anytime",
+    "per lesson payment cancel any time",
+    "vergütung nicht nach zeitabschnitten",
+    "two weeks main occupation service",
+    "621 nr 5 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__621.html"
+  },
+  "continuing_to_work_after_term_extends_contract": {
+   "area": "consumer",
+   "law": "§ 625 BGB",
+   "title": "Keep working after your contract ran out and the other side knows: it continues indefinitely unless they object at once",
+   "summary": "If the person providing services carries on after the agreed time has ended and the other party knows this, the relationship counts as extended for an indefinite period, unless the other party objects without delay.",
+   "keywords": [
+    "stillschweigende verlängerung arbeitsverhältnis",
+    "kept working after contract ended",
+    "weiterarbeiten nach befristung",
+    "contract expired boss lets me continue",
+    "unbefristet durch weiterarbeit",
+    "625 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__625.html"
+  },
+  "trust_based_services_can_be_ended_without_reason": {
+   "area": "consumer",
+   "law": "§ 627 Abs. 1 BGB",
+   "title": "Highly personal services based on special trust can be ended at once without a reason",
+   "summary": "A service relationship that is not employment can be terminated without notice and without an important reason if it involves higher-level services that are usually entrusted because of special trust, and the provider is not in a permanent relationship with fixed pay. Contract terms and other special laws can matter.",
+   "keywords": [
+    "dienste höherer art kündigung",
+    "besonderes vertrauen fristlos kündigen",
+    "cancel coaching or dating agency anytime",
+    "trust based service terminate without reason",
+    "627 partnervermittlung",
+    "627 abs 1 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__627.html"
+  },
+  "trust_service_provider_cannot_quit_at_bad_moment": {
+   "area": "consumer",
+   "law": "§ 627 Abs. 2 BGB",
+   "title": "Offering trust-based services yourself: do not quit at a moment that leaves the client stranded",
+   "summary": "A provider of trust-based services may only terminate in a way that lets the client obtain the services elsewhere, unless there is an important reason for quitting at a bad time. A provider who quits at a bad time without such a reason has to compensate the damage caused.",
+   "keywords": [
+    "kündigung zur unzeit",
+    "freelancer quits client at bad time",
+    "provider drops me suddenly damages",
+    "unzeitige kündigung schadensersatz",
+    "service provider abandons client",
+    "627 abs 2 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__627.html"
+  },
+  "club_board_change_must_be_filed_for_register": {
+   "area": "consumer",
+   "law": "§ 67 Abs. 1 BGB",
+   "title": "New board elected: the board has to report the change to the register of associations",
+   "summary": "Every change of the board of a registered association has to be filed by the board for entry in the register, with a copy of the document about the change.",
+   "keywords": [
+    "vorstandswechsel anmelden vereinsregister",
+    "report new board members to court",
+    "new chair elected registration",
+    "änderung vorstand eintragen",
+    "file board change association",
+    "67 abs 1 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__67.html"
+  },
+  "court_can_appoint_missing_club_board_member": {
+   "area": "consumer",
+   "law": "§ 29 BGB",
+   "title": "Association without the required board members: the local court can appoint them in urgent cases",
+   "summary": "If board members that are necessary are missing, the local court that keeps the register for the association's seat can appoint them in urgent cases, on application by an interested party, until the gap is filled.",
+   "keywords": [
+    "notvorstand amtsgericht",
+    "no board left in our association",
+    "emergency board appointment court",
+    "notbestellung vorstand verein",
+    "whole board resigned",
+    "29 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__29.html"
+  },
+  "unregistered_club_follows_association_rules": {
+   "area": "consumer",
+   "law": "§ 54 Abs. 1 BGB",
+   "title": "Unregistered non-commercial group: the rules for associations still largely apply",
+   "summary": "Associations without legal personality whose purpose is not a commercial business are governed by §§ 24 to 53 BGB accordingly. Associations aimed at a commercial business that have no legal capacity are governed by partnership rules instead.",
+   "keywords": [
+    "nicht eingetragener verein regeln",
+    "unregistered association which law applies",
+    "verein without e.v. rules",
+    "verein ohne rechtspersönlichkeit",
+    "informal student society law",
+    "54 abs 1 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__54.html"
+  },
+  "club_special_representative_for_certain_business": {
+   "area": "consumer",
+   "law": "§ 30 BGB",
+   "title": "An association can appoint a special representative whose powers cover their own area of work",
+   "summary": "The statutes may provide that special representatives are appointed besides the board for certain business. In case of doubt, their power of representation covers all legal transactions that their assigned area of work usually involves.",
+   "keywords": [
+    "besonderer vertreter verein",
+    "department head sign contracts association",
+    "abteilungsleiter vertretungsmacht",
+    "special representative besides board",
+    "authority of section leader",
+    "30 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__30.html"
+  },
+  "club_insolvency_opening_dissolves_association": {
+   "area": "consumer",
+   "law": "§ 42 Abs. 1 BGB",
+   "title": "Insolvency proceedings generally dissolve an association",
+   "summary": "An association is dissolved when insolvency proceedings are opened, and also when a court finally refuses to open them for lack of assets. The statutes can instead provide that on opening it continues as an association without legal personality. In some cases, such as a discontinuance at the association's request or a confirmed insolvency plan that provides for it, the members can resolve to continue it.",
+   "keywords": [
+    "insolvenzverfahren löst verein auf",
+    "does insolvency end an association",
+    "abweisung mangels masse verein",
+    "continue association after insolvency",
+    "auflösung durch insolvenz",
+    "42 abs 1 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__42.html"
+  },
+  "club_board_power_limits_must_be_registered": {
+   "area": "consumer",
+   "law": "§ 70 BGB",
+   "title": "Limits on a board's power to sign only protect the association if registered or known to you",
+   "summary": "The register protection rules of § 68 also apply to rules that limit the board's power of representation or deviate from majority representation. If such a limit is not registered and you did not know of it, the association cannot rely on it against you.",
+   "keywords": [
+    "beschränkung vertretungsmacht vereinsregister",
+    "board member exceeded signing limit",
+    "internal signing limit association contract",
+    "unregistered limitation of representation",
+    "alleinvertretung nicht eingetragen",
+    "70 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__70.html"
   }
  },
  "free_help": {
