@@ -38790,7 +38790,8 @@
     "antrag umschreibung gültigkeit erklärung",
     "declare foreign licence still valid",
     "führerschein umschreiben nachweis",
-    "31 abs 3 fev"
+    "31 abs 3 fev",
+    "prove when i apply"
    ],
    "source": "https://www.gesetze-im-internet.de/fev_2010/__31.html"
   },
@@ -48863,7 +48864,8 @@
     "kita zuschuss arbeitgeber steuerfrei",
     "daycare subsidy from employer tax",
     "childcare benefit on top of salary",
-    "3 nr 33 estg"
+    "3 nr 33 estg",
+    "employer wants to pay"
    ],
    "source": "https://www.gesetze-im-internet.de/estg/__3.html"
   },
@@ -51043,6 +51045,1603 @@
     "19 gastg"
    ],
    "source": "https://www.gesetze-im-internet.de/gastg/BJNR004650970.html"
+  },
+  "measles_proof_needed_jobs_kitas_schools": {
+   "area": "health",
+   "law": "§ 20 Abs. 8 Satz 1 IfSG",
+   "title": "Working at a daycare or school: born after 1970, you need measles protection",
+   "summary": "People born after 31 December 1970 who work in facilities such as daycare centres, licensed family daycare, schools, other training institutions or children's homes must have adequate measles vaccination protection or measles immunity. The same duty covers certain health-care facilities and shared accommodation for asylum seekers and refugees. It does not apply to people who cannot be vaccinated for medical reasons.",
+   "keywords": [
+    "measles vaccination requirement job kindergarten",
+    "work at a school measles shot",
+    "Masernschutz Pflicht Nebenjob Kita",
+    "Masernschutzgesetz Werkstudent Schule",
+    "20 abs 8 ifsg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ifsg/__20.html"
+  },
+  "measles_protection_means_two_doses": {
+   "area": "health",
+   "law": "§ 20 Abs. 8 Satz 2 IfSG",
+   "title": "Measles protection for adults counts as complete with two vaccine doses (or proven immunity)",
+   "summary": "Where the law requires measles protection, adequate protection means at least one measles vaccination from age 1 and at least two from age 2. The duty also applies if only combination vaccines, which protect against other diseases too, are available. A medical certificate of immunity is the alternative.",
+   "keywords": [
+    "how many measles doses required",
+    "two MMR doses adults",
+    "Masern zweimal geimpft Nachweis",
+    "MMR Kombinationsimpfstoff Pflicht",
+    "20 abs 8 satz 2 ifsg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ifsg/__20.html"
+  },
+  "measles_medical_contraindication_exempt": {
+   "area": "health",
+   "law": "§ 20 Abs. 8 Satz 4 IfSG",
+   "title": "You can't be vaccinated for medical reasons: the measles vaccination duty does not apply",
+   "summary": "The measles protection duty does not apply to people who cannot be vaccinated because of a medical contraindication. You show this to the facility with a medical certificate of the contraindication.",
+   "keywords": [
+    "medical exemption measles vaccine",
+    "contraindication cannot be vaccinated",
+    "medizinische Kontraindikation Masern Attest",
+    "Impfunfähigkeitsbescheinigung Masern",
+    "20 abs 8 satz 4 ifsg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ifsg/__20.html"
+  },
+  "measles_accepted_proof_documents": {
+   "area": "health",
+   "law": "§ 20 Abs. 9 Satz 1 IfSG",
+   "title": "Proving measles protection to an employer: vaccination record, doctor's certificate or earlier confirmation",
+   "summary": "Before starting at a covered facility you must show its management one of these: your vaccination record or a medical certificate showing adequate measles protection, a medical certificate of immunity or of a contraindication, or a confirmation from a public body or another covered facility that such proof was already presented.",
+   "keywords": [
+    "which proof of measles immunity is accepted",
+    "show vaccination record to employer",
+    "Masernnachweis Impfpass Attest Arbeitgeber",
+    "titer certificate measles job",
+    "20 abs 9 ifsg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ifsg/__20.html"
+  },
+  "measles_no_proof_no_work_ban": {
+   "area": "health",
+   "law": "§ 20 Abs. 9 Satz 6 bis 8 IfSG",
+   "title": "No measles proof: you may not start work in a daycare, school or clinic that requires it",
+   "summary": "A person who must prove measles protection but has not presented the proof may not be employed or active in the covered facilities. The state authority can grant general exceptions only if a supply shortage of all approved measles vaccines has been officially announced.",
+   "keywords": [
+    "start working without measles proof",
+    "not handed in measles proof",
+    "ohne Masernnachweis arbeiten verboten",
+    "Tätigkeitsverbot Masern Nachweis fehlt",
+    "20 abs 9 satz 7 ifsg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ifsg/__20.html"
+  },
+  "measles_facility_reports_missing_proof": {
+   "area": "health",
+   "law": "§ 20 Abs. 9 Satz 2 IfSG",
+   "title": "Missing or doubtful measles proof: the facility must tell the health office and pass on your details",
+   "summary": "If the measles proof is not presented, or there are doubts that it is genuine or correct, the management of the facility must immediately notify the responsible health office (Gesundheitsamt) and transmit personal data about the person.",
+   "keywords": [
+    "will my employer report me to health office",
+    "doubtful vaccination proof notification",
+    "Meldung ans Gesundheitsamt Masern Nachweis",
+    "Arbeitgeber meldet fehlenden Impfnachweis",
+    "20 abs 9 satz 2 ifsg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ifsg/__20.html"
+  },
+  "measles_later_proof_within_one_month": {
+   "area": "health",
+   "law": "§ 20 Abs. 9a IfSG",
+   "title": "Measles shots could only be completed later or your proof expired: hand in new proof within one month",
+   "summary": "If adequate measles protection can only be obtained or completed later, or a medical certificate of contraindication loses its validity, you must present new proof within one month after vaccination became possible or the old proof expired. Otherwise the facility notifies the health office.",
+   "keywords": [
+    "measles proof expired deadline",
+    "second dose later new certificate",
+    "neuer Masernnachweis innerhalb eines Monats",
+    "Attest abgelaufen Masern",
+    "20 abs 9a ifsg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ifsg/__20.html"
+  },
+  "measles_health_office_ban_on_request": {
+   "area": "health",
+   "law": "§ 20 Abs. 12 IfSG",
+   "title": "Health office asks for your measles proof: ignoring it can lead to a ban from working there",
+   "summary": "People working or cared for in covered facilities must show measles proof to the health office on request. If it is not presented within a reasonable time, the office can invite you to counselling and can ban you from entering or working in the facility. It cannot ban pupils subject to compulsory schooling from school.",
+   "keywords": [
+    "health office requests measles proof letter",
+    "Betretungsverbot Masern Gesundheitsamt",
+    "ignore Gesundheitsamt vaccination letter",
+    "banned from workplace not vaccinated measles",
+    "20 abs 12 ifsg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ifsg/__20.html"
+  },
+  "measles_ban_objection_no_suspensive_effect": {
+   "area": "health",
+   "law": "§ 20 Abs. 12 Satz 7 und 8 IfSG",
+   "title": "Objecting to a measles-related ban does not pause it; it is lifted once you show proof",
+   "summary": "An objection (Widerspruch) or court action against a health office's orders or entry and work bans for missing measles proof has no suspensive effect, so the measure applies in the meantime. Once the proof is presented, the ban must be lifted and enforcement stopped immediately.",
+   "keywords": [
+    "appeal against measles work ban",
+    "Widerspruch Betretungsverbot aufschiebende Wirkung",
+    "does objection suspend the ban",
+    "ban lifted after getting vaccinated",
+    "20 abs 12 satz 7 ifsg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ifsg/__20.html"
+  },
+  "measles_clinic_practice_jobs_covered": {
+   "area": "health",
+   "law": "§ 20 Abs. 8 Satz 1 Nr. 3 IfSG",
+   "title": "Born after 1970 with a hospital or practice job: the measles protection duty covers you too",
+   "summary": "For people born after 31 December 1970, the measles protection duty also applies to work in health facilities listed in § 23 Abs. 3, such as hospitals, day clinics, rehabilitation facilities comparable to hospitals, medical, dental and psychotherapy practices, other health profession practices and emergency services.",
+   "keywords": [
+    "measles requirement hospital job",
+    "medical student clinic measles proof",
+    "Masernimpfung Pflicht Krankenhaus Praxis",
+    "physio practice measles vaccination staff",
+    "20 abs 8 nr 3 ifsg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ifsg/__20.html"
+  },
+  "measles_violation_fine_2500": {
+   "area": "health",
+   "law": "§ 73 Abs. 1a Nr. 7c, 7d, Abs. 2 IfSG",
+   "title": "Working without the required measles proof, or not showing it, can be fined up to 2,500 euros",
+   "summary": "It is an administrative offence to work in, or to employ or care for someone in, a covered facility in breach of the measles proof rules, or not to present a required proof to the health office in time. The fine can be up to 2,500 euros.",
+   "keywords": [
+    "fine for working without measles vaccination",
+    "Bußgeld Masernschutzgesetz",
+    "penalty no measles proof",
+    "Geldbuße 2500 Masern Nachweis",
+    "73 ifsg masern"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ifsg/__73.html"
+  },
+  "vaccination_record_entry_required": {
+   "area": "health",
+   "law": "§ 22 Abs. 1 IfSG",
+   "title": "Every vaccination must be entered in your vaccination record, or you get a certificate if you lack it",
+   "summary": "Whoever is authorised to vaccinate must record each vaccination without delay in your vaccination record (Impfausweis). If you do not present the record, you are to be given a vaccination certificate (Impfbescheinigung) instead.",
+   "keywords": [
+    "forgot my vaccination booklet at doctor",
+    "Impfbescheinigung ohne Impfpass",
+    "vaccination certificate without vaccination card",
+    "Eintragung im Impfausweis Pflicht",
+    "22 abs 1 ifsg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ifsg/__22.html"
+  },
+  "vaccination_record_required_details": {
+   "area": "health",
+   "law": "§ 22 Abs. 2 Satz 1 IfSG",
+   "title": "What a valid vaccination entry must contain: date, vaccine, batch number, disease and confirmation",
+   "summary": "Each vaccination entry must state the date, the name and batch number of the vaccine, the disease vaccinated against, your name and date of birth, the name and address of the person responsible for the vaccination, and that person's written or qualified electronic confirmation.",
+   "keywords": [
+    "what must a vaccination certificate include",
+    "batch number stamp signature Impfpass",
+    "Chargenbezeichnung Impfeintrag",
+    "vaccination entry missing signature",
+    "22 abs 2 ifsg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ifsg/__22.html"
+  },
+  "vaccination_record_late_entry_reissue": {
+   "area": "health",
+   "law": "§ 22 Abs. 2 Satz 3 IfSG",
+   "title": "Lost vaccination booklet: earlier vaccinations can be re-entered if you show a record of them",
+   "summary": "If an earlier record of a vaccination is presented, any doctor or pharmacist can confirm a later (retroactive) entry of it in your vaccination record, and the health office (Gesundheitsamt) must confirm it if the record is presented to it.",
+   "keywords": [
+    "lost vaccination card get new one",
+    "Impfpass verloren Nachtragung",
+    "transfer foreign vaccinations into German Impfpass",
+    "re-enter old vaccinations",
+    "22 abs 2 satz 3 ifsg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ifsg/__22.html"
+  },
+  "vaccination_record_booster_dates_info": {
+   "area": "health",
+   "law": "§ 22 Abs. 4 IfSG",
+   "title": "Your vaccination record should tell you when follow-up and booster shots are due",
+   "summary": "The vaccination record must inform you about necessary follow-up and booster vaccinations, with suggested dates, so that you can get them in time.",
+   "keywords": [
+    "when is my booster due",
+    "Auffrischimpfung Termin Impfausweis",
+    "doctor tell me next vaccination date",
+    "Folgeimpfung Hinweis",
+    "22 abs 4 ifsg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ifsg/__22.html"
+  },
+  "pharmacy_vaccination_adults_only": {
+   "area": "health",
+   "law": "§ 20c Abs. 1 IfSG",
+   "title": "Adults can get certain (non-live) vaccines at a public pharmacy from a trained pharmacist",
+   "summary": "Pharmacists with the required medical training may give vaccinations with non-live vaccines to people aged 18 or older for the public pharmacy where they work. Which vaccines a pharmacist may give depends on the training completed.",
+   "keywords": [
+    "pharmacist vaccinate me",
+    "get vaccinated at a pharmacy",
+    "Impfen in der Apotheke",
+    "instead of a doctor vaccination pharmacy",
+    "20c ifsg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ifsg/__20c.html"
+  },
+  "healthcare_employer_may_ask_vaccination_status": {
+   "area": "health",
+   "law": "§ 23a IfSG",
+   "title": "Healthcare employers may process your vaccination and immunity status for hiring and deployment",
+   "summary": "Where needed to meet infection prevention duties in facilities such as hospitals and practices, an employer may process an employee's vaccination and serostatus data to decide on hiring or on how the person is deployed. This does not apply to diseases that can no longer be transmitted under guideline-based treatment.",
+   "keywords": [
+    "can a hospital employer ask vaccination status",
+    "Impfstatus Frage Bewerbung Klinik",
+    "serostatus data employee",
+    "Arbeitgeber Immunstatus verarbeiten Praxis",
+    "23a ifsg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ifsg/__23a.html"
+  },
+  "care_home_employer_vaccination_data": {
+   "area": "health",
+   "law": "§ 35 Abs. 2 IfSG",
+   "title": "Job in a care home or care service: the employer may process your vaccination and immunity status",
+   "summary": "Care facilities, facilities for people with disabilities and care services may process employees' vaccination and serostatus data where needed for their infection prevention duties, to decide on hiring or deployment. This does not apply to diseases that can no longer be transmitted under guideline-based treatment.",
+   "keywords": [
+    "nursing home collect my immunity status",
+    "Pflegeheim Impfstatus Arbeitgeber",
+    "care assistant job vaccination data",
+    "Aushilfe Altenheim Impfnachweis Daten",
+    "35 abs 2 ifsg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ifsg/__35.html"
+  },
+  "sick_staff_banned_school_kita": {
+   "area": "health",
+   "law": "§ 34 Abs. 1 Satz 1 IfSG",
+   "title": "Measles, chickenpox, mumps, scabies or lice: no work in contact with children at a school or daycare",
+   "summary": "Anyone who has or is suspected of having a listed disease (for example measles, mumps, rubella, chickenpox, whooping cough, scarlet fever, scabies, hepatitis A or E, infectious TB) or has head lice may not teach, care for, supervise or do any other work in community facilities such as daycares and schools where this involves contact with those cared for, until a doctor judges there is no longer a risk of spread.",
+   "keywords": [
+    "chickenpox can I still work at kindergarten",
+    "scabies teaching internship",
+    "Läuse Arbeitsverbot Kita",
+    "scarlet fever work at daycare",
+    "34 abs 1 ifsg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ifsg/__34.html"
+  },
+  "sick_pupils_banned_from_facility": {
+   "area": "health",
+   "law": "§ 34 Abs. 1 Satz 2 IfSG",
+   "title": "Pupil or child with a listed infection or lice: no entering the school or daycare until cleared",
+   "summary": "The ban also applies to those cared for in community facilities: with a listed disease, suspicion of it, or head lice, they may not enter the rooms, use the facility's installations or attend its events until a doctor judges there is no longer a risk of spread.",
+   "keywords": [
+    "pupil with scarlet fever school events",
+    "attend school events infection",
+    "Schüler Scharlach Schulbesuch verboten",
+    "Kind Läuse nicht in die Kita",
+    "34 abs 1 satz 2 ifsg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ifsg/__34.html"
+  },
+  "child_under_six_diarrhoea_stay_home": {
+   "area": "health",
+   "law": "§ 34 Abs. 1 Satz 3 IfSG",
+   "title": "Children under 6 with infectious stomach flu may not attend daycare",
+   "summary": "Children who have not yet turned six and have an infectious gastroenteritis, or are suspected of having it, may not enter the daycare or other community facility, use it or attend its events until a doctor judges there is no longer a risk of spread.",
+   "keywords": [
+    "my toddler has diarrhoea can they go to daycare",
+    "Kita Magen-Darm Kind unter 6",
+    "student parent child vomiting bug kita",
+    "Gastroenteritis Kindergarten Verbot",
+    "34 abs 1 satz 3 ifsg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ifsg/__34.html"
+  },
+  "household_illness_school_kita_ban": {
+   "area": "health",
+   "law": "§ 34 Abs. 3 IfSG",
+   "title": "Someone in your flat has measles or mumps: you may have to stay away from a school or daycare",
+   "summary": "The school and daycare ban also applies to people in whose shared household a doctor has found a case or suspected case of certain listed diseases, including measles, mumps, rubella, chickenpox, hepatitis A or E, meningococcal infection and infectious TB. It covers both work there and attendance by pupils and children.",
+   "keywords": [
+    "flatmate has measles can I work at kindergarten",
+    "roommate mumps internship school",
+    "Mitbewohner Masern Arbeit in Kita",
+    "household member illness daycare ban",
+    "34 abs 3 ifsg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ifsg/__34.html"
+  },
+  "tell_school_kita_about_infection": {
+   "area": "health",
+   "law": "§ 34 Abs. 5 Satz 1 IfSG",
+   "title": "Infectious disease or lice: you must tell the school or daycare where you work or attend right away",
+   "summary": "If a school or daycare ban under § 34 applies to you (illness, lice, carrier status or an affected household member), you must inform the facility's management without delay. For minors, the person with custody must do this.",
+   "keywords": [
+    "do I have to tell the kindergarten",
+    "have to tell the school that I have scabies",
+    "tell the kindergarten where I work",
+    "Mitteilungspflicht Kita Krankheit melden",
+    "34 abs 5 ifsg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ifsg/__34.html"
+  },
+  "teaching_staff_infection_briefing_two_years": {
+   "area": "health",
+   "law": "§ 34 Abs. 5a IfSG",
+   "title": "Regular work with children at a school or daycare: your employer must brief you on infection rules first",
+   "summary": "People who do teaching, care, supervision or other regular work in community facilities such as schools and daycares and have contact with those cared for must be instructed by their employer about the health bans and duties under § 34 before starting and at least every two years after that. A record is kept for three years.",
+   "keywords": [
+    "infection protection briefing new daycare job",
+    "Belehrung nach 34 IfSG Kita",
+    "school employee instruction every two years",
+    "Infektionsschutzbelehrung Lehrkraft Aushilfe",
+    "34 abs 5a ifsg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ifsg/__34.html"
+  },
+  "carrier_school_access_health_office_consent": {
+   "area": "health",
+   "law": "§ 34 Abs. 2 IfSG",
+   "title": "Carrier of salmonella typhi, shigella or EHEC: school access only with health office consent",
+   "summary": "People who excrete certain pathogens (cholera, toxin-forming corynebacteria, typhoid or paratyphoid salmonella, shigella or EHEC) may enter a community facility's rooms, use it and attend events only with the health office's consent and while observing the ordered protective measures.",
+   "keywords": [
+    "EHEC carrier attend school",
+    "Ausscheider Shigellen Schule Zustimmung Gesundheitsamt",
+    "still shedding bacteria but healthy daycare",
+    "typhoid carrier classes",
+    "34 abs 2 ifsg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ifsg/__34.html"
+  },
+  "school_kita_ban_exceptions": {
+   "area": "health",
+   "law": "§ 34 Abs. 7 IfSG",
+   "title": "Exceptions from a school or daycare infection ban are possible if spread can be prevented",
+   "summary": "The competent authority may, in agreement with the health office, allow exceptions from the ban on working in or attending a community facility if measures are or have been taken that can prevent transmission.",
+   "keywords": [
+    "exception to Kita attendance ban",
+    "Ausnahme Betretungsverbot Gemeinschaftseinrichtung",
+    "return early despite infection ban",
+    "permission health office lice scabies exception",
+    "34 abs 7 ifsg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ifsg/__34.html"
+  },
+  "kita_admission_vaccination_counselling_proof": {
+   "area": "health",
+   "law": "§ 34 Abs. 10a IfSG",
+   "title": "Enrolling your child in daycare: you must prove you had medical vaccination counselling",
+   "summary": "When a child is first admitted to a daycare, the parents or guardians must show in writing that they recently received medical advice about the child's complete, age-appropriate vaccination. If they do not, the daycare informs the health office, which can invite them to counselling. State law may be stricter.",
+   "keywords": [
+    "daycare vaccination counselling certificate",
+    "Impfberatung Nachweis Kita Anmeldung",
+    "student parent enrol child Kita vaccine advice",
+    "Kindergarten Aufnahme Impfberatung",
+    "34 abs 10a ifsg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ifsg/__34.html"
+  },
+  "fine_school_kita_health_duties": {
+   "area": "health",
+   "law": "§ 73 Abs. 1a Nr. 14, 16a, Abs. 2 IfSG",
+   "title": "Ignoring a school or daycare infection ban or not reporting your illness can cost up to 25,000 euros",
+   "summary": "Working in or attending a community facility despite a ban under § 34, or failing to give the required notice about the illness correctly and in time, is an administrative offence with a fine of up to 25,000 euros.",
+   "keywords": [
+    "fine for going to work at kita while sick",
+    "Bußgeld 34 IfSG Tätigkeit trotz Verbot",
+    "penalty not reporting contagious disease to daycare",
+    "Geldbuße Meldepflicht Gemeinschaftseinrichtung",
+    "73 ifsg 34"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ifsg/__73.html"
+  },
+  "food_job_banned_when_ill": {
+   "area": "health",
+   "law": "§ 42 Abs. 1 Satz 1 IfSG",
+   "title": "Stomach bug or hepatitis A: you may not handle high-risk food or work in a restaurant or canteen kitchen",
+   "summary": "Anyone ill or suspected ill with infectious gastroenteritis, salmonellosis, typhoid, paratyphoid, cholera, shigellosis or hepatitis A or E may not handle the listed high-risk foods in contact with them, or work in kitchens of restaurants and communal catering.",
+   "keywords": [
+    "diarrhoea can I work in restaurant kitchen",
+    "vomiting bug cafe shift food",
+    "Magen-Darm Küche Tätigkeitsverbot",
+    "hepatitis A gastronomy job ban",
+    "42 abs 1 ifsg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ifsg/__42.html"
+  },
+  "food_job_infected_wound_ban": {
+   "area": "health",
+   "law": "§ 42 Abs. 1 Satz 1 Nr. 2 IfSG",
+   "title": "Infected cut or skin disease that can contaminate food: no food handling or kitchen work",
+   "summary": "The food work ban also applies to people with infected wounds or skin diseases where pathogens could be transmitted through food. It covers handling the listed foods in contact with them and working in restaurant or canteen kitchens.",
+   "keywords": [
+    "infected cut on hand kitchen job",
+    "entzündete Wunde Küche arbeiten",
+    "skin infection food handler",
+    "Hautkrankheit Lebensmittel Tätigkeitsverbot",
+    "42 abs 1 nr 2 ifsg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ifsg/__42.html"
+  },
+  "food_job_pathogen_excretor_ban": {
+   "area": "health",
+   "law": "§ 42 Abs. 1 Satz 1 Nr. 3 IfSG",
+   "title": "Still excreting salmonella, shigella or EHEC without symptoms: food work stays banned",
+   "summary": "People who excrete shigella, salmonella, enterohaemorrhagic E. coli or cholera vibrios may not handle the listed foods in contact with them or work in restaurant and communal catering kitchens, even if they do not feel ill.",
+   "keywords": [
+    "salmonella carrier no symptoms work in bakery",
+    "Salmonellen Ausscheider Küche",
+    "stool test positive food job",
+    "EHEC excretor gastronomy",
+    "42 abs 1 nr 3 ifsg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ifsg/__42.html"
+  },
+  "food_categories_covered_by_health_rules": {
+   "area": "health",
+   "law": "§ 42 Abs. 2 IfSG",
+   "title": "Which foods trigger the health rules: meat, dairy, fish, egg products, ice cream, salads and more",
+   "summary": "The listed foods are meat and poultry and their products, milk and milk-based products, fish, crustaceans and molluscs and their products, egg products, infant and toddler food, ice cream and ice cream semi-finished products, baked goods with fillings or toppings not fully baked or heated through, delicatessen, raw and potato salads, marinades, mayonnaise and other emulsified sauces, nutritional yeast, and sprouts and seedlings eaten raw plus the seeds used to grow them.",
+   "keywords": [
+    "kinds of food infection protection food workers",
+    "which foods count for food handlers",
+    "welche Lebensmittel 42 IfSG",
+    "ice cream parlour meat dairy health rules",
+    "42 abs 2 ifsg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ifsg/__42.html"
+  },
+  "food_rules_dishes_and_equipment": {
+   "area": "health",
+   "law": "§ 42 Abs. 1 Satz 2 IfSG",
+   "title": "Washing dishes or cleaning kitchen equipment: the food health ban can apply to you too",
+   "summary": "The food work ban also applies to people who come into contact with equipment used for handling the listed foods or for kitchen catering work in a way that pathogens could be transferred to those foods.",
+   "keywords": [
+    "dishwasher job health certificate",
+    "Spülkraft Infektionsschutz",
+    "cleaning kitchen utensils while sick",
+    "Bedarfsgegenstände Küche Tätigkeitsverbot",
+    "42 abs 1 satz 2 ifsg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ifsg/__42.html"
+  },
+  "food_rules_not_private_household": {
+   "area": "health",
+   "law": "§ 42 Abs. 1 Satz 3 IfSG",
+   "title": "Cooking at home is not covered by the food workers' health bans",
+   "summary": "The food-related work bans of the Infection Protection Act do not apply to work in a private household.",
+   "keywords": [
+    "cooking for flatmates while sick law",
+    "private household food ban",
+    "privater Haushalt kochen IfSG",
+    "does food handler rule apply at home",
+    "42 abs 1 satz 3 ifsg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ifsg/__42.html"
+  },
+  "food_ban_exception_health_office": {
+   "area": "health",
+   "law": "§ 42 Abs. 4 IfSG",
+   "title": "The health office can make exceptions to a food work ban if transmission can be prevented",
+   "summary": "The Gesundheitsamt may allow exceptions from the food work bans if there are measures that can prevent transmission of the illness or pathogens.",
+   "keywords": [
+    "exception food handling ban salmonella",
+    "Ausnahme Tätigkeitsverbot Lebensmittel Gesundheitsamt",
+    "permission to keep working in kitchen as carrier",
+    "lift ban catering job",
+    "42 abs 4 ifsg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ifsg/__42.html"
+  },
+  "food_certificate_before_first_job": {
+   "area": "health",
+   "law": "§ 43 Abs. 1 Satz 1 IfSG",
+   "title": "First job with high-risk food or in a catering kitchen: you need a Gesundheitsamt instruction certificate",
+   "summary": "Before first working commercially in the food or kitchen activities of § 42, you need a certificate from the health office or a doctor it has commissioned showing you were instructed about the bans and duties and declared that you know of no reason for a ban. At the start the certificate may be no more than three months old.",
+   "keywords": [
+    "Gesundheitszeugnis cafe job",
+    "Belehrung Gesundheitsamt kitchen student",
+    "food handling certificate Germany waiter",
+    "rote Karte Gastronomie Nebenjob",
+    "43 abs 1 ifsg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ifsg/__43.html"
+  },
+  "food_certificate_refused_if_impediment": {
+   "area": "health",
+   "law": "§ 43 Abs. 1 Satz 2 IfSG",
+   "title": "Signs of an infection: the food certificate is only issued after a medical clearance",
+   "summary": "If there are indications that a person has a condition that bars food work under § 42 Abs. 1, the certificate may only be issued after a medical certificate shows that the obstacle does not or no longer exists.",
+   "keywords": [
+    "refuse to issue the food certificate",
+    "food certificate refused infection",
+    "Gesundheitsamt Bescheinigung verweigert Attest",
+    "Hinderungsgrund Belehrung ärztliches Zeugnis",
+    "43 abs 1 satz 2 ifsg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ifsg/__43.html"
+  },
+  "food_worker_must_report_illness_to_employer": {
+   "area": "health",
+   "law": "§ 43 Abs. 2 IfSG",
+   "title": "Kitchen or food job: tell your employer immediately if you catch an illness that bars food work",
+   "summary": "If a reason for a food work ban under § 42 Abs. 1 arises after you have started, you must inform your employer without delay. For people without full legal capacity, the person with custody has this duty.",
+   "keywords": [
+    "tell my restaurant boss diagnosed",
+    "diagnosed with salmonellosis tell boss",
+    "Mitteilungspflicht Arbeitgeber Lebensmittel Krankheit",
+    "gastro job illness notify manager",
+    "43 abs 2 ifsg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ifsg/__43.html"
+  },
+  "food_employer_instruction_every_two_years": {
+   "area": "health",
+   "law": "§ 43 Abs. 4 IfSG",
+   "title": "Food job: your employer must repeat the hygiene health instruction at start and every two years",
+   "summary": "Employers must instruct staff doing food or kitchen work covered by § 42 about the work bans and the duty to report, after they start and then every two years. Attendance is documented.",
+   "keywords": [
+    "how often hygiene instruction in restaurant",
+    "Folgebelehrung alle zwei Jahre",
+    "employer refresher food handler training",
+    "Arbeitgeber Belehrung Küche Dokumentation",
+    "43 abs 4 ifsg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ifsg/__43.html"
+  },
+  "food_employer_keeps_certificate_on_site": {
+   "area": "health",
+   "law": "§ 43 Abs. 5 IfSG",
+   "title": "Your food certificate and latest instruction record must be kept at your workplace",
+   "summary": "The employer must keep your certificate and the latest instruction record, have them available at the place of work and show them to the authority on request. For work at changing locations a certified copy is enough.",
+   "keywords": [
+    "boss keep my health certificate at the restaurant",
+    "certificate kept for inspections",
+    "Bescheinigung an der Betriebsstätte aufbewahren",
+    "employer keeps my Gesundheitszeugnis",
+    "43 abs 5 ifsg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ifsg/__43.html"
+  },
+  "food_rules_self_employed_and_minors": {
+   "area": "health",
+   "law": "§ 43 Abs. 6 IfSG",
+   "title": "Under-18 or self-employed in food work: who is responsible for the health declaration duties",
+   "summary": "For people without or with limited legal capacity, the person with custody is responsible for the health declaration and for reporting illness. The employer duties of § 43 also apply to self-employed people who do the food activities themselves.",
+   "keywords": [
+    "self-employed food stall health instruction",
+    "17 year old kitchen job parents declaration",
+    "Selbstständige Foodtruck Belehrung Pflicht",
+    "minderjährig Gesundheitszeugnis Eltern",
+    "43 abs 6 ifsg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ifsg/__43.html"
+  },
+  "food_employer_without_certificate_fine": {
+   "area": "health",
+   "law": "§ 73 Abs. 1a Nr. 20, Abs. 2 IfSG",
+   "title": "Employing someone in food work without the required certificate can cost the business up to 25,000 euros",
+   "summary": "Employing a person in the covered food activities without the certificate required by § 43 Abs. 1 is an administrative offence punishable by a fine of up to 25,000 euros.",
+   "keywords": [
+    "boss lets me work without Gesundheitszeugnis",
+    "employer fine no food certificate",
+    "Beschäftigung ohne Belehrung Bußgeld",
+    "restaurant penalty untrained staff",
+    "73 ifsg 43"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ifsg/__73.html"
+  },
+  "authority_protective_measures_stay_home": {
+   "area": "health",
+   "law": "§ 28 Abs. 1 Satz 1 IfSG",
+   "title": "Outbreak: authorities may order protective measures, such as staying home, only as far as needed",
+   "summary": "When sick people, suspected cases, contacts or carriers are found, the competent authority takes the necessary protective measures. It may require people to stay where they are or bar them from places, but only as far and as long as needed to stop the disease spreading.",
+   "keywords": [
+    "can authorities order me to stay at home outbreak",
+    "Schutzmaßnahmen Infektionsschutzgesetz Ausgang",
+    "dorm outbreak restrictions legal",
+    "Behörde darf Orte sperren Ansteckung",
+    "28 abs 1 ifsg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ifsg/__28.html"
+  },
+  "authority_can_restrict_events_close_facilities": {
+   "area": "health",
+   "law": "§ 28 Abs. 1 Satz 2 IfSG",
+   "title": "Authorities may ban events and close pools or schools to stop a disease spreading",
+   "summary": "Under the conditions for protective measures, the competent authority may restrict or ban events and other gatherings and close bathing facilities or community facilities such as daycares and schools, or parts of them.",
+   "keywords": [
+    "can they cancel our event because of disease outbreak",
+    "Veranstaltung verbieten Infektionsschutz",
+    "Schule Kita schließen Behörde",
+    "public pool closed infection order",
+    "28 abs 1 satz 2 ifsg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ifsg/__28.html"
+  },
+  "no_forced_medical_treatment_ifsg": {
+   "area": "health",
+   "law": "§ 28 Abs. 1 Satz 3 IfSG",
+   "title": "Infection protection measures cannot force you to undergo medical treatment",
+   "summary": "Under the Infection Protection Act's protective measures, the authority may not order medical treatment (Heilbehandlung). Other measures such as observation, examinations or isolation can still be ordered under their own rules.",
+   "keywords": [
+    "can I be forced to take treatment infectious disease",
+    "Heilbehandlung darf nicht angeordnet werden",
+    "forced medication quarantine Germany",
+    "Behandlungszwang Infektion",
+    "28 abs 1 satz 3 ifsg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ifsg/__28.html"
+  },
+  "unvaccinated_excluded_during_measles_outbreak": {
+   "area": "health",
+   "law": "§ 28 Abs. 2 IfSG",
+   "title": "Measles case at your school: unvaccinated people without immunity proof can be excluded",
+   "summary": "If a case or suspected case or contact of measles occurs in a community facility, the authority may impose the § 34 bans on people who can show neither vaccination as recommended by STIKO nor a medical certificate of immunity, until spread is no longer a concern.",
+   "keywords": [
+    "measles outbreak at school unvaccinated excluded",
+    "Masernausbruch Ungeimpfte Ausschluss Schule",
+    "sent home not vaccinated measles case",
+    "Betretungsverbot bei Masernfall",
+    "28 abs 2 ifsg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ifsg/__28.html"
+  },
+  "health_observation_duties": {
+   "area": "health",
+   "law": "§ 29 IfSG",
+   "title": "Placed under health observation: you must allow examinations and follow the health office",
+   "summary": "Sick people, suspected cases, contacts and carriers can be placed under observation. They must allow necessary examinations, follow the health office's orders, let its staff into the home, answer questions about their health and report a change of residence or of certain workplaces or facilities.",
+   "keywords": [
+    "under observation by health office",
+    "Beobachtung Gesundheitsamt Pflichten",
+    "contact person tuberculosis must I answer",
+    "health office home visit infectious contact",
+    "29 ifsg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ifsg/__29.html"
+  },
+  "isolation_at_home_or_hospital_order": {
+   "area": "health",
+   "law": "§ 30 Abs. 1 IfSG",
+   "title": "Isolation order: possible in hospital or another suitable way, mandatory for pneumonic plague and Ebola-type fevers",
+   "summary": "For pneumonic plague and contagious viral haemorrhagic fever, isolation in hospital or a suitable facility must be ordered. Other sick people, suspected cases, contacts and carriers may be isolated in a suitable hospital or in another suitable way; carriers only if they do not, cannot or would not follow other protective measures and thereby endanger others.",
+   "keywords": [
+    "quarantine order at home Germany",
+    "Absonderung Quarantäne Anordnung",
+    "can health office order isolation",
+    "häusliche Isolation Gesundheitsamt",
+    "30 abs 1 ifsg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ifsg/__30.html"
+  },
+  "forced_isolation_if_noncompliant": {
+   "area": "health",
+   "law": "§ 30 Abs. 2 IfSG",
+   "title": "Breaking a quarantine order can lead to compulsory isolation in a closed facility",
+   "summary": "If a person does not follow the isolation order, or their previous behaviour suggests they will not, they must be isolated compulsorily in a closed hospital or closed ward. Contacts and carriers may also be placed in another suitable closed facility. Court procedure rules for deprivation of liberty apply.",
+   "keywords": [
+    "what if I break quarantine",
+    "Quarantänebruch Zwangsabsonderung",
+    "locked ward for ignoring isolation",
+    "geschlossene Einrichtung Absonderung",
+    "30 abs 2 ifsg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ifsg/__30.html"
+  },
+  "professional_work_ban_order": {
+   "area": "health",
+   "law": "§ 31 IfSG",
+   "title": "The authority can bar sick people, contacts and carriers from doing certain jobs",
+   "summary": "The competent authority may wholly or partly prohibit sick people, suspected cases, contacts and carriers of pathogens from carrying out certain professional activities. This can also apply to other people carrying pathogens if they could spread infection in the specific case.",
+   "keywords": [
+    "authority forbids me to work because of infection",
+    "berufliches Tätigkeitsverbot Infektion Behörde",
+    "contact person banned from job",
+    "Ansteckungsverdächtige Arbeitsverbot",
+    "31 ifsg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ifsg/__31.html"
+  },
+  "compensation_lost_pay_work_ban_quarantine": {
+   "area": "health",
+   "law": "§ 56 Abs. 1 Satz 1 und 2 IfSG",
+   "title": "Official quarantine or work ban costs you pay: you can get compensation for lost earnings",
+   "summary": "People who lose earnings because of a work ban under the Infection Protection Act as carriers, contacts, suspected cases or other pathogen carriers, or because they are isolated by order, can receive compensation in money. It is excluded in some cases, for example if a recommended vaccination would have avoided the measure.",
+   "keywords": [
+    "lost pay isolation do I get compensation",
+    "lost pay health office put me in isolation",
+    "Verdienstausfall Quarantäne Entschädigung Werkstudent",
+    "Entschädigung Tätigkeitsverbot Lohn",
+    "56 abs 1 ifsg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ifsg/__56.html"
+  },
+  "no_compensation_if_vaccination_or_trip_avoidable": {
+   "area": "health",
+   "law": "§ 56 Abs. 1 Satz 4 und 5 IfSG",
+   "title": "No quarantine pay compensation if a recommended vaccine or skipping a risky trip would have avoided it",
+   "summary": "There is no compensation if the ban or isolation could have been avoided by a required or publicly recommended vaccination, or by not making an avoidable journey to an area already classed as a risk area at departure. A trip is avoidable unless there were compelling reasons that could not be postponed.",
+   "keywords": [
+    "holiday in risk area quarantine no pay",
+    "unvaccinated quarantine compensation refused",
+    "vermeidbare Reise Risikogebiet Entschädigung ausgeschlossen",
+    "Impfung hätte Quarantäne verhindert",
+    "56 abs 1 satz 4 ifsg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ifsg/__56.html"
+  },
+  "quarantine_compensation_amount_six_weeks": {
+   "area": "health",
+   "law": "§ 56 Abs. 2 Satz 2 und 3 IfSG",
+   "title": "Quarantine compensation: full lost pay for six weeks, then 67 percent up to 2,016 euros a month",
+   "summary": "Compensation is based on lost earnings: the full amount for the first six weeks, and from the seventh week 67 percent of the lost earnings, at most 2,016 euros for a full month.",
+   "keywords": [
+    "how much is quarantine compensation",
+    "Höhe Verdienstausfallentschädigung sechs Wochen",
+    "67 percent after week six isolation",
+    "2016 euro Entschädigung IfSG",
+    "56 abs 2 ifsg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ifsg/__56.html"
+  },
+  "employer_pays_quarantine_compensation": {
+   "area": "health",
+   "law": "§ 56 Abs. 5 IfSG",
+   "title": "Employees get quarantine compensation from the employer for up to six weeks",
+   "summary": "For employees, the employer pays out the compensation for up to six weeks during the employment and can claim it back from the authority. Others, and periods after that, are paid by the competent authority on application.",
+   "keywords": [
+    "does my employer pay during quarantine",
+    "Arbeitgeber zahlt Entschädigung Absonderung",
+    "who do I apply to for isolation pay",
+    "Auszahlung Entschädigung sechs Wochen Arbeitgeber",
+    "56 abs 5 ifsg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ifsg/__56.html"
+  },
+  "quarantine_compensation_two_year_deadline": {
+   "area": "health",
+   "law": "§ 56 Abs. 11 IfSG",
+   "title": "Claim quarantine or work ban compensation within two years",
+   "summary": "Applications under § 56 Abs. 5 must be filed with the competent authority within two years. For a work ban the period runs from when the prohibited work was stopped; for isolation it runs from the end of the isolation. Proof of earnings is required, for example an employer certificate, or a tax office certificate for the self-employed.",
+   "keywords": [
+    "deadline to apply quarantine compensation",
+    "Antragsfrist Entschädigung IfSG zwei Jahre",
+    "freelancer student apply isolation loss",
+    "Frist Verdienstausfall Antrag Absonderung",
+    "56 abs 11 ifsg",
+    "long after my isolation"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ifsg/__56.html"
+  },
+  "self_employed_quarantine_operating_costs": {
+   "area": "health",
+   "law": "§ 56 Abs. 4 IfSG",
+   "title": "Self-employed and in quarantine: help with uncovered running business expenses",
+   "summary": "Self-employed people whose business or practice is paused during a measure covered by § 56 can, on application, be paid a reasonable amount for ongoing operating expenses that are not covered. If their livelihood is at risk, additional expenses can also be paid to a reasonable extent.",
+   "keywords": [
+    "freelancer quarantine business running expenses",
+    "Selbstständige Betriebsausgaben Quarantäne erstattet",
+    "side business isolation",
+    "Existenzgefährdung Entschädigung IfSG",
+    "56 abs 4 ifsg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ifsg/__56.html"
+  },
+  "social_insurance_continues_during_compensation": {
+   "area": "health",
+   "law": "§ 57 Abs. 1 und 2 IfSG",
+   "title": "Receiving quarantine compensation: your compulsory social insurance continues",
+   "summary": "For people entitled to compensation under § 56 Abs. 1, compulsory pension insurance continues. For those compensated because they were isolated (§ 56 Abs. 1 Satz 2), compulsory health, long-term care and unemployment insurance also continue under § 57 Abs. 2; that rule does not cover people compensated for a work ban.",
+   "keywords": [
+    "am I still health insured during quarantine",
+    "Sozialversicherung bei Quarantäne Entschädigung",
+    "pension contributions during isolation pay",
+    "Versicherungspflicht besteht fort Absonderung",
+    "57 ifsg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ifsg/__57.html"
+  },
+  "quarantine_during_holiday_days_returned": {
+   "area": "health",
+   "law": "§ 59 Abs. 1 IfSG",
+   "title": "Ordered into isolation during your holiday: those days don't count against annual leave",
+   "summary": "If an employee is isolated under § 30 (including under an ordinance) during their holiday, the days of isolation are not counted against annual leave.",
+   "keywords": [
+    "quarantine during vacation get days back",
+    "Quarantäne im Urlaub Urlaubstage",
+    "isolation order on annual leave",
+    "Absonderung nicht auf Jahresurlaub angerechnet",
+    "59 abs 1 ifsg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ifsg/__59.html"
+  },
+  "free_std_tb_counselling_health_office": {
+   "area": "health",
+   "law": "§ 19 Abs. 1 Satz 1 IfSG",
+   "title": "The health office must offer counselling and testing for sexually transmitted diseases and TB",
+   "summary": "For sexually transmitted diseases and tuberculosis, the Gesundheitsamt must offer counselling and examination itself or ensure it together with other medical bodies. In individual cases this can include outpatient treatment to stop the disease spreading.",
+   "keywords": [
+    "STD test at Gesundheitsamt",
+    "sexually transmitted disease testing student",
+    "Tuberkulose Beratung Gesundheitsamt",
+    "Geschlechtskrankheiten Test Gesundheitsamt",
+    "19 abs 1 ifsg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ifsg/__19.html"
+  },
+  "anonymous_std_counselling": {
+   "area": "health",
+   "law": "§ 19 Abs. 1 Satz 5 IfSG",
+   "title": "STD counselling and testing at the health office can be used anonymously",
+   "summary": "The health office's services for sexually transmitted diseases may be used anonymously, as long as this does not jeopardise claims to have another payer, such as a health insurer, pay for them.",
+   "keywords": [
+    "anonymous HIV STD test Germany",
+    "anonyme Beratung Geschlechtskrankheiten",
+    "test without giving my name",
+    "anonymer Test Gesundheitsamt",
+    "19 abs 1 satz 5 ifsg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ifsg/__19.html"
+  },
+  "health_office_summons_examination": {
+   "area": "health",
+   "law": "§ 25 Abs. 3 IfSG",
+   "title": "Infection investigation: the health office can summon you for tests; further invasive ones need consent",
+   "summary": "In an infection investigation the health office may summon sick people, suspected cases, contacts and carriers and require them to allow examinations and sampling, such as external examinations, X-rays, tuberculin tests, blood draws and skin or mucosal swabs. Invasive procedures going beyond these, and procedures needing anaesthesia, require the person's consent.",
+   "keywords": [
+    "summoned by the health office",
+    "TB skin test and X-ray summons",
+    "Vorladung Gesundheitsamt Untersuchung",
+    "Abstrich Röntgen Anordnung Gesundheitsamt",
+    "25 abs 3 ifsg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ifsg/__25.html"
+  },
+  "infection_measures_appeal_no_suspension": {
+   "area": "health",
+   "law": "§ 16 Abs. 8 IfSG",
+   "title": "Objection against a general infection-prevention measure does not stop it from applying",
+   "summary": "Objections (Widerspruch) and court actions to annul measures the authority takes under § 16 Abs. 1 to 3 to avert infection dangers have no suspensive effect.",
+   "keywords": [
+    "appeal health authority hygiene order flat",
+    "Widerspruch Anordnung 16 IfSG",
+    "does objection stop infection control order",
+    "aufschiebende Wirkung Maßnahmen Gesundheitsbehörde",
+    "16 abs 8 ifsg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ifsg/__16.html"
+  },
+  "asylum_seeker_work_permit_after_three_months_outside_reception": {
+   "area": "international",
+   "law": "§ 61 Abs. 2, Abs. 1 Satz 2-5 AsylG",
+   "title": "Asylum seeker not in a reception centre: when work can or must be permitted",
+   "summary": "Outside the duty to live in a reception facility, an asylum seeker who has stayed lawfully with a Gestattung for three months may be permitted to work if the Federal Employment Agency consents or no consent is needed; earlier tolerated or lawful stays count. Permission must be given once three months have passed since the asylum application was registered, if the procedure is not finally decided and the consent condition is met (six months in certain cases involving another EU state; further exclusions apply). Nationals of a safe country of origin who applied after 31 August 2015 may not be permitted to work during the procedure.",
+   "keywords": [
+    "asylum seeker allowed to work after three months",
+    "Aufenthaltsgestattung Arbeitserlaubnis",
+    "can I take a job during my asylum procedure",
+    "Beschäftigungserlaubnis Asylbewerber",
+    "61 abs 2 asylg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/asylvfg_1992/__61.html"
+  },
+  "asylum_seeker_reception_centre_work_ban_and_three_month_right": {
+   "area": "international",
+   "law": "§ 61 Abs. 1 Satz 1-3 AsylG",
+   "title": "Living in a reception centre during asylum: no work at first, permission due after three months",
+   "summary": "While you must live in a reception facility you may not work. Work must be permitted once three months have passed since the asylum application was registered, if the procedure is not finally decided and the Employment Agency consents or no consent is needed. The period is six months in certain cases involving another EU state. Further exclusions apply.",
+   "keywords": [
+    "work while living in reception centre",
+    "Arbeitsverbot Aufnahmeeinrichtung",
+    "Erstaufnahmeeinrichtung arbeiten Asyl",
+    "job ban refugee camp Germany",
+    "61 abs 1 asylg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/asylvfg_1992/__61.html"
+  },
+  "safe_country_of_origin_asylum_seeker_no_work": {
+   "area": "international",
+   "law": "§ 61 Abs. 2 Satz 4 AsylG",
+   "title": "Asylum seekers from a safe country of origin may not be permitted to work",
+   "summary": "A person from a safe country of origin who applied for asylum after 31 August 2015 may not be permitted to take up employment during the asylum procedure.",
+   "keywords": [
+    "safe country of origin work ban",
+    "sicherer Herkunftsstaat Arbeitsverbot",
+    "Westbalkan asylum applicant employment",
+    "asylum from safe country job",
+    "61 abs 2 satz 4 asylg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/asylvfg_1992/__61.html"
+  },
+  "duldung_six_months_work_permission_should_be_granted": {
+   "area": "international",
+   "law": "§ 61 Abs. 1 Satz 6-8 AsylG",
+   "title": "Duldung holder in a reception centre: work should be permitted after six months",
+   "summary": "For someone who must still live in a reception facility and has held a Duldung for at least six months, work should be permitted, unless concrete removal measures are imminent. The period drops to three months if identity is shown by a valid recognised passport or passport substitute, or if the conditions of § 60c Abs. 1 Satz 1 Nr. 2 AufenthG (training) are met. The work bans for tolerated persons in § 60a Abs. 6 AufenthG still apply, for example after identity deception or for certain rejected applicants from safe countries of origin.",
+   "keywords": [
+    "tolerated stay in reception centre work after six months",
+    "Duldung Aufnahmeeinrichtung Arbeitserlaubnis",
+    "geduldet Ankerzentrum arbeiten",
+    "rejected asylum seeker in camp job",
+    "61 abs 1 satz 6 asylg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/asylvfg_1992/__61.html"
+  },
+  "ausbildungsduldung_who_gets_it": {
+   "area": "international",
+   "law": "§ 60c Abs. 1 AufenthG",
+   "title": "Rejected asylum seeker in vocational training: an Ausbildungsduldung must be granted if the conditions are met",
+   "summary": "A Duldung for training must be granted if you started a qualified vocational training (or certain assistant training in a shortage occupation) as an asylum seeker and want to continue after rejection, or if you hold a Duldung and start such training. It may be refused in cases of obvious abuse, and exclusion grounds apply.",
+   "keywords": [
+    "Ausbildungsduldung Voraussetzungen",
+    "asylum rejected but doing an apprenticeship",
+    "stay for vocational training with Duldung",
+    "3+2 Regelung Ausbildung",
+    "60c abs 1 aufenthg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/aufenthg_2004/__60c.html"
+  },
+  "ausbildungsduldung_three_months_prior_duldung": {
+   "area": "international",
+   "law": "§ 60c Abs. 2 Nr. 2 und 5 AufenthG",
+   "title": "Starting training while already on Duldung: you need three months of Duldung first",
+   "summary": "If you start the training while already tolerated (not during an asylum procedure), the Ausbildungsduldung is not granted unless you have held a Duldung for at least three months when you apply. It is also excluded if concrete removal measures are imminent at that time.",
+   "keywords": [
+    "only got my Duldung recently",
+    "applying for the Ausbildungsduldung recently tolerated",
+    "Ausbildungsduldung Vorduldungszeit",
+    "Wartezeit Ausbildungsduldung",
+    "60c abs 2 aufenthg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/aufenthg_2004/__60c.html"
+  },
+  "ausbildungsduldung_identity_six_months_after_entry": {
+   "area": "international",
+   "law": "§ 60c Abs. 2 Nr. 3, Abs. 7 AufenthG",
+   "title": "Ausbildungsduldung: identity must normally be clarified within six months of entry",
+   "summary": "If you entered after 31 December 2019, your identity must be clarified within the first six months after entry. The deadline is met if you took all necessary and reasonable steps in time and identification only succeeds later through no fault of yours. The Ausbildungsduldung can also be granted at discretion despite unclarified identity if you have taken all necessary and reasonable steps to clarify it.",
+   "keywords": [
+    "Identitätsklärung Ausbildungsduldung Frist",
+    "identity clarified for the Ausbildungsduldung",
+    "no passport apprenticeship Duldung",
+    "Identität klären sechs Monate Einreise",
+    "60c abs 2 nr 3 aufenthg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/aufenthg_2004/__60c.html"
+  },
+  "ausbildungsduldung_apply_seven_months_before_start": {
+   "area": "international",
+   "law": "§ 60c Abs. 3 AufenthG",
+   "title": "Ausbildungsduldung: apply at the earliest seven months before the training starts",
+   "summary": "The application can be made at the earliest seven months before training begins, and the training Duldung for already tolerated people is issued at the earliest six months before. The training contract must be registered or registration applied for (or, for school-based training, concluded or approved). The Duldung lasts for the training period in the contract.",
+   "keywords": [
+    "when to apply for Ausbildungsduldung",
+    "Ausbildungsduldung Antrag sieben Monate vorher",
+    "training contract registration Duldung",
+    "Duldung duration of apprenticeship",
+    "60c abs 3 aufenthg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/aufenthg_2004/__60c.html"
+  },
+  "ausbildungsduldung_training_broken_off_six_months_search": {
+   "area": "international",
+   "law": "§ 60c Abs. 4, 6 Satz 1 AufenthG",
+   "title": "Apprenticeship ended early: one six-month Duldung to find a new training place",
+   "summary": "The Ausbildungsduldung expires if the training ends early or is broken off. You then get, once, a Duldung for six months to look for another training place.",
+   "keywords": [
+    "apprenticeship terminated Duldung what now",
+    "Ausbildung abgebrochen Duldung neuer Ausbildungsplatz",
+    "lost my training place tolerated stay",
+    "Ausbildungsduldung erlischt",
+    "60c abs 6 aufenthg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/aufenthg_2004/__60c.html"
+  },
+  "ausbildungsduldung_job_search_after_completion": {
+   "area": "international",
+   "law": "§ 60c Abs. 6 Satz 2-3 AufenthG",
+   "title": "Finished training but not taken on: the Duldung is extended six months for job search",
+   "summary": "If you complete the training successfully and the training company does not keep you on, the Duldung is extended by six months to look for a job matching your qualification. This job-search Duldung cannot be extended further for that purpose.",
+   "keywords": [
+    "not taken over after apprenticeship Duldung",
+    "Ausbildung fertig nicht übernommen geduldet",
+    "six months job search after training toleration",
+    "Duldung Arbeitsplatzsuche Qualifikation",
+    "60c abs 6 satz 2 aufenthg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/aufenthg_2004/__60c.html"
+  },
+  "ausbildungsduldung_employer_reports_early_end": {
+   "area": "international",
+   "law": "§ 60c Abs. 5 AufenthG",
+   "title": "If your training ends early, the training provider must tell the immigration office",
+   "summary": "When a training under an Ausbildungsduldung ends early or is broken off, the training institution must notify the Ausländerbehörde without delay, as a rule within two weeks, stating the facts, the date and your name and nationality.",
+   "keywords": [
+    "employer report apprenticeship end Ausländerbehörde",
+    "Ausbildungsbetrieb Mitteilungspflicht Abbruch",
+    "two weeks notification training ended",
+    "does my company inform immigration office",
+    "60c abs 5 aufenthg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/aufenthg_2004/__60c.html"
+  },
+  "training_residence_permit_16g_for_tolerated": {
+   "area": "international",
+   "law": "§ 16g Abs. 1-3 AufenthG",
+   "title": "Tolerated or rejected asylum seeker in training: there is also a residence permit (§ 16g)",
+   "summary": "If you started qualifying training as an asylum seeker and continue after rejection, or hold a Duldung and start such training, a residence permit for the training must be granted when the further conditions are met, including identity deadlines and, for tolerated people, three months of prior Duldung. It runs for the contract duration.",
+   "keywords": [
+    "residence permit for apprentices with Duldung",
+    "real residence permit not just toleration",
+    "Aufenthaltserlaubnis Berufsausbildung für Geduldete",
+    "16g permit apprenticeship",
+    "16g aufenthg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/aufenthg_2004/__16g.html"
+  },
+  "training_permit_16g_side_job_20_hours": {
+   "area": "international",
+   "law": "§ 16g Abs. 3a AufenthG",
+   "title": "With the § 16g training permit you may also work up to 20 hours a week in a side job",
+   "summary": "During training, the residence permit under § 16g entitles you to work outside the training for up to 20 hours per week.",
+   "keywords": [
+    "side job during apprenticeship 16g",
+    "Nebenjob 20 Stunden Ausbildung Aufenthaltserlaubnis",
+    "second job alongside training permit",
+    "16g Nebentätigkeit",
+    "16g abs 3a aufenthg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/aufenthg_2004/__16g.html"
+  },
+  "training_permit_16g_two_year_work_permit_after": {
+   "area": "international",
+   "law": "§ 16g Abs. 8 AufenthG",
+   "title": "After finishing § 16g training: a two-year permit for a job in your qualification",
+   "summary": "After successfully completing the training, a residence permit for two years is issued for employment matching the qualification, if the Employment Agency agrees and the conditions of § 19d Abs. 1 Nr. 2, 3, 6 and 7 are met. After two years of such work it allows any employment.",
+   "keywords": [
+    "completing training under 16g",
+    "16g Anschlussaufenthaltserlaubnis Beschäftigung",
+    "permit after successfully completing training 16g",
+    "two year qualified employment permit for tolerated apprentices",
+    "16g abs 8 aufenthg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/aufenthg_2004/__16g.html"
+  },
+  "aufenthaltsgestattung_right_to_stay_during_asylum": {
+   "area": "international",
+   "law": "§ 55 Abs. 1 AsylG",
+   "title": "During the asylum procedure you are allowed to stay in Germany (Aufenthaltsgestattung)",
+   "summary": "An asylum applicant may stay in Germany to carry out the asylum procedure and has a right to remain. This applies as long as the conditions of the EU Asylum Procedure Regulation (EU) 2024/1348 for remaining are met and none of its exceptions applies.",
+   "keywords": [
+    "right to remain while asylum is pending",
+    "what is Aufenthaltsgestattung",
+    "allowed to stay during asylum procedure",
+    "Bleiberecht während Asylverfahren",
+    "55 abs 1 asylg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/asylvfg_1992/__55.html"
+  },
+  "asylum_application_ends_short_permits_keeps_long_one": {
+   "area": "international",
+   "law": "§ 55 Abs. 2 AsylG",
+   "title": "Applying for asylum ends visa-free stay and short permits, but a longer permit's extension survives",
+   "summary": "Filing an asylum application ends a visa exemption, a residence title valid for up to six months in total and the effects of a pending permit application. If you held a residence permit of more than six months and applied to extend it, § 81 Abs. 4 AufenthG still applies.",
+   "keywords": [
+    "asylum application effect on visa",
+    "student visa then asylum claim",
+    "lose residence permit by applying for asylum",
+    "Asylantrag Aufenthaltstitel erlischt",
+    "55 abs 2 asylg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/asylvfg_1992/__55.html"
+  },
+  "gestattung_time_counts_only_if_protection_granted": {
+   "area": "international",
+   "law": "§ 55 Abs. 3 AsylG",
+   "title": "Time spent in the asylum procedure counts for residence periods only if protection is granted",
+   "summary": "Where a right or benefit depends on how long you have stayed in Germany, the time with an Aufenthaltsgestattung counts only if you are recognised as entitled to asylum or are granted international protection.",
+   "keywords": [
+    "waited with a Gestattung count",
+    "Gestattung Aufenthaltszeit anrechnen",
+    "asylum procedure time count length of residence",
+    "Anrechnung Asylverfahren Aufenthaltsdauer",
+    "55 abs 3 asylg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/asylvfg_1992/__55.html"
+  },
+  "asylum_seeker_leave_area_permission_for_university": {
+   "area": "international",
+   "law": "§ 58 Abs. 1 Satz 3 AsylG",
+   "title": "Asylum seeker studying outside the permitted area: permission to leave it is usually granted",
+   "summary": "If you no longer have to live in a reception facility, permission to leave your restricted area is as a rule granted for studying at a recognised university, school attendance, in-company training or further training, or for taking up a permitted job.",
+   "keywords": [
+    "university outside the area of my Aufenthaltsgestattung",
+    "Gestattung study in another city",
+    "räumliche Beschränkung Studium Erlaubnis",
+    "Aufenthaltsbereich verlassen Uni",
+    "58 abs 1 asylg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/asylvfg_1992/__58.html"
+  },
+  "asylum_seeker_appointments_authority_court_no_permission": {
+   "area": "international",
+   "law": "§ 58 Abs. 3 AsylG",
+   "title": "No permission needed to leave your area for required court or authority appointments",
+   "summary": "Outside a reception facility, you do not need permission to leave the restricted area for appointments with authorities and courts where you have to appear in person.",
+   "keywords": [
+    "travel to court hearing asylum seeker",
+    "Behördentermin ohne Erlaubnis verlassen",
+    "required appointment outside restricted area",
+    "Residenzpflicht Gerichtstermin",
+    "58 abs 3 asylg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/asylvfg_1992/__58.html"
+  },
+  "asylum_seeker_leave_area_lawyer_unhcr": {
+   "area": "international",
+   "law": "§ 58 Abs. 2 AsylG",
+   "title": "Visiting a lawyer or refugee counselling outside your area should be permitted",
+   "summary": "Permission to leave the restricted area should be granted for appointments with legal representatives, the UN High Commissioner for Refugees and organisations that support refugees.",
+   "keywords": [
+    "see a lawyer outside restricted area",
+    "UNHCR appointment permission to travel",
+    "refugee counselling in another city Gestattung",
+    "Verlassenserlaubnis Anwaltstermin",
+    "58 abs 2 asylg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/asylvfg_1992/__58.html"
+  },
+  "reception_centre_leave_area_bamf_compelling_reasons": {
+   "area": "international",
+   "law": "§ 57 Abs. 1 AsylG",
+   "title": "Living in a reception centre: leaving the area temporarily generally needs BAMF permission",
+   "summary": "While you must live in a reception facility, the Federal Office (BAMF) may allow you to leave the area of your Gestattung temporarily for well-founded urgent and serious family reasons, necessary medical treatment or other compelling reasons. Permission for appointments with legal representatives, UNHCR and refugee support organisations should be given without delay. No permission is needed for appointments with authorities and courts where you must appear in person, but you must notify the reception facility and the BAMF.",
+   "keywords": [
+    "leave reception centre area family emergency",
+    "Aufnahmeeinrichtung Bereich verlassen Erlaubnis Bundesamt",
+    "visit sick relative while in refugee camp",
+    "BAMF travel permission",
+    "57 abs 1 asylg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/asylvfg_1992/__57.html"
+  },
+  "humanitarian_permit_asylum_and_refugee_must_be_granted": {
+   "area": "international",
+   "law": "§ 25 Abs. 1-2 AufenthG",
+   "title": "Recognised as refugee or entitled to asylum or subsidiary protection: a residence permit must be issued",
+   "summary": "A residence permit must be granted to people recognised as entitled to asylum, as refugees or as beneficiaries of subsidiary protection, unless an expulsion under the conditions of § 53 Abs. 3a applies. Until the permit is issued, the stay counts as permitted.",
+   "keywords": [
+    "residence permit after BAMF recognition",
+    "subsidiary protection Aufenthaltserlaubnis",
+    "anerkannter Flüchtling Aufenthaltstitel",
+    "stay while waiting for refugee permit",
+    "25 abs 2 aufenthg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/aufenthg_2004/__25.html"
+  },
+  "deportation_ban_permit_25_abs_3": {
+   "area": "international",
+   "law": "§ 25 Abs. 3 AufenthG",
+   "title": "Deportation ban under § 60 (5) or (7): a residence permit should be granted",
+   "summary": "If a deportation ban under § 60 Abs. 5 or 7 applies, a residence permit should be granted. It is excluded if leaving for another country is possible and reasonable, if duties to cooperate were repeatedly or grossly breached, or for serious crimes or security reasons.",
+   "keywords": [
+    "Abschiebungsverbot Aufenthaltserlaubnis",
+    "permit after national ban on deportation",
+    "60 Abs 5 7 humanitarian permit",
+    "BAMF found deportation ban only",
+    "25 abs 3 aufenthg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/aufenthg_2004/__25.html"
+  },
+  "urgent_personal_reasons_temporary_permit_25_abs_4": {
+   "area": "international",
+   "law": "§ 25 Abs. 4 AufenthG",
+   "title": "Short extra stay for urgent personal reasons: a temporary permit is possible",
+   "summary": "Someone who is not under an enforceable obligation to leave may be given a temporary residence permit while urgent humanitarian or personal reasons or significant public interests require a further stay. It does not by itself allow work, though work can be permitted.",
+   "keywords": [
+    "vorübergehender Aufenthalt dringende persönliche Gründe",
+    "stay a few more months urgent personal reason",
+    "temporary humanitarian permit finish school year",
+    "Verlängerung außergewöhnliche Härte",
+    "25 abs 4 aufenthg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/aufenthg_2004/__25.html"
+  },
+  "departure_impossible_permit_18_months_duldung": {
+   "area": "international",
+   "law": "§ 25 Abs. 5 AufenthG",
+   "title": "Long-term Duldung: after 18 months a permit should be granted if you cannot leave through no fault",
+   "summary": "A person who is enforceably obliged to leave may get a residence permit if departure is legally or factually impossible and the obstacle is not expected to end soon. It should be granted once deportation has been suspended for 18 months. It is only possible if you are not at fault for being unable to leave; fault includes false statements, deception about identity or nationality, or refusing reasonable steps to remove the obstacle.",
+   "keywords": [
+    "tolerated for more than 18 months",
+    "can't leave residence permit",
+    "Aufenthaltserlaubnis nach 18 Monaten",
+    "Ausreise unmöglich unverschuldet",
+    "25 abs 5 aufenthg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/aufenthg_2004/__25.html"
+  },
+  "trafficking_victim_witness_permit_25_abs_4a": {
+   "area": "international",
+   "law": "§ 25 Abs. 4a AufenthG",
+   "title": "Victim of trafficking or forced labour willing to testify: a residence permit should be granted",
+   "summary": "A victim of offences under §§ 232 to 233a StGB should get a permit, even if obliged to leave, if the prosecutor or criminal court considers their presence appropriate for the criminal case because the facts would be harder to establish without their statements, they have broken off contact with the accused and are willing to testify as a witness.",
+   "keywords": [
+    "human trafficking victim residence permit",
+    "Menschenhandel Opfer Aufenthaltserlaubnis Zeuge",
+    "forced labour victim can stay",
+    "exploitation witness permit",
+    "25 abs 4a aufenthg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/aufenthg_2004/__25.html"
+  },
+  "illegal_employment_victim_permit_unpaid_wages": {
+   "area": "international",
+   "law": "§ 25 Abs. 4b AufenthG",
+   "title": "Exploited in illegal work and owed wages: a temporary permit is possible for the case",
+   "summary": "Victims of certain offences under the Act against Undeclared Work or the Temporary Agency Work Act may get a temporary permit, even if obliged to leave, if the prosecutor or criminal court considers their presence appropriate because the facts would be harder to establish without their statements and they are willing to testify. It can be extended if the employer has not fully paid the wages owed and claiming them from abroad would be especially hard.",
+   "keywords": [
+    "illegal employment victim permit",
+    "Schwarzarbeit Opfer Aufenthaltserlaubnis ausstehender Lohn",
+    "employer owes me wages can I stay",
+    "exploited foreign worker witness",
+    "25 abs 4b aufenthg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/aufenthg_2004/__25.html"
+  },
+  "gestattung_limited_to_district_of_reception_centre": {
+   "area": "international",
+   "law": "§§ 56, 59a Abs. 1 AsylG",
+   "title": "Asylum seeker's Gestattung is at first limited to one immigration office district",
+   "summary": "The Aufenthaltsgestattung is limited to the district of the foreigners authority where the responsible reception facility is located, or, if you are obliged to live in another authority's district, to that district. This restriction ends after three months of uninterrupted permitted, tolerated or Gestattung stay, but not while you are still obliged to live in the reception facility. It can be ordered again in certain cases (§ 59b AsylG).",
+   "keywords": [
+    "which area is my Aufenthaltsgestattung restricted to",
+    "Aufenthaltsgestattung restricted to district",
+    "Residenzpflicht Gestattung",
+    "räumliche Beschränkung Aufenthaltsgestattung Bezirk",
+    "56 asylg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/asylvfg_1992/__56.html"
+  },
+  "asylum_restriction_can_be_reimposed_offence_or_removal": {
+   "area": "international",
+   "law": "§ 59b Abs. 1 AsylG",
+   "title": "A travel restriction can be ordered again, e.g. after a criminal conviction or before removal",
+   "summary": "The foreigners authority may order a geographic restriction of the Gestattung if you were finally convicted of an offence (other than foreigner-only offences), facts suggest a drugs law violation, concrete removal measures are imminent, or you pose a considerable danger to security or others.",
+   "keywords": [
+    "restrict me to my district again",
+    "restriction after conviction while asylum case runs",
+    "Anordnung räumliche Beschränkung Straftat",
+    "residence area restriction reimposed",
+    "59b asylg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/asylvfg_1992/__59b.html"
+  },
+  "asylum_residence_requirement_if_not_self_supporting": {
+   "area": "international",
+   "law": "§ 60 Abs. 1 AsylG",
+   "title": "Asylum seeker without own income: you must live at the place you were allocated to",
+   "summary": "If you no longer have to live in a reception facility but cannot support yourself, you must take your habitual residence at the place named in the allocation decision (Wohnsitzauflage). You may still leave that place temporarily without permission.",
+   "keywords": [
+    "Wohnsitzauflage Asylbewerber Lebensunterhalt",
+    "move to another city during asylum without income",
+    "allocated town residence condition",
+    "Zuweisung Wohnort Asyl",
+    "60 abs 1 asylg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/asylvfg_1992/__60.html"
+  },
+  "gestattung_certificate_with_photo": {
+   "area": "international",
+   "law": "§ 63 Abs. 1-3 AsylG",
+   "title": "You get a certificate with photo proving your Aufenthaltsgestattung",
+   "summary": "Asylum applicants without a residence title receive a certificate of their Aufenthaltsgestattung with personal details and a photo, when applying or as soon as possible after. The BAMF issues it while you must live in a reception facility and in certain other cases; otherwise the foreigners authority does, and you must then apply to that authority for the certificate within three days of filing your asylum application. It should be withdrawn once the permission ends.",
+   "keywords": [
+    "Bescheinigung über die Aufenthaltsgestattung",
+    "Gestattung certificate with my photo",
+    "asylum seeker ID card",
+    "who issues my Gestattung document",
+    "63 asylg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/asylvfg_1992/__63.html"
+  },
+  "temporary_protection_permit_24_for_admitted": {
+   "area": "international",
+   "law": "§ 24 Abs. 1-2 AufenthG",
+   "title": "Temporary protection: a residence permit under § 24 for the duration of EU protection",
+   "summary": "If the EU Council has granted temporary protection under Directive 2001/55/EC and you have declared willingness to be admitted, you receive a residence permit for the duration of that protection. It is refused if the exclusion conditions of § 60 Abs. 8 are met.",
+   "keywords": [
+    "temporary protection residence permit Germany",
+    "vorübergehender Schutz Aufenthaltserlaubnis",
+    "Ukraine war refugee permit 24",
+    "EU mass influx directive permit",
+    "24 aufenthg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/aufenthg_2004/__24.html"
+  },
+  "temporary_protection_must_live_where_assigned": {
+   "area": "international",
+   "law": "§ 24 Abs. 4-5 AufenthG",
+   "title": "Temporary protection (§ 24): you must live in the place you were assigned to",
+   "summary": "People with temporary protection have no right to stay in a particular state or place and must take up residence where they were assigned. There is no objection procedure against an assignment decision, and a court action has no suspensive effect. The assignment decision lapses once the § 24 permit is issued; the residence rule of § 12a AufenthG (generally three years in the assigned federal state, with exceptions such as study or training) then applies.",
+   "keywords": [
+    "Zuweisungsentscheidung 24 Wohnort",
+    "temporary protection move to another state",
+    "Ukrainian student assigned town",
+    "Verteilung vorübergehender Schutz Wohnsitz",
+    "24 abs 5 aufenthg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/aufenthg_2004/__24.html"
+  },
+  "well_integrated_young_people_permit_25a_conditions": {
+   "area": "international",
+   "law": "§ 25a Abs. 1 AufenthG",
+   "title": "Well-integrated tolerated young people under 27: a residence permit should be granted",
+   "summary": "A young person with 12 months of Duldung (or a § 104c permit) should get a permit if they have lived in Germany without interruption for three years, have as a rule three years of successful school attendance or a school or vocational qualification, apply before turning 27, are expected to integrate and there are no concrete signs they reject the free democratic basic order. It is refused if deportation is suspended because of their own false statements or deception about identity or nationality.",
+   "keywords": [
+    "gut integrierte Jugendliche Aufenthaltserlaubnis",
+    "young tolerated person permit under 27",
+    "25a school three years Duldung",
+    "permit for young adults who grew up with Duldung",
+    "25a abs 1 aufenthg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/aufenthg_2004/__25a.html"
+  },
+  "youth_permit_25a_benefits_during_studies_no_bar": {
+   "area": "international",
+   "law": "§ 25a Abs. 1 Satz 2-3 AufenthG",
+   "title": "§ 25a: receiving benefits while at school, in training or studying does not block the permit",
+   "summary": "While you are in school, vocational training or university, drawing public benefits for your living costs does not exclude the § 25a permit. It is refused if deportation is suspended because of your own false statements or deception about identity or nationality.",
+   "keywords": [
+    "25a Leistungsbezug Studium unschädlich",
+    "public benefits while studying youth integration permit",
+    "BAföG or benefits and 25a",
+    "false identity excludes 25a",
+    "25a abs 1 satz 2 aufenthg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/aufenthg_2004/__25a.html"
+  },
+  "youth_permit_25a_family_members": {
+   "area": "international",
+   "law": "§ 25a Abs. 2 AufenthG",
+   "title": "§ 25a permit holder: parents, spouse and children may get permits under conditions",
+   "summary": "Parents of a minor holding a § 25a permit may get one if deportation is not hindered by their false statements, deception or lack of cooperation and they support themselves through work. A spouse or partner living with the holder should get one under the same conditions; the holder's unmarried minor children living with them should get one. These family permits are excluded after a conviction for an intentional crime committed in Germany (fines up to 50 day-rates, or 90 for foreigner-only offences, are disregarded).",
+   "keywords": [
+    "parents of well integrated child permit",
+    "25a family members Aufenthaltserlaubnis",
+    "my child has 25a can I stay",
+    "Eltern minderjähriger 25a",
+    "25a abs 2 aufenthg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/aufenthg_2004/__25a.html"
+  },
+  "duldung_deportation_suspended_when_impossible": {
+   "area": "international",
+   "law": "§ 60a Abs. 2 AufenthG",
+   "title": "Duldung: deportation must be suspended while it is legally or factually impossible",
+   "summary": "Deportation must be suspended as long as it is impossible for factual or legal reasons and no residence permit is granted. A Duldung may also be granted if urgent humanitarian or personal reasons or significant public interests require your temporary further presence.",
+   "keywords": [
+    "grounds for a Duldung",
+    "someone cannot be deported",
+    "Duldungsgründe Abschiebung unmöglich",
+    "when do you get tolerated status",
+    "60a abs 2 aufenthg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/aufenthg_2004/__60a.html"
+  },
+  "duldung_does_not_end_duty_to_leave_certificate": {
+   "area": "international",
+   "law": "§ 60a Abs. 3-4 AufenthG",
+   "title": "A Duldung is not a residence permit: the duty to leave remains, and you get a certificate",
+   "summary": "Suspension of deportation does not remove the obligation to leave the country. The tolerated person receives a written certificate of the suspension.",
+   "keywords": [
+    "is Duldung a residence permit",
+    "do I still have to leave",
+    "Ausreisepflicht bleibt bestehen",
+    "Bescheinigung Aussetzung der Abschiebung",
+    "60a abs 3 aufenthg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/aufenthg_2004/__60a.html"
+  },
+  "health_reasons_against_deportation_need_qualified_certificate": {
+   "area": "international",
+   "law": "§ 60a Abs. 2c-2d AufenthG",
+   "title": "Illness against deportation: submit a qualified medical certificate without delay",
+   "summary": "The law presumes that health reasons do not stand in the way of deportation. An illness must be shown by a qualified medical certificate (among other things diagnosis, severity, method and expected consequences), submitted without delay; otherwise it may be disregarded, subject to narrow exceptions.",
+   "keywords": [
+    "seriously ill considered against deportation",
+    "qualifizierte ärztliche Bescheinigung Abschiebung",
+    "health reasons deportation medical certificate",
+    "Attest Abschiebungshindernis",
+    "60a abs 2c aufenthg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/aufenthg_2004/__60a.html"
+  },
+  "deportation_announcement_families_children_under_12": {
+   "area": "international",
+   "law": "§ 60a Abs. 5a AufenthG",
+   "title": "Long Duldung with a child under 12: deportation must be announced a month in advance",
+   "summary": "If someone with children under 12 has had deportation suspended for more than a year, a deportation after revocation must be announced at least one month beforehand. This does not apply if the person caused the obstacle by deception or false statements or did not cooperate.",
+   "keywords": [
+    "Abschiebungsankündigung Kinder unter 12",
+    "one month notice before deportation family",
+    "Duldung longer than one year announcement",
+    "advance warning deportation with young child",
+    "60a abs 5a aufenthg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/aufenthg_2004/__60a.html"
+  },
+  "duldung_work_permission_banned_cases": {
+   "area": "international",
+   "law": "§ 60a Abs. 6 AufenthG",
+   "title": "With a Duldung, work is not allowed in some cases, e.g. identity deception or safe-country rejection",
+   "summary": "A tolerated person may not be permitted to work if they came to Germany to get asylum seeker benefits, if they are responsible for deportation not being possible (e.g. identity deception), or if they are from a safe country of origin and an asylum application filed after 31 August 2015 was rejected or, as a rule, withdrawn.",
+   "keywords": [
+    "banned from working altogether",
+    "Arbeitsverbot für Geduldete Gründe",
+    "employment ban tolerated person",
+    "safe country rejected asylum no work",
+    "60a abs 6 aufenthg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/aufenthg_2004/__60a.html"
+  },
+  "tolerated_restricted_to_land_lifted_for_study": {
+   "area": "international",
+   "law": "§ 61 Abs. 1 AufenthG",
+   "title": "Tolerated and restricted to one federal state: the restriction can be lifted for studying",
+   "summary": "The stay of a person who is enforceably obliged to leave is restricted to the federal state. Exceptions can be made if needed for school, company-based training or further training, or study at a state or state-recognised university, for certain work permission, or to keep a family together. The restriction generally ends after three months of uninterrupted permitted, tolerated or Gestattung stay, but can be ordered again in certain cases.",
+   "keywords": [
+    "Duldung study in another Bundesland",
+    "räumliche Beschränkung Land aufheben Studium",
+    "tolerated student university in other state",
+    "geduldet anderes Bundesland Ausbildung",
+    "61 abs 1 aufenthg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/aufenthg_2004/__61.html"
+  },
+  "tolerated_area_restriction_ends_after_three_months": {
+   "area": "international",
+   "law": "§ 61 Abs. 1b-1c AufenthG",
+   "title": "The area restriction for tolerated people ends after three months of stay, with exceptions",
+   "summary": "The geographic restriction expires after three months of uninterrupted permitted, tolerated or Gestattung stay. It can still be ordered again after a final criminal conviction (other than foreigner-only offences), on facts suggesting a drugs offence or when removal measures are imminent. A restriction to the immigration office district should be ordered if you caused the obstacle to deportation through false statements or identity deception, or did not cooperate in removing it.",
+   "keywords": [
+    "Duldung Residenzpflicht endet",
+    "travel within Germany tolerated after three months stay",
+    "räumliche Beschränkung erlischt Geduldete",
+    "can a geduldet person travel to other states",
+    "61 abs 1b aufenthg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/aufenthg_2004/__61.html"
+  },
+  "tolerated_wohnsitzauflage_without_secured_livelihood": {
+   "area": "international",
+   "law": "§ 61 Abs. 1d AufenthG",
+   "title": "Duldung without own income: you must keep living at the assigned place",
+   "summary": "A person obliged to leave whose livelihood is not secured must live at a specific place, unless ordered otherwise where they lived when deportation was suspended. The authority can change this, for example for family reasons. Temporary absence is allowed without permission.",
+   "keywords": [
+    "Wohnsitzauflage Duldung umziehen",
+    "tolerated person move to another town without income",
+    "change Wohnsitzauflage family reasons",
+    "Lebensunterhalt nicht gesichert Geduldete Wohnort",
+    "61 abs 1d aufenthg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/aufenthg_2004/__61.html"
+  },
+  "qualified_tolerated_permit_19d_after_degree_or_training": {
+   "area": "international",
+   "law": "§ 19d Abs. 1 AufenthG",
+   "title": "Tolerated with a German degree or training: a work residence permit should be granted",
+   "summary": "A tolerated person should get a permit for a job matching the qualification if they completed qualified training or a university degree in Germany (or meet set alternatives) and have sufficient housing and German, did not deceive or obstruct the authorities, have no extremist ties and no relevant conviction.",
+   "keywords": [
+    "Aufenthaltserlaubnis für qualifizierte Geduldete",
+    "graduated with Duldung work permit",
+    "19d degree tolerated job",
+    "Duldung Hochschulabschluss Arbeit Aufenthaltstitel",
+    "19d abs 1 aufenthg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/aufenthg_2004/__19d.html"
+  },
+  "19d_permit_any_job_after_two_years": {
+   "area": "international",
+   "law": "§ 19d Abs. 2 AufenthG",
+   "title": "§ 19d permit: after two years in a matching job you may take any job",
+   "summary": "Once a holder of the permit for qualified tolerated persons has worked for two years in a job matching the qualification, the permit entitles them to any employment.",
+   "keywords": [
+    "free to work outside my qualification 19d",
+    "19d change to any job",
+    "19d Beschäftigung jeder Art",
+    "switch field with 19d permit",
+    "19d abs 2 aufenthg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/aufenthg_2004/__19d.html"
+  },
+  "sustained_integration_permit_25b_six_years": {
+   "area": "international",
+   "law": "§ 25b Abs. 1 AufenthG",
+   "title": "Long-tolerated and well integrated: a permit should be possible after six years (four with a child)",
+   "summary": "A tolerated person (or § 104c permit holder) should be granted a permit for sustained integration, as a rule after six years of continuous stay (four with a minor unmarried child at home), with A2 spoken German, basic civic knowledge and commitment to the democratic order, a livelihood mainly from work or a positive outlook, and school attendance of school-age children. It is refused for ongoing obstruction of removal (false statements, identity deception, non-cooperation) or certain serious grounds for expulsion. Livelihood and German requirements are waived if illness, disability or age prevent meeting them.",
+   "keywords": [
+    "25b nachhaltige Integration",
+    "get the 25b permit",
+    "how many years tolerated for 25b",
+    "well integrated long term tolerated adults",
+    "25b abs 1 aufenthg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/aufenthg_2004/__25b.html"
+  },
+  "25b_students_temporary_benefits_harmless": {
+   "area": "international",
+   "law": "§ 25b Abs. 1 Satz 3 Nr. 1 AufenthG",
+   "title": "§ 25b: temporarily drawing benefits while a university student or apprentice is usually harmless",
+   "summary": "For the sustained-integration permit, temporarily receiving social benefits is generally not harmful for students at state or state-recognised universities and for trainees in recognised vocations or state-funded pre-vocational programmes.",
+   "keywords": [
+    "25b Studierende Sozialleistungen unschädlich",
+    "25b permit while university student on benefits",
+    "integration permit apprentice needs top up",
+    "vorübergehender Sozialleistungsbezug 25b",
+    "25b abs 1 satz 3 aufenthg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/aufenthg_2004/__25b.html"
+  },
+  "refugee_permit_validity_three_years": {
+   "area": "international",
+   "law": "§ 26 Abs. 1 AufenthG",
+   "title": "How long refugee permits run: three years for refugees, at least one for a deportation ban",
+   "summary": "Permits for people entitled to asylum, recognised refugees and subsidiary protection beneficiaries under § 25 Abs. 1 and 2 are issued for three years. A permit under § 25 Abs. 3 (deportation ban) is issued for at least one year.",
+   "keywords": [
+    "how long is refugee residence permit valid",
+    "Gültigkeit Aufenthaltserlaubnis Flüchtling drei Jahre",
+    "subsidiary protection permit duration",
+    "25 Abs 3 permit one year validity",
+    "26 abs 1 aufenthg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/aufenthg_2004/__26.html"
+  },
+  "refugee_settlement_permit_after_five_or_three_years": {
+   "area": "international",
+   "law": "§ 26 Abs. 3 AufenthG",
+   "title": "Recognised refugees: settlement permit after five years, or three with stronger integration",
+   "summary": "Holders of a permit as asylum entitled or recognised refugee (not subsidiary protection) must get a settlement permit after five years, counting the asylum procedure, if they have sufficient German, their livelihood is predominantly secured, further conditions are met and the BAMF has not reported grounds to end the status. They must get it after three years if they have a command of German (a higher level), their livelihood is largely secured (a higher bar) and the other conditions are met.",
+   "keywords": [
+    "Niederlassungserlaubnis Flüchtlinge 3 Jahre 5 Jahre",
+    "refugee permanent residence after three years",
+    "settlement permit recognised refugee",
+    "asylum time counts for permanent residency",
+    "26 abs 3 aufenthg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/aufenthg_2004/__26.html"
+  },
+  "wohnsitzregelung_protected_persons_three_years": {
+   "area": "international",
+   "law": "§ 12a Abs. 1 AufenthG",
+   "title": "Recognised refugees must usually live in the assigned federal state for three years",
+   "summary": "People with international protection, or first permits under §§ 22, 23, 24 Abs. 1 or 25 Abs. 3, must in principle live for three years in the federal state they were assigned to, counted from recognition or the permit. Exceptions apply, for example for study, vocational training or a qualifying job, and the obligation can be lifted on application, for example for a study place or to avoid hardship.",
+   "keywords": [
+    "Wohnsitzregelung anerkannte Flüchtlinge drei Jahre",
+    "refugee must stay in same Bundesland",
+    "can a recognised refugee move states",
+    "Wohnsitzauflage nach Anerkennung",
+    "12a abs 1 aufenthg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/aufenthg_2004/__12a.html"
+  },
+  "wohnsitzregelung_exception_study_training_job": {
+   "area": "international",
+   "law": "§ 12a Abs. 1 Satz 2 AufenthG",
+   "title": "Residence rule exceptions: study, vocational training, a qualifying job or certain courses",
+   "summary": "The three-year residence obligation does not apply if you, your spouse or registered partner or an unmarried minor child in the household take up or are in study or vocational training, have a social-insurance job of at least 15 hours a week meeting a minimum income, or attend certain integration, language or qualification courses that cannot otherwise proceed without delay. If the reason ends within three months, the obligation continues in the federal state you moved to.",
+   "keywords": [
+    "study place in another state Wohnsitzregelung",
+    "Wohnsitzregelung Ausnahme Studium",
+    "does the Wohnsitzregelung still bind me",
+    "15 hours job residence obligation exception",
+    "12a abs 1 satz 2 aufenthg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/aufenthg_2004/__12a.html"
   }
  },
  "free_help": {
