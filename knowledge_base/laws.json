@@ -22672,7 +22672,8 @@
     "hidden fees package holiday",
     "versteckte kosten reisebuchung",
     "extra costs not disclosed before booking",
-    "651d abs 2 bgb"
+    "651d abs 2 bgb",
+    "operator wants an extra"
    ],
    "source": "https://www.gesetze-im-internet.de/bgb/__651d.html"
   },
@@ -22841,7 +22842,8 @@
     "how much can I reduce internet fee",
     "reduction proportional to speed deviation",
     "entgelt herabsetzen internet langsam",
-    "57 abs 4 satz 2 tkg"
+    "57 abs 4 satz 2 tkg",
+    "much can i cut"
    ],
    "source": "https://www.gesetze-im-internet.de/tkg_2021/__57.html"
   },
@@ -28302,7 +28304,8 @@
     "jobanzeige agg",
     "11 agg",
     "gender neutral job ad germany",
-    "junge dynamische mitarbeiter stellenanzeige"
+    "junge dynamische mitarbeiter stellenanzeige",
+    "job ad says only"
    ],
    "source": "https://www.gesetze-im-internet.de/agg/__11.html"
   },
@@ -52977,7 +52980,8 @@
     "erstuntersuchung jugendliche",
     "ärztliche bescheinigung ausbildung minderjährig",
     "doctor certificate 17 year old apprentice",
-    "32 jarbschg"
+    "32 jarbschg",
+    "i'm 17 and about"
    ],
    "source": "https://www.gesetze-im-internet.de/jarbschg/BJNR009650976.html"
   },
@@ -54144,6 +54148,2934 @@
     "3 abs 3 bkatv erhöhung"
    ],
    "source": "https://www.gesetze-im-internet.de/bkatv_2013/__3.html"
+  },
+  "elterngeld_work_limit_32_hours_students_count_as_not_full_time": {
+   "area": "money",
+   "law": "§ 1 Abs. 1 Nr. 4, Abs. 6 BEEG",
+   "title": "Elterngeld: you may work up to 32 hours a week, and vocational training does not count as full-time",
+   "summary": "Elterngeld requires that you do not work full-time. That is the case if your average weekly working time does not exceed 32 hours in the month, if you are in vocational training, or if you are a qualified childminder.",
+   "keywords": [
+    "elterngeld 32 stunden woche",
+    "how many hours can I work while getting elterngeld",
+    "elterngeld während ausbildung",
+    "elterngeld working part time limit",
+    "1 abs 6 beeg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/beeg/__1.html"
+  },
+  "elterngeld_income_limit_175000_no_entitlement": {
+   "area": "money",
+   "law": "§ 1 Abs. 8 BEEG",
+   "title": "No Elterngeld if taxable income before the birth was above 175,000 euro",
+   "summary": "Elterngeld is excluded if your taxable income in the last completed tax assessment year before the birth was more than 175,000 euro. If a second person also qualifies, for example the other parent in your household, the limit of 175,000 euro applies to both incomes together.",
+   "keywords": [
+    "elterngeld einkommensgrenze 175000",
+    "elterngeld income limit",
+    "too much income for elterngeld",
+    "zu versteuerndes einkommen elterngeld",
+    "1 abs 8 beeg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/beeg/__1.html"
+  },
+  "elterngeld_foreigners_need_work_permitting_residence_title": {
+   "area": "money",
+   "law": "§ 1 Abs. 7 BEEG",
+   "title": "Elterngeld for non-EU parents depends on the type of residence permit",
+   "summary": "Foreigners without EU free-movement rights get Elterngeld only with certain titles, such as a settlement permit, EU Blue Card or a residence permit that allows work for at least six months. With a study permit (§ 16b AufenthG) you qualify only if you are employed, on parental leave or receiving SGB III benefits.",
+   "keywords": [
+    "elterngeld aufenthaltserlaubnis studium",
+    "elterngeld international student visa",
+    "elterngeld for non eu foreigners",
+    "elterngeld residence permit 16b",
+    "1 abs 7 beeg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/beeg/__1.html"
+  },
+  "elterngeld_child_to_be_adopted_or_paternity_pending": {
+   "area": "money",
+   "law": "§ 1 Abs. 3 BEEG",
+   "title": "Elterngeld can be paid even before paternity is legally established or an adoption is finished",
+   "summary": "You do not need to be the legal parent yet in some cases: Elterngeld is also possible for a child taken into your household for adoption, for your spouse's child, or for your own child while your paternity acknowledgment is not yet effective or the paternity case is still pending.",
+   "keywords": [
+    "elterngeld vaterschaft noch nicht anerkannt",
+    "elterngeld before paternity is recognised",
+    "elterngeld stiefkind",
+    "elterngeld adoption",
+    "1 abs 3 beeg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/beeg/__1.html"
+  },
+  "elterngeld_sliding_rate_low_income_up_to_100_percent": {
+   "area": "money",
+   "law": "§ 2 Abs. 2 BEEG",
+   "title": "Elterngeld rate: low earners get more than 67 percent, up to 100 percent",
+   "summary": "If your income before the birth was under 1,000 euro a month, the Elterngeld rate rises from 67 percent by 0.1 points for every 2 euro below 1,000 euro, up to 100 percent. Above 1,200 euro the rate falls by 0.1 points per 2 euro, down to 65 percent.",
+   "keywords": [
+    "elterngeld low income higher percentage",
+    "elterngeld minijob prozent",
+    "elterngeld ersatzrate geringverdiener",
+    "elterngeld werkstudent how much percent",
+    "2 abs 2 beeg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/beeg/__2.html"
+  },
+  "elterngeld_reduced_earnings_part_time_difference_cap_2770": {
+   "area": "money",
+   "law": "§ 2 Abs. 3 BEEG",
+   "title": "Elterngeld while working part-time: paid on the earnings you lose, previous income capped at 2,770 euro",
+   "summary": "In months where you earn less than before the birth, Elterngeld is calculated on the difference between the earlier and the current income, using your percentage rate. For this calculation the income from before the birth counts only up to 2,770 euro a month.",
+   "keywords": [
+    "elterngeld teilzeit berechnung differenz",
+    "elterngeld with part time income",
+    "2770 euro elterngeld",
+    "elterngeld how is side job counted after birth",
+    "2 abs 3 beeg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/beeg/__2.html"
+  },
+  "elterngeld_sibling_bonus_10_percent_at_least_75": {
+   "area": "money",
+   "law": "§ 2a Abs. 1 BEEG",
+   "title": "Elterngeld sibling bonus: 10 percent more, at least 75 euro",
+   "summary": "You get a sibling bonus of 10 percent of your Elterngeld, at least 75 euro, if you live with two children under 3 or with three or more children under 6. It ends at the end of the month in which these conditions are no longer met.",
+   "keywords": [
+    "geschwisterbonus elterngeld",
+    "elterngeld sibling bonus",
+    "elterngeld second child bonus",
+    "two year old second baby elterngeld",
+    "2a abs 1 beeg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/beeg/BJNR274810006.html"
+  },
+  "elterngeld_twins_300_euro_supplement": {
+   "area": "money",
+   "law": "§ 2a Abs. 4 BEEG, § 1 Abs. 1 BEEG",
+   "title": "Twins: one Elterngeld entitlement, plus 300 euro for each additional baby",
+   "summary": "A multiple birth gives only one Elterngeld entitlement, not one per baby. It is increased by 300 euro for the second and every further child, and this can be combined with the sibling bonus.",
+   "keywords": [
+    "elterngeld zwillinge mehrlingszuschlag",
+    "elterngeld for twins",
+    "elterngeld multiple birth supplement",
+    "elterngeld triplets",
+    "2a abs 4 beeg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/beeg/BJNR274810006.html"
+  },
+  "elterngeld_plus_max_half_of_basis_monthly": {
+   "area": "money",
+   "law": "§ 4a Abs. 2 BEEG",
+   "title": "ElterngeldPlus: at most half the monthly Basiselterngeld you would get without income",
+   "summary": "ElterngeldPlus is calculated like Elterngeld but per month is limited to half of the Basiselterngeld you would get with no income after the birth. The 300 euro minimum, the minimum sibling bonus and the multiple-birth supplement are also halved. You can take two ElterngeldPlus months instead of one Basiselterngeld month.",
+   "keywords": [
+    "elterngeldplus höhe halbiert",
+    "elterngeld plus how much",
+    "elterngeld plus vs basis",
+    "elterngeld plus minimum 150",
+    "4a abs 2 beeg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/beeg/BJNR274810006.html"
+  },
+  "elterngeld_partner_months_two_extra_if_income_reduced": {
+   "area": "money",
+   "law": "§ 4 Abs. 3, 4 BEEG",
+   "title": "Elterngeld: parents share 12 months, plus 2 partner months if one earns less for two months",
+   "summary": "Parents together get 12 months of Basiselterngeld, and two more if one parent's employment income is reduced in two months. As a rule one parent can take at most 12 months of Basiselterngeld (exceptions apply, for example for single parents and premature births), and you can only claim if you take at least two months.",
+   "keywords": [
+    "partnermonate elterngeld",
+    "elterngeld 12 plus 2 months",
+    "how to split elterngeld between parents",
+    "vätermonate elterngeld",
+    "4 abs 3 beeg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/beeg/__4.html"
+  },
+  "elterngeld_both_parents_basis_same_time_limit": {
+   "area": "money",
+   "law": "§ 4 Abs. 6 BEEG",
+   "title": "Both parents can usually take Basiselterngeld at the same time in only one month",
+   "summary": "Both parents can draw Basiselterngeld simultaneously in only one of the child's first twelve months. Exceptions apply to multiple and premature births, children with a disability and children who trigger the sibling bonus. A parent on ElterngeldPlus can receive it alongside the other parent's Elterngeld.",
+   "keywords": [
+    "elterngeld gleichzeitig beide eltern",
+    "both parents elterngeld at the same time",
+    "parallel elterngeld bezug",
+    "basiselterngeld simultaneous",
+    "4 abs 6 beeg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/beeg/__4.html"
+  },
+  "elterngeld_premature_birth_extra_months": {
+   "area": "money",
+   "law": "§ 4 Abs. 5 BEEG",
+   "title": "Premature birth: one to four more months of Basiselterngeld",
+   "summary": "If your child is born at least 6 weeks before the due date, parents together get 13 months of Basiselterngeld instead of 12. At 8 weeks early it is 14, at 12 weeks 15, and at 16 weeks 16 months. The due date is taken from the doctor's or midwife's certificate.",
+   "keywords": [
+    "elterngeld frühgeburt zusatzmonate",
+    "elterngeld premature baby",
+    "baby born early more elterngeld",
+    "frühchen elterngeld",
+    "4 abs 5 beeg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/beeg/__4.html"
+  },
+  "elterngeld_partnership_bonus_24_to_32_hours": {
+   "area": "money",
+   "law": "§ 4b BEEG",
+   "title": "Partnership bonus: additional ElterngeldPlus months if both parents work 24 to 32 hours",
+   "summary": "If both parents work 24 to 32 hours a week on average in the same months, each can get up to four extra months of ElterngeldPlus. The bonus must be taken for at least two months, by both at the same time and in consecutive months.",
+   "keywords": [
+    "partnerschaftsbonus elterngeld",
+    "elterngeld partnership bonus",
+    "both part time more elterngeld months",
+    "24 bis 32 stunden elterngeld",
+    "4b beeg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/beeg/BJNR274810006.html"
+  },
+  "elterngeld_single_parent_gets_partner_months_alone": {
+   "area": "money",
+   "law": "§ 4c Abs. 1 BEEG",
+   "title": "Single parents can take the two partner months themselves",
+   "summary": "A parent can take the partner months alone if their income is reduced for two months and they qualify for the single-parent tax relief (§ 24b EStG) with the other parent not living with them or the child. The same applies if care by the other parent is impossible, for example due to serious illness, or would endanger the child.",
+   "keywords": [
+    "alleinerziehend elterngeld 14 monate",
+    "single parent elterngeld 14 months",
+    "elterngeld allein partnermonate",
+    "elterngeld monate alleinerziehende",
+    "4c beeg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/beeg/BJNR274810006.html"
+  },
+  "elterngeld_apply_in_writing_backdated_only_three_months": {
+   "area": "money",
+   "law": "§ 7 Abs. 1 BEEG",
+   "title": "Apply for Elterngeld early: it is backdated for only three months",
+   "summary": "Elterngeld has to be applied for in writing. It is paid retroactively only for the last three life months of the child before the start of the life month in which your application arrives.",
+   "keywords": [
+    "elterngeld antrag rückwirkend",
+    "elterngeld backdated",
+    "elterngeld application backdated",
+    "elterngeld frist antrag",
+    "7 abs 1 beeg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/beeg/BJNR274810006.html"
+  },
+  "kinderzuschlag_basic_conditions_child_under_25_in_household": {
+   "area": "money",
+   "law": "§ 6a Abs. 1 BKGG",
+   "title": "Kinderzuschlag: additional child benefit for low-income parents, for unmarried children under 25 at home",
+   "summary": "Parents can get Kinderzuschlag for unmarried children under 25 living in their household if they are entitled to Kindergeld for them, have at least the minimum income, and with Kinderzuschlag (and any Wohngeld) are not in need of basic income support. A limited exception applies if the household is short by at most 100 euro and further conditions are met.",
+   "keywords": [
+    "kinderzuschlag voraussetzungen",
+    "kinderzuschlag who can get it",
+    "child supplement low income parents",
+    "kiz anspruch",
+    "6a abs 1 bkgg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bkgg_1996/__6a.html"
+  },
+  "kinderzuschlag_minimum_income_900_couples_600_single": {
+   "area": "money",
+   "law": "§ 6a Abs. 1 Nr. 2 BKGG",
+   "title": "Kinderzuschlag needs a minimum income: 900 euro, or 600 euro for single parents",
+   "summary": "To get Kinderzuschlag your income, not counting Wohngeld, Kindergeld and Kinderzuschlag, must be at least 900 euro a month, or 600 euro if you are a single parent. The income is counted before the usual SGB II deductions.",
+   "keywords": [
+    "kinderzuschlag mindesteinkommen",
+    "kinderzuschlag minimum income",
+    "kinderzuschlag 900 600 euro",
+    "how much do I need to earn for kinderzuschlag single parent",
+    "6a abs 1 nr 2 bkgg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bkgg_1996/__6a.html"
+  },
+  "kinderzuschlag_still_possible_if_short_by_up_to_100_euro": {
+   "area": "money",
+   "law": "§ 6a Abs. 1a BKGG",
+   "title": "Kinderzuschlag is possible even if you are still up to 100 euro short of covering your needs",
+   "summary": "You can get Kinderzuschlag although your household would still be in need, if the gap is at most 100 euro, the deductions for your earned income are at least 100 euro, and nobody in the household gets or has applied for SGB II or SGB XII benefits.",
+   "keywords": [
+    "kinderzuschlag erweiterter zugang",
+    "kinderzuschlag verdeckte armut 100 euro",
+    "kinderzuschlag still below need",
+    "kinderzuschlag without buergergeld",
+    "6a abs 1a bkgg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bkgg_1996/__6a.html"
+  },
+  "kinderzuschlag_reduced_by_45_percent_of_childs_income": {
+   "area": "money",
+   "law": "§ 6a Abs. 3 BKGG",
+   "title": "Kinderzuschlag: your child's own income reduces it by 45 percent",
+   "summary": "The maximum Kinderzuschlag for a child is reduced by 45 percent of that child's own countable monthly income. Wohngeld, Kindergeld and Kinderzuschlag are not counted as the child's income.",
+   "keywords": [
+    "kinderzuschlag einkommen des kindes 45 prozent",
+    "child's maintenance reduces kinderzuschlag",
+    "kinderzuschlag unterhalt anrechnung",
+    "kinderzuschlag child has own income",
+    "6a abs 3 bkgg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bkgg_1996/__6a.html"
+  },
+  "kinderzuschlag_asset_allowance_40000_and_15000": {
+   "area": "money",
+   "law": "§ 6a Abs. 3 BKGG",
+   "title": "Kinderzuschlag asset check: savings count only above 40,000 euro plus 15,000 euro per further person",
+   "summary": "For Kinderzuschlag, assets are considered only above 40,000 euro for the applicant and 15,000 euro for each other member of the household.",
+   "keywords": [
+    "kinderzuschlag vermögen 40000",
+    "kinderzuschlag savings limit",
+    "kinderzuschlag schonvermögen",
+    "can I have savings and get kinderzuschlag",
+    "6a vermoegen bkgg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bkgg_1996/__6a.html"
+  },
+  "kinderzuschlag_parents_extra_earnings_cut_45_percent": {
+   "area": "money",
+   "law": "§ 6a Abs. 6 BKGG",
+   "title": "Kinderzuschlag shrinks by 45 percent of the earnings above your own needs",
+   "summary": "If the parents' income is higher than their own basic needs, Kinderzuschlag is reduced: by 45 percent of the excess for earnings from work, and by the full excess for other income or assets.",
+   "keywords": [
+    "kinderzuschlag anrechnung elterneinkommen",
+    "kinderzuschlag cut parents earn more",
+    "kinderzuschlag reduction parents income",
+    "kinderzuschlag abschmelzung",
+    "6a abs 6 bkgg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bkgg_1996/__6a.html"
+  },
+  "kinderzuschlag_granted_for_six_months_changes_ignored": {
+   "area": "money",
+   "law": "§ 6a Abs. 7 BKGG",
+   "title": "Kinderzuschlag is approved for six months, and pay changes in that time usually don't matter",
+   "summary": "Kinderzuschlag is decided for a period of six months. Changes during that period are not taken into account, unless the composition of your household or the maximum amount changes.",
+   "keywords": [
+    "kinderzuschlag bewilligungszeitraum 6 monate",
+    "kinderzuschlag approved for how long",
+    "kinderzuschlag income change during period",
+    "kinderzuschlag neu beantragen",
+    "6a abs 7 bkgg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bkgg_1996/__6a.html"
+  },
+  "kinderzuschlag_income_average_of_last_six_months": {
+   "area": "money",
+   "law": "§ 6a Abs. 8 BKGG",
+   "title": "Kinderzuschlag is calculated from your average income of the last six months",
+   "summary": "The decisive income is the average of the six months before the approval period starts. For renters the rent of the first month of the period is used.",
+   "keywords": [
+    "kinderzuschlag durchschnittseinkommen",
+    "kinderzuschlag which months income",
+    "kinderzuschlag lohnabrechnungen 6 monate",
+    "kinderzuschlag calculation period",
+    "6a abs 8 bkgg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bkgg_1996/__6a.html"
+  },
+  "bildung_teilhabe_with_kinderzuschlag_or_wohngeld": {
+   "area": "money",
+   "law": "§ 6b Abs. 1 BKGG",
+   "title": "Kinderzuschlag or Wohngeld: your child can also get Education and Participation benefits",
+   "summary": "If you get Kindergeld for a child who lives with you and you receive Kinderzuschlag, or you and the child are counted in a Wohngeld award, you can get Bildung und Teilhabe benefits for the child. They do not count as income under this law.",
+   "keywords": [
+    "bildung teilhabe bei wohngeldbezug",
+    "bildung und teilhabe kinderzuschlag",
+    "education and participation package",
+    "BuT anspruch",
+    "6b bkgg",
+    "wohngeld is there help",
+    "we get wohngeld",
+    "child's school costs through the education package"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bkgg_1996/__6b.html"
+  },
+  "bildung_teilhabe_expires_after_twelve_months": {
+   "area": "money",
+   "law": "§ 6b Abs. 2a BKGG",
+   "title": "Education and participation benefits via BKGG: claims expire after 12 months",
+   "summary": "If you get Bildung und Teilhabe because of Kinderzuschlag or Wohngeld, a claim expires twelve months after the end of the calendar month in which it arose.",
+   "keywords": [
+    "bildung und teilhabe verjährung 12 monate",
+    "BuT verjährung",
+    "education package claim expiry",
+    "bildung und teilhabe frist",
+    "6b abs 2a bkgg",
+    "still claim the education"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bkgg_1996/__6b.html"
+  },
+  "school_trip_and_daycare_outing_costs_covered": {
+   "area": "money",
+   "law": "§ 28 Abs. 2 SGB II",
+   "title": "School excursions and class trips: actual costs can be covered for children",
+   "summary": "Under the Bildung und Teilhabe package the actual costs of school excursions and multi-day class trips are recognised, within school law rules. The same applies to children in daycare or child day care. This applies to families who qualify for the education package, for example with SGB II basic income support, Kinderzuschlag or Wohngeld.",
+   "keywords": [
+    "klassenfahrt kosten übernahme",
+    "school trip costs covered",
+    "kita ausflug bildung und teilhabe",
+    "class trip costs jobcenter",
+    "28 abs 2 sgb ii"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_2/__28.html"
+  },
+  "bildung_teilhabe_school_age_under_25_no_training_pay": {
+   "area": "money",
+   "law": "§ 28 Abs. 1 Satz 2 SGB II",
+   "title": "Education benefits for pupils: under 25, at school, and without training pay",
+   "summary": "School-related education needs are recognised only for people under 25 who attend a general or vocational school and receive no training pay (Ausbildungsvergütung).",
+   "keywords": [
+    "bildung und teilhabe bis 25",
+    "education package age limit",
+    "berufsschüler bildung und teilhabe",
+    "who counts as schüler sgb ii",
+    "28 abs 1 sgb ii"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_2/__28.html"
+  },
+  "school_transport_costs_to_nearest_school_covered": {
+   "area": "money",
+   "law": "§ 28 Abs. 4 SGB II",
+   "title": "School bus and transit costs to the nearest school of the chosen type can be covered",
+   "summary": "Pupils who depend on transport to the nearest school of their chosen course get the actual costs covered, as far as nobody else pays them. A school with a special profile, for example music, sport, languages or all-day, can count as the nearest one. This applies to families who qualify for the education package, for example with SGB II basic income support, Kinderzuschlag or Wohngeld.",
+   "keywords": [
+    "schülerbeförderung kosten",
+    "school bus costs child",
+    "schulweg ticket bildung und teilhabe",
+    "fahrtkosten schule jobcenter",
+    "28 abs 4 sgb ii"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_2/__28.html"
+  },
+  "tutoring_costs_covered_even_without_risk_of_repeating_year": {
+   "area": "money",
+   "law": "§ 28 Abs. 5 SGB II",
+   "title": "Tutoring (Nachhilfe) can be paid, even if your child is not at risk of repeating a year",
+   "summary": "Additional learning support for pupils is covered if it is suitable and additionally necessary to reach the key learning goals set by school law. It does not matter whether the child is in danger of being held back. This applies to families who qualify for the education package, for example with SGB II basic income support, Kinderzuschlag or Wohngeld.",
+   "keywords": [
+    "nachhilfe kostenübernahme jobcenter",
+    "tutoring costs covered child",
+    "lernförderung antrag",
+    "nachhilfe bildung und teilhabe",
+    "28 abs 5 sgb ii"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_2/__28.html"
+  },
+  "free_school_and_daycare_lunch_under_bildung_und_teilhabe": {
+   "area": "money",
+   "law": "§ 28 Abs. 6 SGB II",
+   "title": "School and daycare lunch costs are covered under the education package",
+   "summary": "The costs of communal lunch are covered for pupils and for children in daycare or child day care. For pupils the lunch must be offered under school responsibility or through a cooperation between school and daycare. This applies to families who qualify for the education package, for example with SGB II basic income support, Kinderzuschlag or Wohngeld.",
+   "keywords": [
+    "mittagessen schule kostenlos bildung und teilhabe",
+    "kita lunch paid jobcenter",
+    "school lunch costs covered",
+    "gemeinschaftliche mittagsverpflegung",
+    "28 abs 6 sgb ii"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_2/__28.html"
+  },
+  "fifteen_euro_monthly_for_clubs_and_music_under_18": {
+   "area": "money",
+   "law": "§ 28 Abs. 7 SGB II",
+   "title": "15 euro a month for your child's sports club, music lessons or holiday camp",
+   "summary": "For children and teenagers under 18 a flat 15 euro per month is recognised for taking part in social and cultural life, if costs actually arise, for example for a sports club, music lessons or a holiday trip. This applies to families who qualify for the education package, for example with SGB II basic income support, Kinderzuschlag or Wohngeld.",
+   "keywords": [
+    "sportverein zuschuss 15 euro",
+    "music lessons support low income child",
+    "teilhabe 15 euro monatlich",
+    "ferienfreizeit zuschuss",
+    "28 abs 7 sgb ii"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_2/__28.html"
+  },
+  "bildung_teilhabe_paid_up_front_self_help_reimbursement": {
+   "area": "money",
+   "law": "§ 30 SGB II",
+   "title": "Paid an education-package cost yourself? Reimbursement is possible in limited cases",
+   "summary": "If you pay a provider in advance, the authority must cover the eligible costs when the conditions for the benefit were met at that time, it could not have been provided in time as a voucher or direct payment, and this was not your fault. This covers school trips, tutoring, lunch and social participation.",
+   "keywords": [
+    "berechtigte selbsthilfe bildung und teilhabe",
+    "paid tutoring myself reimbursement",
+    "nachträglich erstatten BuT",
+    "klassenfahrt selbst bezahlt",
+    "30 sgb ii"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_2/__30.html"
+  },
+  "tutoring_needs_separate_application_jobcenter": {
+   "area": "money",
+   "law": "§ 37 Abs. 1, 2 SGB II",
+   "title": "Tutoring needs its own application at the jobcenter, so apply early",
+   "summary": "Basic income support is granted only on application, and tutoring under § 28 Abs. 5 SGB II must be applied for separately. An application for subsistence benefits takes effect from the first day of the month in which it is filed; nothing is paid for earlier periods.",
+   "keywords": [
+    "lernförderung gesondert beantragen",
+    "separate application for tutoring",
+    "nachhilfe antrag rückwirkend",
+    "jobcenter antrag nachhilfe",
+    "37 sgb ii"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_2/__37.html"
+  },
+  "kindergeld_259_euro_per_child_2026": {
+   "area": "money",
+   "law": "§ 66 Abs. 1 EStG",
+   "title": "Kindergeld is 259 euro per child per month (2026)",
+   "summary": "In 2026 Kindergeld is 259 euro a month for each child, the same amount for the first child and every further child.",
+   "keywords": [
+    "kindergeld höhe 259",
+    "how much is kindergeld 2026",
+    "kindergeld amount per child",
+    "kindergeld betrag",
+    "66 abs 1 estg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/estg/__66.html"
+  },
+  "kindergeld_goes_to_parent_the_child_lives_with": {
+   "area": "money",
+   "law": "§ 64 Abs. 1, 2 EStG",
+   "title": "Kindergeld is paid to only one person: the one in whose household the child lives",
+   "summary": "Only one person receives Kindergeld for a child. If several are entitled, it goes to the person who has taken the child into their household. Parents living together with the child decide among themselves, and if they cannot, the family court decides on application.",
+   "keywords": [
+    "wer bekommt kindergeld getrennte eltern",
+    "who gets kindergeld after separation",
+    "kindergeld obhutsprinzip",
+    "kindergeld which parent",
+    "64 estg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/estg/__64.html"
+  },
+  "kindergeld_own_household_goes_to_parent_paying_maintenance": {
+   "area": "money",
+   "law": "§ 64 Abs. 3 EStG",
+   "title": "Moved out? Kindergeld goes to the parent who pays you the most maintenance",
+   "summary": "If you do not live in the household of anyone entitled, Kindergeld goes to the person who pays you maintenance, or to the one paying the most. If amounts are equal or nobody pays, the entitled persons decide among themselves, otherwise the family court decides.",
+   "keywords": [
+    "kindergeld eigene wohnung wer bekommt",
+    "kindergeld after moving out which parent",
+    "kindergeld unterhaltsrente",
+    "own flat student parents divorced kindergeld",
+    "64 abs 3 estg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/estg/__64.html"
+  },
+  "kindergeld_paid_directly_to_child_if_parent_pays_no_support": {
+   "area": "money",
+   "law": "§ 74 Abs. 1 EStG",
+   "title": "Kindergeld can be paid directly to you if your parent does not support you (Abzweigung)",
+   "summary": "Kindergeld may be paid to the child if the parent receiving it does not meet their duty to support the child, cannot pay maintenance, or only has to pay less than the Kindergeld. It can also be paid to whoever actually provides the child's maintenance.",
+   "keywords": [
+    "abzweigungsantrag kindergeld",
+    "kindergeld paid directly to me",
+    "parents keep my kindergeld",
+    "kindergeld an kind auszahlen",
+    "74 estg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/estg/__74.html"
+  },
+  "kindergeld_application_by_child_with_legitimate_interest": {
+   "area": "money",
+   "law": "§ 67 EStG",
+   "title": "You can apply for Kindergeld yourself if you have a legitimate interest, using your parent's tax ID",
+   "summary": "Kindergeld is applied for electronically, or in signed writing if the Familienkasse allows it. Besides the entitled parent, anyone with a legitimate interest in the payment may apply. The parent must give that person their tax ID, and otherwise the Familienkasse provides it on request.",
+   "keywords": [
+    "kindergeld antrag selbst stellen",
+    "can a child apply for kindergeld",
+    "kindergeld steuer id der eltern",
+    "parents refuse kindergeld antrag",
+    "67 estg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/estg/__67.html"
+  },
+  "orphan_kindergeld_for_yourself_until_25": {
+   "area": "money",
+   "law": "§ 1 Abs. 2 BKGG",
+   "title": "Full orphan or parents' whereabouts unknown: you can get Kindergeld for yourself",
+   "summary": "If you live in Germany, are a full orphan or do not know where your parents are, and are not counted as a child for someone else, you can get Kindergeld for yourself. The conditions for other children apply, for example being in training from age 18, and payment ends at 25 at the latest. Non-EU foreigners also need a qualifying residence title; with a study permit this requires employment, parental leave or SGB III benefits.",
+   "keywords": [
+    "kindergeld für sich selbst",
+    "orphan kindergeld for myself",
+    "vollwaise kindergeld",
+    "unknown parents child benefit",
+    "1 abs 2 bkgg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bkgg_1996/__1.html"
+  },
+  "kinderzuschlag_apply_in_writing_no_back_payment": {
+   "area": "money",
+   "law": "§ 5 Abs. 3, § 9 Abs. 1 BKGG",
+   "title": "Kinderzuschlag is not backdated to months before you apply",
+   "summary": "Kinderzuschlag has to be applied for in writing, and unlike Kindergeld it is not backdated: the approval period starts at the earliest with the month in which you apply. There is a special rule if another benefit you applied for was refused or had to be repaid.",
+   "keywords": [
+    "kinderzuschlag rückwirkend",
+    "kinderzuschlag back payment",
+    "kinderzuschlag antrag schriftlich",
+    "when does kinderzuschlag start",
+    "5 abs 3 bkgg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bkgg_1996/__5.html"
+  },
+  "unterhaltsvorschuss_child_under_12_single_parent": {
+   "area": "money",
+   "law": "§ 1 Abs. 1 UhVorschG",
+   "title": "Single parent not getting child support: Unterhaltsvorschuss for a child under 12",
+   "summary": "A child under 12 who lives in Germany with a parent who is single, widowed, divorced or permanently separated can get Unterhaltsvorschuss if the other parent pays no or irregular maintenance, or less than the advance would be. It also applies if the other parent has died and orphan's benefits are missing, irregular or lower than that. For non-EU foreigners, the child or that parent also needs a qualifying residence title.",
+   "keywords": [
+    "unterhaltsvorschuss voraussetzungen",
+    "other parent does not pay child support",
+    "unterhaltsvorschuss alleinerziehend",
+    "maintenance advance single parent",
+    "1 abs 1 uhvorschg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/uhvorschg/__1.html"
+  },
+  "unterhaltsvorschuss_age_12_to_17_extra_conditions": {
+   "area": "money",
+   "law": "§ 1 Abs. 1a UhVorschG",
+   "title": "Unterhaltsvorschuss from 12 to 17 has further conditions on SGB II benefits or parent's income",
+   "summary": "Between 12 and 17, Unterhaltsvorschuss is paid if the child gets no SGB II benefits or the payment avoids the child's need for them, or if the single parent has an income of at least 600 euro a month, not counting Kindergeld.",
+   "keywords": [
+    "unterhaltsvorschuss ab 12 jahren",
+    "unterhaltsvorschuss teenager",
+    "unterhaltsvorschuss until 18",
+    "unterhaltsvorschuss 600 euro einkommen",
+    "1 abs 1a uhvorschg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/uhvorschg/__1.html"
+  },
+  "unterhaltsvorschuss_not_if_living_with_other_parent_or_no_cooperation": {
+   "area": "money",
+   "law": "§ 1 Abs. 3 UhVorschG",
+   "title": "No Unterhaltsvorschuss if you live with the other parent or refuse to help find them or establish paternity",
+   "summary": "There is no entitlement if the single parent lives with the other parent, refuses to give the required information, or refuses to cooperate in establishing paternity or locating the other parent.",
+   "keywords": [
+    "unterhaltsvorschuss mitwirkung vaterschaft",
+    "name the father unterhaltsvorschuss",
+    "unterhaltsvorschuss living with father",
+    "auskunft verweigern unterhaltsvorschuss",
+    "1 abs 3 uhvorschg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/uhvorschg/__1.html"
+  },
+  "unterhaltsvorschuss_kindergeld_and_payments_deducted": {
+   "area": "money",
+   "law": "§ 2 Abs. 2, 3 UhVorschG",
+   "title": "Unterhaltsvorschuss is reduced by Kindergeld and by what the other parent actually pays",
+   "summary": "The amount is the minimum maintenance minus the first-child Kindergeld, if the caring parent gets the full Kindergeld. Maintenance that the other parent pays in the same month and orphan's benefits are also deducted.",
+   "keywords": [
+    "unterhaltsvorschuss kindergeld abzug",
+    "unterhaltsvorschuss how much minus kindergeld",
+    "partial child support unterhaltsvorschuss",
+    "unterhaltsvorschuss anrechnung teilzahlung",
+    "2 abs 2 uhvorschg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/uhvorschg/__2.html"
+  },
+  "unterhaltsvorschuss_backdated_one_month_only": {
+   "area": "money",
+   "law": "§ 4 UhVorschG",
+   "title": "Unterhaltsvorschuss is backdated by one month at most",
+   "summary": "Unterhaltsvorschuss starts with a valid application. It can be paid at most for the month before the month of application, and not if there was a lack of reasonable effort to get the other parent to pay.",
+   "keywords": [
+    "unterhaltsvorschuss rückwirkend",
+    "unterhaltsvorschuss backdated",
+    "unterhaltsvorschuss ab antragsmonat",
+    "retroactive advance maintenance",
+    "4 uhvorschg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/uhvorschg/__4.html"
+  },
+  "unterhaltsvorschuss_report_changes_and_repay_wrong_payments": {
+   "area": "money",
+   "law": "§ 5 Abs. 1, § 6 Abs. 4 UhVorschG",
+   "title": "Unterhaltsvorschuss: report changes at once, or you may have to repay",
+   "summary": "The caring parent must report relevant changes without delay. Amounts paid without the conditions being met must be repaid if the parent caused this by false or incomplete information or failing to report, on purpose or negligently, or knew or negligently did not know.",
+   "keywords": [
+    "unterhaltsvorschuss zurückzahlen",
+    "unterhaltsvorschuss repayment",
+    "änderungen mitteilen unterhaltsvorschuss",
+    "moved in with partner unterhaltsvorschuss report",
+    "5 uhvorschg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/uhvorschg/__5.html"
+  },
+  "unterhaltsvorschuss_written_application_where_child_lives": {
+   "area": "money",
+   "law": "§ 9 Abs. 1 UhVorschG",
+   "title": "Apply for Unterhaltsvorschuss in writing at the office responsible where your child lives",
+   "summary": "A decision on Unterhaltsvorschuss requires a written application by the parent the child lives with or the legal guardian, sent to the office designated by the state for the place where the child lives.",
+   "keywords": [
+    "unterhaltsvorschuss antrag stellen",
+    "where to apply unterhaltsvorschuss",
+    "unterhaltsvorschussstelle",
+    "advance maintenance office",
+    "9 abs 1 uhvorschg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/uhvorschg/__9.html"
+  },
+  "mutterschaftsgeld_job_ends_just_before_protection_period": {
+   "area": "money",
+   "law": "§ 24i Abs. 1 Satz 2 SGB V",
+   "title": "Job ends right before maternity protection: you can still get Mutterschaftsgeld",
+   "summary": "Statutory insured women whose employment ends immediately before the protection period before birth also get Mutterschaftsgeld, if they were members of a health fund on the last day of employment.",
+   "keywords": [
+    "befristeter vertrag endet vor mutterschutz",
+    "contract ends before maternity leave",
+    "mutterschaftsgeld nach vertragsende",
+    "fixed term job pregnant maternity pay",
+    "24i abs 1 satz 2 sgb v"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_5/__24i.html"
+  },
+  "mutterschaftsgeld_needs_certificate_of_due_date": {
+   "area": "money",
+   "law": "§ 24i Abs. 3 SGB V",
+   "title": "Mutterschaftsgeld before the birth needs a certificate with your expected due date",
+   "summary": "Mutterschaftsgeld is paid for the maternity protection periods and the day of birth. For payment before the birth you need a certificate from a doctor or midwife stating the expected delivery date.",
+   "keywords": [
+    "mutterschaftsgeld bescheinigung entbindungstermin",
+    "maternity pay certificate due date",
+    "mutterschaftsgeld nachweis hebamme",
+    "when is mutterschaftsgeld paid",
+    "24i abs 3 sgb v"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_5/__24i.html"
+  },
+  "mutterschaftsgeld_equals_sick_pay_for_non_employed_members": {
+   "area": "money",
+   "law": "§ 24i Abs. 2 Satz 5 SGB V",
+   "title": "Not an employee when maternity protection starts? Mutterschaftsgeld equals sick pay",
+   "summary": "Statutory insured women who are not covered by the earnings-based calculation, but have a sick pay entitlement or qualify through the job-ending rule, get Mutterschaftsgeld in the amount of the Krankengeld.",
+   "keywords": [
+    "mutterschaftsgeld höhe krankengeld",
+    "maternity pay self employed statutory",
+    "mutterschaftsgeld arbeitslos höhe",
+    "maternity pay when unemployed",
+    "24i abs 2 satz 5 sgb v"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_5/__24i.html"
+  },
+  "telecom_secrecy_covers_who_called_whom_and_failed_attempts": {
+   "area": "data",
+   "law": "§ 3 Abs. 1-3 TDDDG",
+   "title": "Telecom secrecy covers what you say and also who you contacted, even failed call attempts",
+   "summary": "Telecommunications secrecy protects the content of your communication and its circumstances, such as whether you took part in it, including unsuccessful connection attempts. Providers and network operators may only learn as much as they need to provide the service or protect their systems.",
+   "keywords": [
+    "telecommunications secrecy",
+    "fernmeldegeheimnis",
+    "can my provider read my messages",
+    "who did i call is secret",
+    "3 tdddg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ttdsg/BJNR198210021.html"
+  },
+  "heir_can_assert_rights_against_telecom_provider_despite_secrecy": {
+   "area": "data",
+   "law": "§ 4 TDDDG",
+   "title": "A relative died: telecom secrecy does not stop the heirs asserting rights against the provider",
+   "summary": "Telecommunications secrecy does not prevent an end user's heir, or another authorised person, from asserting the user's rights against the telecom provider in the user's place.",
+   "keywords": [
+    "digital inheritance",
+    "digitaler nachlass",
+    "heirs access phone provider",
+    "deceased relative account provider",
+    "erbe fernmeldegeheimnis",
+    "4 tdddg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ttdsg/BJNR198210021.html"
+  },
+  "radio_scanner_listening_to_others_messages_forbidden": {
+   "area": "data",
+   "law": "§§ 5, 27 Abs. 1 TDDDG",
+   "title": "Listening in on radio messages not meant for you is banned and can be a crime",
+   "summary": "With radio equipment you may only listen to messages meant for you, radio amateurs, the general public or an unspecified group of people. You may not pass on the content of other messages, even if you received them by accident. Breaking this can be punished with up to two years in prison or a fine, unless a law specifically allows the listening.",
+   "keywords": [
+    "radio scanner",
+    "funkscanner abhören",
+    "listen to police radio",
+    "abhörverbot funk",
+    "intercept radio messages",
+    "5 tdddg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ttdsg/BJNR198210021.html"
+  },
+  "telecom_provider_may_ask_for_id_copy_must_be_destroyed": {
+   "area": "data",
+   "law": "§ 7 Abs. 1 und 3 TDDDG",
+   "title": "Your phone provider may ask for your ID, but any copy must be destroyed once your details are checked",
+   "summary": "A telecom provider may ask you to show an official ID when a contract is made or changed, if that is needed to check your details. It may make a copy, but must destroy it promptly once the necessary details are confirmed, and may not process more data than the contract requires.",
+   "keywords": [
+    "provider copy of id card",
+    "ausweiskopie mobilfunkanbieter",
+    "phone shop scanned my passport",
+    "ausweis vorlage vertrag",
+    "7 tdddg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ttdsg/__7.html"
+  },
+  "disguised_spy_camera_or_microphone_banned": {
+   "area": "data",
+   "law": "§§ 8, 27 TDDDG",
+   "title": "Hidden cameras or bugs disguised as everyday objects are banned in Germany, even owning one",
+   "summary": "It is forbidden to possess, make, sell or import telecom devices that look like another or everyday object and are designed to secretly record someone's image or private speech. A device counts as made for secrecy if the person affected cannot clearly recognise that it records. There are narrow exceptions, for example for authorities.",
+   "keywords": [
+    "spy camera",
+    "hidden camera pen",
+    "verbotene abhörgeräte",
+    "versteckte kamera besitzen",
+    "spionagekamera kaufen",
+    "8 tdddg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ttdsg/BJNR198210021.html"
+  },
+  "provider_must_delete_traffic_data_after_connection_unless_needed": {
+   "area": "data",
+   "law": "§ 9 Abs. 1-2 TDDDG",
+   "title": "Phone companies may keep connection records only for listed purposes and must otherwise delete it at once",
+   "summary": "Telecom providers may process traffic data, such as numbers, times and mobile location data, only as far as needed to set up and keep the connection, to bill you or to set up further connections, or where another law requires it. Otherwise it must be deleted immediately after the connection ends. With your consent, some of it may also be used for marketing, needs-based service design or value-added services.",
+   "keywords": [
+    "traffic data deletion",
+    "verkehrsdaten löschen",
+    "how long does provider keep call data",
+    "metadata phone provider",
+    "9 tdddg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ttdsg/BJNR198210021.html"
+  },
+  "provider_marketing_with_traffic_data_needs_consent": {
+   "area": "data",
+   "law": "§ 9 Abs. 2 TDDDG",
+   "title": "Your phone company may use your connection records for marketing only with your consent",
+   "summary": "Telecom providers may use your traffic data to market their services, to design them to demand or for value-added services only if you consented under the GDPR, and only as far and as long as necessary. They must tell you that you can withdraw the consent at any time.",
+   "keywords": [
+    "provider uses my call data for advertising",
+    "verkehrsdaten werbung einwilligung",
+    "withdraw consent mobile provider marketing",
+    "traffic data marketing",
+    "9 abs 2 tdddg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ttdsg/BJNR198210021.html"
+  },
+  "billing_connection_data_stored_at_most_six_months": {
+   "area": "data",
+   "law": "§ 10 Abs. 2 TDDDG",
+   "title": "Billing data about your calls may be stored up to six months after the bill, longer only if you dispute it",
+   "summary": "Your phone company must work out the data needed for billing right after the connection ends and may store it for up to six months after sending the invoice. If you object to the charges within that time, the data may be kept until the dispute is settled.",
+   "keywords": [
+    "billing data six months",
+    "abrechnungsdaten speicherung 6 monate",
+    "how long are call records stored",
+    "rechnung einwendungen verbindungsdaten",
+    "10 tdddg",
+    "store billing data months",
+    "billing data about my calls"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ttdsg/BJNR198210021.html"
+  },
+  "shared_flat_line_itemised_bill_requires_informing_household": {
+   "area": "data",
+   "law": "§ 11 Abs. 1 TDDDG",
+   "title": "WG line: for an itemised phone bill the line holder must declare that all household members were informed",
+   "summary": "You only get an itemised connection record if you asked for it before the billing period. For a line used by a household, you must also declare in text form (for example by email) that everyone in the household who uses the line has been informed and that future users will be informed. You can choose whether numbers are shown in full or without the last three digits.",
+   "keywords": [
+    "wg phone line itemised bill",
+    "einzelverbindungsnachweis mitbewohner",
+    "see flatmates calls on bill",
+    "festnetz haushalt erklärung",
+    "11 tdddg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ttdsg/BJNR198210021.html"
+  },
+  "crisis_hotline_calls_do_not_appear_on_itemised_bill": {
+   "area": "data",
+   "law": "§ 11 Abs. 5-6 TDDDG",
+   "title": "Calls to anonymous crisis counselling lines must not show up on the itemised phone bill",
+   "summary": "Itemised bills must not reveal calls to telephone counselling lines for emotional or social crises, such as Telefonseelsorge or health counselling, that serve largely anonymous callers, are run by persons, authorities or organisations in the social or church field bound to confidentiality, and are on the Bundesnetzagentur's list.",
+   "keywords": [
+    "telefonseelsorge on phone bill",
+    "crisis hotline visible on invoice",
+    "beratungshotline einzelverbindungsnachweis",
+    "anonymous counselling call bill",
+    "11 abs 5 tdddg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ttdsg/BJNR198210021.html"
+  },
+  "location_tracking_service_needs_consent_and_sms_notice": {
+   "area": "data",
+   "law": "§ 13 Abs. 1 TDDDG",
+   "title": "Services may locate your phone via the network only with anonymisation or your informed consent",
+   "summary": "Location data for value-added services may be processed only if anonymised or with your informed consent. When your mobile is located, you must get a text message about it, unless the location is shown only on your own device. Passing your location to other users or third parties needs explicit, separate consent in writing.",
+   "keywords": [
+    "phone location tracking consent",
+    "standortdaten handy ortung",
+    "someone locating my mobile",
+    "ortungsdienst einwilligung sms",
+    "13 tdddg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ttdsg/BJNR198210021.html"
+  },
+  "location_consent_can_be_paused_free_of_charge": {
+   "area": "data",
+   "law": "§ 13 Abs. 2 TDDDG",
+   "title": "Even after agreeing to location processing you can block it temporarily, simply and free of charge",
+   "summary": "If you consented to the processing of location data, you must still be able to prohibit it temporarily for each connection to the network or each message, in a simple way and free of charge.",
+   "keywords": [
+    "pause location processing",
+    "standortverarbeitung widersprechen",
+    "temporarily disable location consent",
+    "ortung vorübergehend untersagen",
+    "13 abs 2 tdddg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ttdsg/BJNR198210021.html"
+  },
+  "harassing_calls_provider_must_reveal_caller_on_request": {
+   "area": "data",
+   "law": "§ 14 TDDDG",
+   "title": "Threatening or harassing calls: you can ask your provider in writing to identify the callers",
+   "summary": "If you plausibly describe threatening or harassing calls in a documented procedure, your provider must, on application in writing, tell you the names and addresses of the holders of the calling lines and when the calls started. This covers only calls made after your application, and you usually have to narrow them down by date or time. The caller is told about the disclosure, unless you plausibly show in writing that this could seriously disadvantage you and that this outweighs their interests.",
+   "keywords": [
+    "harassing phone calls",
+    "belästigende anrufe fangschaltung",
+    "threatening calls identify caller",
+    "unknown number keeps calling me",
+    "anonyme drohanrufe",
+    "14 tdddg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ttdsg/BJNR198210021.html"
+  },
+  "you_can_hide_your_number_and_reject_anonymous_calls_free": {
+   "area": "data",
+   "law": "§ 15 Abs. 1 TDDDG",
+   "title": "You can hide your number for free and reject callers who hide theirs",
+   "summary": "Where a voice service shows caller numbers, you must be able to suppress your own number simply and free of charge, per call or permanently, and to reject incoming calls with a suppressed number for free. Number display cannot be excluded for emergency numbers such as 112 and 110.",
+   "keywords": [
+    "hide my caller id",
+    "rufnummer unterdrücken kostenlos",
+    "block anonymous calls",
+    "unterdrückte nummer abweisen",
+    "withheld number",
+    "15 tdddg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ttdsg/__15.html"
+  },
+  "advertising_callers_may_not_hide_their_number": {
+   "area": "consumer",
+   "law": "§§ 15 Abs. 2, 28 TDDDG",
+   "title": "Advertising calls must not hide the caller's number, and doing so can be fined up to €300,000",
+   "summary": "A company making advertising calls may not suppress its number or have the phone company suppress it, and must make sure the number assigned to the caller is shown to you. Suppressing the number on advertising calls can be fined with up to 300,000 euro.",
+   "keywords": [
+    "sales call with hidden number",
+    "werbeanruf unterdrückte nummer",
+    "telemarketing caller id withheld",
+    "rufnummernunterdrückung werbung bußgeld",
+    "15 abs 2 tdddg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ttdsg/__15.html"
+  },
+  "third_party_call_forwarding_to_your_phone_can_be_switched_off": {
+   "area": "data",
+   "law": "§ 16 TDDDG",
+   "title": "Someone else forwards calls to your phone: you must be able to switch it off for free",
+   "summary": "Companies offering voice services must let you switch off, simply and free of charge, a call diversion that another person has set up to your device, as far as this is technically possible.",
+   "keywords": [
+    "call forwarding to my phone",
+    "rufumleitung abstellen",
+    "someone diverted calls to my number",
+    "anrufweiterschaltung dritter",
+    "16 tdddg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ttdsg/BJNR198210021.html"
+  },
+  "phone_directory_listing_is_optional_and_free": {
+   "area": "data",
+   "law": "§ 17 Abs. 1 TDDDG",
+   "title": "A phone directory listing is your choice, the basic entry is free, and you pick what is published",
+   "summary": "You are listed in public subscriber directories or directory enquiry services only on your application. You decide which details are published, and you may not be charged for the basic listing of your number, name and address.",
+   "keywords": [
+    "phone directory listing",
+    "telefonbuch eintrag kostenlos",
+    "is my number published automatically",
+    "teilnehmerverzeichnis antrag",
+    "17 tdddg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ttdsg/BJNR198210021.html"
+  },
+  "remove_or_correct_directory_entry_free_any_time": {
+   "area": "data",
+   "law": "§ 17 Abs. 3 TDDDG",
+   "title": "You can have your phone directory entry corrected or deleted at any time for free",
+   "summary": "As a subscriber you may at any time and free of charge require that your number, name, first name and address are entered, stored, corrected or deleted in directories and directory enquiry services.",
+   "keywords": [
+    "delete phone book entry",
+    "telefonbucheintrag löschen",
+    "remove my address from directory enquiries",
+    "eintrag berichtigen auskunft",
+    "17 abs 3 tdddg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ttdsg/BJNR198210021.html"
+  },
+  "user_data_for_insulting_posts_only_with_court_order": {
+   "area": "data",
+   "law": "§ 21 Abs. 2-3 TDDDG",
+   "title": "Insulted or defamed online: a platform discloses the account holder's data only after a court order",
+   "summary": "A victim can get the account holder's inventory data from a provider of digital services to enforce civil claims over violations of absolute rights by certain unlawful content, such as insult or defamation. A court must first allow this, and the provider must then disclose the data it has. You apply at the Landgericht, and as the applicant you bear the costs of the court order.",
+   "keywords": [
+    "unmask anonymous account",
+    "beleidigung im netz auskunft bestandsdaten",
+    "who is behind fake profile",
+    "defamed online anonymous user data",
+    "gerichtliche anordnung plattform",
+    "21 tdddg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ttdsg/BJNR198210021.html"
+  },
+  "passwords_disclosed_to_authorities_only_on_court_order": {
+   "area": "data",
+   "law": "§ 23 Abs. 2 TDDDG",
+   "title": "Authorities get your online account password from a provider only on a court order in serious cases",
+   "summary": "Digital service providers may disclose stored passwords and other access data only to prosecutors for particularly serious offences listed in § 100b StPO, or to danger-prevention authorities for serious threats such as to life, limb or freedom, each time on a court order.",
+   "keywords": [
+    "police get my password from provider",
+    "passwort herausgabe behörden",
+    "account password disclosure court order",
+    "zugangsdaten staatsanwaltschaft",
+    "23 tdddg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ttdsg/BJNR198210021.html"
+  },
+  "cookies_without_consent_fine_up_to_300000": {
+   "area": "data",
+   "law": "§ 28 Abs. 1 Nr. 13, Abs. 2 TDDDG",
+   "title": "A website that stores or reads data on your device without required consent can be fined up to €300,000",
+   "summary": "Intentionally or negligently storing information on your device, or accessing it, without the required consent is an administrative offence with a fine of up to 300,000 euro.",
+   "keywords": [
+    "fine for cookies without consent",
+    "bußgeld cookies ohne einwilligung",
+    "website tracks me without asking penalty",
+    "tdddg bußgeld 300000",
+    "28 tdddg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ttdsg/BJNR198210021.html"
+  },
+  "sim_card_registration_needs_identity_check_prepaid": {
+   "area": "data",
+   "law": "§ 172 Abs. 1-2 TKG",
+   "title": "Prepaid SIM: your name and date of birth must be checked against an ID before activation",
+   "summary": "Before a prepaid mobile SIM is activated, the provider must check your name and date of birth using an accepted document, such as an ID card, passport (including recognised foreign ones), residence permit or asylum arrival document. It must also store your address and phone number.",
+   "keywords": [
+    "prepaid sim registration",
+    "sim karte aktivieren ausweis",
+    "buy sim card with passport germany",
+    "identitätsprüfung prepaid",
+    "foreigner sim card id",
+    "172 tkg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/tkg_2021/__172.html"
+  },
+  "subscriber_identity_data_deleted_year_after_contract": {
+   "area": "data",
+   "law": "§ 172 Abs. 6 TKG",
+   "title": "Your registration data with a phone company must be deleted after the year following the contract end",
+   "summary": "The subscriber data that phone companies have to collect for security authorities, such as name, address and date of birth, must be deleted at the end of the calendar year that follows the year in which the contract ended.",
+   "keywords": [
+    "provider keeps my data after cancellation",
+    "kundendaten löschen nach vertragsende mobilfunk",
+    "registration data retention phone contract",
+    "bestandsdaten löschung kalenderjahr",
+    "172 abs 6 tkg",
+    "delete my registration data",
+    "registration data after contract ended"
+   ],
+   "source": "https://www.gesetze-im-internet.de/tkg_2021/__172.html"
+  },
+  "dsa_platform_contact_point_not_only_bots": {
+   "area": "consumer",
+   "law": "Art. 12 Abs. 1-2 VO (EU) 2022/2065",
+   "title": "Online services must give you a direct contact point that is not only a chatbot",
+   "summary": "Under the Digital Services Act, providers must name a single electronic contact point through which users can reach them directly and quickly. You must be able to choose the means of communication, which may not rely solely on automated tools, and the contact details must be easy to find.",
+   "keywords": [
+    "platform only has a chatbot",
+    "reach a human at online service",
+    "digital services act contact point",
+    "plattform kontaktstelle nutzer",
+    "art 12 dsa"
+   ],
+   "source": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A32022R2065"
+  },
+  "dsa_terms_must_explain_moderation_and_significant_changes": {
+   "area": "consumer",
+   "law": "Art. 14 Abs. 1-2 VO (EU) 2022/2065",
+   "title": "Platform terms must explain content restrictions clearly, and you must be told of major changes",
+   "summary": "An online service's terms must say which restrictions apply to users' content, including moderation rules, automated decision-making, human review and the complaint procedure, in clear language and publicly available. Users must be informed of significant changes to the terms.",
+   "keywords": [
+    "platform terms content moderation rules",
+    "community guidelines changed",
+    "nutzungsbedingungen moderation dsa",
+    "terms of service significant change notify",
+    "art 14 dsa"
+   ],
+   "source": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A32022R2065"
+  },
+  "dsa_platform_must_apply_rules_proportionately_with_fundamental_rights": {
+   "area": "consumer",
+   "law": "Art. 14 Abs. 4 VO (EU) 2022/2065",
+   "title": "Platforms must enforce their rules diligently and proportionately and take your rights into account",
+   "summary": "When applying their content restrictions, providers must act diligently, objectively and proportionately, with due regard to the rights and legitimate interests of everyone involved, including users' fundamental rights such as freedom of expression.",
+   "keywords": [
+    "platform enforce rules fairly",
+    "free speech on social media moderation",
+    "willkürliche moderation plattform",
+    "proportionate content moderation",
+    "art 14 abs 4 dsa"
+   ],
+   "source": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A32022R2065"
+  },
+  "dsa_every_host_needs_easy_way_to_report_illegal_content": {
+   "area": "consumer",
+   "law": "Art. 16 Abs. 1-2 VO (EU) 2022/2065",
+   "title": "You can report illegal content to any hosting service through an easy electronic notice tool",
+   "summary": "Hosting providers, including social networks, must offer an easy-to-use electronic mechanism for reporting content you consider illegal. A good report explains why it is illegal, gives the exact URL, your name and email (not required for certain child abuse offences) and a statement that you believe it is accurate.",
+   "keywords": [
+    "report illegal content platform",
+    "illegalen inhalt melden",
+    "notice and action digital services act",
+    "how to flag unlawful post",
+    "art 16 dsa"
+   ],
+   "source": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A32022R2065"
+  },
+  "dsa_reporter_gets_receipt_and_decision": {
+   "area": "consumer",
+   "law": "Art. 16 Abs. 4-6 VO (EU) 2022/2065",
+   "title": "After you report content, the platform must acknowledge your report and tell you its decision",
+   "summary": "If you gave contact details with your report, the hosting provider must acknowledge your report without undue delay and later tell you its decision and your options to challenge it. Reports must be handled diligently and objectively, and the use of automated tools must be disclosed.",
+   "keywords": [
+    "reported a post no answer",
+    "plattform meldung entscheidung",
+    "decision on my content report",
+    "ignored content report",
+    "art 16 abs 5 dsa"
+   ],
+   "source": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A32022R2065"
+  },
+  "dsa_statement_of_reasons_when_content_or_account_restricted": {
+   "area": "consumer",
+   "law": "Art. 17 Abs. 1-2 VO (EU) 2022/2065",
+   "title": "Post removed or account suspended: the platform must give you reasons",
+   "summary": "If a hosting service removes or hides your content, stops payments, or suspends or closes the service or your account because of illegality or a breach of its terms, you must get a clear and specific statement of reasons, at the latest when the restriction starts, if it has your contact details. This does not cover deceptive high-volume commercial content.",
+   "keywords": [
+    "account suspended without explanation",
+    "post removed why",
+    "konto gesperrt begründung plattform",
+    "statement of reasons digital services act",
+    "shadowban reason",
+    "art 17 dsa"
+   ],
+   "source": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A32022R2065"
+  },
+  "dsa_statement_of_reasons_must_show_grounds_and_automation": {
+   "area": "consumer",
+   "law": "Art. 17 Abs. 3 VO (EU) 2022/2065",
+   "title": "The platform's reasons must name the rule you broke, whether software decided, and how to appeal",
+   "summary": "The statement of reasons must say what measure was taken and for how long or where, the facts behind it, whether it followed someone's report, whether automated tools were used, the law or contract term relied on, and your options such as an internal complaint, out-of-court settlement or court.",
+   "keywords": [
+    "what must a ban notice contain",
+    "sperrung begründung inhalt",
+    "was an algorithm used to ban me",
+    "which rule did i break platform",
+    "art 17 abs 3 dsa"
+   ],
+   "source": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A32022R2065"
+  },
+  "dsa_internal_appeal_free_for_at_least_six_months": {
+   "area": "consumer",
+   "law": "Art. 20 Abs. 1-2 VO (EU) 2022/2065",
+   "title": "You can appeal a platform's ban or removal for free for at least six months",
+   "summary": "Online platforms must give you a free electronic complaint system for at least six months against decisions to remove or restrict content, suspend your account or service, or stop monetisation, and against decisions on your reports. The period starts when you are told the decision. Micro and small platforms are generally exempt.",
+   "keywords": [
+    "appeal social media ban",
+    "beschwerde gegen kontosperrung",
+    "internal complaint system dsa",
+    "six months to appeal removal",
+    "art 20 dsa"
+   ],
+   "source": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A32022R2065"
+  },
+  "dsa_appeal_decided_by_qualified_staff_not_only_software": {
+   "area": "consumer",
+   "law": "Art. 20 Abs. 4-6 VO (EU) 2022/2065",
+   "title": "Platform appeals must be checked under human oversight, not decided by software alone",
+   "summary": "A platform must handle your complaint in a timely, diligent and non-arbitrary way and reverse its decision without undue delay if the complaint shows good grounds. It must tell you its reasoned decision and further options. Decisions are taken under the supervision of qualified staff and not solely by automated means. Micro and small platforms are generally exempt.",
+   "keywords": [
+    "appeal rejected by bot",
+    "human review of platform decision",
+    "widerspruch automatisiert plattform",
+    "overturn wrong ban",
+    "art 20 abs 6 dsa"
+   ],
+   "source": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A32022R2065"
+  },
+  "dsa_out_of_court_dispute_body_for_platform_decisions": {
+   "area": "consumer",
+   "law": "Art. 21 Abs. 1-2 VO (EU) 2022/2065",
+   "title": "You can take a platform's moderation decision to a certified out-of-court dispute body",
+   "summary": "For decisions covered by the platform complaint system, you may choose any certified out-of-court dispute settlement body, and you can still go to court. The platform must engage in good faith, but the body cannot impose a binding settlement. Micro and small platforms are generally exempt.",
+   "keywords": [
+    "out of court dispute platform ban",
+    "außergerichtliche streitbeilegung plattform",
+    "neutral body to review account suspension",
+    "certified dispute settlement dsa",
+    "art 21 dsa"
+   ],
+   "source": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A32022R2065"
+  },
+  "dsa_dispute_body_free_or_nominal_fee_and_90_days": {
+   "area": "consumer",
+   "law": "Art. 21 Abs. 4-5 VO (EU) 2022/2065",
+   "title": "Out-of-court platform disputes are free or nominal for you and usually decided within ninety days",
+   "summary": "The certified dispute body is free or charges you only a nominal fee. If you win, the platform pays the body's fees and your reasonable expenses; if you lose, you do not repay the platform's costs unless you acted in manifest bad faith. Decisions are due within ninety days, extendable to 180 days for very complex cases. Micro and small platforms are generally exempt.",
+   "keywords": [
+    "cost of platform dispute body",
+    "streitbeilegungsstelle kosten nutzer",
+    "who pays out of court settlement social media",
+    "how long platform dispute settlement takes",
+    "art 21 abs 5 dsa"
+   ],
+   "source": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A32022R2065"
+  },
+  "dsa_frequent_abusers_suspended_only_after_warning": {
+   "area": "consumer",
+   "law": "Art. 23 Abs. 1-3 VO (EU) 2022/2065",
+   "title": "Repeated clearly illegal posts or bogus reports: platforms must warn before suspending",
+   "summary": "Platforms must suspend, for a reasonable period and after a prior warning, their services to users who frequently post manifestly illegal content. After a warning they must also suspend handling reports and complaints from people who frequently send manifestly unfounded ones. This is decided case by case, considering numbers, proportion, seriousness and, where identifiable, intent. Micro and small platforms are generally exempt.",
+   "keywords": [
+    "warning before suspension",
+    "repeated false reports platform",
+    "verwarnung vor sperre plattform",
+    "mass reporting abuse",
+    "art 23 dsa"
+   ],
+   "source": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A32022R2065"
+  },
+  "dsa_no_dark_patterns_on_platforms": {
+   "area": "consumer",
+   "law": "Art. 25 Abs. 1-2 VO (EU) 2022/2065",
+   "title": "Online platforms may not use manipulative design (dark patterns) to steer your choices",
+   "summary": "Online platforms may not design or run their interfaces in a way that deceives or manipulates users or otherwise materially distorts or impairs their ability to make free and informed decisions. Practices already covered by unfair commercial practices law or the GDPR fall under those rules instead. Micro and small platforms are generally exempt.",
+   "keywords": [
+    "dark patterns",
+    "manipulative website design",
+    "manipulatives design plattform verboten",
+    "tricked into clicking by app",
+    "art 25 dsa"
+   ],
+   "source": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A32022R2065"
+  },
+  "dsa_ads_on_platforms_show_advertiser_and_targeting": {
+   "area": "consumer",
+   "law": "Art. 26 Abs. 1 VO (EU) 2022/2065",
+   "title": "On every platform ad you must see that it is advertising, who is behind it and why you see it",
+   "summary": "Online platforms must make each advertisement recognisable as an ad in real time and show on whose behalf it is shown, who paid if different, and the main parameters used to target you, including how to change them where possible. Micro and small platforms are generally exempt.",
+   "keywords": [
+    "why am i seeing this ad",
+    "who paid for this ad",
+    "werbung targeting parameter anzeigen",
+    "ad transparency platform",
+    "art 26 dsa"
+   ],
+   "source": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A32022R2065"
+  },
+  "dsa_no_ads_targeted_on_sensitive_data": {
+   "area": "data",
+   "law": "Art. 26 Abs. 3 VO (EU) 2022/2065",
+   "title": "Platforms may not target ads at you using health, religion, sexual orientation or other sensitive data",
+   "summary": "Online platforms may not show ads based on profiling that uses the special categories of personal data under Art. 9(1) GDPR, such as health, religion, political opinions or sexual orientation. Micro and small platforms are generally exempt.",
+   "keywords": [
+    "targeted ads sexual orientation",
+    "personalised ads based on health data",
+    "werbung sensible daten profiling verboten",
+    "ads based on religion",
+    "art 26 abs 3 dsa"
+   ],
+   "source": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A32022R2065"
+  },
+  "dsa_recommendation_algorithm_parameters_explained": {
+   "area": "consumer",
+   "law": "Art. 27 Abs. 1-3 VO (EU) 2022/2065",
+   "title": "Platforms must explain how their feed ranks content and let you switch between offered options",
+   "summary": "Platforms using recommender systems must set out in their terms, in plain language, the main parameters that decide what you are shown, why they matter, and how you can change them. Where several ranking options exist, you must be able to select and change your preference at any time. Micro and small platforms are generally exempt.",
+   "keywords": [
+    "how does the feed algorithm work",
+    "why is this recommended to me",
+    "empfehlungssystem parameter offenlegen",
+    "change feed ranking option",
+    "art 27 dsa"
+   ],
+   "source": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A32022R2065"
+  },
+  "dsa_very_large_platforms_offer_feed_without_profiling": {
+   "area": "data",
+   "law": "Art. 38 VO (EU) 2022/2065",
+   "title": "Very large platforms must offer a feed option that is not based on profiling you",
+   "summary": "Very large online platforms and search engines must offer at least one option for each recommender system that is not based on profiling within the meaning of the GDPR.",
+   "keywords": [
+    "feed without profiling",
+    "chronological feed right",
+    "feed ohne profiling instagram tiktok",
+    "turn off personalised recommendations",
+    "art 38 dsa"
+   ],
+   "source": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A32022R2065"
+  },
+  "dsa_no_profiling_ads_to_minors": {
+   "area": "data",
+   "law": "Art. 28 Abs. 2 VO (EU) 2022/2065",
+   "title": "Platforms may not show profiling-based ads to users they know with reasonable certainty are minors",
+   "summary": "Online platforms must not show advertising based on profiling with a user's personal data when they are aware with reasonable certainty that the user is a minor. Platforms accessible to minors must also take proportionate measures for their privacy, safety and security. Micro and small platforms are generally exempt.",
+   "keywords": [
+    "personalised ads to children",
+    "werbung an minderjährige profiling",
+    "under 18 targeted advertising",
+    "minors safety online platform",
+    "art 28 dsa"
+   ],
+   "source": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A32022R2065"
+  },
+  "dsa_marketplace_must_verify_traders_and_show_details": {
+   "area": "consumer",
+   "law": "Art. 30 Abs. 1 und 7 VO (EU) 2022/2065",
+   "title": "Online marketplaces must collect trader identity details and show buyers key information",
+   "summary": "Marketplaces must obtain a trader's name, address, phone, email, ID, payment details, register entry where applicable and a compliance self-certification before the trader may sell to EU consumers, and make best efforts to check them. Name and contact details, register entry and self-certification must be shown to users. Micro and small marketplaces are generally exempt.",
+   "keywords": [
+    "marketplace seller identity",
+    "händler angaben marktplatz pflicht",
+    "who is the third party seller",
+    "trader traceability",
+    "art 30 dsa"
+   ],
+   "source": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A32022R2065"
+  },
+  "dsa_marketplace_must_tell_you_if_product_was_illegal": {
+   "area": "consumer",
+   "law": "Art. 32 Abs. 1-2 VO (EU) 2022/2065",
+   "title": "Bought an illegal product on a marketplace: the platform must inform you",
+   "summary": "If a marketplace learns that an illegal product or service was sold to consumers, it must inform those who bought it in the previous six months, where it has their contact details, about the illegality, the trader and possible redress. Otherwise it must publish the information on its site. Micro and small marketplaces are generally exempt.",
+   "keywords": [
+    "bought illegal product online marketplace",
+    "illegales produkt marktplatz information käufer",
+    "marketplace warn buyers",
+    "unsafe banned item from third party seller",
+    "art 32 dsa"
+   ],
+   "source": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A32022R2065"
+  },
+  "emergency_calls_112_110_free_on_every_phone_service": {
+   "area": "consumer",
+   "law": "§ 164 Abs. 1 TKG",
+   "title": "Emergency calls to 112 and 110 must be free, including from phone services you pay for",
+   "summary": "Companies offering public number-based phone services for outgoing calls must enable free emergency calls to 112 and 110. The calls must reach the local emergency answering point at once, get priority, and transmit your number and the data needed to locate you.",
+   "keywords": [
+    "call 112 free",
+    "notruf kostenlos 110",
+    "emergency number germany mobile",
+    "emergency call location",
+    "164 tkg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/tkg_2021/__164.html"
+  },
+  "emergency_access_for_disabled_via_relay_service_free": {
+   "area": "discrimination",
+   "law": "§ 164 Abs. 3 TKG",
+   "title": "Deaf and hard of hearing people must be able to make free emergency calls via a relay service",
+   "summary": "So that people with disabilities get equivalent emergency communication, free emergency connections must be possible when using the telecom relay service for deaf and hard of hearing users.",
+   "keywords": [
+    "deaf emergency call",
+    "gehörlose notruf vermittlungsdienst",
+    "hearing impaired 112 relay",
+    "barrierefreier notruf",
+    "164 abs 3 tkg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/tkg_2021/__164.html"
+  },
+  "premium_and_service_number_ads_must_state_maximum_price": {
+   "area": "consumer",
+   "law": "§ 109 Abs. 1-2 TKG",
+   "title": "Adverts for 0900 or service numbers must show the price clearly next to the number",
+   "summary": "Anyone offering or advertising premium, directory enquiry, mass-traffic, service, short-code or national subscriber number services must state the maximum price including VAT, per minute or per use. It must be easy to read, clearly visible and directly next to the number.",
+   "keywords": [
+    "0900 number price in advert",
+    "preisangabe servicenummer werbung",
+    "advertised hotline without price",
+    "kosten 0180 nummer angeben",
+    "109 tkg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/tkg_2021/__109.html"
+  },
+  "premium_call_price_announced_before_charging_starts": {
+   "area": "consumer",
+   "law": "§ 110 Abs. 1-2 TKG",
+   "title": "Premium and directory enquiry calls must announce the price before you are charged",
+   "summary": "For voice premium, short-code, directory enquiry and voice-based carrier selection services, the price including VAT must be announced before charging begins. The announcement must end at least three seconds before charging starts and say when it starts. Price changes during the call must be announced beforehand.",
+   "keywords": [
+    "price announcement premium call",
+    "preisansage 0900 anruf",
+    "charged before hearing the price",
+    "three seconds before billing",
+    "110 tkg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/tkg_2021/__110.html"
+  },
+  "premium_number_price_cap_3_euro_minute_30_euro_call": {
+   "area": "consumer",
+   "law": "§ 112 Abs. 1-3 und 6 TKG",
+   "title": "Premium-rate calls are capped at €3 per minute and €30 per flat-rate connection",
+   "summary": "Premium, short-code and directory enquiry services may charge at most 3 euro per minute, billed in steps of no more than 60 seconds, and at most 30 euro per connection for flat or mixed charges. Higher prices are only allowed if you verified your identity with the provider before use, unless the Bundesnetzagentur sets different caps.",
+   "keywords": [
+    "premium rate price cap",
+    "preisobergrenze 0900 3 euro",
+    "maximum cost per minute premium number",
+    "30 euro per call limit",
+    "112 tkg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/tkg_2021/__112.html"
+  },
+  "service_number_price_cap_14_cent_per_minute": {
+   "area": "consumer",
+   "law": "§ 112 Abs. 4-5 TKG",
+   "title": "Service numbers may cost at most 14 cents a minute or 20 cents a call",
+   "summary": "Calls to service-dienste numbers may cost at most 0.14 euro per minute or 0.20 euro per call, and calls to national subscriber numbers and personal numbers at most 0.09 euro per minute, with billing steps of no more than 60 seconds. The Bundesnetzagentur may set different caps.",
+   "keywords": [
+    "service number cost cap",
+    "0180 nummer kosten höchstens",
+    "14 cent per minute hotline",
+    "032 personal number price",
+    "112 abs 4 tkg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/tkg_2021/__112.html"
+  },
+  "hold_queue_on_paid_hotline_only_under_conditions": {
+   "area": "consumer",
+   "law": "§ 115 Abs. 1 TKG",
+   "title": "Hotline hold queues are only allowed if waiting is free, flat-priced or on an ordinary number",
+   "summary": "Hold queues may only be used if the number is toll-free, a geographic or equivalent number or a mobile number (015, 016, 017), a fixed price applies per connection, or the waiting time is free for the caller (apart from international connection costs abroad).",
+   "keywords": [
+    "paid hotline waiting loop",
+    "warteschleife kostenpflichtig",
+    "charged while on hold",
+    "holding music costs money",
+    "115 tkg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/tkg_2021/__115.html"
+  },
+  "block_reverse_charge_calls_free_of_charge": {
+   "area": "consumer",
+   "law": "§ 119 Abs. 2 TKG",
+   "title": "You can have reverse-charge (collect) calls to your number blocked for free",
+   "summary": "You can ask your phone company to put your number on the Bundesnetzagentur's block list so that reverse-charge call services cannot reach you with R-calls. Listing is free; removing the number again may cost a fee.",
+   "keywords": [
+    "block collect calls",
+    "r gespräche sperren",
+    "reverse charge call block",
+    "sperrliste bundesnetzagentur anruf",
+    "119 tkg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/tkg_2021/__119.html"
+  },
+  "mahn_not_for_very_high_interest_consumer_loans": {
+   "area": "consumer",
+   "law": "§ 688 Abs. 2 Nr. 1 ZPO",
+   "title": "No court payment order for a consumer loan with interest far above the base rate",
+   "summary": "A lender acting as a business cannot use the court payment order procedure (Mahnverfahren) for a consumer credit claim if the effective annual rate is more than 12 percentage points above the base rate that applied when the contract was made. The lender can still bring an ordinary lawsuit.",
+   "keywords": [
+    "payment order high interest loan",
+    "mahnverfahren effektivzins basiszinssatz",
+    "loan interest 12 points above base rate",
+    "wucherkredit mahnbescheid",
+    "688 abs 2 nr 1 zpo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/zpo/__688.html"
+  },
+  "mahn_not_if_counterperformance_outstanding": {
+   "area": "consumer",
+   "law": "§ 688 Abs. 2 Nr. 2 ZPO",
+   "title": "No Mahnbescheid for payment that depends on something the other side has not yet delivered",
+   "summary": "The court payment order procedure is not available if the claim for money depends on a counter-performance that has not yet been provided, for example payment that is only owed against delivery of goods still outstanding.",
+   "keywords": [
+    "mahnbescheid goods never delivered",
+    "gegenleistung nicht erbracht mahnverfahren",
+    "payment order service not yet performed",
+    "claim depends on counter performance",
+    "688 abs 2 nr 2 zpo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/zpo/__688.html"
+  },
+  "mahn_not_if_public_notice_service_needed": {
+   "area": "consumer",
+   "law": "§ 688 Abs. 2 Nr. 3 ZPO",
+   "title": "A Mahnbescheid cannot be served by public notice if your address is unknown",
+   "summary": "The court payment order procedure is not available if the Mahnbescheid could only be served on the debtor by public notice. The creditor then has to use another route, such as an ordinary lawsuit.",
+   "keywords": [
+    "mahnbescheid public notice",
+    "mahnbescheid an unbekannte adresse",
+    "unknown address payment order",
+    "mahnverfahren anschrift unbekannt",
+    "688 abs 2 nr 3 zpo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/zpo/__688.html"
+  },
+  "mahn_court_is_at_creditors_seat": {
+   "area": "consumer",
+   "law": "§ 689 Abs. 2 und 3 ZPO",
+   "title": "Your Mahnbescheid can come from a court far away: it is the creditor's court that issues it",
+   "summary": "The payment order procedure is handled exclusively by the Amtsgericht responsible for the applicant's general place of jurisdiction, not yours. A creditor without one in Germany must apply to the Amtsgericht Wedding in Berlin. The German states may concentrate these cases at central courts.",
+   "keywords": [
+    "mahnbescheid from another city",
+    "zentrales mahngericht zuständigkeit",
+    "why is the payment order from a far away court",
+    "amtsgericht wedding mahnverfahren",
+    "689 abs 2 zpo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/zpo/__689.html"
+  },
+  "mahn_order_must_state_claim_details": {
+   "area": "consumer",
+   "law": "§§ 690 Abs. 1 Nr. 3, 692 Abs. 1 Nr. 1 ZPO",
+   "title": "A Mahnbescheid must name the claim, listing the main debt and extra charges separately",
+   "summary": "A Mahnbescheid must reproduce the required details of the application, including the parties and a description of the claim, with the main amount and the ancillary claims (such as interest and fees) listed separately. For consumer credit it must also give the contract date and the effective annual rate.",
+   "keywords": [
+    "mahnbescheid what information must it contain",
+    "hauptforderung nebenforderungen getrennt",
+    "payment order breakdown of claim",
+    "inkasso fees listed separately mahnbescheid",
+    "690 abs 1 nr 3 zpo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/zpo/__690.html"
+  },
+  "mahn_objection_still_possible_after_two_weeks": {
+   "area": "consumer",
+   "law": "§§ 694 Abs. 1, 692 Abs. 1 Nr. 3, 702 Abs. 1 ZPO; § 46a Abs. 3 ArbGG",
+   "title": "Missed the objection period? Objecting stays possible until the court has issued the Vollstreckungsbescheid",
+   "summary": "You may still object (Widerspruch) to a Mahnbescheid, in writing or for the record at the court office, as long as the court has not yet issued the enforcement order (Vollstreckungsbescheid), which can happen before it reaches you. Waiting is risky, because the creditor can apply for that order once the period has ended: two weeks from service of the Mahnbescheid, but only one week if it comes from a labour court.",
+   "keywords": [
+    "widerspruch after two weeks passed",
+    "verspäteter widerspruch frist verpasst",
+    "missed payment order objection deadline",
+    "can i still object late",
+    "694 abs 1 zpo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/zpo/__694.html"
+  },
+  "mahn_partial_objection_allowed": {
+   "area": "consumer",
+   "law": "§§ 694 Abs. 1, 702 Abs. 1 ZPO",
+   "title": "You can object to only part of a Mahnbescheid",
+   "summary": "An objection to a Mahnbescheid may be directed against the whole claim or only against part of it, for example only against the collection costs. It is made to the court that issued the order, in writing or declared for the record at the court office.",
+   "keywords": [
+    "partial objection payment order",
+    "teilwiderspruch",
+    "dispute only the inkasso costs",
+    "object to part of the claim",
+    "694 abs 1 teilweise zpo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/zpo/__694.html"
+  },
+  "mahn_late_objection_counts_as_einspruch": {
+   "area": "consumer",
+   "law": "§ 694 Abs. 2 ZPO",
+   "title": "An objection that arrives after the Vollstreckungsbescheid is treated as an Einspruch",
+   "summary": "If your objection to the Mahnbescheid comes too late because the Vollstreckungsbescheid has already been issued, it is not simply thrown away: it is treated as an appeal (Einspruch) against that enforcement order, and you must be told about this.",
+   "keywords": [
+    "widerspruch too late vollstreckungsbescheid already issued",
+    "verspäteter widerspruch als einspruch",
+    "late objection converted into einspruch",
+    "objection crossed with enforcement order",
+    "694 abs 2 zpo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/zpo/__694.html"
+  },
+  "mahn_court_case_only_on_application": {
+   "area": "consumer",
+   "law": "§ 696 Abs. 1 ZPO",
+   "title": "Objecting to a Mahnbescheid does not start a trial by itself: a party has to request it",
+   "summary": "After a timely objection, the case only moves to contested court proceedings when one of the parties applies for them. The Mahn court then passes the case to the trial court named in the Mahnbescheid, or to another court if both parties ask for that.",
+   "keywords": [
+    "after widerspruch what happens next",
+    "streitiges verfahren antrag abgabe mahngericht",
+    "does objecting lead to a court hearing",
+    "case transferred after payment order objection",
+    "696 abs 1 zpo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/zpo/__696.html"
+  },
+  "mahn_creditor_two_weeks_to_justify": {
+   "area": "consumer",
+   "law": "§ 697 Abs. 1 ZPO",
+   "title": "After your objection the creditor is asked to explain the claim in full within two weeks",
+   "summary": "Once the case reaches the trial court, the court's office asks the applicant to set out the grounds for the claim within two weeks, in the form of a statement of claim.",
+   "keywords": [
+    "creditor must justify claim after objection",
+    "anspruchsbegründung zwei wochen",
+    "claim grounds after widerspruch",
+    "inkasso has to explain the debt in court",
+    "697 abs 1 zpo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/zpo/__697.html"
+  },
+  "mahn_debtor_can_withdraw_objection": {
+   "area": "consumer",
+   "law": "§ 697 Abs. 4 ZPO",
+   "title": "You can withdraw your objection to a Mahnbescheid until the main hearing starts",
+   "summary": "The defendant may withdraw the objection until their oral argument on the merits at the hearing begins, but no longer once a default judgment has been issued against them.",
+   "keywords": [
+    "withdraw widerspruch mahnbescheid",
+    "widerspruch zurücknehmen",
+    "take back my payment order objection",
+    "objection was a mistake withdraw before hearing",
+    "697 abs 4 zpo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/zpo/__697.html"
+  },
+  "mahn_enforcement_order_waits_for_deadline": {
+   "area": "consumer",
+   "law": "§§ 699 Abs. 1, 694 ZPO; § 46a Abs. 3 ArbGG",
+   "title": "A Vollstreckungsbescheid may only be requested after the objection period has ended",
+   "summary": "The court issues the enforcement order only on application. The application cannot be filed before the objection period has expired (two weeks from service of the Mahnbescheid, one week in labour-court cases), and the creditor must state what payments have been made in the meantime. An objection filed after that period but before the order is issued still counts and prevents it.",
+   "keywords": [
+    "when can creditor apply for vollstreckungsbescheid",
+    "vollstreckungsbescheid antrag nach ablauf der widerspruchsfrist",
+    "how soon enforcement order after mahnbescheid",
+    "partial payments must be declared by creditor",
+    "699 abs 1 zpo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/zpo/__699.html"
+  },
+  "mahn_enforcement_order_served_on_you": {
+   "area": "consumer",
+   "law": "§ 699 Abs. 4 ZPO",
+   "title": "A Vollstreckungsbescheid is formally served on you, either by the court or by the creditor",
+   "summary": "The enforcement order is served on the debtor by the court of its own motion, unless the applicant has asked to receive it and arrange service themselves. The date of service matters because it starts the period for an Einspruch.",
+   "keywords": [
+    "how is a vollstreckungsbescheid delivered",
+    "zustellung vollstreckungsbescheid gerichtsvollzieher parteibetrieb",
+    "enforcement order served by creditor",
+    "service of enforcement order starts deadline",
+    "699 abs 4 zpo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/zpo/__699.html"
+  },
+  "mahn_order_lapses_after_six_months": {
+   "area": "consumer",
+   "law": "§ 701 ZPO",
+   "title": "A Mahnbescheid loses its effect if no Vollstreckungsbescheid is requested within six months",
+   "summary": "If you did not object and the creditor does not apply for the enforcement order within six months from service of the Mahnbescheid, the Mahnbescheid loses its effect. The same applies if a timely application is rejected.",
+   "keywords": [
+    "old mahnbescheid six months nothing happened",
+    "mahnbescheid verfällt sechs monate",
+    "payment order expires",
+    "does a mahnbescheid lapse",
+    "701 zpo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/zpo/__701.html"
+  },
+  "enforcement_order_einspruch_two_weeks": {
+   "area": "consumer",
+   "law": "§§ 700 Abs. 1, 339 Abs. 1 und 2 ZPO; §§ 46a Abs. 1, 59 ArbGG",
+   "title": "Vollstreckungsbescheid: the Einspruch period is short, usually two weeks, one week at a labour court",
+   "summary": "A Vollstreckungsbescheid is treated like a default judgment, so it can be challenged by Einspruch. From a civil court the period is two weeks from service (one month if it had to be served abroad). From a labour court (Arbeitsgericht), for example in a dispute with an employer, it is only one week from service. These are strict statutory deadlines (Notfristen) that cannot simply be extended.",
+   "keywords": [
+    "einspruch against vollstreckungsbescheid deadline",
+    "einspruchsfrist zwei wochen notfrist",
+    "how long to appeal enforcement order",
+    "vollstreckungsbescheid received what now",
+    "339 abs 1 zpo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/zpo/__339.html"
+  },
+  "enforcement_order_enforceable_despite_einspruch": {
+   "area": "consumer",
+   "law": "§ 700 Abs. 1 ZPO",
+   "title": "A Vollstreckungsbescheid can be enforced right away, even before the Einspruch period is over",
+   "summary": "The enforcement order ranks as a default judgment that has been declared provisionally enforceable. That means the creditor can start enforcement on it even though you can still file an Einspruch, and filing one does not by itself end that enforceability.",
+   "keywords": [
+    "enforcement before einspruch deadline ends",
+    "vollstreckungsbescheid vorläufig vollstreckbar",
+    "can bailiff act while i appeal",
+    "does einspruch stop enforcement",
+    "700 abs 1 vorläufig vollstreckbar zpo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/zpo/__700.html"
+  },
+  "einspruch_written_form_and_content": {
+   "area": "consumer",
+   "law": "§§ 340, 496, 700 Abs. 3 ZPO",
+   "title": "An Einspruch must say which decision it challenges and that you are objecting",
+   "summary": "An Einspruch is filed with the competent court in writing; at a local court (Amtsgericht) it can also be declared for the record at the court office. It has to identify the judgment or order challenged and state that you lodge an Einspruch against it, and say which part if you challenge only part. Against an ordinary default judgment you must also set out your defence in it (the court can extend the time for this on application); this does not apply to an Einspruch against a Vollstreckungsbescheid.",
+   "keywords": [
+    "how to write an einspruch",
+    "einspruch schriftlich form inhalt",
+    "einspruch letter must contain",
+    "einspruchsschrift angaben",
+    "340 zpo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/zpo/__340.html"
+  },
+  "einspruch_second_no_show_final": {
+   "area": "consumer",
+   "law": "§§ 345, 700 Abs. 6 ZPO",
+   "title": "Do not miss the hearing after your Einspruch: a second default ends the objection route",
+   "summary": "If you filed an Einspruch and then do not appear or do not argue the case at the hearing on it, the court can reject the Einspruch by a second default judgment, against which no further Einspruch is possible. After a Vollstreckungsbescheid this requires that the conditions for a default judgment are met.",
+   "keywords": [
+    "missed hearing after einspruch",
+    "zweites versäumnisurteil",
+    "did not show up to court after appealing",
+    "second default judgment",
+    "345 zpo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/zpo/__345.html"
+  },
+  "missed_emergency_deadline_reinstatement_no_fault": {
+   "area": "consumer",
+   "law": "§ 233 ZPO",
+   "title": "Civil court: missed a Notfrist such as the Einspruch period without fault? Ask for reinstatement",
+   "summary": "If you were prevented without your own fault from meeting a strict statutory deadline (Notfrist), such as the Einspruch period, the court grants reinstatement (Wiedereinsetzung) on application. Lack of fault is presumed if the required instruction on legal remedies was missing or wrong.",
+   "keywords": [
+    "civil lawsuit wiedereinsetzung zpo",
+    "hospital stay missed einspruch period",
+    "einspruchsfrist verpasst krankenhaus",
+    "zivilprozess notfrist versäumt",
+    "233 zpo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/zpo/__233.html"
+  },
+  "reinstatement_apply_within_two_weeks_one_year": {
+   "area": "consumer",
+   "law": "§ 234 ZPO",
+   "title": "Civil court: request Wiedereinsetzung within two weeks of the obstacle ending, at most one year on",
+   "summary": "An application for reinstatement (Wiedereinsetzung) must generally be made within two weeks, starting on the day the obstacle is removed. Once one year has passed since the end of the missed deadline, it can no longer be requested. For deadlines to file appeal grounds the period is one month.",
+   "keywords": [
+    "zivilprozess wiedereinsetzungsfrist",
+    "how long to apply for wiedereinsetzung zpo",
+    "wiedereinsetzung after back home civil case",
+    "jahresfrist wiedereinsetzung zivilgericht",
+    "234 zpo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/zpo/__234.html"
+  },
+  "reinstatement_catch_up_missed_step": {
+   "area": "consumer",
+   "law": "§ 236 Abs. 2 ZPO",
+   "title": "With a reinstatement request you must explain what happened and also file what you missed",
+   "summary": "The reinstatement application must set out the facts that justify it and make them credible. The missed step, for example the Einspruch itself, has to be completed within the application period.",
+   "keywords": [
+    "wiedereinsetzung glaubhaft machen",
+    "wiedereinsetzung evidence and documents",
+    "nachholen der versäumten handlung",
+    "what to send with a wiedereinsetzung application",
+    "236 abs 2 zpo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/zpo/__236.html"
+  },
+  "mahn_applications_at_court_office": {
+   "area": "consumer",
+   "law": "§ 702 Abs. 1 ZPO",
+   "title": "In the payment order procedure you can make your declarations in person at the court office",
+   "summary": "Applications and declarations in the payment order procedure may be made before the clerk at the court (Geschäftsstelle), who records them. Where official forms have been introduced, they have to be used.",
+   "keywords": [
+    "objection in person at court",
+    "widerspruch zu protokoll der geschäftsstelle",
+    "have my objection written down",
+    "mahnverfahren formular beim gericht",
+    "702 abs 1 zpo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/zpo/__702.html"
+  },
+  "mahn_no_proof_of_authority_for_representative": {
+   "area": "consumer",
+   "law": "§ 703 ZPO",
+   "title": "A collection agency or lawyer does not have to attach a power of attorney in the Mahnverfahren",
+   "summary": "In the payment order procedure a representative does not need to show a power of attorney. Whoever files an application or an appeal for someone else only has to affirm that they are properly authorised.",
+   "keywords": [
+    "inkasso mahnbescheid without power of attorney",
+    "vollmacht mahnverfahren nachweis",
+    "no vollmacht attached to payment order",
+    "inkasso applied for mahnbescheid ohne vollmacht",
+    "703 zpo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/zpo/__703.html"
+  },
+  "small_claims_oral_hearing_on_request": {
+   "area": "consumer",
+   "law": "§ 495a ZPO",
+   "title": "Small claims: you can insist on an oral hearing",
+   "summary": "In disputes up to 1,000 euros the local court may shape its procedure at its own discretion and may decide on paper. If a party asks for an oral hearing, however, it must be held.",
+   "keywords": [
+    "small claim oral hearing request",
+    "antrag auf mündliche verhandlung 495a",
+    "written small claims procedure can i speak to judge",
+    "schriftliches verfahren amtsgericht anhörung",
+    "495a satz 2 zpo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/zpo/__495a.html"
+  },
+  "amtsgericht_claim_orally_at_court_office": {
+   "area": "consumer",
+   "law": "§ 496 ZPO",
+   "title": "You can file a lawsuit at the Amtsgericht by dictating it at the court office",
+   "summary": "In proceedings before the local court (Amtsgericht), a claim and other declarations that have to be served may be submitted in writing or declared orally to be recorded by the court office.",
+   "keywords": [
+    "file lawsuit without writing amtsgericht",
+    "klage zu protokoll erklären",
+    "rechtsantragstelle klage einreichen",
+    "how to sue someone without a lawyer at court office",
+    "496 zpo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/zpo/__496.html"
+  },
+  "amtsgericht_told_no_lawyer_needed": {
+   "area": "consumer",
+   "law": "§ 499 Abs. 1 ZPO",
+   "title": "At the Amtsgericht you may appear without a lawyer, and the court must tell you so",
+   "summary": "In proceedings before the local court (Amtsgericht), the defendant is to be informed, together with service of the claim, that they do not need to be represented by a lawyer.",
+   "keywords": [
+    "sued at amtsgericht do i need a lawyer",
+    "anwaltszwang amtsgericht",
+    "defend myself in german local court",
+    "represent myself small claim",
+    "499 abs 1 zpo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/zpo/__499.html"
+  },
+  "admitting_claim_leads_to_judgment": {
+   "area": "consumer",
+   "law": "§ 307 ZPO",
+   "title": "If you acknowledge a claim in court, judgment is given against you on that basis",
+   "summary": "If a party acknowledges the claim made against them, wholly or in part, the court orders them accordingly. No oral hearing is needed for that, so the judgment can be given without one.",
+   "keywords": [
+    "claim against me is correct",
+    "anerkenntnisurteil",
+    "acknowledge the claim in court",
+    "anerkenntnis ohne mündliche verhandlung",
+    "307 zpo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/zpo/__307.html"
+  },
+  "default_judgment_if_you_do_not_appear": {
+   "area": "consumer",
+   "law": "§ 331 Abs. 1 und 2 ZPO",
+   "title": "If you are sued and do not appear, the claimant's facts count as admitted",
+   "summary": "If the defendant fails to appear at the hearing and the claimant applies for a default judgment, the claimant's factual statements are generally treated as admitted. Judgment is given as far as they support the claim; otherwise the claim is dismissed.",
+   "keywords": [
+    "did not attend court hearing defendant",
+    "versäumnisurteil beklagter nicht erschienen",
+    "facts deemed admitted no show",
+    "skipping my court date germany",
+    "331 zpo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/zpo/__331.html"
+  },
+  "pkh_frivolous_definition": {
+   "area": "consumer",
+   "law": "§ 114 Abs. 2 ZPO",
+   "title": "Court cost aid is refused as frivolous if a self-paying person would not sue despite decent chances",
+   "summary": "Bringing or defending a case is frivolous (mutwillig) for legal aid purposes if a party who had to pay themselves would, on a sensible view of all circumstances, refrain from it even though it has sufficient prospects of success.",
+   "keywords": [
+    "mutwillig prozesskostenhilfe meaning",
+    "legal aid refused frivolous",
+    "would a self paying person sue",
+    "pkh mutwilligkeit definition",
+    "114 abs 2 zpo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/zpo/__114.html"
+  },
+  "pkh_working_income_allowance": {
+   "area": "consumer",
+   "law": "§ 115 Abs. 1 Satz 3 Nr. 1 b ZPO",
+   "title": "Working students get an extra earnings allowance when court cost aid is calculated",
+   "summary": "When your income is assessed for legal aid, people who are in paid work may deduct an extra allowance of 50 percent of the highest standard rate for a single adult, in addition to the other statutory deductions.",
+   "keywords": [
+    "pkh werkstudent job income deduction",
+    "erwerbstätigenfreibetrag prozesskostenhilfe",
+    "earnings allowance legal aid",
+    "legal aid calculation with part time job",
+    "115 abs 1 nr 1b zpo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/zpo/__115.html"
+  },
+  "pkh_rent_deducted_from_income": {
+   "area": "consumer",
+   "law": "§ 115 Abs. 1 Satz 3 Nr. 3 ZPO",
+   "title": "Your rent and heating costs are deducted when income for court cost aid is calculated",
+   "summary": "In the legal aid calculation, the costs of accommodation and heating are deducted from income, unless they are strikingly out of proportion to your living circumstances.",
+   "keywords": [
+    "prozesskostenhilfe rent deduction",
+    "pkh miete und heizkosten abziehen",
+    "does my rent count for legal aid income",
+    "high rent legal aid calculation",
+    "115 abs 1 nr 3 zpo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/zpo/__115.html"
+  },
+  "pkh_instalments_half_of_disposable_income": {
+   "area": "consumer",
+   "law": "§ 115 Abs. 2 ZPO",
+   "title": "Court cost aid with instalments: you pay half of your remaining income per month",
+   "summary": "After all deductions, the monthly instalment is half of the remaining income, rounded down to full euros. If that would be less than 10 euros, no instalment is set. If the remaining income exceeds 600 euros, the instalment is 300 euros plus everything above 600 euros.",
+   "keywords": [
+    "prozesskostenhilfe monthly instalment amount",
+    "pkh raten höhe berechnen",
+    "how much do i pay back for legal aid each month",
+    "pkh ohne ratenzahlung unter 10 euro",
+    "115 abs 2 zpo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/zpo/__115.html"
+  },
+  "pkh_max_48_instalments": {
+   "area": "consumer",
+   "law": "§ 115 Abs. 2 ZPO",
+   "title": "Court cost aid instalments stop after at most 48 monthly payments",
+   "summary": "No matter how many court instances the case goes through, no more than 48 monthly instalments have to be paid under legal aid.",
+   "keywords": [
+    "pkh 48 raten maximum",
+    "how long do legal aid instalments run",
+    "prozesskostenhilfe höchstens 48 monatsraten",
+    "maximum number of pkh payments",
+    "115 abs 2 48 zpo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/zpo/__115.html"
+  },
+  "pkh_application_where_and_contents": {
+   "area": "consumer",
+   "law": "§ 117 Abs. 1 ZPO",
+   "title": "Apply for court cost aid at the court that handles the case, in writing or at its office",
+   "summary": "The application for legal aid is made to the court hearing the case and can be declared for the record at its office. It has to describe the dispute and name the evidence. For enforcement matters, the enforcement court is responsible.",
+   "keywords": [
+    "where to apply for prozesskostenhilfe",
+    "pkh antrag stellen prozessgericht",
+    "how to request court legal aid",
+    "legal aid application what to describe",
+    "117 abs 1 zpo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/zpo/__117.html"
+  },
+  "pkh_financial_declaration_and_form": {
+   "area": "consumer",
+   "law": "§ 117 Abs. 2 und 4 ZPO",
+   "title": "Court cost aid needs a declaration of your finances with proof, on the official form",
+   "summary": "You have to attach a declaration of your personal and economic circumstances (family situation, occupation, assets, income and debts) with supporting documents. Where an official form has been introduced, you must use it.",
+   "keywords": [
+    "pkh formular erklärung persönliche wirtschaftliche verhältnisse",
+    "documents needed for legal aid application",
+    "prozesskostenhilfe belege kontoauszüge",
+    "legal aid financial statement form",
+    "117 abs 2 zpo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/zpo/__117.html"
+  },
+  "pkh_opponent_does_not_see_finances": {
+   "area": "consumer",
+   "law": "§ 117 Abs. 2 ZPO",
+   "title": "The other side normally does not get to see your financial declaration for court cost aid",
+   "summary": "Your declaration and documents about your finances may be shown to the opponent only with your consent, unless the opponent has a civil law right to information about your income and assets (for example in maintenance matters). You are heard before and informed if they are passed on.",
+   "keywords": [
+    "does the other party see my income pkh",
+    "prozesskostenhilfe unterlagen gegner einsicht",
+    "privacy of legal aid declaration",
+    "landlord sees my bank statements legal aid",
+    "117 abs 2 satz 2 zpo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/zpo/__117.html"
+  },
+  "pkh_refused_if_no_proof_in_time": {
+   "area": "consumer",
+   "law": "§ 118 Abs. 2 ZPO",
+   "title": "Court cost aid is refused if you do not prove your finances or answer the court's questions in time",
+   "summary": "The court can require you to substantiate your statements, including by affidavit, and to submit documents. If, within the deadline it sets, you do not substantiate your personal and financial circumstances or do not answer certain questions adequately, legal aid is refused to that extent.",
+   "keywords": [
+    "court asked for more documents pkh deadline",
+    "pkh abgelehnt unterlagen nicht eingereicht",
+    "legal aid refused missing proof",
+    "glaubhaftmachung prozesskostenhilfe frist",
+    "118 abs 2 zpo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/zpo/__118.html"
+  },
+  "pkh_opponent_costs_in_application_stage": {
+   "area": "consumer",
+   "law": "§ 118 Abs. 1 ZPO",
+   "title": "In the court cost aid application stage, the other side's costs are not reimbursed",
+   "summary": "Before deciding, the court gives the opponent the chance to comment, unless special reasons make this inappropriate. Costs that the opponent incurs in this legal aid application procedure are not reimbursed to them.",
+   "keywords": [
+    "do i pay opponents costs if pkh refused",
+    "pkh verfahren keine kostenerstattung gegner",
+    "risk of only applying for pkh",
+    "other side lawyer fees during legal aid check",
+    "118 abs 1 zpo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/zpo/__118.html"
+  },
+  "pkh_granted_separately_per_instance": {
+   "area": "consumer",
+   "law": "§ 119 Abs. 1 ZPO",
+   "title": "Court cost aid covers one instance only: apply again for an appeal",
+   "summary": "Legal aid is granted separately for each level of court. If you go on to an appeal, you need a new grant. If it is the opponent who appeals, the higher court does not have to check whether your side has prospects of success or is frivolous.",
+   "keywords": [
+    "does pkh cover the appeal too",
+    "prozesskostenhilfe berufung neuer antrag",
+    "legal aid for second instance",
+    "pkh each instance separately",
+    "119 abs 1 zpo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/zpo/__119.html"
+  },
+  "pkh_report_income_increase_and_move": {
+   "area": "consumer",
+   "law": "§ 120a Abs. 2 ZPO",
+   "title": "With court cost aid you must report a higher income or a new address without being asked",
+   "summary": "Until four years have passed since the case ended (including while it is still running), you must tell the court promptly, without being asked, if your finances improve substantially or your address changes. With regular income, a change in gross monthly income of more than 100 euros that is not just a one-off counts as substantial; the same threshold applies when deductible expenses fall away.",
+   "keywords": [
+    "pkh new job do i have to tell the court",
+    "prozesskostenhilfe mitteilungspflicht gehaltserhöhung umzug",
+    "legal aid got a raise 100 euro",
+    "changed address after legal aid",
+    "120a abs 2 zpo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/zpo/__120a.html"
+  },
+  "pkh_review_four_years": {
+   "area": "consumer",
+   "law": "§ 120a Abs. 1 ZPO",
+   "title": "The court can re-check your finances for four years after a case with court cost aid",
+   "summary": "The court can change the payment terms if your circumstances change substantially, and you must declare on request whether there has been a change. A change to your disadvantage is ruled out once four years have passed since the final decision or other end of the proceedings.",
+   "keywords": [
+    "pkh überprüfungsverfahren vier jahre",
+    "pay instalments years after free legal aid",
+    "free legal aid as a student later repay",
+    "nachträgliche ratenzahlung prozesskostenhilfe",
+    "120a abs 1 zpo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/zpo/__120a.html"
+  },
+  "pkh_lawyer_assigned_when_needed": {
+   "area": "consumer",
+   "law": "§ 121 Abs. 2 ZPO",
+   "title": "With court cost aid you also get a lawyer if representation is needed or the other side has one",
+   "summary": "Where a lawyer is not mandatory, a lawyer of your choice who is willing to act is assigned on application if representation appears necessary or the opponent is represented by a lawyer.",
+   "keywords": [
+    "landlord has a lawyer get one assigned",
+    "free lawyer other side has lawyer",
+    "beiordnung rechtsanwalt wenn gegner anwalt hat",
+    "pkh anwalt beiordnung",
+    "121 abs 2 zpo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/zpo/__121.html"
+  },
+  "pkh_no_willing_lawyer": {
+   "area": "consumer",
+   "law": "§ 121 Abs. 5 ZPO",
+   "title": "No lawyer willing to take your legal aid case? The court can assign one",
+   "summary": "If the party cannot find a lawyer who is willing to represent them, the presiding judge assigns one on application.",
+   "keywords": [
+    "cannot find lawyer willing to accept pkh",
+    "kein anwalt gefunden prozesskostenhilfe beiordnung",
+    "lawyers refuse my legal aid case",
+    "court appoints lawyer on application",
+    "121 abs 5 zpo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/zpo/__121.html"
+  },
+  "pkh_effect_on_court_and_lawyer_fees": {
+   "area": "consumer",
+   "law": "§ 122 Abs. 1 ZPO",
+   "title": "With court cost aid the assigned lawyer cannot bill you, and court fees are only collected as ordered",
+   "summary": "Once legal aid is granted, court and bailiff costs can be claimed from you only as the court has set (for example in instalments), you do not have to give security for litigation costs, and the assigned lawyer cannot claim fees directly from you.",
+   "keywords": [
+    "assigned lawyer sends me a bill pkh",
+    "prozesskostenhilfe wirkung anwalt darf nicht abrechnen",
+    "court fees advance with legal aid",
+    "security for costs legal aid",
+    "122 abs 1 zpo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/zpo/__122.html"
+  },
+  "pkh_loser_still_pays_opponent": {
+   "area": "consumer",
+   "law": "§ 123 ZPO",
+   "title": "Court cost aid does not cover the winner's costs if you lose",
+   "summary": "Legal aid has no effect on the duty to reimburse the costs incurred by the opponent. If you lose and are ordered to pay costs, you still owe the other side's costs.",
+   "keywords": [
+    "lose case with prozesskostenhilfe pay opponent lawyer",
+    "pkh deckt gegnerische kosten nicht",
+    "risk of losing with legal aid",
+    "who pays the other lawyer if i lose with pkh",
+    "123 zpo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/zpo/__123.html"
+  },
+  "pkh_revoked_for_false_information": {
+   "area": "consumer",
+   "law": "§ 124 Abs. 1 Nr. 1 und 2 ZPO",
+   "title": "Court cost aid can be revoked for false statements about the case or your money",
+   "summary": "The court is to revoke the grant if you faked the facts of the dispute, or if you intentionally or with gross negligence gave wrong information about your finances or failed to make the declaration it requested about changes.",
+   "keywords": [
+    "lied on legal aid application",
+    "pkh aufhebung falsche angaben",
+    "forgot to mention savings prozesskostenhilfe",
+    "legal aid withdrawn wrong information",
+    "124 abs 1 nr 2 zpo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/zpo/__124.html"
+  },
+  "pkh_revoked_after_three_months_arrears": {
+   "area": "consumer",
+   "law": "§ 124 Abs. 1 Nr. 5 ZPO",
+   "title": "Court cost aid can be revoked if you fall more than three months behind with an instalment",
+   "summary": "The court is to revoke legal aid if the party is more than three months in arrears with a monthly instalment or another payment that was set.",
+   "keywords": [
+    "missed pkh instalments",
+    "prozesskostenhilfe raten rückstand drei monate",
+    "behind with legal aid payments",
+    "pkh aufhebung zahlungsverzug",
+    "124 abs 1 nr 5 zpo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/zpo/__124.html"
+  },
+  "pkh_refusal_appeal_one_month": {
+   "area": "consumer",
+   "law": "§ 127 Abs. 2 ZPO",
+   "title": "Court cost aid refused? An immediate appeal must generally be filed within one month",
+   "summary": "A refusal of legal aid can generally be challenged with an immediate appeal (sofortige Beschwerde) within one month. In low-value disputes where no appeal against the judgment would be possible, this is only open if aid was refused solely because of your personal or financial circumstances.",
+   "keywords": [
+    "prozesskostenhilfe abgelehnt beschwerde frist",
+    "appeal against legal aid refusal",
+    "sofortige beschwerde pkh ein monat",
+    "legal aid rejected what can i do",
+    "127 abs 2 zpo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/zpo/__127.html"
+  },
+  "beratungshilfe_no_contingency_lawyer_not_alternative": {
+   "area": "money",
+   "law": "§ 1 Abs. 2 BerHG",
+   "title": "A free or success-fee lawyer offer does not rule out Beratungshilfe",
+   "summary": "The financial condition for advice aid is met if you would get court cost aid without any own contribution. The possibility of being advised by a lawyer free of charge or for a success fee does not count as other help that would exclude advice aid.",
+   "keywords": [
+    "beratungshilfe other help available pro bono",
+    "erfolgshonorar anwalt beratungshilfe",
+    "free lawyer offer excludes advice aid",
+    "beratungshilfe einkommensgrenze wie pkh ohne raten",
+    "1 abs 2 berhg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/berathig/__1.html"
+  },
+  "beratungshilfe_criminal_matters_advice_only": {
+   "area": "money",
+   "law": "§ 2 Abs. 2 BerHG",
+   "title": "Beratungshilfe covers all areas of law, but in criminal and fine matters only advice",
+   "summary": "Advice aid is available in all legal matters. In criminal law and administrative fine matters (Ordnungswidrigkeiten), only advice is covered, not representation.",
+   "keywords": [
+    "beratungshilfe criminal case",
+    "beratungshilfe strafrecht bußgeld",
+    "cheap lawyer advice for police accusation",
+    "advice aid only advice no representation",
+    "2 abs 2 berhg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/berathig/__2.html"
+  },
+  "beratungshilfe_representation_only_if_needed": {
+   "area": "money",
+   "law": "§ 2 Abs. 1 BerHG",
+   "title": "With Beratungshilfe a lawyer also writes for you only if you cannot manage it yourself",
+   "summary": "Advice aid consists of advice and, only as far as necessary, representation. Representation is necessary if, after the advice, you cannot pursue your rights yourself given the scope, difficulty or importance of the matter for you.",
+   "keywords": [
+    "will the lawyer write a letter under beratungshilfe",
+    "beratungshilfe vertretung erforderlich",
+    "advice aid representation necessary",
+    "beratungsschein anwalt schreibt brief",
+    "2 abs 1 berhg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/berathig/__2.html"
+  },
+  "beratungshilfe_amtsgericht_itself_can_help": {
+   "area": "money",
+   "law": "§ 3 Abs. 2 BerHG",
+   "title": "The Amtsgericht itself may give simple advice help without sending you to a lawyer",
+   "summary": "The local court can provide advice aid itself where the matter can be settled by immediate information, a pointer to other sources of help, or by taking down an application or declaration.",
+   "keywords": [
+    "free legal information at amtsgericht",
+    "beratungshilfe durch das amtsgericht selbst",
+    "rechtspfleger gives advice",
+    "court office help without lawyer beratungshilfe",
+    "3 abs 2 berhg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/berathig/__3.html"
+  },
+  "beratungshilfe_application_documents": {
+   "area": "money",
+   "law": "§ 4 Abs. 2 und 3 BerHG",
+   "title": "Apply for Beratungshilfe at the Amtsgericht with proof of income and a short description",
+   "summary": "The application can be made orally at the court office or in writing and must set out the facts. You attach a declaration of your personal and economic circumstances with proof, and confirm that you have not already been granted or refused advice aid in the same matter and that no court case is or was pending.",
+   "keywords": [
+    "beratungshilfeschein antrag unterlagen",
+    "where to get a beratungsschein",
+    "documents for advice aid application",
+    "beratungshilfe amtsgericht einkommensnachweis",
+    "4 abs 3 berhg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/berathig/__4.html"
+  },
+  "beratungshilfe_apply_afterwards_four_weeks": {
+   "area": "money",
+   "law": "§ 6 Abs. 2 BerHG",
+   "title": "Went to a lawyer first? Apply for Beratungshilfe within four weeks of the start of the advice",
+   "summary": "If you turn directly to an adviser for advice aid, the application to the court can be made afterwards, but no later than four weeks after the advice begins.",
+   "keywords": [
+    "apply for beratungshilfe after seeing lawyer",
+    "nachträglicher antrag beratungshilfe vier wochen",
+    "retroactive advice aid deadline",
+    "went to lawyer without beratungsschein",
+    "6 abs 2 berhg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/berathig/__6.html"
+  },
+  "beratungshilfe_refusal_only_erinnerung": {
+   "area": "money",
+   "law": "§ 7 BerHG",
+   "title": "Beratungshilfe refused: the only remedy is the Erinnerung",
+   "summary": "Against a decision rejecting an application for advice aid, or revoking it, the only remedy available is the Erinnerung (a request for review).",
+   "keywords": [
+    "beratungshilfe abgelehnt erinnerung",
+    "advice aid rejected what can i do",
+    "appeal against refused beratungsschein",
+    "rechtsbehelf beratungshilfe",
+    "7 berhg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/berathig/__7.html"
+  },
+  "beratungshilfe_revocation_after_success_fees": {
+   "area": "money",
+   "law": "§§ 6a Abs. 2, 8a Abs. 2 BerHG",
+   "title": "If you get money through the advice, your Beratungshilfe can be revoked and normal fees charged",
+   "summary": "If what you obtained through the advice means you no longer meet the financial conditions, the lawyer can ask the court to revoke advice aid and then charge normal fees. This requires that they have not yet claimed the state fee and warned you of this in text form when taking on the case.",
+   "keywords": [
+    "beratungshilfe revoked after winning money",
+    "lawyer charges full fee after beratungsschein",
+    "aufhebung beratungshilfe durch anwalt",
+    "got deposit back now lawyer wants normal fees",
+    "6a abs 2 berhg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/berathig/__6a.html"
+  },
+  "co2_cost_split_stepped_model_residential": {
+   "area": "housing",
+   "law": "§ 5 Abs. 2 CO2KostAufG",
+   "title": "CO2 cost on heating is shared with your landlord: the worse the building, the more the landlord pays",
+   "summary": "In residential buildings the CO2 cost of heating is split in ten steps by the building's yearly CO2 output per square metre. Below 12 kg CO2/m²/year the tenant pays 100%; at 52 kg or more the landlord pays 95% and the tenant 5%.",
+   "keywords": [
+    "co2 kosten aufteilung mieter vermieter",
+    "co2 cost split between landlord and tenant",
+    "co2 stufenmodell",
+    "carbon price on my heating bill",
+    "5 co2kostaufg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/co2kostaufg/__5.html"
+  },
+  "co2_split_half_at_32_to_37_kg": {
+   "area": "housing",
+   "law": "Anlage CO2KostAufG",
+   "title": "CO2 step table: at 32 to under 37 kg CO2 per m² a year, tenant and landlord each pay half",
+   "summary": "The legal CO2 table for homes: under 12 kg/m²/year tenant 100%; 12-17: 90%; 17-22: 80%; 22-27: 70%; 27-32: 60%; 32-37: 50%; 37-42: 40%; 42-47: 30%; 47-52: 20%; 52 and more: 5%. The landlord pays the rest.",
+   "keywords": [
+    "co2 table kg per square metre tenant share",
+    "co2 stufen tabelle kg pro quadratmeter",
+    "which percentage of co2 costs do i pay",
+    "emission class of my building",
+    "anlage co2kostaufg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/co2kostaufg/anlage.html"
+  },
+  "co2_landlord_must_calculate_emissions_in_heating_bill": {
+   "area": "housing",
+   "law": "§ 5 Abs. 1 CO2KostAufG",
+   "title": "Your landlord must work out the building's CO2 output per m² in the yearly heating bill",
+   "summary": "The landlord has to determine the building's carbon dioxide emissions in kilograms per square metre and year as part of the annual heating cost statement. The value is rounded to one decimal place and decides which step of the CO2 cost table applies.",
+   "keywords": [
+    "landlord calculate co2 emissions per square metre",
+    "co2 ausstoß in der heizkostenabrechnung ermitteln",
+    "kg co2 per m2 heating statement",
+    "einstufung gebäude co2",
+    "5 abs 1 co2kostaufg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/co2kostaufg/__5.html"
+  },
+  "co2_bill_must_show_share_classification_and_calculation": {
+   "area": "housing",
+   "law": "§ 7 Abs. 3 CO2KostAufG",
+   "title": "Your heating bill must show your CO2 share, the building's CO2 step and how it was calculated",
+   "summary": "The heating cost statement must state the tenant's share of the carbon dioxide costs, how the building is classified in the CO2 table and the figures the calculation is based on.",
+   "keywords": [
+    "co2 information on heating bill",
+    "co2 angaben heizkostenabrechnung pflicht",
+    "building co2 classification missing on bill",
+    "berechnungsgrundlagen co2 kosten",
+    "7 abs 3 co2kostaufg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/co2kostaufg/__7.html"
+  },
+  "co2_missing_information_tenant_may_cut_3_percent": {
+   "area": "housing",
+   "law": "§ 7 Abs. 4 CO2KostAufG",
+   "title": "No CO2 split shown on your heating bill: you may cut your heating cost share by 3 percent",
+   "summary": "If the landlord does not determine the tenant's CO2 share or does not give the required CO2 information in the heating bill, the tenant may reduce their share of the heating costs by 3 percent.",
+   "keywords": [
+    "co2 split missing heating bill reduce 3 percent",
+    "co2 kürzungsrecht 3 prozent",
+    "landlord ignored co2 cost sharing",
+    "co2 aufteilung fehlt abrechnung",
+    "7 abs 4 co2kostaufg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/co2kostaufg/__7.html"
+  },
+  "co2_lease_clause_shifting_landlord_share_void": {
+   "area": "housing",
+   "law": "§ 6 Abs. 1 CO2KostAufG",
+   "title": "A lease clause that makes you pay more than your legal share of CO2 costs is void",
+   "summary": "In residential buildings, agreements that put more of the carbon dioxide costs on the tenant than the law provides are invalid.",
+   "keywords": [
+    "lease says tenant pays all co2 costs",
+    "mietvertrag co2 kosten vollständig mieter unwirksam",
+    "co2 clause in rental contract",
+    "abweichende vereinbarung co2 kosten",
+    "6 abs 1 co2kostaufg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/co2kostaufg/__6.html"
+  },
+  "co2_self_supplied_tenant_gets_landlord_share_back": {
+   "area": "housing",
+   "law": "§ 6 Abs. 2 CO2KostAufG",
+   "title": "You buy your own gas or heating fuel: your landlord has to refund their share of the CO2 costs",
+   "summary": "A tenant who supplies their own flat with heat or heating fuel, for example with an own gas contract, can claim the landlord's part of the CO2 costs back from the landlord. The claim must be made in text form within 12 months of the supplier billing you.",
+   "keywords": [
+    "gas etagenheizung co2 erstattung vermieter",
+    "own gas contract get co2 share back from landlord",
+    "self supplied tenant co2 refund",
+    "mieter versorgt sich selbst mit wärme co2",
+    "6 abs 2 co2kostaufg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/co2kostaufg/__6.html"
+  },
+  "co2_refund_claim_within_12_months_text_form": {
+   "area": "housing",
+   "law": "§ 6 Abs. 2 CO2KostAufG",
+   "title": "Claim your CO2 refund from the landlord in text form within 12 months of the supplier's bill",
+   "summary": "Tenants with their own gas or fuel supply must assert the CO2 reimbursement in text form (e.g. e-mail or letter) within twelve months after the supplier has billed. If you pay utility advances, the landlord may set the refund off in the next utility statement; otherwise it is to be paid within twelve months of your claim.",
+   "keywords": [
+    "co2 refund deadline 12 months",
+    "co2 erstattung frist zwölf monate textform",
+    "how to claim co2 reimbursement from landlord",
+    "co2 anteil zurückfordern frist",
+    "12 months co2kostaufg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/co2kostaufg/__6.html"
+  },
+  "co2_supplier_invoice_must_show_co2_data": {
+   "area": "housing",
+   "law": "§ 3 Abs. 1 CO2KostAufG",
+   "title": "Your gas or heat invoice must show the CO2 emissions, CO2 price part, emission factor and energy amount",
+   "summary": "Suppliers of heating fuel or heat must state on the bill the CO2 emissions of the delivery in kilograms, the price component from the CO2 cost, the emission factor and the energy content in kilowatt hours, and point out the reimbursement claim of self-supplying tenants.",
+   "keywords": [
+    "co2 price component on gas bill",
+    "emissionsfaktor auf der gasrechnung",
+    "what must my gas invoice show about co2",
+    "brennstoffemissionen rechnung lieferant",
+    "3 abs 1 co2kostaufg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/co2kostaufg/__3.html"
+  },
+  "co2_halved_or_no_split_when_law_blocks_energy_upgrade": {
+   "area": "housing",
+   "law": "§ 9 Abs. 1 und 2 CO2KostAufG",
+   "title": "Listed building or connection obligation: the landlord's CO2 share can be halved or dropped",
+   "summary": "If public-law rules, such as monument protection or a compulsory connection to a heat network, block a major energy upgrade of the building or of its heat supply, the landlord's CO2 share is halved. If they block both, no split takes place. The landlord bears the burden of proof for these circumstances.",
+   "keywords": [
+    "listed building co2 share landlord halved",
+    "denkmalschutz co2 kosten vermieter anteil halbiert",
+    "monument protection carbon cost tenant",
+    "anschlusszwang fernwärme co2 aufteilung",
+    "9 co2kostaufg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/co2kostaufg/__9.html"
+  },
+  "co2_old_lease_fuel_clause_excludes_landlord_share": {
+   "area": "housing",
+   "law": "§ 11 Abs. 1 CO2KostAufG",
+   "title": "Old lease from before 2023 saying you pay fuel costs: the landlord's CO2 share is still excluded",
+   "summary": "For tenancies that began before 1 January 2023, a clause making the tenant pay the fuel costs does not cover the part of the CO2 costs that the law assigns to the landlord. The split applies to billing periods starting on or after 1 January 2023.",
+   "keywords": [
+    "old lease before 2023 co2 costs",
+    "altmietvertrag brennstoffkosten co2 anteil vermieter",
+    "my contract is older than the co2 law",
+    "co2 aufteilung abrechnungszeitraum ab 2023",
+    "11 co2kostaufg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/co2kostaufg/__11.html"
+  },
+  "co2_shared_50_50_for_new_gas_heating_from_2028": {
+   "area": "housing",
+   "law": "§ 5a Abs. 3 CO2KostAufG",
+   "title": "Newer gas or oil heating under the blended-fuel rules: from 2028 CO2 costs and gas grid fees are split 50/50",
+   "summary": "For existing residential buildings whose heating falls under the climate-friendly fuel obligation of § 43 of the building energy law, landlord and tenant each bear half of the CO2 costs and the gas grid fees from 1 January 2028. From 2029 the required climate-friendly fuel costs are halved too, up to a fuel share of 30%.",
+   "keywords": [
+    "gas grid fees split half landlord 2028",
+    "gasnetzentgelte hälftig vermieter mieter",
+    "new gas heating co2 costs 50 50",
+    "bio fuel quota heating tenant cost 2029",
+    "5a co2kostaufg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/co2kostaufg/__5a.html"
+  },
+  "heating_shared_rooms_not_metered_except_high_use": {
+   "area": "housing",
+   "law": "§ 4 Abs. 3 HeizkostenV",
+   "title": "Heating in shared rooms is usually not metered separately, except high-use ones like a pool or sauna",
+   "summary": "Consumption does not have to be recorded for rooms used jointly in the building, unless they are rooms with a high heat or hot water consumption such as swimming pools or saunas.",
+   "keywords": [
+    "heating in common rooms not metered",
+    "gemeinschaftsräume verbrauch erfassen schwimmbad sauna",
+    "stairwell heating meter",
+    "shared room heat consumption",
+    "4 abs 3 heizkostenv"
+   ],
+   "source": "https://www.gesetze-im-internet.de/heizkostenv/__4.html"
+  },
+  "heating_rented_meters_majority_of_tenants_can_object": {
+   "area": "housing",
+   "law": "§ 4 Abs. 2 HeizkostenV",
+   "title": "Landlord wants to rent heat meters: tenants must be told the cost, and a majority can object within a month",
+   "summary": "Before renting or otherwise leasing metering equipment, the owner must tell the users in advance, including the resulting costs. The measure is not allowed if a majority of users object within one month of receiving the notice.",
+   "keywords": [
+    "landlord renting heat meters tenants objection",
+    "miete von zählern mieter widersprechen mehrheit",
+    "metering rental costs notice one month",
+    "ausstattung zur verbrauchserfassung mieten",
+    "4 abs 2 heizkostenv"
+   ],
+   "source": "https://www.gesetze-im-internet.de/heizkostenv/__4.html"
+  },
+  "heating_new_meters_must_be_remote_readable": {
+   "area": "housing",
+   "law": "§ 5 Abs. 2 HeizkostenV",
+   "title": "Heating and hot water meters installed after 1 December 2021 generally must be remotely readable",
+   "summary": "Metering equipment installed after 1 December 2021 must be readable from a distance and meet current data protection and security standards. An exception applies when a single meter is replaced or added within a system that is otherwise not remote-readable. Older meters that cannot be read remotely must generally be retrofitted or replaced by 31 December 2026, unless that is technically impossible, disproportionately expensive or an unreasonable hardship.",
+   "keywords": [
+    "new heat meter remote readable requirement",
+    "fernablesbare zähler pflicht neu installiert",
+    "meter reading without entering the flat",
+    "funkzähler heizung pflicht",
+    "5 abs 2 heizkostenv"
+   ],
+   "source": "https://www.gesetze-im-internet.de/heizkostenv/__5.html"
+  },
+  "heating_allocation_key_change_only_new_billing_period": {
+   "area": "housing",
+   "law": "§ 6 Abs. 4 HeizkostenV",
+   "title": "The landlord can change the heating split key only for future billing periods and must tell you",
+   "summary": "The owner chooses the keys for splitting heating and hot water costs. They can be changed only for future billing periods, by notice to users, and only on these grounds: introducing pre-recording by user groups, building work that lastingly saves heating energy, or another proper reason arising after the keys were first set. A change can only take effect at the start of a billing period.",
+   "keywords": [
+    "landlord changed heating cost split percentage",
+    "verteilerschlüssel heizkosten ändern abrechnungszeitraum",
+    "change 50 to 70 percent mid year",
+    "abrechnungsmaßstab änderung mitteilung",
+    "6 abs 4 heizkostenv"
+   ],
+   "source": "https://www.gesetze-im-internet.de/heizkostenv/__6.html"
+  },
+  "hot_water_50_to_70_percent_by_consumption": {
+   "area": "housing",
+   "law": "§ 8 Abs. 1 HeizkostenV",
+   "title": "Central hot water: 50 to 70 percent of the costs must be billed by how much you used",
+   "summary": "Of the operating costs of a central hot water system, at least 50% and at most 70% are distributed according to recorded hot water consumption, and the rest according to living or usable floor area.",
+   "keywords": [
+    "hot water costs split by consumption",
+    "warmwasserkosten verbrauch 50 70 prozent",
+    "warm water bill by floor area",
+    "zentrale warmwasseranlage abrechnung",
+    "8 abs 1 heizkostenv"
+   ],
+   "source": "https://www.gesetze-im-internet.de/heizkostenv/__8.html"
+  },
+  "hot_water_cost_items_include_water_and_treatment": {
+   "area": "housing",
+   "law": "§ 8 Abs. 2 HeizkostenV",
+   "title": "Your hot water bill may include the water itself, meter rent and water treatment besides heating it",
+   "summary": "Hot water costs cover the water supply, if not billed separately, and the cost of heating the water. Water supply costs include consumption, base fees, meter rent, intermediate meters and a house's own water supply or treatment system including treatment chemicals.",
+   "keywords": [
+    "what is included in hot water costs",
+    "kosten der warmwasserversorgung umfasst",
+    "zählermiete warmwasser abrechnung",
+    "water treatment chemicals on bill",
+    "8 abs 2 heizkostenv"
+   ],
+   "source": "https://www.gesetze-im-internet.de/heizkostenv/__8.html"
+  },
+  "heating_and_hot_water_combined_system_costs_split": {
+   "area": "housing",
+   "law": "§ 9 Abs. 1 und 2 HeizkostenV",
+   "title": "One boiler for heating and hot water: the joint costs must be split, with hot water heat measured by meter",
+   "summary": "Where heating and hot water come from a combined system, the jointly incurred costs have to be divided between the two. The heat used for hot water is to be measured with a heat meter; only if that takes unreasonably high effort may it be calculated with the formulas in the ordinance.",
+   "keywords": [
+    "combined boiler heating and hot water cost split",
+    "verbundene anlage heizung warmwasser aufteilung",
+    "heat meter for hot water q formula",
+    "warmwasseranteil berechnung pauschal",
+    "9 heizkostenv"
+   ],
+   "source": "https://www.gesetze-im-internet.de/heizkostenv/__9.html"
+  },
+  "heating_contract_higher_than_70_percent_consumption_allowed": {
+   "area": "housing",
+   "law": "§ 10 HeizkostenV",
+   "title": "A lease may bill more than 70 percent of heating or hot water costs by consumption",
+   "summary": "The legal ceiling of 70% for billing by consumption does not stop contracts that provide for a higher consumption share; such agreements remain valid.",
+   "keywords": [
+    "100 percent consumption based heating bill lease",
+    "höherer verbrauchsanteil als 70 prozent vereinbart",
+    "lease bills heating fully by usage",
+    "rechtsgeschäftliche bestimmungen höchstsätze",
+    "10 heizkostenv"
+   ],
+   "source": "https://www.gesetze-im-internet.de/heizkostenv/__10.html"
+  },
+  "heating_very_low_energy_building_exempt": {
+   "area": "housing",
+   "law": "§ 11 Abs. 1 Nr. 1 Buchstabe a HeizkostenV",
+   "title": "Very energy-efficient building: no duty to bill heating by consumption below 15 kWh per m² a year",
+   "summary": "The consumption-recording and billing duties do not apply to rooms in buildings with a heating demand of less than 15 kWh per square metre per year.",
+   "keywords": [
+    "passive house heating not billed by consumption",
+    "passivhaus heizkostenverordnung ausnahme 15 kwh",
+    "low energy building no heat meters",
+    "heizwärmebedarf unter 15",
+    "11 heizkostenv"
+   ],
+   "source": "https://www.gesetze-im-internet.de/heizkostenv/__11.html"
+  },
+  "heating_exempt_if_metering_uneconomical_ten_years": {
+   "area": "housing",
+   "law": "§ 11 Abs. 1 Nr. 1 Buchstabe b HeizkostenV",
+   "title": "No heat meters needed if their cost cannot be recovered from savings, usually within ten years",
+   "summary": "Consumption billing is not required where recording or distributing the heat is impossible or only possible at disproportionately high cost. That is the case when the costs cannot be recovered from the energy savings, generally within ten years.",
+   "keywords": [
+    "heat meters not economical exception",
+    "unverhältnismäßig hohe kosten zähler zehn jahre",
+    "landlord says meters too expensive",
+    "wirtschaftlichkeit verbrauchserfassung ausnahme",
+    "11 abs 1 nr 1 b heizkostenv"
+   ],
+   "source": "https://www.gesetze-im-internet.de/heizkostenv/__11.html"
+  },
+  "heating_heat_pump_metering_required_since_2025": {
+   "area": "housing",
+   "law": "§ 12 Abs. 3 HeizkostenV",
+   "title": "Heat pump buildings: meters had to be installed by 30 September 2025 so costs are billed by use",
+   "summary": "Where users' consumption with heat pump heating was not recorded on 1 October 2024, the owner had to install metering equipment by 30 September 2025. The consumption billing rules apply from the first billing period that starts after installation.",
+   "keywords": [
+    "heat pump heating cost billing by consumption",
+    "wärmepumpe heizkostenabrechnung zähler nachrüsten",
+    "heat pump flat flat fee now metered",
+    "verbrauchserfassung wärmepumpe 30 september 2025",
+    "12 abs 3 heizkostenv"
+   ],
+   "source": "https://www.gesetze-im-internet.de/heizkostenv/__12.html"
+  },
+  "heat_supply_announcement_must_contain_cost_comparison": {
+   "area": "housing",
+   "law": "§ 11 Abs. 2 WärmeLV",
+   "title": "Switch to contracted heat supply: the notice must show a cost comparison, the date and the prices",
+   "summary": "The landlord's notice of a switch to commercial heat supply must state the type of future supply, the expected efficiency gain or improved operation, the cost comparison with its assumptions and calculations, the planned switch date and the contract prices including any price adjustment clauses.",
+   "keywords": [
+    "wärmecontracting ankündigung inhalt",
+    "heat contracting notice cost comparison",
+    "umstellung auf wärmelieferung kostenvergleich",
+    "what must the heat supplier switch letter contain",
+    "11 abs 2 wärmelv"
+   ],
+   "source": "https://www.gesetze-im-internet.de/w_rmelv/__11.html"
+  },
+  "heat_supply_no_proper_notice_bill_objection_period_delayed": {
+   "area": "housing",
+   "law": "§ 11 Abs. 3 WärmeLV",
+   "title": "No proper notice of the heat contracting switch: your time to object to the bill does not start yet",
+   "summary": "If the landlord bills heat supply costs as utility costs without having given the required notice of the switch, the period for objecting to that bill does not begin before the tenant has received a notice meeting the legal requirements.",
+   "keywords": [
+    "heat contracting without announcement objection deadline",
+    "einwendungsfrist wärmelieferung ohne ankündigung",
+    "contracting costs billed without notice",
+    "widerspruchsfrist contracting abrechnung",
+    "11 abs 3 wärmelv"
+   ],
+   "source": "https://www.gesetze-im-internet.de/w_rmelv/__11.html"
+  },
+  "heat_supply_cost_comparison_uses_last_three_billing_periods": {
+   "area": "housing",
+   "law": "§§ 8 und 9 WärmeLV",
+   "title": "Heat contracting comparison: your old costs are based on average use in the last three billing periods",
+   "summary": "To test whether heat supply is not dearer for tenants, the previous self-supply costs are set against the supply costs for the same heat. The old costs use the average final energy consumption of the last three billing periods before the notice, priced at the last period's average fuel prices, plus other heating operating costs of that period.",
+   "keywords": [
+    "contracting cost neutrality calculation",
+    "kostenneutralität wärmelieferung drei abrechnungszeiträume",
+    "is heat contracting more expensive than before",
+    "bisherige betriebskosten vergleich contracting",
+    "9 wärmelv"
+   ],
+   "source": "https://www.gesetze-im-internet.de/w_rmelv/__9.html"
+  },
+  "heat_supply_tenant_may_demand_cost_breakdown_if_conditions_not_met": {
+   "area": "housing",
+   "law": "§ 5 WärmeLV",
+   "title": "Heat contracting rules not met: you can ask the heat supplier to list the chargeable operating cost parts",
+   "summary": "If after a switch the tenant does not have to bear the heat costs as operating costs because the conditions of § 556c Abs. 1 BGB are not met, the tenant may require the heat supplier to show separately those parts of the price that correspond to chargeable heating and hot water operating costs.",
+   "keywords": [
+    "heat supplier price breakdown request tenant",
+    "auskunft wärmelieferant preisbestandteile",
+    "contracting conditions not met what do i pay",
+    "gesondert ausweisen umlagefähige kosten",
+    "5 wärmelv"
+   ],
+   "source": "https://www.gesetze-im-internet.de/w_rmelv/__5.html"
+  },
+  "energy_certificate_required_when_flat_is_let": {
+   "area": "housing",
+   "law": "§ 80 Abs. 3 GModG",
+   "title": "Renting a flat: an energy performance certificate must exist for the building",
+   "summary": "When a building, flat or other self-contained unit is let, an energy performance certificate (Energieausweis) must be issued unless a valid one already exists. Some buildings are exempt under the law.",
+   "keywords": [
+    "energieausweis vermietung pflicht",
+    "energy performance certificate renting a flat",
+    "must an energy certificate be issued for a letting",
+    "gebäudemodernisierungsgesetz energieausweis",
+    "80 abs 3 gmodg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/geg/__80.html"
+  },
+  "energy_certificate_must_be_shown_at_viewing": {
+   "area": "housing",
+   "law": "§ 80 Abs. 4 und 5 GModG",
+   "title": "Flat viewing: the landlord or agent must show you the energy certificate by then at the latest",
+   "summary": "The landlord or estate agent has to present the energy certificate or a copy to the prospective tenant at the latest at the viewing; a clearly visible display during the viewing is enough. Without a viewing it must be shown without delay, and also as soon as you ask for it. This does not apply to listed monuments or to small buildings as defined in the law.",
+   "keywords": [
+    "see the energieausweis when i view a flat",
+    "landlord did not show energy certificate at viewing",
+    "ask for energy certificate before renting",
+    "makler energieausweis vorlegen mietinteressent",
+    "80 abs 4 gmodg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/geg/__80.html"
+  },
+  "energy_certificate_copy_after_signing_lease": {
+   "area": "housing",
+   "law": "§ 80 Abs. 4 Satz 5 und Abs. 5 GModG",
+   "title": "After you sign the lease, you must be given the energy certificate or a copy without delay",
+   "summary": "Immediately after the rental contract is concluded, the landlord or agent has to hand the tenant the energy certificate or a copy of it. This does not apply to listed monuments or to small buildings as defined in the law.",
+   "keywords": [
+    "energy certificate copy after signing lease",
+    "energieausweis kopie nach mietvertrag",
+    "landlord must hand over energieausweis",
+    "übergabe energieausweis mieter",
+    "80 abs 5 gmodg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/geg/__80.html"
+  },
+  "rental_ad_must_show_energy_data": {
+   "area": "housing",
+   "law": "§ 87 Abs. 1 GModG",
+   "title": "Rental ads in commercial media must show energy data if a certificate already exists",
+   "summary": "If a flat is advertised in commercial media and an energy certificate exists, the ad must state the certificate type, the final energy demand or consumption value, the main heating energy source and, for residential buildings, the construction year and energy efficiency class.",
+   "keywords": [
+    "pflichtangaben immobilienanzeige energie",
+    "energy class missing in flat listing",
+    "wohnungsanzeige energieeffizienzklasse pflicht",
+    "what energy information must a rental ad contain",
+    "87 gmodg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/geg/__87.html"
+  },
+  "energy_certificate_violations_fine_up_to_10000": {
+   "area": "housing",
+   "law": "§ 108 Abs. 1 und 2 GModG",
+   "title": "Landlords who skip the energy certificate duties can be fined up to 10,000 euro",
+   "summary": "Intentionally or recklessly failing to show or hand over the energy certificate as required, or leaving the mandatory energy details out of a property ad, is an administrative offence punishable with a fine of up to 10,000 euro.",
+   "keywords": [
+    "energieausweis bußgeld vermieter",
+    "fine for not showing energy certificate",
+    "penalty missing energy data in ad",
+    "ordnungswidrigkeit energieausweis 10000 euro",
+    "108 gmodg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/geg/__108.html"
+  },
+  "rent_rise_new_heating_with_subsidy_10_percent": {
+   "area": "housing",
+   "law": "§ 559e Abs. 1 BGB",
+   "title": "Subsidised new heating: your landlord may raise the yearly rent by 10% of the costs minus the subsidy",
+   "summary": "For a heating modernisation under § 555b Nr. 1a that is eligible for public funding, where the landlord uses third-party funds, the annual rent may be raised by 10% of the costs spent on the flat, less those funds.",
+   "keywords": [
+    "rent increase new heating subsidy 10 percent",
+    "heizungstausch mieterhöhung förderung",
+    "heat pump installation rent increase",
+    "559e bgb mieterhöhung heizungsanlage",
+    "559e abs 1 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__559e.html"
+  },
+  "rent_rise_new_heating_cap_50_cent_per_sqm": {
+   "area": "housing",
+   "law": "§ 559e Abs. 3 und § 559 Abs. 3a Satz 3 BGB",
+   "title": "New heating system: the modernisation rent rise is limited to 50 cents per square metre in six years",
+   "summary": "For a qualifying heating installation the monthly rent may rise by no more than 0.50 euro per square metre of living space within six years. The general modernisation caps still apply when there are further modernisation increases.",
+   "keywords": [
+    "heating modernisation cap 50 cents per square metre",
+    "kappungsgrenze heizung 0,50 euro",
+    "maximum rent increase for new heating",
+    "mieterhöhung wärmepumpe deckel",
+    "559e abs 3 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__559e.html"
+  },
+  "rent_rise_heating_maintenance_share_15_percent_flat": {
+   "area": "housing",
+   "law": "§ 559e Abs. 2 BGB",
+   "title": "Subsidised heating swap: 15% of the costs are deducted as saved repairs, with an exception",
+   "summary": "When calculating the rent rise for a subsidised heating modernisation, a flat 15% of the costs is treated as maintenance that would have been needed anyway and is deducted. This deduction does not apply as far as the costs come from installing a heating system under § 43 of the building modernisation law.",
+   "keywords": [
+    "15 percent maintenance deduction heating modernisation",
+    "pauschal 15 prozent erhaltungskosten heizung",
+    "heating replacement repair costs deducted",
+    "instandhaltungsanteil mieterhöhung heizung",
+    "559e abs 2 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__559e.html"
+  },
+  "new_gas_oil_heating_green_fuel_quota_from_2029": {
+   "area": "housing",
+   "law": "§ 43 Abs. 1 GModG",
+   "title": "New gas or oil heating installed after 29 July 2026 needs a rising share of green fuels from 2029",
+   "summary": "If a gas, heating oil or liquid gas heating is newly installed in an existing building after 29 July 2026, the owner must ensure minimum shares of heat from fuels such as biomethane, bio-oil or hydrogen: 10% from 2029, 15% from 2030, 30% from 2035 and 60% from 2040. Other listed technical solutions can also satisfy the duty.",
+   "keywords": [
+    "green fuel quota new gas heating",
+    "bio treppe gasheizung 2029",
+    "new oil heating rules 2026",
+    "grüngas quote neue heizung gmodg",
+    "43 gmodg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/geg/__43.html"
+  },
+  "co2_new_heating_grid_fee_and_biofuel_landlord_bills": {
+   "area": "housing",
+   "law": "§ 5a Abs. 1 CO2KostAufG",
+   "title": "New gas heating: grid fees and green-fuel costs on your bill follow special rules from 2028 and 2029",
+   "summary": "For residential tenancies with a heating system covered by § 43 of the building modernisation law, the landlord has to show the gas grid fees from 1 January 2028 and the costs of the required climate-friendly fuels from 1 January 2029 in the billing, so they can be split with the tenant.",
+   "keywords": [
+    "gas network charges heating bill from 2028",
+    "klimafreundliche brennstoffe kosten abrechnung 2029",
+    "biomethane surcharge tenant bill",
+    "ausweisen gasnetzentgelte vermieter",
+    "5a abs 1 co2kostaufg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/co2kostaufg/__5a.html"
+  },
+  "energy_cutoff_only_after_threat_four_weeks_before": {
+   "area": "consumer",
+   "law": "§ 41f Abs. 1 EnWG",
+   "title": "Unpaid electricity or gas bill: power can only be cut off four weeks after a written warning",
+   "summary": "A supplier may interrupt household supply for non-payment despite a reminder only four weeks after threatening it in advance. It is not allowed if the consequences are out of proportion to the arrears or if there is a reasonable prospect that you will pay.",
+   "keywords": [
+    "power cut off warning four weeks",
+    "stromsperre androhung vier wochen",
+    "can my electricity be disconnected for unpaid bill",
+    "gassperre zahlungsrückstand ankündigung",
+    "41f abs 1 enwg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/enwg_2005/__41f.html"
+  },
+  "energy_cutoff_needs_arrears_of_two_installments_and_100_euro": {
+   "area": "consumer",
+   "law": "§ 41f Abs. 3 EnWG",
+   "title": "Disconnection needs real arrears: at least two monthly instalments and at least 100 euro",
+   "summary": "A cut-off for late payment requires arrears, after deducting advances, of at least twice the current monthly instalment (or one sixth of the expected yearly bill if there are no instalments) and at least 100 euro. Amounts you disputed properly in time are not counted.",
+   "keywords": [
+    "minimum debt for power disconnection 100 euro",
+    "stromsperre mindestrückstand zwei abschläge",
+    "how much do i have to owe before they cut electricity",
+    "disputed amount disconnection",
+    "41f abs 3 enwg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/enwg_2005/__41f.html"
+  },
+  "energy_cutoff_final_notice_eight_working_days_by_letter": {
+   "area": "consumer",
+   "law": "§ 41f Abs. 5 EnWG",
+   "title": "The actual disconnection date must be announced by letter eight working days in advance",
+   "summary": "The start of an interruption of household energy supply must be announced to the customer by letter eight working days beforehand, and additionally by electronic text message where possible.",
+   "keywords": [
+    "disconnection date letter eight working days",
+    "sperrankündigung acht werktage",
+    "notice before power is actually cut",
+    "ankündigung unterbrechung per brief",
+    "41f abs 5 enwg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/enwg_2005/__41f.html"
+  },
+  "energy_cutoff_vulnerable_household_health_age": {
+   "area": "consumer",
+   "law": "§ 41f Abs. 2 EnWG",
+   "title": "Disconnection is disproportionate if someone at home is at risk because of health or age",
+   "summary": "A cut-off is in particular not proportionate if the customer or a household member needs special protection, for example because health or age would mean a concrete danger to life or limb without energy. The supplier may ask you to substantiate the danger.",
+   "keywords": [
+    "power cut sick household member",
+    "stromsperre krankheit schutzbedürftig",
+    "medical device electricity disconnection protection",
+    "gefahr für leib oder leben energiesperre",
+    "41f abs 2 enwg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/enwg_2005/__41f.html"
+  },
+  "energy_supply_restored_after_payment_cost_flat_rate_limits": {
+   "area": "consumer",
+   "law": "§ 41f Abs. 7 EnWG",
+   "title": "After a cut-off: supply must be restored promptly, and reconnection fees may not exceed actual costs",
+   "summary": "The supplier must restore supply without delay once the grounds for the cut-off are gone and the interruption and restoration costs are paid. Flat fees must be easy to understand, you may show lower costs, and the amount billed may not exceed the actual costs.",
+   "keywords": [
+    "charges for reconnecting after disconnection",
+    "entsperrkosten pauschale höhe",
+    "how fast must power be restored after paying",
+    "wiederherstellung stromversorgung kosten",
+    "41f abs 7 enwg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/enwg_2005/__41f.html"
+  },
+  "energy_bill_within_six_weeks_of_period_or_contract_end": {
+   "area": "consumer",
+   "law": "§ 40c Abs. 2 EnWG",
+   "title": "Electricity or gas bill: you should get it within six weeks after the period or contract ends",
+   "summary": "Energy suppliers must provide the bill no later than six weeks after the end of the billing period, and the final bill no later than six weeks after the supply ends. With monthly billing the period is three weeks.",
+   "keywords": [
+    "final electricity bill six weeks",
+    "schlussrechnung strom frist sechs wochen",
+    "moved out still no final energy bill",
+    "gas abrechnung wann muss sie kommen",
+    "40c abs 2 enwg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/enwg_2005/__40c.html"
+  },
+  "energy_bill_credit_paid_out_within_two_weeks": {
+   "area": "consumer",
+   "law": "§ 40c Abs. 3 EnWG",
+   "title": "Credit on your energy bill must be set off against the next instalment or paid within two weeks",
+   "summary": "A credit balance from the electricity or gas bill must be fully offset against the next instalment or paid out within two weeks. A credit from a final bill has to be paid out within two weeks.",
+   "keywords": [
+    "energy bill credit refund two weeks",
+    "stromguthaben auszahlung frist",
+    "supplier keeps my gas credit",
+    "guthaben schlussrechnung auszahlen",
+    "40c abs 3 enwg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/enwg_2005/__40c.html"
+  },
+  "energy_bill_payment_due_not_before_two_weeks": {
+   "area": "consumer",
+   "law": "§ 40c Abs. 1 EnWG",
+   "title": "An energy bill is due at the earliest two weeks after you receive the payment request",
+   "summary": "Bill amounts and instalments for energy are due at the time the supplier states, but at the earliest two weeks after the customer receives the request for payment.",
+   "keywords": [
+    "how long to pay electricity bill",
+    "stromrechnung fälligkeit zwei wochen",
+    "energy supplier wants payment immediately",
+    "abschlag fällig frühestens",
+    "40c abs 1 enwg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/enwg_2005/__40c.html"
+  },
+  "energy_supplier_must_offer_monthly_or_quarterly_billing": {
+   "area": "consumer",
+   "law": "§ 40b Abs. 1 EnWG",
+   "title": "You can ask your energy supplier for monthly, quarterly or half-yearly billing",
+   "summary": "Suppliers may bill in periods of up to one year and may not charge for billing. They must offer monthly, quarterly or half-yearly billing, free electronic bills, and free paper bills at least once a year.",
+   "keywords": [
+    "monthly electricity billing option",
+    "monatliche stromabrechnung verlangen",
+    "paper energy bill free of charge",
+    "supplier charges fee for paper bill",
+    "40b abs 1 enwg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/enwg_2005/__40b.html"
+  },
+  "energy_bill_must_show_consumption_comparison_and_cancel_date": {
+   "area": "consumer",
+   "law": "§ 40 Abs. 2 EnWG",
+   "title": "Your energy bill must show prices, next cancellation date, notice period and a consumption comparison",
+   "summary": "Electricity and gas bills must show, among other things, the contract term and prices, the next possible termination date and notice period, meter readings and consumption, a comparison with the same period last year and with comparison customer groups, and information on dispute resolution.",
+   "keywords": [
+    "what must be on an electricity bill",
+    "pflichtangaben stromrechnung",
+    "notice period shown on energy bill",
+    "vorjahresvergleich verbrauch rechnung",
+    "40 abs 2 enwg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/enwg_2005/__40.html"
+  },
+  "late_utility_bill_without_landlord_fault_still_payable": {
+   "area": "housing",
+   "law": "§ 556 Abs. 3 Satz 3 BGB",
+   "title": "Back payment after the 12-month deadline: only if the delay was not the landlord's responsibility",
+   "summary": "After the twelve-month deadline for the operating cost statement, the landlord can no longer demand a back payment, unless the landlord is not responsible for the delay.",
+   "keywords": [
+    "delay was not the landlords fault bill",
+    "verspätung vom vermieter nicht zu vertreten",
+    "utility bill after 12 months exception",
+    "nachforderung trotz fristablauf",
+    "556 abs 3 satz 3 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__556.html"
+  },
+  "utility_bill_objection_after_deadline_if_not_your_fault": {
+   "area": "housing",
+   "law": "§ 556 Abs. 3 Satz 5 und 6 BGB",
+   "title": "Missed the 12 months to object to a utility bill? Still possible if the delay was not your fault",
+   "summary": "Objections to the operating cost statement must be raised by the end of the twelfth month after receiving it. Later objections are excluded unless you are not responsible for the delay.",
+   "keywords": [
+    "missed objection deadline utility bill",
+    "einwendungen betriebskostenabrechnung verspätet nicht zu vertreten",
+    "too late to dispute service charge statement",
+    "widerspruch nebenkosten frist verpasst",
+    "556 abs 3 satz 6 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__556.html"
+  },
+  "utility_statement_must_follow_economy_principle": {
+   "area": "housing",
+   "law": "§ 556 Abs. 3 Satz 1 BGB",
+   "title": "Utility costs: the landlord must settle advances yearly and keep to the principle of economy",
+   "summary": "The yearly statement on your operating cost advances must observe the principle of economic efficiency, so the law ties the landlord to economical handling of the costs passed on to tenants.",
+   "keywords": [
+    "principle of economy service charges",
+    "landlord uses overpriced service company",
+    "unnecessarily expensive utility costs",
+    "überteuerte hausmeisterkosten betriebskosten",
+    "556 abs 3 satz 1 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__556.html"
+  },
+  "co2_split_not_for_dorms_without_consumption_billing": {
+   "area": "housing",
+   "law": "§ 2 Abs. 7 CO2KostAufG",
+   "title": "Dorms exempt from consumption billing are generally outside the CO2 cost split",
+   "summary": "The CO2 cost sharing law does not apply to the cases exempted from consumption-based billing by § 11 of the heating cost ordinance, such as student hostels, unless the parties agreed that heating and hot water costs are billed to the tenants.",
+   "keywords": [
+    "student dorm co2 cost sharing",
+    "studentenwohnheim co2 aufteilung",
+    "halls of residence carbon cost split",
+    "co2kostaufg anwendungsbereich wohnheim",
+    "2 abs 7 co2kostaufg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/co2kostaufg/__2.html"
   }
  },
  "free_help": {
