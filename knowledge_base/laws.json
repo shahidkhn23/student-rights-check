@@ -28086,7 +28086,8 @@
     "discrimination in shops and services germany",
     "diskriminierung güter und dienstleistungen",
     "2 abs 1 nr 7 agg",
-    "anwendungsbereich agg"
+    "anwendungsbereich agg",
+    "anti-discrimination law agg also"
    ],
    "source": "https://www.gesetze-im-internet.de/agg/__2.html"
   },
@@ -37011,7 +37012,8 @@
     "housing benefit only on application",
     "wohngeld nur auf antrag",
     "wohngeld automatisch",
-    "22 abs 1 wogg"
+    "22 abs 1 wogg",
+    "wohngeld extra beantragen"
    ],
    "source": "https://www.gesetze-im-internet.de/wogg/__22.html"
   },
@@ -47202,7 +47204,8 @@
     "verein without e.v. rules",
     "verein ohne rechtspersönlichkeit",
     "informal student society law",
-    "54 abs 1 bgb"
+    "54 abs 1 bgb",
+    "law applies to our"
    ],
    "source": "https://www.gesetze-im-internet.de/bgb/__54.html"
   },
@@ -48236,7 +48239,8 @@
     "can i work on a tourist visa germany",
     "visitor visa job",
     "arbeiten mit besuchsvisum",
-    "6 abs 2a aufenthg"
+    "6 abs 2a aufenthg",
+    "take a part-time job"
    ],
    "source": "https://www.gesetze-im-internet.de/aufenthg_2004/__6.html"
   },
@@ -48292,7 +48296,8 @@
     "stay longer than 90 days tourist no visa",
     "extend visa free visit germany",
     "kurzaufenthalt verlängerung ausnahmefall",
-    "40 aufenthv"
+    "40 aufenthv",
+    "visiting visa-free and want"
    ],
    "source": "https://www.gesetze-im-internet.de/aufenthv/__40.html"
   },
@@ -49157,7 +49162,8 @@
     "meldepflicht steuerklasse ändern",
     "stopped being single parent tax class",
     "tax class too favourable",
-    "39 abs 5 estg"
+    "39 abs 5 estg",
+    "separated from my partner"
    ],
    "source": "https://www.gesetze-im-internet.de/estg/__39.html"
   },
@@ -57076,6 +57082,3029 @@
     "2 abs 7 co2kostaufg"
    ],
    "source": "https://www.gesetze-im-internet.de/co2kostaufg/__2.html"
+  },
+  "salary_conversion_right_up_to_four_percent": {
+   "area": "work",
+   "law": "§ 1a Abs. 1 BetrAVG",
+   "title": "You can request that part of your future salary goes into a company pension, up to 4% of the pension ceiling",
+   "summary": "An employee can request that future pay of up to 4% of the contribution assessment ceiling of the general statutory pension insurance is converted into a company pension (Entgeltumwandlung). How it is carried out is set by agreement. The right does not apply to the extent a company pension funded by salary conversion already exists. The right only exists if you are compulsorily insured in the statutory pension insurance through this job (not, for example, a minijobber exempted from it), and collectively agreed pay can only be converted if the collective agreement allows it.",
+   "keywords": [
+    "anspruch auf entgeltumwandlung",
+    "request salary conversion",
+    "convert salary into company pension",
+    "betriebliche altersvorsorge aus dem gehalt",
+    "1a abs 1 betravg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/betravg/__1a.html"
+  },
+  "salary_conversion_employer_tops_up_fifteen_percent": {
+   "area": "work",
+   "law": "§ 1a Abs. 1a BetrAVG",
+   "title": "Company pension from your salary: the employer must add 15% if it saves social security contributions",
+   "summary": "If you convert salary into a pension fund, Pensionskasse or direct insurance, your employer must pay an extra 15% of the converted amount into it, but only to the extent the employer saves social security contributions because of the conversion. Collective agreements can set different rules.",
+   "keywords": [
+    "arbeitgeberzuschuss entgeltumwandlung",
+    "15 percent employer top up pension",
+    "employer contribution salary conversion",
+    "zuschuss zur betriebsrente 15 prozent",
+    "1a abs 1a betravg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/betravg/__1a.html"
+  },
+  "salary_conversion_minimum_yearly_amount": {
+   "area": "work",
+   "law": "§ 1a Abs. 1 Satz 4 und 5 BetrAVG",
+   "title": "Salary conversion has a yearly minimum, and the employer can require equal monthly amounts",
+   "summary": "If you use your right to salary conversion, you must put in at least one 160th of the social insurance reference amount (Bezugsgröße) per year. If you convert parts of your regular pay, the employer can require that the same amount is used every month during the calendar year.",
+   "keywords": [
+    "mindestbetrag entgeltumwandlung",
+    "minimum amount salary conversion",
+    "bezugsgröße 160stel",
+    "gleichbleibende monatliche beträge",
+    "1a betravg mindestbetrag"
+   ],
+   "source": "https://www.gesetze-im-internet.de/betravg/__1a.html"
+  },
+  "salary_conversion_provider_direct_insurance_fallback": {
+   "area": "work",
+   "law": "§ 1a Abs. 1 Satz 3 BetrAVG",
+   "title": "Salary conversion: if your employer offers no pension fund or Pensionskasse, you can request a direct insurance",
+   "summary": "If the employer is willing to run the salary-conversion pension through a pension fund, a Pensionskasse or a collective-agreement provider under § 22, it is run there. If not, you can request that the employer takes out a direct insurance (Direktversicherung) for you.",
+   "keywords": [
+    "direktversicherung verlangen",
+    "ask employer for direct insurance",
+    "employer has no pension scheme",
+    "who picks the pension provider",
+    "1a satz 3 betravg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/betravg/__1a.html"
+  },
+  "company_pension_continue_with_own_money_without_pay": {
+   "area": "work",
+   "law": "§ 1a Abs. 4 BetrAVG",
+   "title": "Company pension during unpaid time: you can keep the contract going with your own contributions",
+   "summary": "If your job continues but you receive no pay, you can continue the insurance or pension scheme with your own contributions. The employer is also liable for the benefits from these contributions.",
+   "keywords": [
+    "betriebsrente ohne entgelt weiterzahlen",
+    "company pension during unpaid leave",
+    "continue pension with own contributions",
+    "elternzeit betriebliche altersvorsorge",
+    "1a abs 4 betravg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/betravg/__1a.html"
+  },
+  "company_pension_employer_liable_even_with_provider": {
+   "area": "work",
+   "law": "§ 1 Abs. 1 Satz 3 BetrAVG",
+   "title": "Company pension run by an insurer or fund: your employer is still liable for what was promised",
+   "summary": "An employer may provide a company pension directly or through an outside provider. Either way, the employer stays responsible for delivering the promised benefits, even if it does not run them itself. An exception applies to the pure contribution promise (reine Beitragszusage) under a collective agreement.",
+   "keywords": [
+    "arbeitgeber haftet für betriebsrente",
+    "employer liable for promised pension",
+    "pension insurer pays less than promised",
+    "einstandspflicht betriebsrente",
+    "1 abs 1 betravg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/betravg/__1.html"
+  },
+  "company_pension_vested_age_21_three_years": {
+   "area": "work",
+   "law": "§ 1b Abs. 1 BetrAVG",
+   "title": "Leaving a job: an employer-funded company pension is kept from age 21 once promised for three years",
+   "summary": "If your employment ends before retirement, you keep the vested right to a company pension if you are at least 21 and the promise has existed for at least three years when you leave. Pensions funded from your own salary are vested under a separate rule.",
+   "keywords": [
+    "unverfallbarkeit betriebsrente",
+    "vesting company pension germany",
+    "lose pension when i leave job",
+    "anwartschaft nach 3 jahren",
+    "1b abs 1 betravg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/betravg/__1b.html"
+  },
+  "salary_conversion_pension_vested_immediately": {
+   "area": "work",
+   "law": "§ 1b Abs. 5 BetrAVG",
+   "title": "Company pension paid from your own salary stays yours when you leave, without any waiting time",
+   "summary": "Where the pension is funded by converting your salary, including the employer top-up under § 1a, you keep the entitlement if the job ends before retirement. The three-year and age-21 conditions for employer-funded pensions do not apply here.",
+   "keywords": [
+    "entgeltumwandlung sofort unverfallbar",
+    "own salary pension after quitting",
+    "keep salary conversion pension",
+    "short job pension money kept",
+    "1b abs 5 betravg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/betravg/__1b.html"
+  },
+  "salary_conversion_direct_insurance_continue_after_leaving": {
+   "area": "work",
+   "law": "§ 1b Abs. 5 BetrAVG",
+   "title": "Salary-conversion insurance: after leaving you must be allowed to continue it with your own money",
+   "summary": "For salary-conversion pensions run through direct insurance, a Pensionskasse or a pension fund, a departed employee must be allowed to continue the contract with own contributions. Surpluses may only be used to improve benefits, and the employer may not pledge or borrow against it. In direct insurance your beneficiary right must be irrevocable from the start.",
+   "keywords": [
+    "direktversicherung nach jobwechsel privat weiterführen",
+    "continue direct insurance after leaving job",
+    "unwiderrufliches bezugsrecht",
+    "employer pledge my pension policy",
+    "1b betravg fortsetzung"
+   ],
+   "source": "https://www.gesetze-im-internet.de/betravg/__1b.html"
+  },
+  "company_pension_small_settlement_without_consent": {
+   "area": "work",
+   "law": "§ 3 Abs. 2 BetrAVG",
+   "title": "A very small company pension can be paid out by the employer without your consent when you leave",
+   "summary": "The employer may settle a vested pension with a one-off payment without your consent if the future monthly pension would not exceed 1.5% of the monthly reference amount (Bezugsgröße), or a capital benefit 18/10 of it. This is not allowed if you use your right to transfer the pension. Your consent is also needed if you start a new job in another EU member state and tell your former employer within three months after the old job ends.",
+   "keywords": [
+    "abfindung kleine betriebsrente",
+    "small pension paid out without consent",
+    "kleinstanwartschaft auszahlen",
+    "employer cashes out my pension",
+    "3 abs 2 betravg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/betravg/__3.html"
+  },
+  "company_pension_settlement_needs_consent_move_to_eu_job": {
+   "area": "work",
+   "law": "§ 3 Abs. 2 Satz 3 BetrAVG",
+   "title": "Starting a job in another EU country? Tell your old employer in 3 months to block a forced pension cash-out",
+   "summary": "If you take up a new job in another EU member state after leaving and tell your former employer within three months of the end of the old job, your small vested pension can only be settled with your consent.",
+   "keywords": [
+    "new job in another eu country company pension",
+    "betriebsrente umzug ins eu ausland abfindung",
+    "tell former employer within three months",
+    "consent to pension cash out abroad",
+    "3 abs 2 satz 3 betravg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/betravg/__3.html"
+  },
+  "company_pension_payout_after_pension_contribution_refund": {
+   "area": "work",
+   "law": "§ 3 Abs. 3 BetrAVG",
+   "title": "Got your statutory pension contributions refunded? You can then request a company pension payout too",
+   "summary": "If your contributions to the statutory pension insurance have been refunded to you, the vested company pension entitlement must be settled (paid out) when you ask for it. This can matter for people who leave Germany.",
+   "keywords": [
+    "beitragserstattung betriebsrente auszahlen",
+    "pension refund leaving germany company pension",
+    "cash out company pension when leaving germany",
+    "abfindung nach beitragserstattung",
+    "3 abs 3 betravg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/betravg/__3.html"
+  },
+  "company_pension_transfer_to_new_employer_within_one_year": {
+   "area": "work",
+   "law": "§ 4 Abs. 3 BetrAVG",
+   "title": "Changing jobs: within one year you can request the transfer of certain company pensions to your new employer",
+   "summary": "Within one year after leaving, you can request that the transfer value of your vested pension moves to your new employer. This applies if it was run through a pension fund, Pensionskasse or direct insurance and the value does not exceed the contribution assessment ceiling of the general pension insurance. The new employer must grant an equal-value promise.",
+   "keywords": [
+    "betriebsrente zum neuen arbeitgeber mitnehmen",
+    "transfer company pension to new employer",
+    "portability pension job change",
+    "übertragungswert ein jahr",
+    "4 abs 3 betravg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/betravg/__4.html"
+  },
+  "company_pension_information_right_accrued_amount": {
+   "area": "work",
+   "law": "§ 4a Abs. 1 BetrAVG",
+   "title": "You can ask how much company pension you have earned and what happens to it if you leave",
+   "summary": "On request, the employer or pension provider must tell you whether and how you are earning a pension entitlement, how high it is now and will probably be at retirement age, how ending the job affects it and how it develops afterwards. The answer must be understandable, in text form and given within a reasonable time.",
+   "keywords": [
+    "auskunft betriebliche altersversorgung",
+    "how much company pension have i earned",
+    "pension statement from employer",
+    "höhe der anwartschaft erfragen",
+    "4a betravg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/betravg/__4a.html"
+  },
+  "company_pension_information_transfer_value": {
+   "area": "work",
+   "law": "§ 4a Abs. 2 BetrAVG",
+   "title": "Before moving a company pension you can ask for its transfer value and what it buys at the new employer",
+   "summary": "On request, the old employer or provider must tell you how high the transfer value of your entitlement would be. The new employer or provider must tell you on request what old-age pension that value would give and whether disability or survivor benefits would be included.",
+   "keywords": [
+    "übertragungswert betriebsrente auskunft",
+    "ask for pension transfer value",
+    "what would my transferred pension buy",
+    "new employer pension quote transfer",
+    "4a abs 2 betravg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/betravg/__4a.html"
+  },
+  "company_pension_adjustment_review_every_three_years": {
+   "area": "work",
+   "law": "§ 16 Abs. 1 und 2 BetrAVG",
+   "title": "Running company pensions: the employer must review every three years whether to raise them",
+   "summary": "The employer must check every three years whether ongoing company pensions should be adjusted and decide fairly, considering the pensioner's interests and the company's finances. The duty counts as met if the increase matches at least consumer prices or the net wages of comparable staff over the period. Exceptions exist.",
+   "keywords": [
+    "anpassung betriebsrente alle drei jahre",
+    "company pension increase inflation",
+    "does my company pension get raised",
+    "betriebsrentenanpassung",
+    "16 betravg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/betravg/__16.html"
+  },
+  "salary_conversion_collective_agreement_bound_pay_needs_permission": {
+   "area": "work",
+   "law": "§ 20 Abs. 1 BetrAVG",
+   "title": "Paid under a collective agreement? Salary conversion only works if the agreement allows it",
+   "summary": "Where your pay claim is based on a collective agreement (Tarifvertrag), it can be converted into a company pension only if the collective agreement provides for or permits this.",
+   "keywords": [
+    "tarifvertrag entgeltumwandlung erlaubt",
+    "collective agreement salary conversion pension",
+    "tariflohn umwandeln",
+    "tariff wages company pension",
+    "20 abs 1 betravg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/betravg/__20.html"
+  },
+  "automatic_salary_conversion_opt_out": {
+   "area": "work",
+   "law": "§ 20 Abs. 2 und 3 BetrAVG",
+   "title": "Automatic company pension from your salary: you can object and end it",
+   "summary": "A collective agreement, or a works agreement based on one, can introduce automatic salary conversion (opting out). Your consent is assumed only if you do not object and got the offer in text form at least three months before the first deduction, naming the amount and your rights: to object within at least one month and to end it with at most one month's notice. Where pay is not, and is not usually, regulated by a relevant collective agreement, a works or service agreement can also introduce this without a collective basis, if the employer adds at least 20% of the converted pay as a contribution.",
+   "keywords": [
+    "optionssystem betriebsrente widerspruch",
+    "automatic enrolment company pension germany",
+    "opt out salary conversion",
+    "automatische entgeltumwandlung",
+    "20 abs 2 betravg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/betravg/__20.html"
+  },
+  "company_pension_early_with_full_statutory_pension": {
+   "area": "work",
+   "law": "§ 6 BetrAVG",
+   "title": "Taking your full statutory pension early? You can claim the company pension at the same time",
+   "summary": "A former employee who draws the statutory old-age pension as a full pension can request the company pension benefits once the waiting period and other conditions are met. If the statutory pension is later cut to a partial pension, the company benefit can be stopped, and you must report this at once.",
+   "keywords": [
+    "betriebsrente bei vorzeitiger altersrente",
+    "early retirement company pension claim",
+    "company pension with full state pension",
+    "vorzeitige altersleistung",
+    "6 betravg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/betravg/__6.html"
+  },
+  "company_pension_claims_limitation_thirty_years": {
+   "area": "work",
+   "law": "§ 18a BetrAVG",
+   "title": "Company pension claims: the basic right lasts 30 years, single monthly payments expire much sooner",
+   "summary": "Claims to benefits from a company pension become time-barred after 30 years. Claims to regularly recurring payments, such as the individual monthly pension instalments, fall under the regular limitation period of the Civil Code instead.",
+   "keywords": [
+    "verjährung betriebsrente",
+    "limitation period company pension claim",
+    "time limit to claim an old company pension",
+    "ansprüche betriebliche altersversorgung verjähren",
+    "18a betravg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/betravg/__18a.html"
+  },
+  "working_time_account_minimum_wage_offset_twelve_months": {
+   "area": "work",
+   "law": "§ 2 Abs. 2 Satz 1 MiLoG",
+   "title": "Overtime in a working time account: it must be given as time off or paid at minimum wage within 12 months",
+   "summary": "Hours above your contract that are booked to a working time account agreed in writing must be balanced by paid time off or payment of at least the minimum wage within twelve calendar months after they were recorded. This does not apply where your steady monthly salary already covers the minimum wage for those hours.",
+   "keywords": [
+    "arbeitszeitkonto mindestlohn 12 monate",
+    "working time account overtime deadline",
+    "hours saved on time account never paid",
+    "überstunden ausgleich zwölf monate",
+    "2 abs 2 milog"
+   ],
+   "source": "https://www.gesetze-im-internet.de/milog/__2.html"
+  },
+  "working_time_account_settlement_after_job_ends": {
+   "area": "work",
+   "law": "§ 2 Abs. 2 Satz 2 MiLoG",
+   "title": "Job ended with hours left on your time account? They must be settled by the following month",
+   "summary": "If your employment ends, hours in the working time account that have not yet been balanced must be settled in the calendar month after the job ends, so far as the minimum wage rules on such accounts apply.",
+   "keywords": [
+    "arbeitszeitkonto kündigung auszahlen",
+    "leftover time account hours when leaving",
+    "restliche plusstunden nach jobende",
+    "paid out banked hours end of job",
+    "2 milog beendigung"
+   ],
+   "source": "https://www.gesetze-im-internet.de/milog/__2.html"
+  },
+  "working_time_account_monthly_cap_half_contract_hours": {
+   "area": "work",
+   "law": "§ 2 Abs. 2 Satz 3 MiLoG",
+   "title": "Time accounts under minimum wage law: at most 50% extra on top of your contract hours per month",
+   "summary": "The hours credited to a working time account in one month, under the minimum wage rules, may not be more than 50% of the agreed working time. Special long-term value accounts under social security law are treated differently.",
+   "keywords": [
+    "arbeitszeitkonto 50 prozent grenze",
+    "maximum hours credited to time account",
+    "how many plus hours per month allowed",
+    "minijob arbeitszeitkonto deckel",
+    "2 abs 2 satz 3 milog"
+   ],
+   "source": "https://www.gesetze-im-internet.de/milog/__2.html"
+  },
+  "minimum_wage_applies_to_foreign_employers_in_germany": {
+   "area": "work",
+   "law": "§ 20 MiLoG",
+   "title": "Working in Germany for a company based abroad? German minimum pay rules still bind it",
+   "summary": "Employers based in Germany or abroad must pay the employees they have working in Germany at least the statutory minimum wage, on time.",
+   "keywords": [
+    "ausländischer arbeitgeber in deutschland",
+    "foreign company working in germany",
+    "company based abroad",
+    "employer from abroad",
+    "20 milog"
+   ],
+   "source": "https://www.gesetze-im-internet.de/milog/__20.html"
+  },
+  "capital_forming_benefits_employer_must_set_up_on_request": {
+   "area": "work",
+   "law": "§ 11 Abs. 1 5. VermBG",
+   "title": "Vermögenswirksame Leistungen: ask in writing and your employer must invest part of your wage for you",
+   "summary": "If you ask in writing, your employer must conclude an agreement to invest parts of your pay as capital-forming benefits (vermögenswirksame Leistungen). Minimum amounts apply: at least 13 euros monthly, 39 euros quarterly or 39 euros once a year. This alone does not mean the employer pays extra money.",
+   "keywords": [
+    "vermögenswirksame leistungen arbeitgeber beantragen",
+    "capital forming benefits request",
+    "vl sparvertrag vom lohn",
+    "employer invest part of my salary",
+    "11 vermbg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/vermbg_2/__11.html"
+  },
+  "capital_forming_benefits_free_choice_of_provider": {
+   "area": "work",
+   "law": "§ 12 5. VermBG",
+   "title": "VL savings: you are free to choose the type of investment and the institution",
+   "summary": "Capital-forming benefits are only supported if you can freely choose the form of investment and the company or institution. Collective agreements may limit the choice to certain forms, and investing in your own employer's business needs the employer's consent.",
+   "keywords": [
+    "vl anbieter freie wahl",
+    "choose my own vl provider",
+    "employer insists on a bank vermögenswirksame leistungen",
+    "anlageform frei wählen",
+    "12 vermbg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/vermbg_2/__12.html"
+  },
+  "employee_savings_bonus_rates_and_income_limit": {
+   "area": "money",
+   "law": "§ 13 Abs. 1 und 2 5. VermBG",
+   "title": "Arbeitnehmer-Sparzulage: state bonus of 20% or 9% on VL savings if your taxable income is within the limit",
+   "summary": "The employee savings bonus is 20% on up to 400 euros a year invested in equity-type forms and 9% on up to 470 euros a year for building savings and home-related forms. It requires a taxable income of no more than 40,000 euros (80,000 euros for joint assessment) in that year. You must also have consented to the electronic transmission of your investment data; without that consent there is no bonus.",
+   "keywords": [
+    "arbeitnehmersparzulage einkommensgrenze",
+    "employee savings bonus germany",
+    "sparzulage 20 prozent",
+    "state bonus on vl savings",
+    "13 vermbg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/vermbg_2/__13.html"
+  },
+  "employee_savings_bonus_apply_with_tax_office": {
+   "area": "money",
+   "law": "§ 14 Abs. 4 5. VermBG",
+   "title": "Sparzulage is not automatic: you apply at the tax office and it is paid when the lock-up ends",
+   "summary": "The employee savings bonus has to be applied for with the tax office on the official form. It is generally paid out only when the lock-up period of the investment has ended.",
+   "keywords": [
+    "sparzulage beantragen finanzamt",
+    "apply for employee savings bonus",
+    "when is sparzulage paid",
+    "arbeitnehmersparzulage steuererklärung",
+    "14 vermbg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/vermbg_2/__14.html"
+  },
+  "company_pension_tax_free_up_to_eight_percent": {
+   "area": "money",
+   "law": "§ 3 Nr. 63 EStG",
+   "title": "Company pension contributions are income tax-free up to 8% of the pension ceiling per year",
+   "summary": "Contributions from a first employment to a pension fund, Pensionskasse or direct insurance for a funded company pension are tax-free up to 8% of the contribution assessment ceiling of the general pension insurance per calendar year. It does not apply where you asked for the Riester-type subsidy instead. Later pension payments are a separate tax question.",
+   "keywords": [
+    "betriebliche altersvorsorge steuerfrei",
+    "company pension contributions tax free limit",
+    "entgeltumwandlung steuer 8 prozent",
+    "tax on salary conversion",
+    "3 nr 63 estg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/estg/__3.html"
+  },
+  "company_pension_social_contribution_free_up_to_four_percent": {
+   "area": "money",
+   "law": "§ 1 Abs. 1 Satz 1 Nr. 9 SvEV",
+   "title": "Salary conversion saves social security contributions only up to 4% of the pension ceiling",
+   "summary": "Tax-free payments into a Pensionskasse, pension fund or direct insurance, including converted salary, are not counted as pay for social security up to 4% of the contribution assessment ceiling per calendar year. Amounts above that count as pay even if they are still tax-free.",
+   "keywords": [
+    "sozialversicherungsfrei entgeltumwandlung",
+    "social security contributions on converted salary",
+    "4 prozent sozialabgabenfrei",
+    "pay social security on salary i convert",
+    "1 svev nr 9"
+   ],
+   "source": "https://www.gesetze-im-internet.de/svev/__1.html"
+  },
+  "vl_savings_contributions_count_as_taxable_pay": {
+   "area": "money",
+   "law": "§ 2 Abs. 6 5. VermBG",
+   "title": "VL money is normal pay for tax and social security, so your net payout can go down",
+   "summary": "Capital-forming benefits (vermögenswirksame Leistungen) are taxable income and count as pay for social insurance. If the wage left after deducting the amount to be invested is not enough to cover the taxes and social security contributions that must be withheld, you have to pay the employer the missing amount.",
+   "keywords": [
+    "vermögenswirksame leistungen steuerpflichtig",
+    "is vl money taxed",
+    "vl sozialversicherung abzug",
+    "net pay lower because of vl",
+    "2 vermbg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/vermbg_2/__2.html"
+  },
+  "company_pension_apprentices_count_as_employees": {
+   "area": "work",
+   "law": "§ 17 Abs. 1 BetrAVG",
+   "title": "Apprentices count as employees under the company pension law",
+   "summary": "The company pension rules in §§ 1 to 16 apply to workers and salaried staff including people in vocational training; a training relationship counts as an employment relationship.",
+   "keywords": [
+    "azubi betriebsrente",
+    "apprentice company pension rights",
+    "berufsausbildung betriebliche altersversorgung",
+    "trainee pension scheme",
+    "17 betravg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/betravg/__17.html"
+  },
+  "salary_conversion_right_only_if_compulsorily_pension_insured": {
+   "area": "work",
+   "law": "§ 17 Abs. 1 Satz 3 BetrAVG",
+   "title": "No right to salary conversion if your job does not make you compulsorily pension insured",
+   "summary": "The right to request salary conversion belongs only to people who are compulsorily insured in the statutory pension insurance through their job with that employer. This can exclude, for example, minijobbers who have been released from pension insurance.",
+   "keywords": [
+    "minijob entgeltumwandlung anspruch",
+    "salary conversion right minijobber",
+    "befreit von rentenversicherung betriebsrente",
+    "not pension insured company pension right",
+    "17 abs 1 satz 3 betravg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/betravg/__17.html"
+  },
+  "company_pension_collective_agreements_may_deviate": {
+   "area": "work",
+   "law": "§ 19 BetrAVG",
+   "title": "A collective agreement can set company pension rules that differ from the statute",
+   "summary": "Collective agreements may deviate from certain company pension rules, including the right to salary conversion, settlement, transfer and adjustment. Non-bound employers and staff can adopt those rules by agreement. Otherwise the law cannot be changed to the employee's disadvantage.",
+   "keywords": [
+    "tarifvertrag abweichung betriebsrentengesetz",
+    "collective agreement overrides pension law",
+    "contract worse than betravg",
+    "betriebsrente nachteilige vereinbarung",
+    "19 betravg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/betravg/__19.html"
+  },
+  "company_pension_protected_if_employer_insolvent": {
+   "area": "work",
+   "law": "§ 7 Abs. 1 BetrAVG",
+   "title": "Employer goes bankrupt: running company pensions are covered by an insolvency protection body (PSV)",
+   "summary": "If a directly promised company pension is not paid because insolvency proceedings are opened over the employer, pensioners and survivors have a claim against the insolvency protection body (PSV). Similar protection applies to certain other ways of running the pension. Some exceptions and caps apply.",
+   "keywords": [
+    "betriebsrente insolvenz arbeitgeber psv",
+    "company pension employer bankrupt",
+    "pensionssicherungsverein anspruch",
+    "is my occupational pension protected in insolvency",
+    "7 betravg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/betravg/__7.html"
+  },
+  "company_pension_vested_expectancy_protected_in_insolvency": {
+   "area": "work",
+   "law": "§ 7 Abs. 2 BetrAVG",
+   "title": "Not retired yet? A vested company pension expectancy is also protected if the employer goes insolvent",
+   "summary": "People who have a vested (unverfallbar) pension expectancy when the employer's insolvency occurs, and their survivors, have a claim against the insolvency protection body once the pension event happens, for example for direct promises or support-fund pensions.",
+   "keywords": [
+    "unverfallbare anwartschaft insolvenz",
+    "vested pension not retired employer insolvent",
+    "anwartschaft bei firmenpleite",
+    "pension expectancy protection bankruptcy",
+    "7 abs 2 betravg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/betravg/__7.html"
+  },
+  "company_pension_insolvency_protection_cap": {
+   "area": "work",
+   "law": "§ 7 Abs. 3 BetrAVG",
+   "title": "Insolvency protection for company pensions is capped at three times the monthly reference amount",
+   "summary": "Ongoing monthly benefits paid by the insolvency protection body are limited to three times the monthly social insurance reference amount (Bezugsgröße) at the time the benefit first falls due. A comparable limit applies to lump-sum benefits.",
+   "keywords": [
+    "höchstgrenze pensionssicherungsverein",
+    "cap on insolvency protected pension",
+    "dreifache bezugsgröße",
+    "maximum psv pension",
+    "7 abs 3 betravg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/betravg/__7.html"
+  },
+  "company_pension_early_leaver_pro_rata_share": {
+   "area": "work",
+   "law": "§ 2 Abs. 1 BetrAVG",
+   "title": "Leaving early with a vested employer pension: you generally keep a share based on your years served",
+   "summary": "An early leaver with a vested entitlement gets at least a pro-rata part of the full benefit: years with the company divided by the years from joining up to the regular retirement age (or an earlier age fixed in the scheme). Other calculation rules apply to some types of pension, including salary conversion.",
+   "keywords": [
+    "höhe unverfallbare anwartschaft berechnung",
+    "how much pension do i keep after leaving early",
+    "pro rata company pension",
+    "ratierliche berechnung betriebsrente",
+    "2 abs 1 betravg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/betravg/__2.html"
+  },
+  "salary_conversion_leaver_keeps_accrued_from_converted_pay": {
+   "area": "work",
+   "law": "§ 2 Abs. 5 BetrAVG",
+   "title": "Salary conversion: when you leave, your entitlement is what your converted pay has earned so far",
+   "summary": "For vested entitlements from salary conversion, your claim on leaving is the benefit that has been built up from the converted pay from the start of the promise until you leave. It is not reduced by a time-served formula.",
+   "keywords": [
+    "anwartschaft aus entgeltumwandlung höhe",
+    "value of converted salary pension on leaving",
+    "what is my salary conversion worth when i quit",
+    "erworbene anwartschaft entgeltumwandlung",
+    "2 abs 5 betravg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/betravg/__2.html"
+  },
+  "small_pension_settlement_with_consent_paid_into_state_pension": {
+   "area": "work",
+   "law": "§ 3 Abs. 2a BetrAVG",
+   "title": "A slightly larger small pension can be cashed in only with your consent and goes into your state pension",
+   "summary": "With your consent, the employer may settle a vested entitlement whose monthly pension would not exceed 2% of the monthly reference amount (lump sum: 24/10). The settlement must then be paid directly by the employer as contributions into the statutory pension insurance, not to you.",
+   "keywords": [
+    "abfindung in gesetzliche rentenversicherung",
+    "pension settlement paid into state pension",
+    "consent settlement small betriebsrente",
+    "2 prozent bezugsgröße",
+    "3 abs 2a betravg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/betravg/__3.html"
+  },
+  "company_pension_not_reduced_for_own_contribution_pensions": {
+   "area": "work",
+   "law": "§ 5 Abs. 2 BetrAVG",
+   "title": "Your company pension may not be cut because you also saved privately with your own money",
+   "summary": "Company pension benefits may not be reduced by counting other pensions that come from your own contributions. Exceptions: statutory pension insurance pensions based on compulsory contributions, and other pensions funded at least half by employer contributions or subsidies may be counted.",
+   "keywords": [
+    "anrechnung private vorsorge betriebsrente",
+    "company pension reduced because of private pension",
+    "offsetting own savings against occupational pension",
+    "gesamtversorgung anrechnung",
+    "5 abs 2 betravg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/betravg/__5.html"
+  },
+  "company_pension_no_adjustment_objection_three_months": {
+   "area": "work",
+   "law": "§ 16 Abs. 4 BetrAVG",
+   "title": "Told your company pension will not be raised? Object in writing within three calendar months",
+   "summary": "A skipped adjustment counts as justified, with no later catch-up, if the employer explained the company's economic situation to you in writing, you did not object in writing within three calendar months of getting it, and you were told about this consequence.",
+   "keywords": [
+    "widerspruch keine rentenanpassung",
+    "object to no pension increase",
+    "drei kalendermonate widerspruch betriebsrente",
+    "employer refuses company pension adjustment",
+    "16 abs 4 betravg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/betravg/__16.html"
+  },
+  "salary_conversion_pension_minimum_one_percent_adjustment": {
+   "area": "work",
+   "law": "§ 16 Abs. 5 BetrAVG",
+   "title": "Salary-conversion pensions in payment must rise at least 1% a year or get all surpluses",
+   "summary": "Where the company pension was financed by salary conversion, the employer must raise ongoing benefits by at least 1% a year or, for direct insurance and Pensionskasse, use all surplus shares to increase the pension. Payout plans are treated differently.",
+   "keywords": [
+    "entgeltumwandlung rentenerhöhung 1 prozent",
+    "minimum yearly increase salary conversion pension",
+    "überschussanteile betriebsrente",
+    "guaranteed increase converted salary pension",
+    "16 abs 5 betravg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/betravg/__16.html"
+  },
+  "company_pension_transfer_between_employers_tax_free": {
+   "area": "money",
+   "law": "§ 3 Nr. 55 EStG",
+   "title": "Moving your company pension value to a new employer can be tax-free",
+   "summary": "The transfer value under § 4 Abs. 5 BetrAVG is tax-free on a change of employer if the pension is run through a pension fund, Pensionskasse or life insurer at both the old and the new employer. Certain transfers involving support funds are covered too. Later benefits are taxed as if no transfer had happened.",
+   "keywords": [
+    "übertragungswert steuerfrei",
+    "pay tax when i move my company pension",
+    "pension transfer tax free germany",
+    "steuer bei betriebsrente mitnehmen",
+    "3 nr 55 estg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/estg/__3.html"
+  },
+  "electronic_job_reference_only_with_consent": {
+   "area": "work",
+   "law": "§ 109 Abs. 3 GewO",
+   "title": "A job reference in electronic form is only allowed if you agree",
+   "summary": "The employer may issue your job reference in electronic form only with your consent. Without consent you are entitled to it on paper in writing.",
+   "keywords": [
+    "elektronisches arbeitszeugnis einwilligung",
+    "reference sent as pdf only",
+    "digital job reference consent",
+    "zeugnis per email statt papier",
+    "109 abs 3 gewo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/gewo/__109.html"
+  },
+  "sick_pay_after_lawful_abortion_or_sterilisation": {
+   "area": "health",
+   "law": "§ 3 Abs. 2 EntgFG",
+   "title": "Off work after a lawful abortion or sterilisation: it counts as not your fault for sick pay",
+   "summary": "Inability to work because of a sterilisation that is not unlawful, or a termination of pregnancy that is not unlawful, counts as not your fault for continued pay. The same applies to a termination the woman requests, performed by a doctor within twelve weeks of conception after counselling at a recognised centre at least three days before, proven by certificate.",
+   "keywords": [
+    "lohnfortzahlung schwangerschaftsabbruch",
+    "sick pay after abortion germany",
+    "entgeltfortzahlung sterilisation",
+    "paid time off after termination of pregnancy",
+    "3 abs 2 entgfg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/entgfg/__3.html"
+  },
+  "sick_pay_excludes_expense_allowances_performance_pay_averaged": {
+   "area": "work",
+   "law": "§ 4 Abs. 1a EntgFG",
+   "title": "Sick pay: overtime pay and some expense allowances drop out, performance-based pay is averaged in",
+   "summary": "Sick pay does not include the extra pay earned for overtime. It also does not include reimbursements of expenses that are only paid when costs actually arise and do not arise while you are ill. If your pay depends on results (for example commission or piecework), the average you could have earned in your regular working time is used. Collective agreements can set a different basis.",
+   "keywords": [
+    "provision krankheit lohnfortzahlung",
+    "commission pay while sick",
+    "akkordlohn krankheit durchschnitt",
+    "expense allowance during sick leave",
+    "4 abs 1a entgfg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/entgfg/__4.html"
+  },
+  "sick_pay_during_short_time_work_based_on_reduced_hours": {
+   "area": "work",
+   "law": "§ 4 Abs. 3 EntgFG",
+   "title": "Sick during short-time work (Kurzarbeit): sick pay is based on the reduced hours",
+   "summary": "If the business is on short-time work, the shortened working time counts as your regular hours when sick pay is calculated. A special rule applies for public holidays.",
+   "keywords": [
+    "kurzarbeit krank lohnfortzahlung",
+    "sick during short time work pay",
+    "krankheit während kurzarbeit entgelt",
+    "sick pay reduced hours",
+    "4 abs 3 entgfg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/entgfg/__4.html"
+  },
+  "public_holiday_during_short_time_work_paid_as_holiday": {
+   "area": "work",
+   "law": "§ 2 Abs. 2 EntgFG",
+   "title": "A public holiday during short-time work is treated as holiday absence, not short-time absence",
+   "summary": "If work is lost on a public holiday that would also fall under short-time work (Kurzarbeit), it counts as lost because of the holiday, so the employer pays for it under the public holiday rules.",
+   "keywords": [
+    "feiertag während kurzarbeit bezahlung",
+    "public holiday during short time work",
+    "kurzarbeit feiertag wer zahlt",
+    "holiday pay kurzarbeit",
+    "2 abs 2 entgfg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/entgfg/__2.html"
+  },
+  "public_insurance_no_paper_sick_note_to_employer": {
+   "area": "work",
+   "law": "§ 5 Abs. 1a EntgFG",
+   "title": "Public health insurance: you no longer hand in the sick note yourself, but you must get the illness certified",
+   "summary": "For people with statutory health insurance, the duty to submit the paper certificate does not apply. You must tell your employer at once that you are ill and how long it is expected to last. If the illness lasts more than three calendar days, or earlier if your employer demands it, you must have it and its expected length medically established and get a printout, and again if it lasts longer than certified. This does not apply to minijobs in private households or when a doctor outside the public insurance system certifies.",
+   "keywords": [
+    "eau elektronische arbeitsunfähigkeitsbescheinigung",
+    "do i still have to hand in the sick note",
+    "electronic sick certificate germany",
+    "gelber schein abgeben pflicht",
+    "5 abs 1a entgfg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/entgfg/__5.html"
+  },
+  "hzulstv_central_procedure_four_programmes": {
+   "area": "exams",
+   "law": "Art. 7 Hochschulzulassungs-Staatsvertrag",
+   "title": "Medicine, dentistry, veterinary medicine and pharmacy places are allocated centrally",
+   "summary": "Medicine, dentistry, veterinary medicine and pharmacy are in the central allocation procedure of the Stiftung für Hochschulzulassung as long as every university offering them has set admission numbers and more applicants than places are expected. Other programmes can be added under further conditions.",
+   "keywords": [
+    "which degrees go through hochschulstart",
+    "zentrales vergabeverfahren studiengänge",
+    "medicine dentistry pharmacy central allocation",
+    "stiftung für hochschulzulassung medizin",
+    "art 7 hzulstv"
+   ],
+   "source": "https://www.gesetze-bayern.de/Content/Document/HZulStV/true"
+  },
+  "hzulstv_dialog_service_min_twelve_applications": {
+   "area": "exams",
+   "law": "Art. 2 Abs. 2 Hochschulzulassungs-Staatsvertrag",
+   "title": "Coordinated application service: the cap on applications per person may not be set below 12",
+   "summary": "In the Dialogorientiertes Serviceverfahren (the matching service for multiple applications), an ordinance may limit how many applications one person makes, but that limit may not be lower than 12 nationwide. The ordinance also provides for a binding ranking of applications and deadlines for answering offers.",
+   "keywords": [
+    "how many applications dosv allowed",
+    "dialogorientiertes serviceverfahren bewerbungen begrenzung",
+    "maximum applications hochschulstart",
+    "twelve applications limit",
+    "art 2 abs 2 hzulstv"
+   ],
+   "source": "https://www.gesetze-bayern.de/Content/Document/HZulStV/true"
+  },
+  "hzulstv_equal_treatment_foreign_applicants": {
+   "area": "international",
+   "law": "Art. 5 Abs. 2 Hochschulzulassungs-Staatsvertrag",
+   "title": "Central admission: EU citizens and foreigners with a German school qualification are treated like Germans",
+   "summary": "In the central allocation procedure, places go to Germans and those with equal status: nationals of other EU states and other foreigners who hold a German university entrance qualification. Equal treatment under international agreements also applies. Other foreigners apply through a separate quota.",
+   "keywords": [
+    "eu citizen medicine admission same as german",
+    "bildungsinländer zentrales vergabeverfahren",
+    "foreigner with german abitur medicine quota",
+    "deutschen gleichgestellt studienplatzvergabe",
+    "art 5 abs 2 hzulstv"
+   ],
+   "source": "https://www.gesetze-bayern.de/Content/Document/HZulStV/true"
+  },
+  "hzulstv_admission_numbers_max_one_year": {
+   "area": "exams",
+   "law": "Art. 6 Abs. 1 und 2 Hochschulzulassungs-Staatsvertrag",
+   "title": "Central-procedure admission numbers are set for at most one year and must use the full teaching capacity",
+   "summary": "For programmes in the central allocation procedure, admission numbers (Zulassungszahlen) are fixed under state law on the basis of yearly capacity and for at most one year. They are meant to use the available training capacity fully while keeping teaching quality, with possible deviations for example for trial or restructuring programmes.",
+   "keywords": [
+    "how long is a numerus clausus limit valid",
+    "zulassungszahl höchstens ein jahr",
+    "kapazität ausschöpfen studienplätze staatsvertrag",
+    "admission numbers set annually capacity",
+    "art 6 hzulstv"
+   ],
+   "source": "https://www.gesetze-bayern.de/Content/Document/HZulStV/true"
+  },
+  "hzulstv_abitur_not_your_fault_proven_grade": {
+   "area": "exams",
+   "law": "Art. 8 Abs. 2 Hochschulzulassungs-Staatsvertrag",
+   "title": "Illness or other hardship lowered your school grade: you can be ranked with the grade you prove you would have had",
+   "summary": "If circumstances you were not responsible for kept you from getting a better university entrance grade, the central procedure can take you into account with the better result that you prove (Nachteilsausgleich). This concerns the grade-based quotas.",
+   "keywords": [
+    "nachteilsausgleich abiturnote studienplatz",
+    "illness lowered my abitur grade medicine",
+    "verbesserung der durchschnittsnote antrag",
+    "better grade proof admission hardship school",
+    "art 8 abs 2 hzulstv"
+   ],
+   "source": "https://www.gesetze-bayern.de/Content/Document/HZulStV/true"
+  },
+  "hzulstv_service_care_no_disadvantage": {
+   "area": "exams",
+   "law": "Art. 8 Abs. 3 Hochschulzulassungs-Staatsvertrag",
+   "title": "Voluntary service or caring for a child or relative must not disadvantage you in central admission",
+   "summary": "Military or voluntary service (including Bundesfreiwilligendienst, development service or youth voluntary service) and caring for a child under 18 or a relative in need of care, each up to three years, must not disadvantage you. Under the ordinance, an earlier admission claim can give you priority before the quotas.",
+   "keywords": [
+    "bundesfreiwilligendienst studienplatz bevorzugt",
+    "voluntary service priority university admission",
+    "dienst früherer zulassungsanspruch vorwegauswahl",
+    "admission offer deferred because of fsj",
+    "art 8 abs 3 hzulstv"
+   ],
+   "source": "https://www.gesetze-bayern.de/Content/Document/HZulStV/true"
+  },
+  "hzulstv_applicants_over_55": {
+   "area": "exams",
+   "law": "Art. 8 Abs. 4 Hochschulzulassungs-Staatsvertrag",
+   "title": "Aged 55 or older: central admission only if there are serious scientific or professional reasons",
+   "summary": "If you are 55 or older when the application deadline passes, you take part in the selection procedure of the central allocation only if, considering your personal situation, there are serious scientific or professional reasons for the degree.",
+   "keywords": [
+    "age limit medicine admission 55",
+    "altersgrenze studienplatzvergabe 55",
+    "study medicine at 55 or older",
+    "schwerwiegende gründe zulassung älter",
+    "art 8 abs 4 hzulstv"
+   ],
+   "source": "https://www.gesetze-bayern.de/Content/Document/HZulStV/true"
+  },
+  "hzulstv_hardship_definition_central": {
+   "area": "exams",
+   "law": "Art. 9 Abs. 3 Hochschulzulassungs-Staatsvertrag",
+   "title": "Hardship quota: only if social or family reasons make it necessary to start studying right now",
+   "summary": "In the central allocation, the hardship quota is for exceptional cases: particular personal circumstances, above all social or family reasons, must make it absolutely necessary to begin the degree immediately.",
+   "keywords": [
+    "what counts as außergewöhnliche härte studienplatz",
+    "härtequote medizin voraussetzungen",
+    "hardship quota requirements medicine",
+    "sofortige aufnahme des studiums zwingend",
+    "art 9 abs 3 hzulstv"
+   ],
+   "source": "https://www.gesetze-bayern.de/Content/Document/HZulStV/true"
+  },
+  "hzulstv_second_degree_selection": {
+   "area": "exams",
+   "law": "Art. 9 Abs. 4 und 6 Hochschulzulassungs-Staatsvertrag",
+   "title": "Second degree in medicine or pharmacy: you are selected by your first degree result and your reasons",
+   "summary": "Applicants who already have a degree are placed in a separate second-degree quota (Zweitstudium). They are selected according to the results of the first degree and the reasons they give for the new one, and cannot also be admitted through the main quotas.",
+   "keywords": [
+    "zweitstudium medizin auswahl kriterien",
+    "second degree applicant medicine selection",
+    "zweitstudienbewerber quote gründe",
+    "already have a degree apply pharmacy",
+    "art 9 abs 4 hzulstv"
+   ],
+   "source": "https://www.gesetze-bayern.de/Content/Document/HZulStV/true"
+  },
+  "hzulstv_main_quotas_30_10_rest": {
+   "area": "exams",
+   "law": "Art. 10 Abs. 1 Hochschulzulassungs-Staatsvertrag",
+   "title": "Medicine and pharmacy places: 30% by school grade, 10% by aptitude, the rest by the university's criteria",
+   "summary": "After the preferential quotas, central-procedure places are split: 30% by the university entrance grade (Abiturbestenquote), 10% by an additional aptitude quota (Zusätzliche Eignungsquote) and the remaining places through the universities' own selection procedure.",
+   "keywords": [
+    "abiturbestenquote 30 prozent",
+    "zusätzliche eignungsquote 10 prozent",
+    "auswahlverfahren der hochschulen medizin quote",
+    "how are medicine places split quotas",
+    "art 10 abs 1 hzulstv"
+   ],
+   "source": "https://www.gesetze-bayern.de/Content/Document/HZulStV/true"
+  },
+  "hzulstv_aptitude_quota_no_abitur_grade": {
+   "area": "exams",
+   "law": "Art. 10 Abs. 2 Hochschulzulassungs-Staatsvertrag",
+   "title": "Additional aptitude quota: your school grade does not count",
+   "summary": "In the additional aptitude quota (ZEQ) of the central procedure, the university entrance grade is not used. Criteria include aptitude tests, interviews, completed vocational training or work experience and other relevant qualifications; state law can narrow the list.",
+   "keywords": [
+    "zeq abiturnote zählt nicht",
+    "apply medicine without good grades aptitude quota",
+    "eignungsquote kriterien berufsausbildung test",
+    "interview work experience quota medicine",
+    "art 10 abs 2 hzulstv"
+   ],
+   "source": "https://www.gesetze-bayern.de/Content/Document/HZulStV/true"
+  },
+  "hzulstv_university_selection_non_grade_criteria": {
+   "area": "exams",
+   "law": "Art. 10 Abs. 3 und 4 Hochschulzulassungs-Staatsvertrag",
+   "title": "University selection for medicine generally uses more than grades, including an aptitude test",
+   "summary": "In the universities' selection procedure within the central allocation, the school grade is combined with at least one criterion that is not a school grade (at least two in medicine) with considerable weight, and at least one aptitude test must be included. State law may deviate for a sub-quota of up to 15% of these places and use only grade criteria or only non-grade criteria.",
+   "keywords": [
+    "auswahlverfahren hochschulen schulnotenunabhängiges kriterium",
+    "does medicine selection only use grades",
+    "fachspezifischer studieneignungstest pflicht medizin",
+    "university selection criteria besides abitur",
+    "art 10 abs 3 hzulstv"
+   ],
+   "source": "https://www.gesetze-bayern.de/Content/Document/HZulStV/true"
+  },
+  "hzulstv_objection_excluded": {
+   "area": "exams",
+   "law": "Art. 11 Abs. 1 und 5 Hochschulzulassungs-Staatsvertrag",
+   "title": "Rejected in the central procedure: there is no objection procedure (Widerspruch)",
+   "summary": "Against decisions in the central allocation procedure there is no objection procedure (Widerspruchsverfahren). Check the legal remedy notice (Rechtsbehelfsbelehrung) on your decision for the next step and its deadline.",
+   "keywords": [
+    "widerspruch hochschulstart ablehnungsbescheid",
+    "objection against rejection stiftung für hochschulzulassung",
+    "kein vorverfahren studienplatzvergabe",
+    "rejected medicine place appeal",
+    "art 11 abs 5 hzulstv"
+   ],
+   "source": "https://www.gesetze-bayern.de/Content/Document/HZulStV/true"
+  },
+  "hzulstv_admission_false_information_withdrawn": {
+   "area": "exams",
+   "law": "Art. 11 Abs. 6 Hochschulzulassungs-Staatsvertrag",
+   "title": "False information in your application: the admission must be withdrawn",
+   "summary": "An admission notice based on false information in the application has to be withdrawn. Other defective admissions may be withdrawn, but after one year the foundation can no longer withdraw an admission.",
+   "keywords": [
+    "falsche angaben bewerbung zulassung zurücknehmen",
+    "admission withdrawn wrong information application",
+    "rücknahme zulassungsbescheid ein jahr",
+    "can my study place be taken back",
+    "art 11 abs 6 hzulstv"
+   ],
+   "source": "https://www.gesetze-bayern.de/Content/Document/HZulStV/true"
+  },
+  "hzulstv_false_application_fine_5000": {
+   "area": "exams",
+   "law": "Art. 16 Hochschulzulassungs-Staatsvertrag",
+   "title": "False information in an application to the Stiftung für Hochschulzulassung can cost up to 5,000 euros",
+   "summary": "Anyone who intentionally or negligently gives the Stiftung für Hochschulzulassung false information, relevant to the allocation of places, when applying commits an administrative offence that can be fined with up to 5,000 euros.",
+   "keywords": [
+    "fine for lying on university application",
+    "bußgeld falsche angaben studienplatzbewerbung",
+    "ordnungswidrigkeit hochschulstart angaben",
+    "false statements study place application penalty",
+    "art 16 hzulstv"
+   ],
+   "source": "https://www.gesetze-bayern.de/Content/Document/HZulStV/true"
+  },
+  "hrg_study_freedom_course_choice": {
+   "area": "exams",
+   "law": "§ 4 Abs. 4 HRG",
+   "title": "Freedom of study: you may choose courses freely and set focus areas within your programme",
+   "summary": "Freedom of study includes freely choosing courses and setting your own focus areas within a degree programme, within the limits of how studies are organised. This is the federal framework law; your state's university law has the detailed rules and may differ.",
+   "keywords": [
+    "can i choose my own courses at university freedom",
+    "studierfreiheit lehrveranstaltungen wählen",
+    "right to set own specialisation degree",
+    "freiheit des studiums schwerpunkte",
+    "4 abs 4 hrg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/hrg/__4.html"
+  },
+  "hrg_students_evaluate_teaching": {
+   "area": "exams",
+   "law": "§ 6 HRG",
+   "title": "Students take part in evaluating the quality of teaching",
+   "summary": "University work in research and teaching is to be evaluated regularly, students are to be involved in judging the quality of teaching, and the results should be published. This is the federal framework law; your state's university law has the detailed rules and may differ.",
+   "keywords": [
+    "lehrevaluation studierende beteiligung",
+    "course evaluation results should be published",
+    "teaching evaluation students involved",
+    "veröffentlichung evaluationsergebnisse hochschule",
+    "6 hrg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/hrg/__6.html"
+  },
+  "hrg_regelstudienzeit_maximum_length": {
+   "area": "exams",
+   "law": "§ 11 HRG",
+   "title": "Standard study period to a first degree: at most 4 years at a FH and for Bachelors, otherwise generally 4.5",
+   "summary": "The framework act sets the Regelstudienzeit up to a first professional degree at no more than four years at universities of applied sciences and four and a half years in other programmes. Bachelor programmes at any university are limited to three to four years (§ 19). Longer periods are possible in specially justified cases. This is the federal framework law; your state's university law has the detailed rules and may differ.",
+   "keywords": [
+    "maximale regelstudienzeit fachhochschule",
+    "how long can the standard study period be",
+    "regelstudienzeit viereinhalb jahre",
+    "maximum standard period first degree germany",
+    "11 hrg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/hrg/__11.html"
+  },
+  "hrg_study_advising_and_first_year_review": {
+   "area": "exams",
+   "law": "§ 14 HRG",
+   "title": "Universities must offer study advice and check your progress by the end of the first year",
+   "summary": "Universities inform applicants and students about study options and requirements, give subject advice throughout the studies, look at students' progress by the end of the first year and offer advice where needed. This is the federal framework law; your state's university law has the detailed rules and may differ.",
+   "keywords": [
+    "studienberatung anspruch hochschule",
+    "university academic advising duty",
+    "study progress check after first year",
+    "fachberatung während des studiums",
+    "14 hrg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/hrg/__14.html"
+  },
+  "hrg_credit_points_transfer_system": {
+   "area": "exams",
+   "law": "§ 15 Abs. 3 HRG",
+   "title": "Universities are to use a credit point system so achievements can be transferred",
+   "summary": "To document study and exam results, a credit point system should be created that also allows achievements to be transferred to other programmes at your own or another university. This is the federal framework law; your state's university law has the detailed rules and may differ.",
+   "keywords": [
+    "leistungspunktsystem übertragung von leistungen",
+    "credit point system transfer to another university",
+    "ects system hochschule soll schaffen",
+    "transferability of credits between programmes",
+    "15 abs 3 hrg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/hrg/__15.html"
+  },
+  "hrg_examiners_minimum_qualification": {
+   "area": "exams",
+   "law": "§ 15 Abs. 4 HRG",
+   "title": "Your exam may only be graded by people with at least the qualification being examined",
+   "summary": "University exams may only be assessed by people who themselves hold at least the qualification that the exam is meant to establish, or an equivalent one. This is the federal framework law; your state's university law has the detailed rules and may differ.",
+   "keywords": [
+    "wer darf prüfungen bewerten qualifikation",
+    "can a student assistant grade my final exam",
+    "prüfer mindestens gleichwertige qualifikation",
+    "who is allowed to mark university exams",
+    "15 abs 4 hrg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/hrg/__15.html"
+  },
+  "hrg_exams_completable_in_regelstudienzeit": {
+   "area": "exams",
+   "law": "§ 16 HRG",
+   "title": "Exam regulations must allow you to finish your exams within the standard study period",
+   "summary": "Exams require approved exam regulations, and these must be designed so that the final exam can be taken within the Regelstudienzeit. This is the federal framework law; your state's university law has the detailed rules and may differ.",
+   "keywords": [
+    "prüfungsordnung abschluss in regelstudienzeit möglich",
+    "exam regulations finish degree in standard period",
+    "studierbarkeit prüfungen regelstudienzeit",
+    "must my programme be doable on time",
+    "16 hrg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/hrg/__16.html"
+  },
+  "hrg_exam_regulations_disabled_students": {
+   "area": "discrimination",
+   "law": "§ 16 HRG",
+   "title": "Exam regulations must take the needs of students with disabilities into account",
+   "summary": "The framework act requires exam regulations to take account of the particular concerns of students with disabilities so that equal opportunities are kept. This is the federal framework law; your state's university law has the detailed rules and may differ.",
+   "keywords": [
+    "prüfungsordnung belange behinderter studierender",
+    "disabled students exam regulations requirement",
+    "chancengleichheit prüfungen behinderung rahmengesetz",
+    "exam rules must consider disability",
+    "16 hrg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/hrg/__16.html"
+  },
+  "hrg_early_exam_before_deadline": {
+   "area": "exams",
+   "law": "§ 17 HRG",
+   "title": "You may take a university exam earlier than the scheduled date if you already meet the requirements",
+   "summary": "A university exam can be taken before the deadline set for registration if the required achievements for admission have already been proven. This is the federal framework law; your state's university law has the detailed rules and may differ.",
+   "keywords": [
+    "prüfung vorzeitig ablegen",
+    "take exam earlier than scheduled semester",
+    "vorziehen von prüfungen zulassungsvoraussetzungen erfüllt",
+    "finish exams ahead of schedule university",
+    "17 hrg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/hrg/__17.html"
+  },
+  "hrg_bachelor_master_standard_periods": {
+   "area": "exams",
+   "law": "§ 19 Abs. 2 bis 5 HRG",
+   "title": "Bachelor generally takes 3 to 4 years, Master 1 to 2, consecutive programmes at most 5 together",
+   "summary": "Under the framework act the standard period is at least three and at most four years for a Bachelor and at least one and at most two years for a Master. In consecutive programmes the total is at most five years. Longer periods are possible in specially justified cases, for example special study formats. This is the federal framework law; your state's university law has the detailed rules and may differ.",
+   "keywords": [
+    "regelstudienzeit bachelor master insgesamt fünf jahre",
+    "how long is a bachelor and master legally",
+    "consecutive master total five years",
+    "bachelor drei bis vier jahre gesetz",
+    "19 hrg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/hrg/__19.html"
+  },
+  "hrg_english_translation_certificate_on_request": {
+   "area": "exams",
+   "law": "§ 19 HRG",
+   "title": "Bachelor and Master certificates: you can ask for an English translation",
+   "summary": "For Bachelor's and Master's degrees, the university adds an English-language translation to the degree certificate on request. This is the federal framework law; your state's university law has the detailed rules and may differ.",
+   "keywords": [
+    "english version of degree certificate",
+    "englische übersetzung abschlussurkunde anspruch",
+    "translation of bachelor certificate from university",
+    "zeugnis auf englisch hochschule antrag",
+    "19 hrg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/hrg/__19.html"
+  },
+  "hrg_foreign_credits_recognition_equivalence": {
+   "area": "exams",
+   "law": "§ 20 HRG",
+   "title": "Study and exam results from abroad: recognition and the substantial difference test",
+   "summary": "The framework act says achievements from a university outside Germany are counted once their equivalence has been established. For achievements from states party to the Lisbon Recognition Convention, recognition is due unless there is a substantial difference (wesentlicher Unterschied), and the university has to show it. Special rules of the German Judiciary Act for law studies remain unaffected. Your state's university law has the detailed rules.",
+   "keywords": [
+    "anerkennung studienleistungen ausland gleichwertigkeit",
+    "recognition of credits from exchange semester abroad",
+    "auslandssemester leistungen anrechnen rahmengesetz",
+    "foreign university exams counted in germany",
+    "20 hrg",
+    "exams from my semester"
+   ],
+   "source": "https://www.gesetze-im-internet.de/hrg/__20.html"
+  },
+  "hrg_eu_citizens_access_like_germans": {
+   "area": "international",
+   "law": "§ 27 Abs. 1 HRG",
+   "title": "EU citizens have the same access to study as Germans if they have the required language skills",
+   "summary": "Every German may study the chosen programme if they prove the required qualification. Citizens of other EU member states are treated like Germans if they prove the language skills needed for the course. This is the federal framework law; your state's law has the detailed rules and may differ.",
+   "keywords": [
+    "eu citizens study access same as germans",
+    "eu bürger hochschulzugang sprachkenntnisse",
+    "do eu students need german language proof",
+    "gleichstellung unionsbürger studium",
+    "27 abs 1 hrg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/hrg/__27.html"
+  },
+  "hrg_vocational_qualification_access_without_abitur": {
+   "area": "exams",
+   "law": "§ 27 Abs. 2 HRG",
+   "title": "Without Abitur: people with vocational training can prove study qualification in other ways",
+   "summary": "For a first degree the qualification is generally shown through school education. People with vocational training can also prove it in other ways, as the state law regulates. This is the federal framework law; your state's law has the detailed rules and may differ.",
+   "keywords": [
+    "studieren ohne abitur mit ausbildung",
+    "study without abitur after vocational training",
+    "berufliche bildung nachweis studienqualifikation",
+    "university access through apprenticeship",
+    "27 abs 2 hrg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/hrg/__27.html"
+  },
+  "hrg_admission_independent_of_home_state": {
+   "area": "discrimination",
+   "law": "§ 35 HRG",
+   "title": "Framework act: admission of German applicants should not depend on your federal state",
+   "summary": "Whether German applicants are admitted may not depend on the federal state where they or their relatives were born or live, or where they obtained their study qualification. Note that the central admission procedure does use state quotas to balance differences between states' school grades (Art. 10 Abs. 1 Hochschulzulassungs-Staatsvertrag). This is the federal framework law; your state's law has the detailed rules and may differ.",
+   "keywords": [
+    "university admission depending on federal state",
+    "landeskinder bevorzugung studienzulassung",
+    "abitur from another bundesland disadvantage admission",
+    "zulassung unabhängig vom wohnsitz land",
+    "35 hrg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/hrg/__35.html"
+  },
+  "hrg_student_body_self_administration": {
+   "area": "exams",
+   "law": "§ 41 HRG",
+   "title": "Student bodies (Studierendenschaft): state law may set them up, and they may charge members fees",
+   "summary": "State law can establish student bodies that represent students' political, social and cultural interests. Where they exist, they manage their own affairs, may collect contributions from members and are under legal supervision. This is the federal framework law; your state's law has the detailed rules and may differ.",
+   "keywords": [
+    "studierendenschaft beiträge erheben",
+    "can the student body charge fees",
+    "asta selbstverwaltung rechtsaufsicht",
+    "verfasste studierendenschaft landesrecht",
+    "41 hrg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/hrg/__41.html"
+  },
+  "hrg_capacity_numbers_not_below_necessary": {
+   "area": "exams",
+   "law": "§ 29 Abs. 2 HRG",
+   "title": "Admission limits are only allowed after checking that existing capacity is fully used",
+   "summary": "If not all applicants can be admitted, admission numbers may not be set lower than strictly necessary for orderly operation, and it must first be checked that existing training capacity is fully used. This is the federal framework law; your state's law has the detailed rules and may differ.",
+   "keywords": [
+    "kapazitätsausschöpfung vor zulassungsbeschränkung",
+    "can a university limit places without using capacity",
+    "zulassungszahl nicht niedriger als zwingend erforderlich",
+    "admission limit only if necessary",
+    "29 abs 2 hrg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/hrg/__29.html"
+  },
+  "bafoeg_late_proof_first_four_months_counts": {
+   "area": "money",
+   "law": "§ 48 Abs. 1 Satz 2 BAföG",
+   "title": "BAföG performance proof handed in within 4 months of the next semester still counts for the last one",
+   "summary": "If you submit the proof of achievement within the first four months of the following semester and it shows that the required performance was already reached by the end of the previous one, it counts as submitted at the end of that previous semester.",
+   "keywords": [
+    "leistungsnachweis vier monate nachreichen",
+    "formblatt 5 late submission bafög",
+    "bafög proof submitted late first four months",
+    "leistungsbescheinigung rückwirkend vorsemester",
+    "48 abs 1 bafög"
+   ],
+   "source": "https://www.gesetze-im-internet.de/baf_g/BJNR014090971.html"
+  },
+  "bafoeg_later_proof_date_extension_reasons": {
+   "area": "money",
+   "law": "§ 48 Abs. 2 BAföG",
+   "title": "BAföG performance record can be accepted later if your studies were delayed for recognised grounds",
+   "summary": "The BAföG office can allow the Leistungsnachweis at a correspondingly later date if there are facts that would likely justify funding beyond the maximum funding duration (Förderungshöchstdauer) under § 15 Abs. 3 BAföG, or an extension under § 15a Abs. 3.",
+   "keywords": [
+    "leistungsnachweis späterer zeitpunkt zulassen",
+    "postpone bafög performance record",
+    "aufschub leistungsnachweis",
+    "delayed studies later proof",
+    "48 abs 2 bafög"
+   ],
+   "source": "https://www.gesetze-im-internet.de/baf_g/BJNR014090971.html"
+  },
+  "bafoeg_office_may_request_aptitude_opinion": {
+   "area": "money",
+   "law": "§ 48 Abs. 3 BAföG",
+   "title": "BAföG office with reasonable doubts about your aptitude may ask your university for an expert opinion",
+   "summary": "While you attend your training institution, the BAföG office may obtain an expert opinion from it if there are reasonable doubts that you are suited to reach the training goal.",
+   "keywords": [
+    "bafög amt zweifel an eignung gutachten",
+    "gutachterliche stellungnahme hochschule bafög",
+    "bafög office doubts my aptitude",
+    "can bafög ask my university about my progress",
+    "48 abs 3 bafög"
+   ],
+   "source": "https://www.gesetze-im-internet.de/baf_g/BJNR014090971.html"
+  },
+  "bafoeg_departure_from_university_opinion_reasons": {
+   "area": "money",
+   "law": "§ 48 Abs. 6 BAföG",
+   "title": "BAföG office may deviate from your university's expert opinion only for an important reason, told to you",
+   "summary": "The office can depart from an expert opinion of the training institution only for an important reason, and that reason must be communicated to you in writing or electronically.",
+   "keywords": [
+    "abweichung von gutachterlicher stellungnahme bafög",
+    "bafög ignores university opinion",
+    "wichtiger grund schriftlich mitgeteilt bafög",
+    "office disagrees with professor statement bafög",
+    "48 abs 6 bafög"
+   ],
+   "source": "https://www.gesetze-im-internet.de/baf_g/BJNR014090971.html"
+  },
+  "bafoeg_university_must_issue_certificates": {
+   "area": "money",
+   "law": "§ 47 Abs. 1 BAföG",
+   "title": "Your university and exam office must issue the certificates BAföG requires",
+   "summary": "Training institutions and examination offices are obliged to issue the certificates, confirmations and expert opinions required for BAföG, including the proof of achievement. A full-time faculty member designated under state law signs the aptitude certificate and sets the usual ECTS number.",
+   "keywords": [
+    "universität muss bafög bescheinigung ausstellen",
+    "professor refuses to sign formblatt 5",
+    "obligation to issue leistungsbescheinigung",
+    "who signs the bafög performance certificate",
+    "47 abs 1 bafög"
+   ],
+   "source": "https://www.gesetze-im-internet.de/baf_g/BJNR014090971.html"
+  },
+  "bafoeg_employer_wage_certificate_duty": {
+   "area": "money",
+   "law": "§ 47 Abs. 5 Nr. 1 BAföG",
+   "title": "BAföG: an employer must give a wage certificate when you, your parents or partner ask",
+   "summary": "Where needed for BAföG, the employer must on request issue a certificate of pay for the trainee, the parents, the spouse or partner, or for the BAföG office.",
+   "keywords": [
+    "arbeitgeber bescheinigung über arbeitslohn bafög",
+    "employer income certificate for bafög",
+    "parents employer must confirm salary bafög",
+    "lohnbescheinigung bafög antrag pflicht",
+    "47 abs 5 bafög"
+   ],
+   "source": "https://www.gesetze-im-internet.de/baf_g/BJNR014090971.html"
+  },
+  "bafoeg_abroad_opinion_from_university": {
+   "area": "money",
+   "law": "§ 49 Abs. 1 und 1a BAföG",
+   "title": "BAföG abroad: the office can require a statement from your university about your stay",
+   "summary": "On request, you must submit an expert opinion from the institution you last attended confirming the professional requirements for training abroad. For a foreign internship, a certificate from the university or exam office that it meets the requirements is needed.",
+   "keywords": [
+    "auslandsbafög gutachten ausbildungsstätte",
+    "bafög university statement for study abroad",
+    "bescheinigung der hochschule praktikum im ausland",
+    "statement needed for studying abroad funding",
+    "49 bafög"
+   ],
+   "source": "https://www.gesetze-im-internet.de/baf_g/BJNR014090971.html"
+  },
+  "bafoeg_distance_learning_aptitude_certificate": {
+   "area": "money",
+   "law": "§ 9 Abs. 3 BAföG",
+   "title": "Distance learning: your aptitude for BAföG is presumed once you submit the required certificate",
+   "summary": "For distance learning courses, suitability is presumed when you submit the certificate from the institute under § 3 Abs. 3 BAföG.",
+   "keywords": [
+    "fernunterricht bafög eignung bescheinigung",
+    "distance learning course bafög aptitude",
+    "fernlehrgang förderung nachweis",
+    "bafög for correspondence course proof",
+    "9 abs 3 bafög"
+   ],
+   "source": "https://www.gesetze-im-internet.de/baf_g/BJNR014090971.html"
+  },
+  "hstatg_university_statistics_data_collected": {
+   "area": "data",
+   "law": "§ 3 Abs. 1 HStatG",
+   "title": "Your university reports data about you to official higher education statistics every semester",
+   "summary": "Each semester universities report data on students, exam candidates and leavers, including sex, birth month and year, nationality, residence, school qualification, degree programme, semester, exam results and grade, and reasons for leave or exmatriculation.",
+   "keywords": [
+    "welche studierendendaten an statistikamt",
+    "what data does my university pass on to the statistics office",
+    "university data about me statistics office",
+    "statistikamt daten exmatrikulation",
+    "3 abs 1 hstatg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/hstatg_1990/BJNR024140990.html"
+  },
+  "hstatg_information_mandatory_from_university": {
+   "area": "data",
+   "law": "§ 10 Abs. 1, 2 und 4 HStatG",
+   "title": "University statistics are compulsory: you cannot opt out of the data report",
+   "summary": "Providing the data for the higher education statistics is compulsory. The duty falls on the heads of universities, who answer from their administrative records.",
+   "keywords": [
+    "refuse to be included in official university statistics",
+    "can i opt out of university statistics",
+    "widerspruch gegen datenmeldung hochschulstatistik",
+    "hochschulstatistik auskunftspflicht",
+    "10 hstatg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/hstatg_1990/BJNR024140990.html"
+  },
+  "hstatg_matriculation_number_reported": {
+   "area": "data",
+   "law": "§ 9 Abs. 1 HStatG",
+   "title": "Your matriculation number is transmitted as an auxiliary item for university statistics",
+   "summary": "For the student and exam surveys the matriculation number is collected as an auxiliary characteristic. For the study progress statistics, date of birth and the first four letters of the first name are also collected.",
+   "keywords": [
+    "matrikelnummer hochschulstatistik übermittlung",
+    "is my student number sent to the statistics office",
+    "hilfsmerkmale vorname geburtsdatum studienverlauf",
+    "first four letters of name student statistics",
+    "9 hstatg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/hstatg_1990/BJNR024140990.html"
+  },
+  "hstatg_pseudonym_study_progress": {
+   "area": "data",
+   "law": "§ 7 Abs. 2 bis 4 HStatG",
+   "title": "Study progress statistics use an encrypted pseudonym that is not given back to universities",
+   "summary": "To follow study paths across semesters, statistics offices create a non-traceable pseudonym, then delete the auxiliary identifying data. The pseudonyms may not be sent back to universities.",
+   "keywords": [
+    "pseudonym studienverlaufsstatistik studierende",
+    "are student statistics pseudonymised",
+    "hochschulstatistik verschlüsselt rückübermittlung verboten",
+    "tracking study paths anonymised germany",
+    "7 hstatg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/hstatg_1990/BJNR024140990.html"
+  },
+  "hstatg_pseudonym_deletion_18_years": {
+   "area": "data",
+   "law": "§ 7 Abs. 5 HStatG",
+   "title": "Study progress pseudonyms are deleted 18 years after your last degree or exmatriculation",
+   "summary": "The pseudonyms and linked records of the study progress statistics are deleted 18 years after the last degree or exmatriculation, and 4 years after a doctoral procedure ends.",
+   "keywords": [
+    "löschfrist studienverlaufsstatistik 18 jahre",
+    "how long are student statistics records kept",
+    "pseudonym löschung nach exmatrikulation",
+    "deletion of study path data germany",
+    "7 abs 5 hstatg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/hstatg_1990/BJNR024140990.html"
+  },
+  "hstatg_results_not_for_individual_cases": {
+   "area": "data",
+   "law": "§ 11 Abs. 2 HStatG",
+   "title": "Statistics tables given to ministries may not be used for decisions about individuals",
+   "summary": "Tables from the higher education statistics may be passed to federal and state science ministries for law-making and planning, even where a cell shows a single case, but not for regulating individual cases.",
+   "keywords": [
+    "hochschulstatistik tabellen ministerium einzelfall",
+    "can statistics data be used against a single student",
+    "weitergabe statistik planung nicht einzelfallregelung",
+    "ministry receives student statistics tables",
+    "11 abs 2 hstatg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/hstatg_1990/BJNR024140990.html"
+  },
+  "hstatg_doctoral_candidates_statistics": {
+   "area": "data",
+   "law": "§ 5 HStatG",
+   "title": "Accepted doctoral candidates are recorded in official statistics every year",
+   "summary": "People with written confirmation of acceptance as a doctoral candidate are reported annually as of 1 December, with data such as sex, birth month and year, nationality, prior degree, doctoral subject, and employment.",
+   "keywords": [
+    "promovierendenstatistik daten doktoranden",
+    "phd student data reported to statistics",
+    "doktorandenerfassung stichtag 1 dezember",
+    "doctoral candidate statistics germany",
+    "5 hstatg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/hstatg_1990/BJNR024140990.html"
+  },
+  "hzulstv_preferential_quotas_up_to_20_percent": {
+   "area": "exams",
+   "law": "Art. 9 Abs. 1 Hochschulzulassungs-Staatsvertrag",
+   "title": "Up to 20% of central-procedure places are set aside for hardship, public-need, foreign and second-degree cases",
+   "summary": "Up to 20% of places may be reserved for hardship cases, applicants committed to practising in a profession of special public need, foreigners not treated like Germans and second-degree applicants. A state may add a further quota for vocationally qualified applicants.",
+   "keywords": [
+    "vorabquoten medizin 20 prozent",
+    "preferential quotas medicine admission",
+    "landarztquote öffentlicher bedarf staatsvertrag",
+    "reserved places non eu medicine quota",
+    "art 9 abs 1 hzulstv"
+   ],
+   "source": "https://www.gesetze-bayern.de/Content/Document/HZulStV/true"
+  },
+  "hzulstv_one_application_covers_all_locations": {
+   "area": "exams",
+   "law": "Art. 8 Abs. 1 Hochschulzulassungs-Staatsvertrag",
+   "title": "One admission application for a subject covers all locations and counts as one application",
+   "summary": "In the central allocation an application for a degree programme covers all study locations and counts as a single application. The number of universities for the aptitude and university selection quotas may be limited, but not to fewer than six.",
+   "keywords": [
+    "ein zulassungsantrag alle studienorte",
+    "does one medicine application cover all universities",
+    "mindestens sechs hochschulen ortswahl",
+    "limit on number of universities aptitude quota",
+    "art 8 abs 1 hzulstv"
+   ],
+   "source": "https://www.gesetze-bayern.de/Content/Document/HZulStV/true"
+  },
+  "hzulstv_subquota_ties_lot": {
+   "area": "exams",
+   "law": "Art. 10 Abs. 7 Hochschulzulassungs-Staatsvertrag",
+   "title": "Equal rank in the grade quota: priority for those with service or care periods, then a lot decides",
+   "summary": "If applicants are tied in the grade quota (Abiturbestenquote), priority goes to those protected for service or care periods under Art. 8 Abs. 3, and otherwise a lot decides. State law governs ties in the aptitude and university selection quotas.",
+   "keywords": [
+    "ranggleichheit losverfahren studienplatz",
+    "tie in medicine ranking who gets the place",
+    "gleichrang dienst vorrang los",
+    "lottery decides equal grade admission",
+    "art 10 abs 7 hzulstv"
+   ],
+   "source": "https://www.gesetze-bayern.de/Content/Document/HZulStV/true"
+  },
+  "gg_human_dignity_inviolable": {
+   "area": "discrimination",
+   "law": "Art. 1 Abs. 1 GG",
+   "title": "Human dignity is inviolable: every state authority must respect and protect it",
+   "summary": "The Basic Law begins with the statement that human dignity is inviolable. All state power has the duty both to respect it and to protect it. The text speaks of human dignity in general and does not limit it to German citizens.",
+   "keywords": [
+    "human dignity germany constitution",
+    "menschenwürde unantastbar",
+    "state must protect my dignity",
+    "würde des menschen grundgesetz",
+    "art 1 abs 1 gg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/gg/art_1.html"
+  },
+  "gg_basic_rights_bind_all_state_power": {
+   "area": "discrimination",
+   "law": "Art. 1 Abs. 3 GG",
+   "title": "Basic rights bind parliament, authorities and courts directly",
+   "summary": "The basic rights of the Basic Law bind the legislature, the executive and the judiciary as directly applicable law. That means state bodies must observe them in making laws, in administrative action and in court decisions.",
+   "keywords": [
+    "basic rights bind authorities",
+    "grundrechtsbindung",
+    "are fundamental rights directly applicable",
+    "do officials have to follow constitutional rights",
+    "art 1 abs 3 gg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/gg/art_1.html"
+  },
+  "gg_free_development_of_personality": {
+   "area": "discrimination",
+   "law": "Art. 2 Abs. 1 GG",
+   "title": "Right to free development of personality, limited by others' rights, the constitutional order and the moral law",
+   "summary": "Everyone has the right to the free development of their personality. The limits are the rights of others, the constitutional order and the moral law.",
+   "keywords": [
+    "free development of personality",
+    "allgemeine handlungsfreiheit",
+    "freie entfaltung der persönlichkeit",
+    "right to live my life as i choose",
+    "art 2 abs 1 gg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/gg/art_2.html"
+  },
+  "gg_right_to_life_and_physical_integrity": {
+   "area": "discrimination",
+   "law": "Art. 2 Abs. 2 Satz 1 und 3 GG",
+   "title": "Basic right to life and physical integrity",
+   "summary": "Everyone has the right to life and to physical integrity. This right may be interfered with only on the basis of a law.",
+   "keywords": [
+    "right to physical integrity",
+    "körperliche unversehrtheit",
+    "recht auf leben grundgesetz",
+    "bodily integrity constitution germany",
+    "art 2 abs 2 satz 1 gg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/gg/art_2.html"
+  },
+  "gg_personal_liberty_only_restricted_by_law": {
+   "area": "discrimination",
+   "law": "Art. 2 Abs. 2 Satz 2 und 3 GG",
+   "title": "Your personal liberty may only be restricted on the basis of a law",
+   "summary": "The Basic Law declares the freedom of the person inviolable. The state may interfere with this right only if a law provides the basis for it.",
+   "keywords": [
+    "freedom of the person inviolable",
+    "freiheit der person",
+    "deprivation of liberty needs legal basis",
+    "restriction of personal liberty law",
+    "art 2 abs 2 gg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/gg/art_2.html"
+  },
+  "gg_men_and_women_equal_state_promotes": {
+   "area": "discrimination",
+   "law": "Art. 3 Abs. 2 GG",
+   "title": "The state must actively promote real gender equality, not just equal rights on paper",
+   "summary": "Under the Basic Law, men and women have equal rights. In addition, the state must promote the actual implementation of this equality and work towards removing existing disadvantages.",
+   "keywords": [
+    "gleichberechtigung grundgesetz",
+    "equality clause gender constitution",
+    "state promotes gender equality",
+    "tatsächliche durchsetzung der gleichberechtigung",
+    "art 3 abs 2 gg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/gg/art_3.html"
+  },
+  "gg_freedom_of_faith_and_conscience": {
+   "area": "discrimination",
+   "law": "Art. 4 Abs. 1 GG",
+   "title": "Freedom of faith, conscience and belief is inviolable",
+   "summary": "Freedom of faith and of conscience, and the freedom to profess a religious or philosophical creed, are inviolable under the Basic Law.",
+   "keywords": [
+    "freedom of conscience",
+    "glaubensfreiheit",
+    "gewissensfreiheit grundgesetz",
+    "freedom of belief germany",
+    "art 4 abs 1 gg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/gg/art_4.html"
+  },
+  "gg_undisturbed_practice_of_religion": {
+   "area": "discrimination",
+   "law": "Art. 4 Abs. 2 GG",
+   "title": "Your undisturbed practice of religion is guaranteed",
+   "summary": "The Basic Law guarantees the undisturbed practice of religion. It stands alongside the freedom of faith and conscience.",
+   "keywords": [
+    "practise my religion",
+    "religionsausübung",
+    "ungestörte religionsausübung",
+    "right to pray and worship germany",
+    "art 4 abs 2 gg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/gg/art_4.html"
+  },
+  "gg_no_armed_service_against_conscience": {
+   "area": "discrimination",
+   "law": "Art. 4 Abs. 3 GG",
+   "title": "Nobody can be forced to do armed military service against their conscience",
+   "summary": "No one may be compelled against their conscience to render military service involving the use of arms. Details are regulated by a federal law.",
+   "keywords": [
+    "conscientious objector germany",
+    "kriegsdienstverweigerung",
+    "refuse armed military service",
+    "wehrdienst verweigern gewissen",
+    "art 4 abs 3 gg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/gg/art_4.html"
+  },
+  "gg_men_can_be_obliged_to_serve_from_18": {
+   "area": "discrimination",
+   "law": "Art. 12a Abs. 1 GG",
+   "title": "Men can be required to serve in the armed forces from age 18",
+   "summary": "Under the Basic Law, men who have reached the age of 18 may be obliged to serve in the armed forces, the Federal Border Police or a civil protection organisation. The text says they may be obliged, not that they automatically are.",
+   "keywords": [
+    "wehrpflicht ab 18",
+    "compulsory military service men germany",
+    "can i be drafted",
+    "grundgesetz dienst in den streitkräften",
+    "art 12a abs 1 gg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/gg/art_12a.html"
+  },
+  "gg_alternative_service_for_objectors": {
+   "area": "discrimination",
+   "law": "Art. 12a Abs. 2 GG",
+   "title": "Conscientious objectors can be required to do alternative service instead",
+   "summary": "Anyone who refuses armed military service for reasons of conscience may be obliged to do an alternative service. It may not last longer than military service. There must also be an option of alternative service that has no connection with units of the armed forces or the Federal Border Police.",
+   "keywords": [
+    "ersatzdienst dauer",
+    "alternative civilian service objector",
+    "zivildienst statt wehrdienst",
+    "replacement service no longer than military",
+    "art 12a abs 2 gg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/gg/art_12a.html"
+  },
+  "gg_marriage_and_family_protected": {
+   "area": "discrimination",
+   "law": "Art. 6 Abs. 1 GG",
+   "title": "Marriage and family are under the special protection of the state",
+   "summary": "The Basic Law places marriage and the family under the special protection of the state order.",
+   "keywords": [
+    "protection of marriage and family",
+    "schutz von ehe und familie",
+    "family under state protection",
+    "ehe und familie besonderer schutz",
+    "art 6 abs 1 gg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/gg/art_6.html"
+  },
+  "gg_parents_right_and_duty_to_raise_children": {
+   "area": "discrimination",
+   "law": "Art. 6 Abs. 2 GG",
+   "title": "Raising children is first the right and duty of the parents, watched over by the state",
+   "summary": "Care and upbringing of children are the natural right of parents and a duty primarily incumbent on them. The state community watches over how they carry it out.",
+   "keywords": [
+    "elternrecht grundgesetz",
+    "parents right to raise their children",
+    "pflege und erziehung der kinder",
+    "duty of parents upbringing constitution",
+    "art 6 abs 2 gg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/gg/art_6.html"
+  },
+  "gg_child_removal_only_by_law": {
+   "area": "discrimination",
+   "law": "Art. 6 Abs. 3 GG",
+   "title": "A child may be separated from the family against the parents' will only on the basis of a law and in certain cases",
+   "summary": "Children may be separated from their families against the will of those with custody only on the basis of a law, and only if the custodians fail or the children are otherwise in danger of neglect.",
+   "keywords": [
+    "kind aus der familie nehmen",
+    "can the state take my child away",
+    "trennung von der familie verwahrlosung",
+    "child removed against parents will",
+    "art 6 abs 3 gg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/gg/art_6.html"
+  },
+  "gg_mothers_protection_and_care": {
+   "area": "discrimination",
+   "law": "Art. 6 Abs. 4 GG",
+   "title": "Every mother is entitled to the protection and care of the community",
+   "summary": "The Basic Law states that every mother has a claim to the protection and care of the community.",
+   "keywords": [
+    "mother protection constitution",
+    "anspruch jeder mutter",
+    "schutz und fürsorge der gemeinschaft",
+    "constitutional protection for mothers",
+    "art 6 abs 4 gg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/gg/art_6.html"
+  },
+  "gg_children_born_outside_marriage_equal": {
+   "area": "discrimination",
+   "law": "Art. 6 Abs. 5 GG",
+   "title": "Children born outside marriage must get the same conditions for development",
+   "summary": "Legislation must give children born outside marriage the same conditions for their physical and mental development and their position in society as children born within marriage.",
+   "keywords": [
+    "uneheliche kinder gleichstellung",
+    "child born outside marriage equal rights",
+    "unmarried parents child constitution",
+    "nichteheliche kinder grundgesetz",
+    "art 6 abs 5 gg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/gg/art_6.html"
+  },
+  "gg_parents_decide_on_religious_instruction": {
+   "area": "discrimination",
+   "law": "Art. 7 Abs. 2 GG",
+   "title": "Parents decide whether their child takes part in religious instruction",
+   "summary": "Under the Basic Law, those entitled to bring up a child have the right to decide whether the child attends religious instruction at school.",
+   "keywords": [
+    "religious education opt out child",
+    "teilnahme am religionsunterricht",
+    "religionsunterricht abmelden eltern",
+    "child religion class school germany",
+    "art 7 abs 2 gg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/gg/art_7.html"
+  },
+  "gg_right_to_establish_private_schools": {
+   "area": "discrimination",
+   "law": "Art. 7 Abs. 4 und 5 GG",
+   "title": "Private schools may be set up, but replacement schools need state approval",
+   "summary": "The right to establish private schools is guaranteed. Private schools that replace state schools need state approval and are subject to state law. Approval must be given if they are not inferior to state schools in aims, facilities and teacher training and do not promote separating pupils by their parents' wealth; it must be refused if teachers' economic and legal position is not adequately secured. Private elementary schools are approved only in further limited cases: a special educational interest recognised by the authority, or a parents' application for a community, denominational or ideological school where no public elementary school of that kind exists in the municipality.",
+   "keywords": [
+    "privatschule gründen",
+    "right to open a private school",
+    "ersatzschule genehmigung",
+    "private school state approval germany",
+    "art 7 abs 4 gg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/gg/art_7.html"
+  },
+  "gg_right_to_form_associations_and_clubs": {
+   "area": "discrimination",
+   "law": "Art. 9 Abs. 1 und 2 GG",
+   "title": "Germans have the right to form clubs and societies",
+   "summary": "All Germans have the right to form associations and societies, for example a club. Associations whose aims or activities violate criminal law or are directed against the constitutional order or international understanding are prohibited.",
+   "keywords": [
+    "vereinigungsfreiheit",
+    "right to found a society constitution",
+    "verein gründen grundrecht",
+    "freedom of association basic law",
+    "art 9 abs 1 gg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/gg/art_9.html"
+  },
+  "gg_right_to_join_trade_union": {
+   "area": "discrimination",
+   "law": "Art. 9 Abs. 3 Satz 1 GG",
+   "title": "Everyone in every job may form associations such as unions to improve working conditions",
+   "summary": "The right to form associations to safeguard and improve working and economic conditions is guaranteed to every individual and to every occupation. It is not limited to German citizens by its wording.",
+   "keywords": [
+    "koalitionsfreiheit",
+    "right to join unions constitution",
+    "gewerkschaft beitreten grundrecht",
+    "working student union membership basic right",
+    "art 9 abs 3 gg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/gg/art_9.html"
+  },
+  "gg_agreements_against_union_rights_void": {
+   "area": "discrimination",
+   "law": "Art. 9 Abs. 3 Satz 2 GG",
+   "title": "Agreements that restrict or hinder the right to form unions and similar associations are void",
+   "summary": "Agreements that restrict or try to hinder the right to form associations for working and economic conditions are void, and measures aimed at this are unlawful.",
+   "keywords": [
+    "contract bans union membership",
+    "gewerkschaftsverbot arbeitsvertrag",
+    "employer forbids joining a union",
+    "abreden nichtig koalitionsfreiheit",
+    "art 9 abs 3 satz 2 gg",
+    "contract says i must"
+   ],
+   "source": "https://www.gesetze-im-internet.de/gg/art_9.html"
+  },
+  "gg_freedom_of_movement_within_germany": {
+   "area": "discrimination",
+   "law": "Art. 11 Abs. 1 GG",
+   "title": "Germans may move and settle anywhere in the federal territory",
+   "summary": "All Germans have freedom of movement throughout the federal territory. The wording grants this right to Germans.",
+   "keywords": [
+    "freizügigkeit im bundesgebiet",
+    "move to another city constitutional right",
+    "freedom of movement germans",
+    "wohnort frei wählen grundgesetz",
+    "art 11 abs 1 gg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/gg/art_11.html"
+  },
+  "gg_freedom_of_movement_limits": {
+   "area": "discrimination",
+   "law": "Art. 11 Abs. 2 GG",
+   "title": "Freedom of movement can only be limited by law in listed cases, such as epidemics",
+   "summary": "The freedom of movement may be restricted only by or under a law and only in listed cases, for example if there is no adequate means of support and this would burden the public, to fight epidemics or natural disasters, to protect young people from neglect or to prevent crimes, or to avert a threat to the free democratic order.",
+   "keywords": [
+    "restriction of movement epidemic",
+    "einschränkung freizügigkeit seuchengefahr",
+    "lockdown constitution travel limit",
+    "when can freedom of movement be restricted",
+    "art 11 abs 2 gg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/gg/art_11.html"
+  },
+  "gg_home_search_needs_judge_order": {
+   "area": "discrimination",
+   "law": "Art. 13 Abs. 2 GG",
+   "title": "Searches of a home generally need a judge's order",
+   "summary": "Searches of a home may be ordered only by a judge. If there is danger in delay, other bodies provided for by law may also order one. Every search may be carried out only in the legally prescribed form.",
+   "keywords": [
+    "grundgesetz protection against home searches",
+    "unverletzlichkeit wohnung durchsuchung richter",
+    "constitution home search judge",
+    "gefahr im verzug grundgesetz",
+    "art 13 abs 2 gg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/gg/art_13.html"
+  },
+  "gg_secret_listening_in_homes_strict_conditions": {
+   "area": "discrimination",
+   "law": "Art. 13 Abs. 3 GG",
+   "title": "Secretly bugging a home for criminal prosecution is only allowed under conditions set in the Basic Law",
+   "summary": "Acoustic surveillance of a home for prosecution is allowed only if facts support the suspicion that someone committed a particularly serious crime specified by law, the suspect is presumably staying in that home, other investigation would be disproportionately difficult or hopeless, and the measure is ordered by a court for a limited time. A panel of three judges decides; if delay is dangerous, a single judge may order it.",
+   "keywords": [
+    "bugging my apartment police",
+    "akustische wohnraumüberwachung",
+    "großer lauschangriff",
+    "secret listening device in home legal",
+    "art 13 abs 3 gg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/gg/art_13.html"
+  },
+  "gg_property_and_inheritance_guaranteed": {
+   "area": "discrimination",
+   "law": "Art. 14 Abs. 1 GG",
+   "title": "Property and the right of inheritance are guaranteed, within limits set by law",
+   "summary": "The Basic Law guarantees property and the right of inheritance. Their content and limits are defined by the laws.",
+   "keywords": [
+    "eigentumsgarantie",
+    "erbrecht gewährleistet",
+    "constitutional protection of property",
+    "right to inherit guaranteed germany",
+    "art 14 abs 1 gg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/gg/art_14.html"
+  },
+  "gg_property_carries_obligations": {
+   "area": "discrimination",
+   "law": "Art. 14 Abs. 2 GG",
+   "title": "Owning property comes with duties: its use should also serve the public good",
+   "summary": "Property entails obligations, and its use should at the same time serve the general good. This is stated directly in the Basic Law.",
+   "keywords": [
+    "eigentum verpflichtet",
+    "property entails obligations",
+    "wohl der allgemeinheit eigentum",
+    "social duty of owners germany",
+    "art 14 abs 2 gg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/gg/art_14.html"
+  },
+  "gg_expropriation_only_with_compensation": {
+   "area": "discrimination",
+   "law": "Art. 14 Abs. 3 GG",
+   "title": "The state may only expropriate for the public good and with compensation",
+   "summary": "Expropriation is permitted only for the public good and only by or under a law that also regulates the type and amount of compensation. Disputes about the amount can be taken to the ordinary courts.",
+   "keywords": [
+    "enteignung entschädigung",
+    "expropriation compensation germany",
+    "state takes my property",
+    "enteignung zum wohle der allgemeinheit",
+    "art 14 abs 3 gg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/gg/art_14.html"
+  },
+  "gg_citizenship_cannot_be_withdrawn": {
+   "area": "international",
+   "law": "Art. 16 Abs. 1 GG",
+   "title": "German citizenship may not be withdrawn, and you cannot be made stateless against your will",
+   "summary": "German citizenship may not be withdrawn. It can be lost only on the basis of a law, and against your will only if you do not become stateless as a result.",
+   "keywords": [
+    "entzug der staatsangehörigkeit",
+    "can citizenship be revoked constitution",
+    "becoming stateless",
+    "verlust gegen den willen staatenlos",
+    "art 16 abs 1 gg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/gg/art_16.html"
+  },
+  "gg_germans_not_extradited_abroad": {
+   "area": "international",
+   "law": "Art. 16 Abs. 2 GG",
+   "title": "Germans may not be extradited abroad, with exceptions for EU states and international courts",
+   "summary": "No German may be extradited to a foreign country. A law may allow exceptions for extradition to an EU member state or an international court, as long as rule-of-law principles are observed.",
+   "keywords": [
+    "auslieferung deutscher staatsbürger",
+    "extradition of german citizens",
+    "can germany extradite its own nationals",
+    "auslieferungsverbot",
+    "art 16 abs 2 gg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/gg/art_16.html"
+  },
+  "gg_asylum_for_politically_persecuted": {
+   "area": "international",
+   "law": "Art. 16a Abs. 1 GG",
+   "title": "People persecuted on political grounds have a constitutional right of asylum",
+   "summary": "The Basic Law gives politically persecuted persons the right of asylum. Important restrictions apply, for example for people entering through safe third countries.",
+   "keywords": [
+    "recht auf asyl grundgesetz",
+    "politically persecuted asylum right",
+    "political refugee constitution germany",
+    "politisch verfolgte asylrecht",
+    "art 16a abs 1 gg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/gg/art_16a.html"
+  },
+  "gg_no_asylum_right_after_safe_third_country": {
+   "area": "international",
+   "law": "Art. 16a Abs. 2 GG",
+   "title": "Entering through a safe third country bars the constitutional right of asylum",
+   "summary": "Someone who enters from an EU state (the text says European Communities) or from another third country where application of the Refugee Convention and the European Convention on Human Rights is ensured cannot rely on the constitutional right of asylum under Art. 16a Abs. 1. Which non-EU states meet this condition is set by law.",
+   "keywords": [
+    "sicherer drittstaat asyl",
+    "entered through safe third country",
+    "drittstaatenregelung grundgesetz",
+    "came via another eu country asylum",
+    "art 16a abs 2 gg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/gg/art_16a.html"
+  },
+  "gg_safe_country_of_origin_presumption": {
+   "area": "international",
+   "law": "Art. 16a Abs. 3 GG",
+   "title": "From a safe country of origin, you are presumed not persecuted unless you show otherwise",
+   "summary": "A law may designate states as safe countries of origin. A person from such a state is presumed not to be politically persecuted unless they present facts showing that they are persecuted despite this.",
+   "keywords": [
+    "sicherer herkunftsstaat vermutung",
+    "safe country of origin presumption",
+    "rebut presumption of no persecution",
+    "herkunftsland als sicher eingestuft",
+    "art 16a abs 3 gg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/gg/art_16a.html"
+  },
+  "gg_petition_right_written_requests_complaints": {
+   "area": "discrimination",
+   "law": "Art. 17 GG",
+   "title": "You may send written requests or complaints to authorities and to parliament, alone or together",
+   "summary": "Everyone has the right to address written requests or complaints, individually or jointly with others, to the competent authorities and to the legislature.",
+   "keywords": [
+    "petitionsrecht",
+    "file a petition to parliament",
+    "petition an den bundestag",
+    "written complaint to an authority right",
+    "art 17 gg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/gg/art_17.html"
+  },
+  "gg_limits_on_rights_of_soldiers": {
+   "area": "discrimination",
+   "law": "Art. 17a Abs. 1 GG",
+   "title": "During military or alternative service some basic rights can be restricted",
+   "summary": "Laws on military and alternative service may restrict certain basic rights of those serving, during the service: freedom to express and spread opinions, freedom of assembly, and the right to file joint petitions.",
+   "keywords": [
+    "grundrechte soldaten eingeschränkt",
+    "soldiers freedom of expression limited",
+    "basic rights during military service",
+    "wehrdienst meinungsfreiheit einschränkung",
+    "art 17a gg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/gg/art_17a.html"
+  },
+  "gg_forfeiture_of_basic_rights_by_constitutional_court": {
+   "area": "discrimination",
+   "law": "Art. 18 GG",
+   "title": "Abusing certain rights to fight the democratic order can lead to losing them, decided only by the constitutional court",
+   "summary": "Anyone who abuses rights such as freedom of expression, press, teaching, assembly or association to combat the free democratic basic order forfeits these rights. Only the Federal Constitutional Court decides on the forfeiture and its extent.",
+   "keywords": [
+    "grundrechtsverwirkung",
+    "forfeit basic rights",
+    "abuse free speech against democracy",
+    "verwirkung bundesverfassungsgericht",
+    "art 18 gg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/gg/art_18.html"
+  },
+  "gg_restricting_law_must_be_general_and_name_article": {
+   "area": "discrimination",
+   "law": "Art. 19 Abs. 1 GG",
+   "title": "A law limiting a basic right must apply generally and name the article it restricts",
+   "summary": "Where the Basic Law allows a basic right to be restricted by law, that law must apply generally and not only to a single case, and it must name the basic right and its article.",
+   "keywords": [
+    "zitiergebot",
+    "einzelfallgesetz verboten",
+    "law restricting rights must name article",
+    "general law not targeting one person",
+    "art 19 abs 1 gg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/gg/art_19.html"
+  },
+  "gg_essence_of_basic_right_untouchable": {
+   "area": "discrimination",
+   "law": "Art. 19 Abs. 2 GG",
+   "title": "The essence of a basic right may never be taken away",
+   "summary": "In no case may the essential content of a basic right be infringed, even where the right can otherwise be restricted by law.",
+   "keywords": [
+    "wesensgehaltsgarantie",
+    "essence of a fundamental right",
+    "wesensgehalt grundrecht",
+    "can a law abolish a basic right completely",
+    "art 19 abs 2 gg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/gg/art_19.html"
+  },
+  "gg_basic_rights_for_legal_entities": {
+   "area": "discrimination",
+   "law": "Art. 19 Abs. 3 GG",
+   "title": "Domestic legal entities can also rely on basic rights where the nature of the right permits",
+   "summary": "Basic rights also apply to domestic legal entities, as far as the nature of the right permits it.",
+   "keywords": [
+    "grundrechte juristische personen",
+    "can an association invoke basic rights",
+    "registered club constitutional rights",
+    "juristische personen grundrechtsfähig",
+    "art 19 abs 3 gg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/gg/art_19.html"
+  },
+  "gg_court_recourse_against_public_authority": {
+   "area": "discrimination",
+   "law": "Art. 19 Abs. 4 GG",
+   "title": "If a public authority violates your rights, you can go to court",
+   "summary": "Anyone whose rights are violated by public authority has recourse to the courts. If no other jurisdiction is established, the ordinary courts are competent.",
+   "keywords": [
+    "rechtsweggarantie",
+    "sue a public authority rights violated",
+    "effective legal protection germany",
+    "klage gegen den staat grundrecht",
+    "art 19 abs 4 gg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/gg/art_19.html"
+  },
+  "agg_covers_internships_and_vocational_training_access": {
+   "area": "discrimination",
+   "law": "§ 2 Abs. 1 Nr. 3 AGG",
+   "title": "The AGG also protects you in vocational training, further training and practical work experience",
+   "summary": "The ban on discrimination also applies to access to all forms and levels of vocational guidance, vocational training, further training and retraining, including practical work experience.",
+   "keywords": [
+    "discrimination during internship",
+    "praktikum diskriminierung agg",
+    "rejected for training course origin",
+    "berufsausbildung und praktische berufserfahrung",
+    "2 abs 1 nr 3 agg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/agg/__2.html"
+  },
+  "agg_covers_health_services_and_social_advantages": {
+   "area": "discrimination",
+   "law": "§ 2 Abs. 1 Nr. 5 und 6 AGG",
+   "title": "Anti-discrimination rules also reach social protection, health services and social benefits",
+   "summary": "The AGG's scope includes social protection, including social security and health services, and social advantages. For benefits under the Social Code, the special rules of the Social Code apply.",
+   "keywords": [
+    "discrimination by health services",
+    "diskriminierung gesundheitsdienste",
+    "unequal treatment social security",
+    "soziale vergünstigungen agg",
+    "2 abs 1 nr 5 agg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/agg/__2.html"
+  },
+  "agg_covers_employee_like_workers": {
+   "area": "discrimination",
+   "law": "§ 6 Abs. 1 Nr. 3 AGG",
+   "title": "Economically dependent freelancers who are similar to employees are protected like employees",
+   "summary": "People who count as employee-like because of their economic dependence, including homeworkers, are treated as employees for the AGG's employment rules.",
+   "keywords": [
+    "arbeitnehmerähnliche person agg",
+    "dependent freelancer discrimination protection",
+    "freelancer relies on one client discrimination",
+    "heimarbeit diskriminierung",
+    "6 abs 1 agg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/agg/__6.html"
+  },
+  "agg_self_employed_access_and_promotion": {
+   "area": "discrimination",
+   "law": "§ 6 Abs. 3 AGG",
+   "title": "Self-employed people and managing directors are protected for access to work and advancement",
+   "summary": "The employment rules of the AGG apply accordingly to self-employed persons and members of company bodies, such as managing directors, as far as access to work and career advancement are concerned.",
+   "keywords": [
+    "selbstständige zugang zur erwerbstätigkeit",
+    "self-employed discrimination getting contracts",
+    "geschäftsführer diskriminierung agg",
+    "freelancer rejected because of age",
+    "6 abs 3 agg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/agg/__6.html"
+  },
+  "agg_age_rules_for_young_workers_and_carers": {
+   "area": "discrimination",
+   "law": "§ 10 Satz 3 Nr. 1 AGG",
+   "title": "Special conditions for young workers or people with care duties can be lawful age treatment",
+   "summary": "Different treatment because of age can be permitted if it is objectively justified by a legitimate aim, for example special conditions for access to work, training or employment to integrate young or older workers or people with care duties, or to protect them. The means must be appropriate and necessary.",
+   "keywords": [
+    "special conditions for young employees",
+    "jugendliche berufliche eingliederung",
+    "is a youth programme age discrimination",
+    "sonderbedingungen junge beschäftigte",
+    "10 nr 1 agg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/agg/__10.html"
+  },
+  "agg_minimum_age_or_experience_requirements": {
+   "area": "discrimination",
+   "law": "§ 10 Satz 3 Nr. 2 AGG",
+   "title": "A minimum age or experience requirement for a job or benefit can be allowed",
+   "summary": "The law lists minimum requirements regarding age, professional experience or length of service for access to employment or to certain employment benefits as a possible permitted difference. It must be objectively justified by a legitimate aim and be appropriate and necessary.",
+   "keywords": [
+    "mindestalter stellenanzeige",
+    "minimum experience requirement age discrimination",
+    "berufserfahrung dienstalter vorteile",
+    "too young for the job requirement",
+    "10 nr 2 agg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/agg/__10.html"
+  },
+  "agg_maximum_hiring_age_exception": {
+   "area": "discrimination",
+   "law": "§ 10 Satz 3 Nr. 3 AGG",
+   "title": "An upper age limit for recruitment can be lawful because of training needs or approaching retirement",
+   "summary": "A maximum age for recruitment can be permitted if it is based on the specific training requirements of the job or on the need for a reasonable period of employment before retirement. It also needs a legitimate aim and appropriate, necessary means.",
+   "keywords": [
+    "höchstalter einstellung",
+    "upper age limit recruitment",
+    "hiring ceiling age training requirements",
+    "altersgrenze ausbildungsanforderungen rente",
+    "10 nr 3 agg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/agg/__10.html"
+  },
+  "agg_harassment_response_not_used_against_you": {
+   "area": "discrimination",
+   "law": "§ 16 Abs. 2 AGG",
+   "title": "How you reacted to harassment must not be used in decisions about you",
+   "summary": "Whether you rejected or put up with discriminatory behaviour, such as sexual harassment, may not be used as the basis for a decision affecting you. This applies to employees under the AGG.",
+   "keywords": [
+    "rejected boss advances lost shifts",
+    "zurückweisung belästigung entscheidung",
+    "refused harassment then no contract extension",
+    "duldung benachteiligender verhaltensweisen",
+    "16 abs 2 agg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/agg/__16.html"
+  },
+  "agg_works_council_or_union_can_go_to_court": {
+   "area": "discrimination",
+   "law": "§ 17 Abs. 2 AGG",
+   "title": "For serious breaches, the works council or a union in the business can take the employer to court",
+   "summary": "In businesses that meet the threshold for a works council, the works council or a trade union represented there can apply to the labour court under § 23 Abs. 3 BetrVG if the employer seriously breaches the AGG rules. They cannot pursue the individual claims of the affected person that way.",
+   "keywords": [
+    "betriebsrat klage gegen arbeitgeber agg",
+    "works council take employer to court discrimination",
+    "union action serious discrimination",
+    "grober verstoß arbeitgeber gewerkschaft",
+    "17 abs 2 agg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/agg/__17.html"
+  },
+  "agg_race_ban_in_all_civil_contracts_of_listed_areas": {
+   "area": "discrimination",
+   "law": "§ 19 Abs. 2 AGG",
+   "title": "Racial or ethnic discrimination is also banned in many one-off contracts for services, education or housing",
+   "summary": "Discrimination because of race or ethnic origin is also prohibited in other civil-law relationships concerning social protection, social advantages, education and publicly offered goods and services including housing, not only in mass business and private insurance. The ban does not apply where the contract creates a particularly close or trusting relationship; for rentals this can be the case, for example, if both sides live on the same property (§ 19 Abs. 5).",
+   "keywords": [
+    "racial discrimination private tutoring contract",
+    "ethnic origin one-off contract discrimination",
+    "rassistische benachteiligung einzelvertrag",
+    "herkunft wohnraum kleiner vermieter rassismus",
+    "19 abs 2 agg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/agg/__19.html"
+  },
+  "agg_family_and_inheritance_matters_excluded": {
+   "area": "discrimination",
+   "law": "§ 19 Abs. 4 AGG",
+   "title": "The civil-law discrimination ban does not apply to family or inheritance matters",
+   "summary": "The AGG's civil-law ban on discrimination does not apply to obligations under family law or inheritance law.",
+   "keywords": [
+    "agg familienrecht erbrecht ausgenommen",
+    "unequal inheritance discrimination",
+    "disinherited because of gender",
+    "family law matters outside agg",
+    "19 abs 4 agg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/agg/__19.html"
+  },
+  "agg_different_treatment_to_prevent_danger": {
+   "area": "discrimination",
+   "law": "§ 20 Abs. 1 Satz 2 Nr. 1 AGG",
+   "title": "A business may treat people differently to prevent dangers or damage",
+   "summary": "In civil-law dealings, different treatment because of religion, disability, age, sexual identity or sex can be justified if it serves to avoid dangers, prevent damage or similar purposes. This justification does not cover race or ethnic origin.",
+   "keywords": [
+    "refused ride because of age safety",
+    "gefahrenabwehr unterschiedliche behandlung",
+    "safety reason refuse service disability",
+    "verhütung von schäden sachlicher grund",
+    "20 abs 1 nr 1 agg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/agg/__20.html"
+  },
+  "agg_single_sex_offers_for_privacy_and_safety": {
+   "area": "discrimination",
+   "law": "§ 20 Abs. 1 Satz 2 Nr. 2 AGG",
+   "title": "Single-sex offers can be allowed for privacy or personal safety",
+   "summary": "Different treatment can be justified where it meets the need for protection of privacy or personal safety, for example separate offers by sex.",
+   "keywords": [
+    "female-only sauna legal",
+    "frauenschwimmen diskriminierung",
+    "schutz der intimsphäre agg",
+    "female-only hours swimming pool",
+    "20 abs 1 nr 2 agg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/agg/__20.html"
+  },
+  "agg_discounts_and_special_advantages_allowed": {
+   "area": "discrimination",
+   "law": "§ 20 Abs. 1 Satz 2 Nr. 3 AGG",
+   "title": "Special discounts for a group, for example by age, can be lawful",
+   "summary": "Different treatment can be justified if it grants special advantages and there is no interest in enforcing equal treatment. Price reductions for particular groups can fall under this.",
+   "keywords": [
+    "youth discount legal",
+    "jugendrabatt agg zulässig",
+    "cheaper ticket under 26",
+    "besondere vorteile gewährt gleichbehandlung",
+    "20 abs 1 nr 3 agg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/agg/__20.html"
+  },
+  "agg_religion_based_treatment_by_religious_providers": {
+   "area": "discrimination",
+   "law": "§ 20 Abs. 1 Satz 2 Nr. 4 AGG",
+   "title": "Religious providers may sometimes treat people differently by religion in their services",
+   "summary": "Different treatment linked to religion can be justified if, with regard to religious freedom or the self-determination of religious communities and their institutions, it is justified according to their self-understanding.",
+   "keywords": [
+    "church service provider religion preference",
+    "kirchliche einrichtung religion benachteiligung dienstleistung",
+    "religious student hostel prefers members",
+    "religionsgemeinschaft selbstbestimmungsrecht zivilrecht",
+    "20 abs 1 nr 4 agg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/agg/__20.html"
+  },
+  "agg_insurance_differences_need_actuarial_basis": {
+   "area": "discrimination",
+   "law": "§ 20 Abs. 2 Satz 2 AGG",
+   "title": "Insurers may only differ by age, disability, religion or sexual identity on a proper actuarial basis",
+   "summary": "In private insurance, different premiums or benefits because of religion, disability, age or sexual identity are allowed only if they rest on recognised principles of risk-adequate calculation, in particular an actuarial risk assessment using statistics.",
+   "keywords": [
+    "actuarial basis premium differences",
+    "versicherungsmathematisch ermittelte risikobewertung",
+    "risikoadäquate kalkulation alter",
+    "insurer statistics justify higher premium",
+    "20 abs 2 satz 2 agg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/agg/__20.html"
+  },
+  "agg_applies_to_civil_servants_accordingly": {
+   "area": "discrimination",
+   "law": "§ 24 AGG",
+   "title": "Civil servants, judges and people in civilian service are also covered, with adjustments",
+   "summary": "The AGG's rules apply, taking their special legal position into account, to civil servants of the federation, states and municipalities, to judges, and to people doing civilian service or recognised conscientious objectors where their civilian service is concerned.",
+   "keywords": [
+    "agg beamte anwärter",
+    "civil servant discrimination protection",
+    "beamtenverhältnis diskriminierung",
+    "trainee civil servant agg applies",
+    "24 agg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/agg/__24.html"
+  },
+  "agg_agency_help_for_parental_and_care_leave_disadvantage": {
+   "area": "discrimination",
+   "law": "§ 27 Abs. 1 Satz 2 AGG",
+   "title": "The Anti-Discrimination Agency also helps employees disadvantaged because of parental or care leave",
+   "summary": "Employees can also contact the Federal Anti-Discrimination Agency if they feel disadvantaged for requesting or taking time off or adjusting working hours as parents or family carers (under parental leave, care leave or family care leave law), for staying away from work under § 2 Pflegezeitgesetz, or for refusing to work for urgent family reasons under § 275 Abs. 3 BGB where illness or accident made their immediate presence necessary.",
+   "keywords": [
+    "disadvantaged because of parental leave",
+    "benachteiligung wegen elternzeit beratung",
+    "pflegezeit nachteile antidiskriminierungsstelle",
+    "help after taking care leave",
+    "27 abs 1 agg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/agg/__27.html"
+  },
+  "agg_rights_cannot_be_waived_to_your_disadvantage": {
+   "area": "discrimination",
+   "law": "§ 31 AGG",
+   "title": "You cannot be made to sign away your AGG protection",
+   "summary": "The provisions of the AGG cannot be departed from to the disadvantage of the protected persons. A contract clause that waives or weakens this protection does not take away the legal rules.",
+   "keywords": [
+    "waive discrimination rights contract",
+    "unabdingbarkeit agg",
+    "signed that i give up anti-discrimination claims",
+    "vereinbarung zu ungunsten geschützter personen",
+    "31 agg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/agg/__31.html"
+  },
+  "binding_tax_ruling_free_under_10000_euro_value": {
+   "area": "money",
+   "law": "§ 89 Abs. 3, 5 AO",
+   "title": "A binding tax ruling costs a fee, but none if the value at stake is under 10,000 euros",
+   "summary": "Processing an application for a binding ruling is chargeable. The fee depends on the value the ruling has for you and follows the court cost table at a rate of 1.0, and no fee is charged if that value is under 10,000 euros.",
+   "keywords": [
+    "is small value free verbindliche auskunft",
+    "verbindliche auskunft gebühr",
+    "how much is the fee for a verbindliche auskunft",
+    "binding ruling 10000 euro",
+    "auskunftsgebühr finanzamt",
+    "89 abs 5 ao"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ao_1977/__89.html"
+  },
+  "tax_notice_changed_new_facts_refund_no_gross_fault": {
+   "area": "money",
+   "law": "§ 173 Abs. 1 Nr. 2 AO",
+   "title": "Found a forgotten expense after your tax notice? Lowering the tax requires no gross fault on your side",
+   "summary": "A tax notice has to be changed if facts or evidence leading to a lower tax become known later and you are not grossly at fault for that late disclosure. Fault does not matter if they are connected to new facts that raise the tax.",
+   "keywords": [
+    "forgot an expense after tax assessment",
+    "neue tatsachen erstattung",
+    "grobes verschulden steuerbescheid",
+    "old invoice found after tax notice",
+    "lower tax after notice became final",
+    "173 abs 1 nr 2 ao"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ao_1977/__173.html"
+  },
+  "tax_notice_after_audit_change_only_for_evasion": {
+   "area": "money",
+   "law": "§ 173 Abs. 2 AO",
+   "title": "After a tax audit, new facts can only change the assessment in cases of evasion or reckless underpayment",
+   "summary": "Tax assessments issued on the basis of an external audit (Außenprüfung) can only be changed for newly known facts if there is tax evasion or reckless tax reduction. The same applies after a notice that the audit led to no changes.",
+   "keywords": [
+    "change after external tax audit",
+    "außenprüfung änderungssperre",
+    "audit finished new facts",
+    "betriebsprüfung bescheid ändern",
+    "assessment protected after audit",
+    "173 abs 2 ao"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ao_1977/__173.html"
+  },
+  "tax_return_typo_own_calculation_error_correction": {
+   "area": "money",
+   "law": "§ 173a AO",
+   "title": "Made a typo or sum error in your tax return? The tax notice must be corrected",
+   "summary": "A tax assessment has to be cancelled or changed if you made a writing or calculation error when preparing your return and therefore gave the tax office wrong information about facts relevant to the assessment.",
+   "keywords": [
+    "typo in my tax return",
+    "calculation error tax return after notice",
+    "schreibfehler steuererklärung",
+    "rechenfehler steuererklärung",
+    "wrong number entered in elster",
+    "173a ao"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ao_1977/__173a.html"
+  },
+  "tax_office_obvious_errors_correctable_any_time": {
+   "area": "money",
+   "law": "§ 129 AO; § 169 Abs. 1 AO",
+   "title": "The Finanzamt can correct its own typos and similar obvious slips while the assessment period is still running",
+   "summary": "Typing slips, arithmetic slips and similar evident inaccuracies that the tax office made when issuing a tax decision can be put right at any time, but for tax assessments only until the assessment time limit (Festsetzungsfrist) has expired. If you have a legitimate interest, the Finanzamt must correct them.",
+   "keywords": [
+    "offenbare unrichtigkeit finanzamt",
+    "finanzamt made a typo",
+    "tax office own mistake in tax notice",
+    "berichtigung steuerbescheid",
+    "schreibfehler vom finanzamt",
+    "129 ao"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ao_1977/__129.html"
+  },
+  "simple_amendment_request_within_objection_period": {
+   "area": "money",
+   "law": "§ 172 Abs. 1 Nr. 2a AO",
+   "title": "Instead of a full objection, you can ask within the objection period for a specific change to your tax notice",
+   "summary": "A tax notice such as an income tax assessment can be changed in your favour if you apply for or consent to the change before the objection period ends. After an objection decision, a request made before the period for a lawsuit ends can also count. Otherwise a change in your favour needs another legal basis or a successful objection or lawsuit.",
+   "keywords": [
+    "schlichte änderung steuerbescheid",
+    "antrag auf änderung finanzamt",
+    "ask for a small change to tax notice",
+    "change request instead of objection",
+    "amend notice within one month",
+    "172 abs 1 ao"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ao_1977/__172.html"
+  },
+  "tax_notice_obtained_by_fraud_can_be_revoked": {
+   "area": "money",
+   "law": "§ 172 Abs. 1 Nr. 2c AO",
+   "title": "A tax notice obtained by deception, threats or bribery can be cancelled or changed",
+   "summary": "A tax assessment that was obtained by unlawful means such as fraudulent deception, threats or bribery may be cancelled or changed, even if it was not issued provisionally or under reservation of review.",
+   "keywords": [
+    "deceiving the tax office",
+    "arglistige täuschung steuerbescheid",
+    "bestechung finanzbeamte bescheid",
+    "tax refund obtained by lying",
+    "unlautere mittel finanzamt",
+    "172 abs 1 nr 2 c ao"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ao_1977/__172.html"
+  },
+  "tax_notice_updated_after_basis_notice": {
+   "area": "money",
+   "law": "§ 175 Abs. 1 Nr. 1 AO",
+   "title": "Your tax notice is changed when a binding basis notice it depends on is issued or altered",
+   "summary": "A tax assessment has to be issued, cancelled or changed to the extent that a basis notice (Grundlagenbescheid) which binds it is issued, cancelled or amended.",
+   "keywords": [
+    "grundlagenbescheid folgebescheid",
+    "tax notice changed because of another notice",
+    "folgeänderung steuerbescheid",
+    "basis assessment changed",
+    "bindender grundlagenbescheid",
+    "175 abs 1 nr 1 ao"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ao_1977/__175.html"
+  },
+  "tax_notice_changed_for_retroactive_event": {
+   "area": "money",
+   "law": "§ 175 Abs. 1 Nr. 2 AO",
+   "title": "An event with effect on a past tax year lets the old tax notice be changed",
+   "summary": "A tax assessment has to be changed when an event occurs that has tax effect for the past. The assessment time limit then starts at the end of the calendar year of the event; a certificate that is merely issued or submitted late does not count.",
+   "keywords": [
+    "rückwirkendes ereignis",
+    "retroactive event tax",
+    "something happened later that changes past tax year",
+    "steuerbescheid nachträglich ändern ereignis",
+    "late certificate is not retroactive event",
+    "175 abs 1 nr 2 ao"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ao_1977/__175.html"
+  },
+  "wrong_reported_data_to_your_disadvantage_changed": {
+   "area": "money",
+   "law": "§ 175b Abs. 2 AO",
+   "title": "Wrong pre-filled data that counts as your own statement is corrected if it hurts you",
+   "summary": "Where third-party data counts as your own tax statement and that data is wrong to your disadvantage, the tax assessment has to be cancelled or changed.",
+   "keywords": [
+    "wrong prefilled data in tax return",
+    "vorausgefüllte steuererklärung falsch",
+    "edaten falsch zu meinem nachteil",
+    "wrong e-data hurts me",
+    "data counts as my own statement",
+    "175b abs 2 ao"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ao_1977/__175b.html"
+  },
+  "tax_notice_subject_to_review_request_change_anytime": {
+   "area": "money",
+   "law": "§ 164 Abs. 2 AO",
+   "title": "Notice marked 'subject to review' (Vorbehalt der Nachprüfung)? You can ask for a change at any time",
+   "summary": "While a tax notice carries a reservation of review (Vorbehalt der Nachprüfung), it can be changed or cancelled and you may apply for that at any time. The Finanzamt may postpone its decision until the final examination, which has to happen within a reasonable time.",
+   "keywords": [
+    "vorbehalt der nachprüfung",
+    "tax notice subject to review",
+    "change request under reservation of review",
+    "nachprüfungsvorbehalt ändern",
+    "steuerbescheid unter vorbehalt",
+    "164 abs 2 ao"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ao_1977/__164.html"
+  },
+  "tax_review_reservation_ends_with_time_limit": {
+   "area": "money",
+   "law": "§ 164 Abs. 3, 4 AO",
+   "title": "The reservation of review ends when the office lifts it or the assessment time limit runs out",
+   "summary": "The reservation of review can be lifted at any time, after which the notice counts like an ordinary one. It also lapses when the assessment period expires, and must be lifted after an external audit that leads to no changes.",
+   "keywords": [
+    "how long can the tax office keep my assessment open",
+    "when does vorbehalt der nachprüfung end",
+    "reservation of review expires",
+    "wegfall des vorbehalts",
+    "vorbehalt aufgehoben",
+    "164 abs 4 ao"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ao_1977/__164.html"
+  },
+  "missed_tax_deadline_reinstatement_one_month": {
+   "area": "money",
+   "law": "§ 110 Abs. 1, 2 AO",
+   "title": "Missed a deadline with the Finanzamt through no fault of yours? Ask for reinstatement within one month",
+   "summary": "If something beyond your control stopped you from meeting a statutory tax deadline, the Finanzamt must reinstate you on application (Wiedereinsetzung). Apply within one month after the obstacle ends, make the facts credible and complete the missed step within that month.",
+   "keywords": [
+    "wiedereinsetzung finanzamt",
+    "in hospital and missed tax deadline",
+    "einspruchsfrist finanzamt versäumt",
+    "reinstatement tax deadline",
+    "ill and missed finanzamt deadline",
+    "110 abs 2 ao"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ao_1977/__110.html"
+  },
+  "tax_reinstatement_not_after_one_year": {
+   "area": "money",
+   "law": "§ 110 Abs. 3 AO",
+   "title": "Tax deadlines cannot normally be revived more than a year after they ran out",
+   "summary": "After one year from the end of the missed deadline, reinstatement can no longer be requested and the missed step cannot be made up, unless force majeure made it impossible earlier.",
+   "keywords": [
+    "wiedereinsetzung jahresfrist steuer",
+    "more than a year since i missed the tax",
+    "tax objection deadline long ago",
+    "höhere gewalt steuerfrist",
+    "too late for reinstatement finanzamt",
+    "110 abs 3 ao"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ao_1977/__110.html"
+  },
+  "tax_representative_fault_counts_as_yours": {
+   "area": "money",
+   "law": "§ 110 Abs. 1 Satz 2 AO",
+   "title": "If your tax adviser or representative misses a tax deadline, their fault counts as yours",
+   "summary": "In tax matters, negligence of a representative such as a tax adviser is attributed to the person represented, which normally rules out reinstatement of the missed tax deadline.",
+   "keywords": [
+    "steuerberater missed deadline",
+    "tax advisor forgot the deadline",
+    "verschulden des vertreters steuer",
+    "representative fault tax deadline",
+    "steuerberater frist versäumt",
+    "110 abs 1 ao"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ao_1977/__110.html"
+  },
+  "tax_letter_counts_delivered_four_days_after_posting": {
+   "area": "money",
+   "law": "§ 122 Abs. 2 AO",
+   "title": "A tax letter sent by post in Germany counts as delivered 4 days after posting",
+   "summary": "A written tax decision sent by post counts as announced on the fourth day after posting within Germany, and one month after posting abroad. This does not apply if it never arrived or arrived later, and in doubt the authority has to prove when.",
+   "keywords": [
+    "steuerbescheid bekanntgabe vier tage",
+    "when does tax notice count as received",
+    "finanzamt letter four days after posting",
+    "bekanntgabefiktion steuerbescheid",
+    "tax letter arrived late deadline",
+    "122 abs 2 ao"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ao_1977/__122.html"
+  },
+  "tax_notice_without_legal_instructions_one_year_objection": {
+   "area": "money",
+   "law": "§ 356 AO",
+   "title": "Tax notice without correct appeal instructions? You have up to one year to object",
+   "summary": "The period for a tax objection (Einspruch) only starts if the Finanzamt told you about the objection, the office to file it with and the deadline. If that information is missing or incorrect, the objection can be filed within one year of the tax notice being announced, with exceptions for force majeure or a statement that no objection is possible.",
+   "keywords": [
+    "rechtsbehelfsbelehrung finanzamt fehlt",
+    "tax notice has no information on how to object",
+    "einspruch steuerbescheid ein jahr",
+    "steuerbescheid ohne belehrung",
+    "356 abs 2 ao",
+    "no objection information from finanzamt"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ao_1977/__356.html"
+  },
+  "donations_deductible_up_to_20_percent": {
+   "area": "money",
+   "law": "§ 10b Abs. 1 EStG",
+   "title": "Donations to charities are tax deductible up to 20% of your total income",
+   "summary": "Donations and membership fees for tax-privileged purposes can be deducted as special expenses up to 20% of the total amount of income. Recipients must be qualifying public bodies or charities in the EU or EEA, and donations above the limit carry forward to later years. Membership fees for sport and many leisure or hobby clubs are not deductible.",
+   "keywords": [
+    "how much of my charity donations",
+    "spenden absetzen",
+    "donate to charity tax",
+    "donations limit 20 percent",
+    "gemeinnützige organisation spende",
+    "10b abs 1 estg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/estg/__10b.html"
+  },
+  "sports_and_leisure_club_fees_not_deductible": {
+   "area": "money",
+   "law": "§ 10b Abs. 1 Satz 8 EStG",
+   "title": "Sports and many leisure club subscriptions cannot be deducted from tax as donations",
+   "summary": "Subscriptions paid to charities that promote sport, leisure-oriented cultural activities or local heritage are not tax deductible. Contributions to arts and culture bodies under the general culture purpose can be deductible even with benefits for supporters.",
+   "keywords": [
+    "sportverein mitgliedsbeitrag absetzen",
+    "sports club fee as donation",
+    "gym club fee tax return",
+    "hobby club fee tax deduction",
+    "vereinsbeitrag nicht abziehbar",
+    "10b abs 1 satz 8 estg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/estg/__10b.html"
+  },
+  "political_party_donations_deduction_3300": {
+   "area": "money",
+   "law": "§ 10b Abs. 2 EStG",
+   "title": "From tax year 2026, party donations can be deducted up to 3,300 euros, after the direct tax reduction",
+   "summary": "From the 2026 tax year, donations to political parties are deductible up to 3,300 euros per year (6,600 euros for jointly assessed spouses), only to the extent no tax reduction under § 34g was granted for them. Parties excluded from state funding do not qualify.",
+   "keywords": [
+    "party donation special expenses",
+    "parteispende absetzen",
+    "donation to political party deductible limit",
+    "spende an partei sonderausgaben",
+    "3300 euro party donation",
+    "10b abs 2 estg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/estg/__10b.html"
+  },
+  "political_donations_half_off_your_tax_up_to_1650": {
+   "area": "money",
+   "law": "§ 34g EStG",
+   "title": "From tax year 2026, half of a donation to a party or voter association comes off your tax, up to 1,650 euros",
+   "summary": "From the 2026 tax year, income tax is reduced by 50% of donations and membership fees to political parties and qualifying voter associations, at most 1,650 euros per category per year (3,300 euros for jointly assessed spouses). Parties excluded from state funding do not qualify.",
+   "keywords": [
+    "steuerermäßigung parteispende",
+    "half of party donation back from tax",
+    "parteibeitrag steuer",
+    "political party membership fee tax reduction",
+    "wählervereinigung spende steuer",
+    "34g estg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/estg/__34g.html"
+  },
+  "waived_expense_reimbursement_as_donation": {
+   "area": "money",
+   "law": "§ 10b Abs. 3 EStG",
+   "title": "Volunteers can deduct waived expenses as a donation only if they had a real right to reimbursement",
+   "summary": "Expenses for a charity are deductible as a donation only if a claim to reimbursement was granted by contract or statutes and you then waived it. The claim must not have been granted on condition that you waive it. Free use and free services are not deductible donations.",
+   "keywords": [
+    "aufwandsspende",
+    "waive reimbursement as donation",
+    "volunteer travel costs donation",
+    "verzichtsspende verein",
+    "donating my time tax",
+    "10b abs 3 estg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/estg/__10b.html"
+  },
+  "you_can_trust_a_donation_receipt": {
+   "area": "money",
+   "law": "§ 10b Abs. 4 EStG",
+   "title": "You are protected if you rely in good faith on a donation certificate that turns out to be wrong",
+   "summary": "A donor may rely on the correctness of a donation certificate from a charity unless it was obtained by unfair means or false statements, or the donor knew or through gross negligence did not know it was wrong. The issuer can be liable for the lost tax.",
+   "keywords": [
+    "falsche zuwendungsbestätigung",
+    "wrong donation certificate",
+    "vertrauensschutz spendenbescheinigung",
+    "charity gave wrong donation certificate",
+    "good faith donor protection",
+    "10b abs 4 estg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/estg/__10b.html"
+  },
+  "extraordinary_expenses_deduction_above_own_burden": {
+   "area": "money",
+   "law": "§ 33 Abs. 1, 2 EStG",
+   "title": "Unavoidable high costs can reduce your tax once they exceed your own reasonable burden",
+   "summary": "If you necessarily have higher expenses than most people in the same income and family situation, you can apply to deduct the part above your reasonable burden (zumutbare Belastung). The costs must be unavoidable, necessary and reasonable in amount.",
+   "keywords": [
+    "außergewöhnliche belastungen",
+    "high medical bills tax deduction",
+    "unavoidable costs tax relief germany",
+    "krankheitskosten absetzen",
+    "extraordinary burdens tax return",
+    "33 abs 1 estg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/estg/__33.html"
+  },
+  "reasonable_burden_percentages_by_income_and_children": {
+   "area": "money",
+   "law": "§ 33 Abs. 3 EStG",
+   "title": "Your own share of extraordinary costs is 1% to 7% of income, depending on income level and children",
+   "summary": "The reasonable burden is a percentage of total income in bands up to 15,340, up to 51,130 and above: single-tariff taxpayers without children 5, 6, 7%; married splitting without children 4, 5, 6%; one or two children 2, 3, 4%; three or more 1, 1, 2%.",
+   "keywords": [
+    "zumutbare belastung prozent",
+    "reasonable burden percentage",
+    "how much medical cost must i bear myself",
+    "eigenanteil außergewöhnliche belastungen",
+    "zumutbare eigenbelastung",
+    "33 abs 3 estg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/estg/__33.html"
+  },
+  "diet_and_most_lawsuit_costs_not_extraordinary_burden": {
+   "area": "money",
+   "law": "§ 33 Abs. 2 EStG",
+   "title": "Diet costs and normally lawsuit costs cannot be claimed as extraordinary expenses",
+   "summary": "Extra costs for a diet are excluded from the deduction for extraordinary expenses. Litigation costs are excluded too, unless without the lawsuit you risked losing your livelihood and could no longer meet your basic needs.",
+   "keywords": [
+    "diet costs tax deductible",
+    "diätkosten absetzen",
+    "lawyer and court costs tax return",
+    "prozesskosten außergewöhnliche belastung",
+    "special food for illness tax",
+    "33 abs 2 estg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/estg/__33.html"
+  },
+  "disability_travel_flat_rate_900_or_4500": {
+   "area": "money",
+   "law": "§ 33 Abs. 2a EStG",
+   "title": "With certain disability degrees or marks you can claim a travel flat rate of 900 or 4,500 euros",
+   "summary": "A flat travel amount of 900 euros applies with a degree of disability of at least 80, or at least 70 with mark G. It is 4,500 euros with marks aG, Bl, TBl or H. The two are not added together, and the amount still counts against your reasonable burden.",
+   "keywords": [
+    "fahrtkostenpauschale behinderung",
+    "disability travel allowance tax",
+    "merkzeichen ag fahrtkosten",
+    "900 euro disability travel",
+    "4500 euro travel flat rate disabled",
+    "33 abs 2a estg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/estg/__33.html"
+  },
+  "disability_lump_sum_by_degree_20_to_100": {
+   "area": "money",
+   "law": "§ 33b Abs. 3 EStG",
+   "title": "With a degree of disability from 20 you get a yearly tax lump sum of 384 to 2,840 euros",
+   "summary": "Instead of proving individual costs, you can claim a disability lump sum: 384 euros (degree 20), 620 (30), 860 (40), 1,140 (50), 1,440 (60), 1,780 (70), 2,120 (80), 2,460 (90) or 2,840 euros (100).",
+   "keywords": [
+    "behinderten pauschbetrag",
+    "disability tax allowance by degree",
+    "grad der behinderung steuer",
+    "gdb 50 tax benefit",
+    "disability lump sum tax return",
+    "33b abs 3 estg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/estg/__33b.html"
+  },
+  "disability_lump_sum_7400_helpless_or_blind": {
+   "area": "money",
+   "law": "§ 33b Abs. 3 Satz 3 EStG",
+   "title": "Blind, deafblind or helpless people get a disability lump sum of 7,400 euros",
+   "summary": "People who are helpless in the sense of the law, blind or deafblind can claim 7,400 euros instead of the amount for their degree of disability. Helpless means needing constant outside help for everyday tasks that secure personal existence.",
+   "keywords": [
+    "pauschbetrag hilflos blind",
+    "blind person tax allowance",
+    "merkzeichen h steuer",
+    "7400 euro disability",
+    "deafblind tax relief",
+    "33b abs 3 satz 3 estg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/estg/__33b.html"
+  },
+  "parents_can_take_over_childs_disability_allowance": {
+   "area": "money",
+   "law": "§ 33b Abs. 5 EStG",
+   "title": "A child's unused disability tax lump sum can be transferred to the parents",
+   "summary": "If a child does not use the disability or survivor lump sum, it can on application be transferred to a parent who receives Kindergeld or the child allowance for them. It is generally split equally between the parents and requires the child's tax ID in the return.",
+   "keywords": [
+    "transfer disability allowance to parents",
+    "behinderten pauschbetrag übertragen eltern",
+    "my disability allowance to my mother",
+    "child does not use pauschbetrag",
+    "übertragung pauschbetrag kind",
+    "33b abs 5 estg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/estg/__33b.html"
+  },
+  "care_lump_sum_for_unpaid_family_carers": {
+   "area": "money",
+   "law": "§ 33b Abs. 6 EStG",
+   "title": "Unpaid carer of someone with care grade 2 or higher, or who is helpless? Claim 600 to 1,800 euros",
+   "summary": "A tax lump sum is available if you personally care for someone at your or their home in the EU or EEA and receive no income for it: 600 euros for care grade 2, 1,100 for grade 3 and 1,800 for grade 4 or 5 or a helpless person. Several carers share the amount.",
+   "keywords": [
+    "pflege pauschbetrag",
+    "tax relief caring for grandmother",
+    "unpaid family carer tax",
+    "pflegegrad steuer angehörige pflegen",
+    "care lump sum tax return",
+    "33b abs 6 estg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/estg/__33b.html"
+  },
+  "household_services_tax_reduction_20_percent_4000": {
+   "area": "money",
+   "law": "§ 35a Abs. 2 EStG",
+   "title": "Household help such as a cleaning service cuts your tax by 20% of the cost, up to 4,000 euros",
+   "summary": "On application, income tax is reduced by 20% of spending on household-related services or employment, at most 4,000 euros a year. It also covers care services and home costs to the extent they are comparable to household help. Only labour costs count, and you need an invoice and must pay into the provider's account.",
+   "keywords": [
+    "haushaltsnahe dienstleistungen",
+    "cleaning service tax reduction",
+    "putzhilfe absetzen",
+    "window cleaner tax deduction",
+    "20 percent household services",
+    "35a abs 2 estg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/estg/__35a.html"
+  },
+  "tradesperson_work_tax_reduction_1200": {
+   "area": "money",
+   "law": "§ 35a Abs. 3 EStG",
+   "title": "Tradesperson work in your home cuts your tax by 20%, up to 1,200 euros a year",
+   "summary": "Income tax is reduced by 20% of expenses for renovation, maintenance and modernisation work, at most 1,200 euros. Publicly subsidised measures with low-interest loans or tax-free grants are excluded. Only labour costs count, and you need an invoice and must pay into the provider's account.",
+   "keywords": [
+    "handwerkerleistungen absetzen",
+    "tradesman costs tax",
+    "painter invoice tax reduction",
+    "handwerkerbonus steuer",
+    "renovation labour tax credit",
+    "35a abs 3 estg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/estg/__35a.html"
+  },
+  "household_tax_reduction_labour_only_invoice_and_transfer": {
+   "area": "money",
+   "law": "§ 35a Abs. 5 EStG",
+   "title": "For cleaner or tradesperson tax reductions only labour counts, and you need an invoice and bank payment",
+   "summary": "The reduction for household services and tradesperson work applies only to labour costs. You need an invoice and must have paid into the provider's account, so cash payment does not qualify.",
+   "keywords": [
+    "cash payment handwerker tax",
+    "barzahlung handwerkerrechnung absetzen",
+    "only labour costs deductible",
+    "invoice and bank transfer for 35a",
+    "paid cleaner in cash deduction",
+    "35a abs 5 estg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/estg/__35a.html"
+  },
+  "minijob_in_private_household_tax_reduction_510": {
+   "area": "money",
+   "law": "§ 35a Abs. 1 EStG",
+   "title": "Employing a minijobber in your household gives a tax reduction of 20%, up to 510 euros",
+   "summary": "On application, income tax is reduced by 20% of the expenses for a marginal (minijob) employment in your household, at most 510 euros per year.",
+   "keywords": [
+    "household minijob tax reduction",
+    "haushaltsscheck steuer",
+    "hire babysitter as minijob tax",
+    "minijob im privathaushalt absetzen",
+    "510 euro household job",
+    "35a abs 1 estg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/estg/__35a.html"
+  },
+  "shared_single_household_reduction_maximum_only_once": {
+   "area": "money",
+   "law": "§ 35a Abs. 5 Satz 4 EStG",
+   "title": "Two singles sharing one household get the household-service tax maximums only once between them",
+   "summary": "If two single people live together in one household, the maximum amounts of the reductions for household jobs, household services and tradesperson work can be claimed only once in total between them.",
+   "keywords": [
+    "flatmates handwerker tax split",
+    "two singles shared household 35a",
+    "unmarried couple household tax maximum",
+    "wg handwerkerleistungen aufteilen",
+    "cap once per shared household",
+    "35a abs 5 satz 4 estg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/estg/__35a.html"
+  },
+  "childcare_costs_80_percent_up_to_4800": {
+   "area": "money",
+   "law": "§ 10 Abs. 1 Nr. 5 EStG",
+   "title": "80% of childcare costs are deductible, up to 4,800 euros per child under 14",
+   "summary": "80% of costs for childcare services can be deducted as special expenses, at most 4,800 euros per child, for a child in your household under 14 (or disabled before age 25 and unable to support themselves). You need an invoice and bank payment; lessons and sports do not count.",
+   "keywords": [
+    "kita kosten absetzen",
+    "childcare costs tax deduction",
+    "kinderbetreuungskosten steuer",
+    "daycare fees as student parent tax",
+    "4800 euro childcare",
+    "10 abs 1 nr 5 estg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/estg/__10.html"
+  },
+  "private_school_fees_30_percent_up_to_5000": {
+   "area": "money",
+   "law": "§ 10 Abs. 1 Nr. 9 EStG",
+   "title": "30% of private school fees for your child are deductible, up to 5,000 euros",
+   "summary": "30% of school fees can be deducted for a child with Kindergeld or child allowance who attends a privately run or mainly privately financed school in the EU or EEA leading to a recognised qualification, or a German school abroad. The maximum is 5,000 euros per child and parent couple. Boarding, care and meals are excluded.",
+   "keywords": [
+    "schulgeld absetzen",
+    "private school fees tax deductible",
+    "privatschule steuer",
+    "international school tuition for my child tax",
+    "30 percent school fees",
+    "10 abs 1 nr 9 estg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/estg/__10.html"
+  },
+  "church_tax_paid_is_deductible": {
+   "area": "money",
+   "law": "§ 10 Abs. 1 Nr. 4 EStG",
+   "title": "Church tax you paid is deductible as a special expense, except church tax on flat-taxed capital income",
+   "summary": "Church tax paid can be deducted as a special expense. This does not apply to church tax paid as a surcharge on capital gains tax or on income tax at the separate flat rate for capital income.",
+   "keywords": [
+    "church tax deductible",
+    "kirchensteuer absetzen",
+    "paid kirchensteuer tax return",
+    "church tax as special expense",
+    "kirchensteuer sonderausgaben",
+    "10 abs 1 nr 4 estg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/estg/__10.html"
+  },
+  "private_sale_within_one_year_is_taxable": {
+   "area": "money",
+   "law": "§ 23 Abs. 1 Nr. 2 EStG",
+   "title": "Profit from selling private assets such as crypto or collectibles within one year of buying can be taxable",
+   "summary": "Gains from private sales of other assets are taxable if no more than one year lies between purchase and sale. Sales of everyday items are excluded. The period is ten years for assets that you used to earn income in at least one calendar year. Gains stay tax-free if your total private sale gain for the year is under 1,000 euros.",
+   "keywords": [
+    "private veräußerungsgeschäfte",
+    "spekulationsfrist ein jahr",
+    "sell crypto within a year tax",
+    "resale profit collectibles tax",
+    "one year holding period germany",
+    "23 abs 1 nr 2 estg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/estg/__23.html"
+  },
+  "private_sale_gains_under_1000_euro_tax_free": {
+   "area": "money",
+   "law": "§ 23 Abs. 3 Satz 5 EStG",
+   "title": "Private sale gains stay tax-free if your total for the year is under 1,000 euros",
+   "summary": "Gains remain tax-free if the total gain from private sales in the calendar year is less than 1,000 euros. It is an exemption limit, not an allowance: at 1,000 euros or more the condition is no longer met.",
+   "keywords": [
+    "freigrenze private veräußerung",
+    "1000 euro crypto gains tax free",
+    "small trading profit limit",
+    "spekulationsgewinn freigrenze",
+    "private sales exemption limit",
+    "23 abs 3 estg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/estg/__23.html"
+  },
+  "private_sale_losses_only_against_private_sale_gains": {
+   "area": "money",
+   "law": "§ 23 Abs. 3 Satz 7, 8 EStG",
+   "title": "Losses from private sales can only be set against private sale gains, not against your salary",
+   "summary": "Losses from private sales may only be offset against gains from private sales, not against wages or other income. Unused losses can reduce such gains in the previous year or in later years.",
+   "keywords": [
+    "crypto loss offset salary",
+    "verlust private veräußerung verrechnen",
+    "can i deduct bitcoin losses",
+    "loss from resale against job income",
+    "verlustvortrag krypto",
+    "23 abs 3 satz 7 estg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/estg/__23.html"
+  },
+  "selling_own_home_exception_ten_year_rule": {
+   "area": "money",
+   "law": "§ 23 Abs. 1 Nr. 1 EStG",
+   "title": "Selling property within ten years is taxable, unless you lived in it yourself as the law requires",
+   "summary": "A gain from selling real estate within ten years of buying it is taxable. Exempt is property used only for your own residence from purchase to sale, or used for your own residence in the year of sale and the two years before.",
+   "keywords": [
+    "sell my own flat after living in it",
+    "immobilie verkaufen spekulationssteuer",
+    "property sale ten year rule",
+    "zehnjahresfrist wohnung",
+    "own residence exemption sale",
+    "23 abs 1 nr 1 estg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/estg/__23.html"
+  },
+  "capital_income_flat_tax_25_percent": {
+   "area": "money",
+   "law": "§ 32d Abs. 1 EStG; § 20 Abs. 9 EStG",
+   "title": "Interest, dividends and similar investment income above the saver's allowance are generally taxed at 25%",
+   "summary": "Income tax on capital income is generally 25%. The first 1,000 euros a year (2,000 euros for jointly assessed spouses) are covered by the saver's allowance (Sparer-Pauschbetrag). Creditable foreign tax reduces the tax, and where church tax applies the rate is adjusted downwards.",
+   "keywords": [
+    "abgeltungsteuer 25 prozent",
+    "flat tax on dividends germany",
+    "tax rate on interest income",
+    "kapitalertragsteuer satz",
+    "investment income flat rate",
+    "32d abs 1 estg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/estg/__32d.html"
+  },
+  "guenstigerpruefung_lower_personal_rate_on_capital_income": {
+   "area": "money",
+   "law": "§ 32d Abs. 6 EStG",
+   "title": "Low income? Ask for the 'Günstigerprüfung' so investment income is taxed at your lower personal rate",
+   "summary": "On request, capital income is taxed at your regular progressive rate instead of the flat 25% if that results in lower tax. The request must cover all capital income of the year, for jointly assessed spouses that of both.",
+   "keywords": [
+    "günstigerprüfung kapitalerträge",
+    "low income student dividends tax back",
+    "personal tax rate instead of 25",
+    "reclaim abgeltungsteuer low income",
+    "anlage kap günstigerprüfung",
+    "32d abs 6 estg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/estg/__32d.html"
+  },
+  "optional_assessment_to_use_unused_saver_allowance": {
+   "area": "money",
+   "law": "§ 32d Abs. 4 EStG",
+   "title": "If your bank withheld tax although you had saver's allowance left, you can reclaim it in your tax return",
+   "summary": "For investment income already subject to withholding, you can ask in your tax return for it to be assessed, for example to use an unused saver's allowance, offset losses or credit foreign tax.",
+   "keywords": [
+    "forgot freistellungsauftrag reclaim",
+    "bank withheld tax on interest refund",
+    "unused sparer pauschbetrag tax return",
+    "zu viel kapitalertragsteuer zurückholen",
+    "claim back withholding tax on savings",
+    "32d abs 4 estg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/estg/__32d.html"
+  },
+  "non_assessment_certificate_stops_bank_withholding": {
+   "area": "money",
+   "law": "§ 44a Abs. 2 EStG",
+   "title": "With a non-assessment certificate from the tax office, your bank pays certain investment income without tax",
+   "summary": "A Nichtveranlagungsbescheinigung from your tax office lets certain capital income be paid without withholding. It is issued subject to revocation, is valid for at most three years, ends at a calendar year end and must be returned if the conditions no longer apply.",
+   "keywords": [
+    "nichtveranlagungsbescheinigung",
+    "nv bescheinigung student bank",
+    "non assessment certificate germany",
+    "no withholding tax low income investor",
+    "nv bescheinigung gültigkeit",
+    "44a abs 2 estg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/estg/__44a.html"
+  },
+  "exemption_order_needs_your_tax_id": {
+   "area": "money",
+   "law": "§ 44a Abs. 2a EStG",
+   "title": "A bank exemption order (Freistellungsauftrag) is only valid with your tax identification number",
+   "summary": "A Freistellungsauftrag must include your tax identification number, and for joint orders also that of your spouse. An order is invalid if the reporting office does not have the number.",
+   "keywords": [
+    "freistellungsauftrag steuer id",
+    "exemption order tax identification number",
+    "freistellungsauftrag ungültig",
+    "bank asks tax id for exemption order",
+    "joint exemption order spouse id",
+    "44a abs 2a estg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/estg/__44a.html"
+  },
+  "study_losses_carried_forward_to_later_years": {
+   "area": "money",
+   "law": "§ 10d Abs. 2 EStG",
+   "title": "A tax loss you cannot use now can be carried forward and reduce your income in later years",
+   "summary": "Losses that are not offset or carried back are carried forward to later years and deducted before special expenses. There is no restriction up to 1,000,000 euros of total income (2,000,000 for jointly assessed spouses); only above that is the deduction limited.",
+   "keywords": [
+    "verlustvortrag höchstbetrag",
+    "tax loss from this year on later salary",
+    "loss used in future years germany",
+    "verlust in spätere jahre",
+    "unused tax loss next year",
+    "10d abs 2 estg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/estg/__10d.html"
+  },
+  "loss_carryforward_needs_separate_determination": {
+   "area": "money",
+   "law": "§ 10d Abs. 4 EStG",
+   "title": "The loss you carry forward is formally fixed by the tax office in a separate determination notice",
+   "summary": "The loss carryforward remaining at the end of a year is determined separately by the tax office, and the next year builds on that figure.",
+   "keywords": [
+    "verlustfeststellung",
+    "gesonderte feststellung verlustvortrag",
+    "bescheid über verlustvortrag",
+    "loss determination notice",
+    "how is carried forward loss recorded",
+    "10d abs 4 estg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/estg/__10d.html"
+  },
+  "loss_carryback_two_years_and_waiver": {
+   "area": "money",
+   "law": "§ 10d Abs. 1 EStG",
+   "title": "A tax loss can first be carried back two years, and you can opt out of that",
+   "summary": "Losses that cannot be offset in the year are deducted in the previous year and then the second previous year, up to 1,000,000 euros (2,000,000 for spouses). On application the carryback can be waived entirely.",
+   "keywords": [
+    "verlustrücktrag",
+    "carry back loss to previous year",
+    "loss this year against tax paid last year",
+    "loss carryback waive",
+    "verzicht auf verlustrücktrag",
+    "10d abs 1 estg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/estg/__10d.html"
+  },
+  "single_parent_relief_4260_plus_240_per_child": {
+   "area": "money",
+   "law": "§ 24b Abs. 2 EStG",
+   "title": "Single parents get a tax relief of 4,260 euros a year, plus 240 euros per further child",
+   "summary": "The relief amount for single parents is 4,260 euros per calendar year with one qualifying child and rises by 240 euros for each additional child. It is reduced by one twelfth for each full month in which the conditions were not met.",
+   "keywords": [
+    "entlastungsbetrag alleinerziehende",
+    "single parent tax relief amount",
+    "4260 euro single parent",
+    "tax benefit raising child alone",
+    "entlastungsbetrag höhe",
+    "24b abs 2 estg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/estg/__24b.html"
+  },
+  "single_parent_relief_lost_with_another_adult_in_home": {
+   "area": "money",
+   "law": "§ 24b Abs. 3 EStG",
+   "title": "Living with another adult usually rules out the single-parent tax relief",
+   "summary": "You count as single for this relief only if you do not share a household with another adult (with exceptions, for example your own child for whom you receive Kindergeld). Another adult being registered in your home creates a presumption of a shared household, which can be rebutted except in marriage-like partnerships.",
+   "keywords": [
+    "single parent in wg tax relief",
+    "alleinerziehend mit mitbewohner",
+    "haushaltsgemeinschaft entlastungsbetrag",
+    "living with boyfriend single parent tax",
+    "single mother shared flat relief",
+    "24b abs 3 estg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/estg/__24b.html"
   }
  },
  "free_help": {
