@@ -19553,7 +19553,8 @@
     "landlord reimburse costs repair work",
     "vorschuss vermieter handwerker mieter kosten",
     "expenses caused by repair work flat",
-    "555a abs 3 bgb"
+    "555a abs 3 bgb",
+    "landlord reimburse costs repair"
    ],
    "source": "https://www.gesetze-im-internet.de/bgb/__555a.html"
   },
@@ -44827,7 +44828,8 @@
     "threaten violence at university berlin",
     "ordnungsverstoß gewalt hochschule berlin",
     "drohung mit gewalt studierende berlin",
-    "16 abs 1 nr 1 berlhg"
+    "16 abs 1 nr 1 berlhg",
+    "university discipline a student"
    ],
    "source": "https://www.berlin.de/sen/justiz/service/gesetze-und-verordnungen/2024/ausgabe-nr-28-vom-2072024-s-457-484.pdf#page=5",
    "region": "Berlin"
@@ -46622,7 +46624,8 @@
     "vereinszweck ändern zustimmung",
     "verein changes its mission without me",
     "absent members consent purpose",
-    "33 abs 1 satz 2 bgb"
+    "33 abs 1 satz 2 bgb",
+    "majority change our club's"
    ],
    "source": "https://www.gesetze-im-internet.de/bgb/__33.html"
   },
@@ -47240,6 +47243,2355 @@
     "70 bgb"
    ],
    "source": "https://www.gesetze-im-internet.de/bgb/__70.html"
+  },
+  "night_worker_definition_48_days": {
+   "area": "work",
+   "law": "§ 2 Abs. 5 ArbZG",
+   "title": "When you count as a night worker: rotating night shifts or at least 48 night-work days a year",
+   "summary": "You are a night worker under the Working Time Act if you normally do night work in rotating shifts, or do night work on at least 48 days in a calendar year. Night work means work covering more than two hours of the night period.",
+   "keywords": [
+    "am i a night worker",
+    "48 night shifts a year",
+    "nachtarbeitnehmer definition",
+    "48 tage nachtarbeit",
+    "occasional night shifts count",
+    "2 abs 5 arbzg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/arbzg/__2.html"
+  },
+  "night_time_23_to_6_definition": {
+   "area": "work",
+   "law": "§ 2 Abs. 3 ArbZG",
+   "title": "Legal night time at work is 11 pm to 6 am (10 pm to 5 am in bakeries)",
+   "summary": "For the Working Time Act, night time runs from 23:00 to 06:00, and from 22:00 to 05:00 in bakeries and confectioneries. A shift counts as night work if it covers more than two hours of that period.",
+   "keywords": [
+    "when does night work start legally",
+    "nachtzeit 23 bis 6 uhr",
+    "what hours count as night shift",
+    "nachtarbeit ab wann uhr",
+    "bakery night hours",
+    "2 abs 3 arbzg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/arbzg/__2.html"
+  },
+  "hospital_on_call_interrupted_rest_offset": {
+   "area": "work",
+   "law": "§ 5 Abs. 3 ArbZG",
+   "title": "Hospital and care jobs: rest cut short by on-call duty can be made up at another time",
+   "summary": "In hospitals and care facilities, if call-outs during on-call availability shorten your rest period, this may be balanced at another time, as long as the call-outs take up no more than half of the rest period.",
+   "keywords": [
+    "on call call out rest period hospital",
+    "rufbereitschaft ruhezeit krankenhaus",
+    "interrupted rest nursing job",
+    "ruhezeit inanspruchnahme pflege",
+    "on call duty care home student",
+    "5 abs 3 arbzg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/arbzg/__5.html"
+  },
+  "night_worker_10_hours_one_month_average": {
+   "area": "work",
+   "law": "§ 6 Abs. 2 ArbZG",
+   "title": "Night workers: 10-hour shifts only if the average is back to 8 hours within one month",
+   "summary": "A night worker's daily working time may not exceed 8 hours. Under the Act it can go up to 10 hours only if the average over one calendar month or four weeks stays at 8 hours per working day, a much shorter balancing period than for day workers. Collective agreements (or works agreements based on them) may set a different balancing period and, where on-call or standby time is a regular and significant part of the job, even allow shifts over 10 hours.",
+   "keywords": [
+    "night worker maximum shift length",
+    "10 hour night shifts allowed",
+    "nachtschicht 10 stunden ausgleich",
+    "nachtarbeitnehmer höchstarbeitszeit",
+    "balancing period night shifts",
+    "6 abs 2 arbzg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/arbzg/__6.html"
+  },
+  "opt_out_longer_hours_written_consent_revoke": {
+   "area": "work",
+   "law": "§ 7 Abs. 7 ArbZG",
+   "title": "Longer-hours opt-out: needs your written consent, and you can revoke it with six months notice",
+   "summary": "Where a collective agreement, or a works agreement based on it, allows working beyond 8 hours a day without time off in return (only where on-call or standby time is a regular and significant part of the job and special rules protect your health), this needs your written consent. You may refuse consent, or revoke it in writing with six months' notice, and may not be disadvantaged for either.",
+   "keywords": [
+    "opt out working time germany",
+    "arbeitszeit opt out widerrufen",
+    "einwilligung längere arbeitszeit",
+    "revoke consent longer shifts",
+    "bereitschaftsdienst zustimmung sechs monate",
+    "7 abs 7 arbzg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/arbzg/__7.html"
+  },
+  "sunday_work_allowed_sectors_gastronomy": {
+   "area": "work",
+   "law": "§ 10 Abs. 1 ArbZG",
+   "title": "Sunday shifts can be legal in gastronomy, hotels, leisure, care, transport and other listed sectors",
+   "summary": "Sunday and public holiday work is banned in general, but allowed where the work cannot be done on weekdays in listed areas, for example restaurants and hotels, hospitals and care, entertainment, sport and tourism, media, fairs and markets, transport and security.",
+   "keywords": [
+    "is sunday work legal in restaurant",
+    "sonntagsarbeit gastronomie erlaubt",
+    "which jobs allow sunday shifts",
+    "ausnahmen sonntagsruhe branchen",
+    "work on public holiday hotel allowed",
+    "café job work on sundays",
+    "legal to work sundays café",
+    "10 abs 1 arbzg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/arbzg/__10.html"
+  },
+  "weekday_holiday_work_substitute_day_eight_weeks": {
+   "area": "work",
+   "law": "§ 11 Abs. 3 ArbZG",
+   "title": "Worked on a weekday public holiday? A substitute day off is due within eight weeks",
+   "summary": "If you work on a public holiday that falls on a working day, you must get a substitute rest day within a period of eight weeks that includes the day worked. Collective agreements may deviate.",
+   "keywords": [
+    "worked on public holiday day off instead",
+    "ersatzruhetag feiertag acht wochen",
+    "feiertagsarbeit ausgleichstag",
+    "compensation day after holiday shift",
+    "replacement rest day holiday",
+    "11 abs 3 arbzg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/arbzg/__11.html"
+  },
+  "working_time_violation_fine_30000": {
+   "area": "work",
+   "law": "§ 22 ArbZG",
+   "title": "Employers who break working-time, break or rest rules risk a fine of up to 30,000 euros",
+   "summary": "Exceeding the maximum hours, not giving breaks or the minimum rest period, or unlawfully employing staff on Sundays or holidays is an administrative offence by the employer, punishable by a fine of up to 30,000 euros.",
+   "keywords": [
+    "penalty for never giving breaks",
+    "arbeitszeitverstoß bußgeld",
+    "fine for violating working hours law",
+    "30000 euro arbzg",
+    "employer penalty rest time",
+    "22 arbzg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/arbzg/__22.html"
+  },
+  "pregnant_employee_max_hours_8_5_per_day": {
+   "area": "work",
+   "law": "§ 4 Abs. 1 MuSchG",
+   "title": "Pregnant or breastfeeding at work: at most 8.5 hours a day and 90 hours per two weeks",
+   "summary": "A pregnant or breastfeeding woman aged 18 or over may not work more than 8.5 hours a day or 90 hours in a fortnight, counting Sundays. Under 18 the limits are 8 and 80 hours. Hours with several employers are added together, and the monthly average may not exceed the contracted weekly hours.",
+   "keywords": [
+    "pregnant maximum working hours",
+    "schwanger arbeitszeit 8,5 stunden",
+    "mehrarbeit schwangerschaft verboten",
+    "overtime while breastfeeding",
+    "doppelwoche 90 stunden",
+    "pregnant how many hours a day",
+    "hours a day allowed pregnant part time job",
+    "4 abs 1 muschg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/muschg_2018/__4.html"
+  },
+  "pregnant_employee_11_hours_rest": {
+   "area": "work",
+   "law": "§ 4 Abs. 2 MuSchG",
+   "title": "Pregnant or breastfeeding: at least 11 uninterrupted hours of rest after every working day",
+   "summary": "Employers must give a pregnant or breastfeeding woman an uninterrupted rest period of at least 11 hours after the end of each day's work.",
+   "keywords": [
+    "pregnant rest between shifts",
+    "ruhezeit schwangerschaft 11 stunden",
+    "closing then opening shift while pregnant",
+    "stillende ruhezeit arbeit",
+    "muschg ruhezeit",
+    "pregnant worker late and then early shift",
+    "scheduled late then early next morning",
+    "4 abs 2 muschg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/muschg_2018/__4.html"
+  },
+  "maternity_protection_costs_not_charged_to_employee": {
+   "area": "work",
+   "law": "§ 9 Abs. 6 MuSchG",
+   "title": "Maternity protection measures and required certificates cost you nothing",
+   "summary": "The employer may not charge the person affected for maternity protection measures, and bears the cost of certificates that the employer requires.",
+   "keywords": [
+    "who pays pregnancy certificate for employer",
+    "kosten mutterschutz bescheinigung arbeitgeber",
+    "employer asks for midwife certificate fee",
+    "attest schwangerschaft kosten",
+    "mutterschutzmaßnahmen kostenlos",
+    "9 abs 6 muschg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/muschg_2018/__9.html"
+  },
+  "pregnancy_risk_assessment_and_conversation": {
+   "area": "work",
+   "law": "§ 10 Abs. 2 MuSchG",
+   "title": "After you report pregnancy, your employer must set protective measures and offer you a talk",
+   "summary": "As soon as a woman reports that she is pregnant or breastfeeding, the employer must promptly set the necessary protective measures based on the risk assessment, and must offer a conversation about further adjustments to her working conditions.",
+   "keywords": [
+    "risk assessment pregnancy employer",
+    "gefährdungsbeurteilung schwangerschaft gespräch",
+    "employer talk after announcing pregnancy",
+    "schutzmaßnahmen schwanger melden",
+    "adjust my job pregnant",
+    "10 abs 2 muschg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/muschg_2018/__10.html"
+  },
+  "pregnant_no_heavy_lifting_5_10_kg": {
+   "area": "work",
+   "law": "§ 11 Abs. 5 MuSchG",
+   "title": "Pregnant: no regular lifting over 5 kg or occasional lifting over 10 kg by hand",
+   "summary": "A pregnant woman may not be given work in which she lifts, holds, moves or carries loads by hand without mechanical aids that regularly weigh over 5 kilograms or occasionally over 10 kilograms. Using mechanical aids is also banned if the physical strain is just as high. Work with frequent heavy stretching or bending, constant squatting or stooping, or other forced postures is banned too.",
+   "keywords": [
+    "pregnant lifting limit kg",
+    "schwanger heben 5 kg",
+    "carry crates while pregnant warehouse",
+    "schweres tragen schwangerschaft arbeit",
+    "kellnern schwanger kisten tragen",
+    "11 abs 5 muschg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/muschg_2018/__11.html"
+  },
+  "pregnant_standing_four_hours_after_fifth_month": {
+   "area": "work",
+   "law": "§ 11 Abs. 5 MuSchG",
+   "title": "Pregnant: after the fifth month, no more than four hours a day of mostly standing still",
+   "summary": "After the fifth month of pregnancy ends, a woman may not be given work in which she has to stand mostly without moving for more than four hours a day.",
+   "keywords": [
+    "standing job pregnant hours limit",
+    "schwanger stehen vier stunden",
+    "cashier standing pregnancy",
+    "ständiges stehen fünfter monat",
+    "retail counter pregnant standing",
+    "11 abs 5 muschg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/muschg_2018/__11.html"
+  },
+  "pregnant_no_piecework_or_paced_work": {
+   "area": "work",
+   "law": "§ 11 Abs. 6 MuSchG",
+   "title": "Pregnant: piecework and assembly-line work are banned, paced work too if it is an unacceptable risk",
+   "summary": "Pregnant women may not be given piece-rate work (or other work where a faster pace earns more pay) or assembly-line work; these bans apply without any separate risk assessment result. Other work with a prescribed pace is banned if the type of work or the pace creates an unacceptable hazard for the woman or the child.",
+   "keywords": [
+    "piecework pregnant",
+    "akkordarbeit schwanger verboten",
+    "fließbandarbeit schwangerschaft",
+    "assembly line job while expecting",
+    "getaktete arbeit schwangerschaft",
+    "11 abs 6 muschg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/muschg_2018/__11.html"
+  },
+  "pregnant_noise_heat_cold_radiation_ban": {
+   "area": "work",
+   "law": "§ 11 Abs. 3 MuSchG",
+   "title": "Pregnant: no exposure to radiation, noise, heat, cold or wet that is an unacceptable risk",
+   "summary": "A pregnant woman may not do work where physical influences such as ionising or non-ionising radiation, vibration, noise, shocks, heat, cold or wetness create an unacceptable hazard for her or the child.",
+   "keywords": [
+    "pregnant cold storage work",
+    "schwanger hitze lärm arbeit",
+    "radiation exposure pregnant lab job",
+    "kühlhaus schwangerschaft verboten",
+    "physikalische einwirkungen mutterschutz",
+    "hot and loud kitchen pregnant",
+    "working in hot kitchen while pregnant",
+    "11 abs 3 muschg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/muschg_2018/__11.html"
+  },
+  "pregnant_lab_biological_agents_toxoplasma_rubella": {
+   "area": "work",
+   "law": "§ 11 Abs. 2 MuSchG",
+   "title": "Pregnant in a lab or care job: restrictions on contact with infectious agents such as rubella",
+   "summary": "A pregnant woman may not do work exposing her to biological agents of risk groups 2 to 4 to an extent that creates an unacceptable hazard. Contact with rubella virus, toxoplasma or risk group 4 agents counts by law as such a hazard. The hazard is treated as excluded if she has sufficient immunity.",
+   "keywords": [
+    "pregnant lab work infection risk",
+    "schwanger labor biostoffe",
+    "röteln toxoplasmose arbeit schwangerschaft",
+    "biological agents pregnancy student assistant",
+    "immunity rubella pregnant job",
+    "11 abs 2 muschg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/muschg_2018/__11.html"
+  },
+  "maternity_order_redesign_reassign_then_stop": {
+   "area": "work",
+   "law": "§ 13 Abs. 1 MuSchG",
+   "title": "Risky job while pregnant: first the workplace is adapted, then reassignment, only then a work ban",
+   "summary": "If there is an unacceptable hazard, the employer must first change the working conditions. If that is not possible or would be disproportionately costly, she must be moved to another suitable and reasonable workplace. Only if neither works may she no longer be employed there.",
+   "keywords": [
+    "can employer send pregnant worker home",
+    "beschäftigungsverbot betrieblich reihenfolge",
+    "umsetzung anderer arbeitsplatz schwanger",
+    "reassigned to different job pregnancy",
+    "arbeitsplatz umgestalten mutterschutz",
+    "stop me working instead of another task",
+    "pregnancy give me another task",
+    "13 abs 1 muschg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/muschg_2018/__13.html"
+  },
+  "pregnancy_disclosure_is_should_not_must": {
+   "area": "work",
+   "law": "§ 15 Abs. 1 MuSchG",
+   "title": "Telling your employer you are pregnant is recommended by law, not a strict duty",
+   "summary": "The law says a pregnant woman should tell her employer about the pregnancy and the expected due date as soon as she knows. A breastfeeding woman should also report this as early as possible. Protective measures can only work once the employer knows.",
+   "keywords": [
+    "do i have to tell my boss i am pregnant",
+    "when to announce pregnancy at work",
+    "obliged to tell boss pregnant",
+    "breastfeeding notify employer",
+    "15 abs 1 muschg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/muschg_2018/__15.html"
+  },
+  "employer_must_not_disclose_pregnancy_third_parties": {
+   "area": "work",
+   "law": "§ 27 Abs. 1 MuSchG",
+   "title": "Your employer may not pass on news of your pregnancy to third parties without permission",
+   "summary": "The employer must report a pregnancy or breastfeeding to the supervisory authority, but may not pass this information on to third parties without authorisation.",
+   "keywords": [
+    "employer told others i am pregnant",
+    "arbeitgeber schwangerschaft weitererzählt",
+    "confidential pregnancy announcement",
+    "schwangerschaft an dritte weitergeben",
+    "told outside people about my pregnancy",
+    "27 abs 1 muschg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/muschg_2018/__27.html"
+  },
+  "maternity_pay_not_statutory_insured_210_euro": {
+   "area": "work",
+   "law": "§ 19 Abs. 2 MuSchG",
+   "title": "Employee without own statutory insurance (e.g. family insured or private): Mutterschaftsgeld up to 210 euros",
+   "summary": "Women covered by maternity protection who are not members of statutory health insurance get Mutterschaftsgeld for the protection periods from the federal government, limited to 210 euros in total. It is paid on application by the Federal Office for Social Security. Separately, if you are employed and your average net pay is more than 13 euros per calendar day, your employer owes a supplement covering the amount above 13 euros (§ 20 MuSchG).",
+   "keywords": [
+    "mutterschaftsgeld familienversichert minijob",
+    "210 euro maternity benefit",
+    "privately insured maternity money",
+    "bundesamt für soziale sicherung antrag",
+    "family insured minijob pregnancy pay",
+    "19 abs 2 muschg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/muschg_2018/__19.html"
+  },
+  "breastfeeding_and_checkup_time_not_made_up": {
+   "area": "work",
+   "law": "§ 23 Abs. 1 MuSchG",
+   "title": "Time off for check-ups or breastfeeding is not made up later and does not replace your breaks",
+   "summary": "Time released for prenatal examinations or breastfeeding may not cause loss of pay, does not have to be worked before or after, and is not counted against statutory rest breaks.",
+   "keywords": [
+    "make up hours after prenatal appointment",
+    "stillzeit nacharbeiten",
+    "vorsorgeuntersuchung arbeitszeit nachholen",
+    "breastfeeding time counted as break",
+    "stillpause ruhepause anrechnen",
+    "23 abs 1 muschg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/muschg_2018/__23.html"
+  },
+  "holiday_entitlement_not_lost_during_maternity_bans": {
+   "area": "work",
+   "law": "§ 24 MuSchG",
+   "title": "Maternity protection periods and work bans do not reduce your holiday, and leftover days carry over",
+   "summary": "For paid holiday, time lost due to maternity work bans counts as time worked. Holiday not taken or only partly taken before the ban can be claimed after it ends, in the current or the following leave year.",
+   "keywords": [
+    "holiday days during maternity leave",
+    "urlaubsanspruch mutterschutz verfällt",
+    "resturlaub nach beschäftigungsverbot",
+    "vacation lost maternity protection",
+    "urlaub kürzen mutterschutz",
+    "24 muschg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/muschg_2018/__24.html"
+  },
+  "right_to_contract_terms_after_maternity_ban": {
+   "area": "work",
+   "law": "§ 25 MuSchG",
+   "title": "After maternity protection ends you have a right to work on your agreed contract terms again",
+   "summary": "When a maternity protection work ban ends, the woman has the right to be employed in accordance with her contractually agreed conditions.",
+   "keywords": [
+    "return to same job after maternity",
+    "rückkehr nach mutterschutz gleiche bedingungen",
+    "fewer shifts after maternity leave",
+    "weiterbeschäftigung nach beschäftigungsverbot",
+    "old hours back after birth",
+    "25 muschg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/muschg_2018/__25.html"
+  },
+  "parental_leave_part_time_other_employer_consent": {
+   "area": "work",
+   "law": "§ 15 Abs. 4 BEEG",
+   "title": "Working for another employer during parental leave needs consent, refusable only for urgent reasons",
+   "summary": "During parental leave you may work at most 32 hours a week on monthly average (qualified child day carers are exempt from this cap). Part-time work for a different employer or self-employment needs your employer's consent. A refusal is only possible within four weeks of your request, for urgent operational reasons, and must be in text form.",
+   "keywords": [
+    "side job during parental leave other company",
+    "elternzeit teilzeit bei anderem arbeitgeber",
+    "zustimmung arbeitgeber elternzeit nebenjob",
+    "freelance while on parental leave",
+    "ablehnung vier wochen elternzeit",
+    "15 abs 4 beeg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/beeg/__15.html"
+  },
+  "parental_leave_three_periods_split": {
+   "area": "work",
+   "law": "§ 16 Abs. 1 BEEG",
+   "title": "Parental leave can be split into three blocks per parent; more need your employer to agree",
+   "summary": "Each parent may divide parental leave into three periods; further splitting needs the employer's consent. The employer may refuse a third block that lies between the child's third and eighth birthday, within eight weeks and for urgent operational reasons.",
+   "keywords": [
+    "split parental leave into parts",
+    "elternzeit drei abschnitte",
+    "aufteilen elternzeit zustimmung",
+    "how many blocks of elternzeit",
+    "third parental leave period refused",
+    "16 abs 1 beeg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/beeg/__16.html"
+  },
+  "parental_leave_end_early_for_new_maternity_protection": {
+   "area": "work",
+   "law": "§ 16 Abs. 3 BEEG",
+   "title": "Pregnant again: you can end parental leave early for maternity protection without consent",
+   "summary": "Parental leave can normally only be ended early with the employer's consent. To take the maternity protection periods for a new child, you may end it early without consent, and should tell the employer in good time.",
+   "keywords": [
+    "end elternzeit early second pregnancy",
+    "elternzeit vorzeitig beenden mutterschutz",
+    "pregnant during parental leave",
+    "erneut schwanger in elternzeit",
+    "cut parental leave short new baby",
+    "16 abs 3 beeg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/beeg/__16.html"
+  },
+  "parental_leave_holiday_reduction_one_twelfth": {
+   "area": "work",
+   "law": "§ 17 Abs. 1 BEEG",
+   "title": "Parental leave: your employer may cut holiday by one twelfth per full month, unless you work part-time",
+   "summary": "The employer may reduce your annual holiday by one twelfth for each full calendar month of parental leave. This does not apply if you work part-time for that employer during the leave.",
+   "keywords": [
+    "holiday cut during parental leave",
+    "urlaubskürzung elternzeit zwölftel",
+    "vacation days elternzeit",
+    "urlaub elternzeit teilzeit",
+    "reduce annual leave parental",
+    "17 abs 1 beeg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/beeg/__17.html"
+  },
+  "parental_leave_leftover_holiday_carried_over_or_paid": {
+   "area": "work",
+   "law": "§ 17 Abs. 2 BEEG",
+   "title": "Holiday left over before parental leave is given afterwards, or paid out if the job ends",
+   "summary": "Holiday you did not take before parental leave must be granted after it, in the current or the next leave year. If the job ends during the leave or is not continued afterwards, the untaken holiday must be paid out.",
+   "keywords": [
+    "unused vacation before elternzeit",
+    "resturlaub nach elternzeit",
+    "urlaubsabgeltung ende elternzeit",
+    "leftover holiday after parental leave",
+    "vacation not used before parental leave started",
+    "17 abs 2 beeg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/beeg/__17.html"
+  },
+  "parental_leave_resign_three_months_notice": {
+   "area": "work",
+   "law": "§ 19 BEEG",
+   "title": "Quitting at the end of parental leave: give notice three months ahead",
+   "summary": "If you want your employment to end exactly when parental leave ends, you can only terminate with a notice period of three months.",
+   "keywords": [
+    "quit job at end of parental leave",
+    "sonderkündigungsrecht ende elternzeit",
+    "kündigen zum ende der elternzeit drei monate",
+    "resign after elternzeit notice",
+    "not returning after parental leave",
+    "19 beeg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/beeg/__19.html"
+  },
+  "care_leave_notice_ten_working_days_text": {
+   "area": "work",
+   "law": "§ 3 Abs. 3 PflegeZG",
+   "title": "Care leave (Pflegezeit): announce it in text form at least 10 working days before",
+   "summary": "You must announce Pflegezeit to your employer in text form no later than ten working days before it starts, stating the period and extent. For partial leave, also state how you want your working hours distributed.",
+   "keywords": [
+    "how to apply for care leave",
+    "pflegezeit ankündigen frist",
+    "10 arbeitstage vorher textform",
+    "request time off to care for parent months",
+    "antrag pflegezeit arbeitgeber",
+    "how far in advance request pflegezeit",
+    "request pflegezeit in advance",
+    "3 abs 3 pflegezg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/pflegezg/__3.html"
+  },
+  "care_leave_proof_certificate": {
+   "area": "work",
+   "law": "§ 3 Abs. 2 PflegeZG",
+   "title": "Care leave needs proof that your relative needs care, from the care insurer or medical service",
+   "summary": "For Pflegezeit you must show your employer a certificate from the care insurance fund or the Medical Service that your close relative needs care. Privately insured relatives need an equivalent proof.",
+   "keywords": [
+    "proof for care leave",
+    "nachweis pflegebedürftigkeit arbeitgeber",
+    "medizinischer dienst bescheinigung pflegezeit",
+    "what document for pflegezeit",
+    "private pflegeversicherung nachweis",
+    "3 abs 2 pflegezg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/pflegezg/__3.html"
+  },
+  "care_leave_part_time_written_agreement": {
+   "area": "work",
+   "law": "§ 3 Abs. 4 PflegeZG",
+   "title": "Partial care leave: your wishes on reduced hours must be met unless urgent business reasons oppose",
+   "summary": "If you take Pflegezeit only partly, you and your employer must agree in writing on the reduced hours and their distribution. The employer has to follow your wishes unless urgent operational reasons stand against them.",
+   "keywords": [
+    "reduce hours to care for relative",
+    "teilweise freistellung pflegezeit",
+    "schriftliche vereinbarung arbeitszeit pflege",
+    "part time pflegezeit refusal",
+    "employer rejects my hours care",
+    "refuse reduced schedule partial pflegezeit",
+    "reduced schedule during partial pflegezeit",
+    "3 abs 4 pflegezg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/pflegezg/__3.html"
+  },
+  "care_leave_minor_relative_also_outside_home": {
+   "area": "work",
+   "law": "§ 3 Abs. 5 PflegeZG",
+   "title": "Care leave for a child or other minor relative also applies if they are cared for outside the home",
+   "summary": "For a close relative under 18 who needs care, you can take full or partial release even if the care is not at home, for example in a clinic. The general limit of employers with more than 15 employees applies.",
+   "keywords": [
+    "care leave sick child in clinic",
+    "pflegezeit minderjährige außerhäusliche betreuung",
+    "child needs care in hospital time off months",
+    "freistellung pflegebedürftiges kind",
+    "brother under 18 care leave",
+    "3 abs 5 pflegezg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/pflegezg/__3.html"
+  },
+  "end_of_life_care_leave_three_months": {
+   "area": "work",
+   "law": "§ 3 Abs. 6 PflegeZG",
+   "title": "Accompanying a dying relative: up to three months of full or partial leave",
+   "summary": "You can be released to accompany a close relative with a progressive, far advanced incurable illness who needs palliative care and is expected to live only weeks or a few months. This needs a medical certificate and lasts at most three months. The right applies at employers with more than 15 employees.",
+   "keywords": [
+    "leave to be with dying relative",
+    "sterbebegleitung freistellung drei monate",
+    "hospice time off work",
+    "letzte lebensphase angehörige arbeit",
+    "palliative care leave grandparent",
+    "grandfather only has weeks left",
+    "time off work to be with dying grandfather",
+    "3 abs 6 pflegezg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/pflegezg/__3.html"
+  },
+  "small_employer_care_leave_request_answer_four_weeks": {
+   "area": "work",
+   "law": "§ 3 Abs. 6a PflegeZG",
+   "title": "Small employer (15 or fewer): you can ask for care leave and must get an answer within four weeks",
+   "summary": "At employers with 15 or fewer employees there is no right to Pflegezeit, but you may request an agreement on it. The employer must answer within four weeks of receiving the request and must give reasons if refusing.",
+   "keywords": [
+    "ask for pflegezeit small company",
+    "ask for pflegezeit small company",
+    "employer under 15 staff care leave",
+    "ablehnung pflegezeit begründung",
+    "vier wochen antwort pflege",
+    "3 abs 6a pflegezg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/pflegezg/__3.html"
+  },
+  "care_leave_ends_four_weeks_after_need_stops": {
+   "area": "work",
+   "law": "§ 4 Abs. 2 PflegeZG",
+   "title": "If care is no longer needed, care leave ends four weeks later",
+   "summary": "If your relative no longer needs care, or home care becomes impossible or unreasonable, Pflegezeit ends four weeks after the change. You must tell your employer without delay. Otherwise ending it early needs the employer's consent.",
+   "keywords": [
+    "relative died during care leave",
+    "pflegezeit vorzeitig beenden",
+    "parent moved into care home leave ends",
+    "ende pflegezeit vier wochen",
+    "return early from care leave",
+    "4 abs 2 pflegezg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/pflegezg/__4.html"
+  },
+  "care_leave_holiday_reduction_one_twelfth": {
+   "area": "work",
+   "law": "§ 4 Abs. 4 PflegeZG",
+   "title": "Full care leave: your employer may cut holiday by one twelfth for each full month",
+   "summary": "The employer may reduce annual holiday by one twelfth for every full calendar month of complete release under the Care Leave Act.",
+   "keywords": [
+    "urlaubskürzung pflegezeit",
+    "urlaubskürzung pflegezeit",
+    "holiday entitlement during pflegezeit",
+    "urlaub vollständige freistellung pflege",
+    "lose vacation caring for relative",
+    "4 abs 4 pflegezg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/pflegezg/__4.html"
+  },
+  "close_relatives_list_care_leave": {
+   "area": "work",
+   "law": "§ 7 Abs. 3 PflegeZG",
+   "title": "Who counts as a close relative for care leave: from grandparents and partners to siblings and in-laws",
+   "summary": "Close relatives include grandparents, parents, parents-in-law and step-parents, spouses and partners, siblings and their spouses or partners, children including adopted and foster children, children-in-law and grandchildren, as well as further in-laws named in the law.",
+   "keywords": [
+    "who is a close relative pflegezeit",
+    "nahe angehörige definition",
+    "care leave for sibling or in law",
+    "pflegezeit für geschwister",
+    "pflegezeit lebenspartner angehörige",
+    "7 abs 3 pflegezg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/pflegezg/__7.html"
+  },
+  "holiday_working_days_include_saturdays": {
+   "area": "work",
+   "law": "§ 3 Abs. 2 BUrlG",
+   "title": "The 24-day holiday minimum counts Saturdays as working days (it assumes a six-day week)",
+   "summary": "For the statutory minimum of 24 days, every calendar day that is not a Sunday or public holiday counts as a working day, including Saturdays. With fewer working days per week the number is converted accordingly.",
+   "keywords": [
+    "why 24 days holiday or 20",
+    "werktage samstag urlaub",
+    "24 werktage fünf tage woche",
+    "saturday counts as working day vacation",
+    "sechs tage woche urlaubsanspruch",
+    "3 abs 2 burlg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/burlg/__3.html"
+  },
+  "leaving_in_first_half_year_partial_holiday": {
+   "area": "work",
+   "law": "§ 5 Abs. 1 BUrlG",
+   "title": "Job ends in the first half of the year: you get one twelfth per full month, even after six months there",
+   "summary": "If you leave in the first half of a calendar year after the six-month waiting period is already met, the statutory holiday for that year is one twelfth for each full month of employment.",
+   "keywords": [
+    "quit in march how much holiday",
+    "ausscheiden erste jahreshälfte urlaub",
+    "teilurlaub kündigung im frühjahr",
+    "leaving job april vacation days",
+    "zwölftelung urlaub austritt",
+    "5 abs 1 burlg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/burlg/__5.html"
+  },
+  "excess_holiday_pay_not_reclaimable": {
+   "area": "work",
+   "law": "§ 5 Abs. 3 BUrlG",
+   "title": "Took more holiday than your pro-rata share before leaving early in the year? The pay cannot be reclaimed",
+   "summary": "If you leave in the first half of the year and have already received more holiday than your one-twelfth share, the holiday pay paid for it cannot be demanded back.",
+   "keywords": [
+    "employer deducts overused vacation final pay",
+    "zu viel urlaub genommen rückforderung",
+    "urlaubsentgelt zurückzahlen kündigung",
+    "took too much holiday before quitting",
+    "abzug urlaub letzte abrechnung",
+    "5 abs 3 burlg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/burlg/__5.html"
+  },
+  "no_double_holiday_after_job_change": {
+   "area": "work",
+   "law": "§ 6 Abs. 1 BUrlG",
+   "title": "Changing jobs: holiday already given by your old employer is not granted a second time",
+   "summary": "There is no holiday claim to the extent a previous employer has already granted holiday for the current calendar year.",
+   "keywords": [
+    "new job holiday already used at old job",
+    "doppelurlaub ausgeschlossen",
+    "urlaub arbeitgeberwechsel anrechnung",
+    "vacation twice same year two employers",
+    "alter arbeitgeber urlaub schon genommen",
+    "6 abs 1 burlg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/burlg/__6.html"
+  },
+  "holiday_certificate_when_job_ends": {
+   "area": "work",
+   "law": "§ 6 Abs. 2 BUrlG",
+   "title": "When your job ends, the employer must give you a certificate of holiday taken or paid out",
+   "summary": "On termination the employer is obliged to hand you a certificate stating how much holiday for the current calendar year was granted or paid out.",
+   "keywords": [
+    "urlaubsbescheinigung arbeitgeber",
+    "certificate of holiday taken",
+    "new employer asks how much vacation used",
+    "bescheinigung genommener urlaub ende arbeitsverhältnis",
+    "leaving job vacation proof",
+    "6 abs 2 burlg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/burlg/__6.html"
+  },
+  "partial_first_year_holiday_carry_over_on_request": {
+   "area": "work",
+   "law": "§ 7 Abs. 3 Satz 4 BUrlG",
+   "title": "Started mid-year and waiting period not met: you can ask to carry that holiday into next year",
+   "summary": "Partial holiday earned because the six-month waiting period cannot be met in the year you started must be carried over to the next calendar year if you ask for it.",
+   "keywords": [
+    "carry over holiday first year new job",
+    "teilurlaub übertragen auf verlangen",
+    "started in september unused vacation next year",
+    "wartezeit nicht erfüllt urlaub mitnehmen",
+    "request carryover partial leave",
+    "7 abs 3 satz 4 burlg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/burlg/__7.html"
+  },
+  "rehab_cure_not_deducted_from_holiday": {
+   "area": "work",
+   "law": "§ 10 BUrlG",
+   "title": "A rehab or prevention cure with continued sick pay cannot be deducted from your holiday",
+   "summary": "Medical preventive or rehabilitation measures may not be counted against your holiday, to the extent you are entitled to continued pay under the sick-pay rules.",
+   "keywords": [
+    "rehab counted as vacation",
+    "kur urlaub anrechnen",
+    "reha vom urlaub abziehen",
+    "employer wants holiday for rehabilitation",
+    "medizinische vorsorge urlaubstage",
+    "10 burlg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/burlg/__10.html"
+  },
+  "pay_rise_counts_in_holiday_pay": {
+   "area": "work",
+   "law": "§ 11 Abs. 1 Satz 2, 3 BUrlG",
+   "title": "Holiday pay includes a lasting pay rise and ignores dips from short-time work or excused absence",
+   "summary": "Lasting pay increases that take effect during the 13-week reference period or during the holiday are used for holiday pay. Reductions in that period from short-time work, lost shifts or absence without your fault are disregarded.",
+   "keywords": [
+    "pay rise before holiday urlaubsentgelt",
+    "gehaltserhöhung urlaubsgeld berechnung",
+    "kurzarbeit urlaubsentgelt",
+    "wage increase during vacation pay",
+    "unverschuldete fehlzeit urlaubsentgelt",
+    "11 abs 1 satz 2 burlg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/burlg/__11.html"
+  },
+  "parental_leave_end_or_extend_needs_employer_consent": {
+   "area": "work",
+   "law": "§ 16 Abs. 3 Satz 1 BEEG",
+   "title": "Changing registered parental leave: ending it early or extending it usually needs your employer's consent",
+   "summary": "Once you have registered parental leave, you can generally only end it early or extend it within the legal limits if your employer agrees. The law makes exceptions for certain cases, for example special hardship, a new maternity protection period, or a planned switch between parents that cannot happen for an important reason.",
+   "keywords": [
+    "elternzeit vorzeitig beenden zustimmung",
+    "extend my parental leave",
+    "elternzeit verlängern arbeitgeber",
+    "shorten parental leave already registered",
+    "return early from elternzeit",
+    "16 abs 3 satz 1 beeg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/beeg/__16.html"
+  },
+  "parental_leave_early_end_hardship_refusal_four_weeks": {
+   "area": "work",
+   "law": "§ 16 Abs. 3 Satz 2 BEEG",
+   "title": "Serious hardship or another child: your boss can block an early end of parental leave only within 4 weeks",
+   "summary": "If you want to end parental leave early because of another child's birth or special hardship (such as serious illness, severe disability or death of a parent or child, or a seriously threatened livelihood after the leave began), the employer can refuse only for urgent operational reasons, in writing and within four weeks.",
+   "keywords": [
+    "elternzeit härtefall vorzeitig beenden",
+    "hardship end parental leave",
+    "elternzeit existenz gefährdet",
+    "dringende betriebliche gründe elternzeit ablehnen",
+    "employer refuses early return from parental leave",
+    "16 abs 3 satz 2 beeg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/beeg/__16.html"
+  },
+  "employer_must_make_working_time_act_accessible": {
+   "area": "work",
+   "law": "§ 16 Abs. 1 ArbZG",
+   "title": "Your employer must let staff read the Working Time Act and the collective or works agreements on hours",
+   "summary": "Employers must make available to employees the Working Time Act, the ordinances under it that apply to the business, and the relevant collective, works or service agreements on working time. This can be done through the usual IT systems or by displaying or laying them out at a suitable place in the business.",
+   "keywords": [
+    "arbeitszeitgesetz aushang pflicht",
+    "where can i read the working time rules at work",
+    "aushangpflicht arbeitszeit betrieb",
+    "employer must display working time act",
+    "betriebsvereinbarung arbeitszeit einsehen",
+    "16 abs 1 arbzg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/arbzg/__16.html"
+  },
+  "spouse_permit_independent_after_three_years_marriage": {
+   "area": "international",
+   "law": "§ 31 Abs. 1 AufenthG",
+   "title": "Separated after 3 years of married life in Germany: your spouse permit is extended for a year in its own right",
+   "summary": "If the marital household ends, the spouse's permit is extended by one year as an independent right if the household lawfully existed in Germany for at least three years, or the sponsoring spouse died while it existed in Germany. The sponsor must have held a qualifying residence status until then, and exceptions apply if the sponsor's permit could not be extended.",
+   "keywords": [
+    "eigenständiges aufenthaltsrecht ehegatte trennung",
+    "separating after living together over three years keep spouse residence permit",
+    "divorce spouse residence permit three years",
+    "ehegattennachzug trennung 3 jahre",
+    "31 abs 1 aufenthg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/aufenthg_2004/__31.html"
+  },
+  "spouse_permit_hardship_domestic_violence_before_three_years": {
+   "area": "international",
+   "law": "§ 31 Abs. 2 AufenthG",
+   "title": "Domestic violence or other special hardship: a spouse permit can continue even before 3 years",
+   "summary": "The minimum period of married life must be waived where this is necessary to avoid a special hardship, unless extending the permit is excluded for you. Hardship includes a serious threat to your legitimate interests if you had to leave, or it being unreasonable for you to stay in the marriage, which is presumed especially for victims of domestic violence. The welfare of a child living in the household counts too. To prevent abuse, the extension may be refused if you depend on SGB II or SGB XII benefits for reasons you are responsible for.",
+   "keywords": [
+    "häusliche gewalt aufenthaltserlaubnis ehegatte härtefall",
+    "domestic violence spouse visa leave husband",
+    "special hardship spouse residence permit",
+    "härtefall trennung vor drei jahren",
+    "31 abs 2 aufenthg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/aufenthg_2004/__31.html"
+  },
+  "widowed_spouse_keeps_residence_permit_one_year": {
+   "area": "international",
+   "law": "§ 31 Abs. 1 Satz 1 Nr. 2 AufenthG",
+   "title": "Your spouse died: your family-reunification permit can be extended for a year, however long you were married here",
+   "summary": "If the sponsoring spouse dies while the marital household existed in Germany, the surviving spouse's permit is extended by one year as an independent right. The three-year minimum does not apply. The deceased must have held a residence permit, settlement permit or EU long-term residence permit until then (unless they could not apply for the extension in time through no fault of their own), and the right does not apply where the sponsor's permit was barred by law or by a condition from being extended.",
+   "keywords": [
+    "ehegatte verstorben aufenthaltserlaubnis",
+    "spouse died residence permit germany",
+    "widow visa germany family reunion",
+    "tod des ehepartners aufenthalt",
+    "31 abs 1 nr 2 aufenthg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/aufenthg_2004/__31.html"
+  },
+  "spouse_join_requires_both_18_and_basic_german": {
+   "area": "international",
+   "law": "§ 30 Abs. 1 AufenthG",
+   "title": "Spouse joining a non-German: both must normally be 18 and the joining spouse needs basic German",
+   "summary": "For a spouse to join a foreigner in Germany, both partners must normally be at least 18 and the joining spouse must be able to communicate in German at a basic level, in addition to the sponsor holding a qualifying residence title. There are several exceptions to the German requirement.",
+   "keywords": [
+    "ehegattennachzug mindestalter 18",
+    "a1 german spouse visa requirement",
+    "husband wife join me age and german",
+    "nachzug ehepartner deutschkenntnisse",
+    "30 abs 1 aufenthg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/aufenthg_2004/__30.html"
+  },
+  "spouse_german_not_needed_blue_card_or_visa_free_nationality": {
+   "area": "international",
+   "law": "§ 30 Abs. 1 Satz 3 AufenthG",
+   "title": "No German needed for a spouse if the sponsor has a Blue Card or may enter visa-free, among other exceptions",
+   "summary": "The basic-German requirement for joining spouses does not apply, for instance, if the sponsor holds an EU Blue Card or certain skilled-worker, research or self-employment permits, if the sponsor's nationality allows visa-free long stays, if illness or disability prevents learning, or if learning German before arriving is impossible or unreasonable.",
+   "keywords": [
+    "spouse visa without german a1 blue card",
+    "ehegattennachzug ohne deutschkenntnisse",
+    "german requirement exemption spouse",
+    "sprachnachweis ausnahme ehegatten",
+    "30 abs 1 satz 3 aufenthg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/aufenthg_2004/__30.html"
+  },
+  "family_reunion_to_foreigner_needs_sufficient_housing": {
+   "area": "international",
+   "law": "§ 29 Abs. 1 AufenthG",
+   "title": "Bringing family to Germany: you generally need a residence title and enough living space",
+   "summary": "Family reunification with a foreigner normally requires that the person already here holds a qualifying residence title and that sufficient living space is available. The housing condition is waived for the spouse and minor unmarried children of holders of an EU Blue Card, ICT card and several skilled-worker, research and self-employment permits.",
+   "keywords": [
+    "ausreichender wohnraum familiennachzug",
+    "small student room bring family certain flat",
+    "enough living space to bring family",
+    "familienzusammenführung wohnung",
+    "29 abs 1 aufenthg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/aufenthg_2004/__29.html"
+  },
+  "refugee_family_reunion_three_month_deadline": {
+   "area": "international",
+   "law": "§ 29 Abs. 2 AufenthG",
+   "title": "Recognised refugee: apply within 3 months for family reunion without income and housing requirements (conditions apply)",
+   "summary": "For the spouse and minor unmarried child of a recognised refugee or person entitled to asylum, the income and housing requirements must be waived if the application is made within three months of final recognition and family life is not possible in a non-EU state with which the family has a special tie. A timely application by the person already in Germany also meets the deadline. This does not cover family reunion with people who have subsidiary protection, which follows § 36a and is suspended until 23 July 2027.",
+   "keywords": [
+    "familiennachzug flüchtling drei monate frist",
+    "refugee family reunion 3 month deadline",
+    "subsidiary protection bring family",
+    "anerkannter flüchtling ehegatte kinder nachholen",
+    "29 abs 2 aufenthg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/aufenthg_2004/__29.html"
+  },
+  "family_reunion_refused_for_sham_or_forced_marriage": {
+   "area": "international",
+   "law": "§ 27 Abs. 1a AufenthG",
+   "title": "No family visa for a sham marriage or where there are signs of forced marriage",
+   "summary": "Family reunification is not allowed if it is established that the marriage or family relationship was created only to enable someone to come or stay, or if concrete indications suggest a spouse was forced into the marriage.",
+   "keywords": [
+    "scheinehe familiennachzug",
+    "sham marriage visa germany",
+    "forced marriage spouse visa",
+    "zwangsehe ehegattennachzug",
+    "27 abs 1a aufenthg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/aufenthg_2004/__27.html"
+  },
+  "family_permit_cannot_outlast_sponsor_permit": {
+   "area": "international",
+   "law": "§ 27 Abs. 4 AufenthG",
+   "title": "A family-reunification permit cannot run longer than the sponsor's own permit",
+   "summary": "A permit for joining family may be issued at most for the validity of the sponsor's residence permit. For sponsors with certain permits such as the EU Blue Card or a researcher permit it must be issued for that full period; otherwise the first permit is issued for at least one year.",
+   "keywords": [
+    "gültigkeit aufenthaltserlaubnis familiennachzug",
+    "how long is dependent visa valid",
+    "family permit expiry sponsor",
+    "befristung ehegattennachzug",
+    "27 abs 4 aufenthg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/aufenthg_2004/__27.html"
+  },
+  "children_under_16_join_parents_with_permit": {
+   "area": "international",
+   "law": "§ 32 Abs. 1 AufenthG",
+   "title": "An unmarried minor child may join if both parents, or the sole custodial parent, hold a qualifying permit",
+   "summary": "An unmarried minor child of a foreigner is to be granted a residence permit if both parents, or the parent with sole custody, hold one of the listed titles, such as a permit for work or family reasons, an EU Blue Card or a settlement permit. Extra conditions apply to children over 16 who do not move together with their parents. General requirements, such as secured living costs and usually sufficient living space, still apply, with exceptions.",
+   "keywords": [
+    "kindernachzug aufenthaltserlaubnis",
+    "bring my child to germany visa",
+    "child reunification parents permit",
+    "daughter live with me and other parent residence permit",
+    "32 abs 1 aufenthg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/aufenthg_2004/__32.html"
+  },
+  "child_over_16_joining_later_needs_german_or_integration_prognosis": {
+   "area": "international",
+   "law": "§ 32 Abs. 2 AufenthG",
+   "title": "A child aged 16 or older moving separately from the parents may need a command of German or a good integration outlook",
+   "summary": "If a child who has already turned 16 does not move to Germany together with the parents or sole custodial parent, the permit generally requires that the child has a command of the German language or that it appears assured, based on their education and living situation so far, that they can integrate. This does not apply to children of certain groups, such as recognised refugees or EU Blue Card holders.",
+   "keywords": [
+    "kindernachzug über 16 jahre deutschkenntnisse",
+    "child over 16 join parents germany",
+    "son is 17 move later need to know german visa",
+    "nachzug jugendliche sprache",
+    "32 abs 2 aufenthg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/aufenthg_2004/__32.html"
+  },
+  "residence_permit_general_conditions_livelihood_identity_passport": {
+   "area": "international",
+   "law": "§ 5 Abs. 1 AufenthG",
+   "title": "Any German residence permit usually needs secured living costs, proven identity, a passport and no grounds for expulsion",
+   "summary": "As a rule, a residence permit requires that your livelihood is secured, your identity and nationality are established, there is no expulsion interest and you meet the passport obligation. Where you have no legal claim to the permit, your stay must also not harm German interests. Some permits have exceptions.",
+   "keywords": [
+    "lebensunterhalt gesichert aufenthaltstitel",
+    "general requirements residence permit germany",
+    "passport needed for residence permit",
+    "allgemeine erteilungsvoraussetzungen",
+    "5 abs 1 aufenthg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/aufenthg_2004/__5.html"
+  },
+  "entered_on_wrong_visa_permit_normally_refused": {
+   "area": "international",
+   "law": "§ 5 Abs. 2 AufenthG",
+   "title": "Entered on the wrong visa: you normally cannot switch to a long-term permit from inside Germany",
+   "summary": "A residence permit normally requires that you entered with the required visa and already gave the relevant information in the visa application. The authority can waive this if you have a legal claim to the permit or if repeating the visa procedure from abroad would be unreasonable in your special circumstances. Some nationalities are exempt under other rules.",
+   "keywords": [
+    "visumverfahren nachholen",
+    "tourist visa change to student permit in germany",
+    "came on schengen visa apply residence permit",
+    "mit falschem visum eingereist",
+    "5 abs 2 aufenthg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/aufenthg_2004/__5.html"
+  },
+  "schengen_visa_90_days_in_180": {
+   "area": "international",
+   "law": "§ 6 Abs. 1 und 3 AufenthG",
+   "title": "A Schengen visa covers at most 90 days in any 180: longer stays normally need a national visa before entry",
+   "summary": "A Schengen visa allows transit or stays of up to 90 days within any 180-day period. For longer stays you need a German national visa issued before you travel to Germany, unless your nationality is exempt from the visa requirement for long stays.",
+   "keywords": [
+    "schengen visum 90 tage in 180",
+    "schengen visa how long can i stay",
+    "national visa d type before travel",
+    "nationales visum längerer aufenthalt",
+    "6 abs 3 aufenthg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/aufenthg_2004/__6.html"
+  },
+  "schengen_visa_extension_limits": {
+   "area": "international",
+   "law": "§ 6 Abs. 2 AufenthG",
+   "title": "Schengen visa extension: up to 90 days total, and beyond that only as a national visa in special cases",
+   "summary": "A Schengen visa can be extended under the EU Visa Code up to a total stay of 90 days within 180 days. For a further 90 days in that period it can only be extended as a national visa, on the Visa Code's extension grounds, to protect German political interests or for international-law reasons.",
+   "keywords": [
+    "schengen visum verlängern",
+    "extend schengen visa in germany",
+    "visitor visa extension 90 days",
+    "visumverlängerung besuchsvisum",
+    "6 abs 2 aufenthg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/aufenthg_2004/__6.html"
+  },
+  "schengen_visa_does_not_allow_work": {
+   "area": "international",
+   "law": "§ 6 Abs. 2a AufenthG",
+   "title": "You may not work on a Schengen visa unless it was issued for that purpose",
+   "summary": "Schengen visas do not entitle you to take up gainful employment, unless the visa was issued for the purpose of work.",
+   "keywords": [
+    "schengen visum arbeiten verboten",
+    "can i work on a tourist visa germany",
+    "visitor visa job",
+    "arbeiten mit besuchsvisum",
+    "6 abs 2a aufenthg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/aufenthg_2004/__6.html"
+  },
+  "visa_free_entry_long_stay_us_uk_japan_etc": {
+   "area": "international",
+   "law": "§ 41 Abs. 1 AufenthV",
+   "title": "US, UK, Canadian, Australian, Japanese and some other nationals can enter visa-free and get the permit in Germany",
+   "summary": "Nationals of Australia, Israel, Japan, Canada, South Korea, New Zealand, the United Kingdom and the USA may come without a visa even for longer stays and apply for any required residence permit after arriving.",
+   "keywords": [
+    "visumfrei nach deutschland aufenthaltstitel im inland",
+    "american student no visa needed germany",
+    "uk citizen apply residence permit after arrival",
+    "australian japanese canadian visa free long stay",
+    "41 abs 1 aufenthv"
+   ],
+   "source": "https://www.gesetze-im-internet.de/aufenthv/__41.html"
+  },
+  "visa_free_long_stay_brazil_andorra_no_work": {
+   "area": "international",
+   "law": "§ 41 Abs. 2 AufenthV",
+   "title": "Brazilians and a few other nationals can enter visa-free for longer stays only if they will not work",
+   "summary": "Nationals of Andorra, Brazil, El Salvador, Honduras, Monaco and San Marino may also come without a visa for longer stays and apply in Germany, but only if they do not intend to take up gainful employment, apart from limited exempt activities.",
+   "keywords": [
+    "brazilian visa free study germany",
+    "brasilianer ohne visum einreisen",
+    "honduras el salvador residence permit after arrival",
+    "visa free only without work",
+    "41 abs 2 aufenthv"
+   ],
+   "source": "https://www.gesetze-im-internet.de/aufenthv/__41.html"
+  },
+  "visa_free_entrant_apply_permit_within_90_days": {
+   "area": "international",
+   "law": "§ 41 Abs. 3 AufenthV",
+   "title": "Entered visa-free for a long stay: apply for your residence permit within 90 days",
+   "summary": "If you came without a visa under the privileges for certain nationalities, you must apply for the required residence permit within 90 days of arriving. The deadline ends earlier if you are expelled or your stay is time-limited by the authority.",
+   "keywords": [
+    "aufenthaltserlaubnis 90 tage frist beantragen",
+    "90 day deadline residence permit visa free",
+    "arrived without visa how many days to apply residence permit",
+    "frist antrag bei visumfreier einreise",
+    "41 abs 3 aufenthv"
+   ],
+   "source": "https://www.gesetze-im-internet.de/aufenthv/__41.html"
+  },
+  "visa_free_short_stay_extension_90_days_exceptional": {
+   "area": "international",
+   "law": "§ 40 AufenthV",
+   "title": "Visa-free visitors can get at most 90 extra days, only in exceptional cases and without working",
+   "summary": "Nationals who may visit the Schengen area visa-free can, after arrival, be granted a permit for a further stay of at most 90 days following their short stay, only in an exceptional case under the Schengen Implementing Convention and without gainful employment apart from limited exempt activities.",
+   "keywords": [
+    "visumfreien aufenthalt verlängern",
+    "stay longer than 90 days tourist no visa",
+    "extend visa free visit germany",
+    "kurzaufenthalt verlängerung ausnahmefall",
+    "40 aufenthv"
+   ],
+   "source": "https://www.gesetze-im-internet.de/aufenthv/__40.html"
+  },
+  "apply_permit_in_germany_with_national_visa": {
+   "area": "international",
+   "law": "§ 39 Nr. 1 AufenthV",
+   "title": "With a national (D) visa or a residence permit you can apply for your next permit inside Germany",
+   "summary": "A foreigner who holds a national visa or a residence permit can apply in Germany to get or extend a residence permit, without going through a new visa procedure abroad. The requirements of the permit applied for must still be met; this is not a guarantee of approval.",
+   "keywords": [
+    "mit nationalem visum aufenthaltserlaubnis im inland",
+    "d visa expires get residence permit here or go back home country",
+    "change permit without leaving germany",
+    "zweckwechsel im bundesgebiet antrag",
+    "39 nr 1 aufenthv"
+   ],
+   "source": "https://www.gesetze-im-internet.de/aufenthv/__39.html"
+  },
+  "marriage_or_birth_while_tolerated_permit_application_in_germany": {
+   "area": "international",
+   "law": "§ 39 Nr. 5 AufenthV",
+   "title": "On a Duldung and married or had a child here: you may be able to apply for a permit without leaving",
+   "summary": "If your deportation is suspended (Duldung) and you acquired a claim to a residence permit through a marriage, registered partnership or birth of a child during your stay in Germany, you can apply for that permit in Germany.",
+   "keywords": [
+    "duldung heirat aufenthaltserlaubnis",
+    "tolerated stay marriage residence permit",
+    "child born in germany duldung permit",
+    "geburt eines kindes aufenthaltstitel duldung",
+    "39 nr 5 aufenthv"
+   ],
+   "source": "https://www.gesetze-im-internet.de/aufenthv/__39.html"
+  },
+  "foreign_spouse_child_parent_of_german_permit_entitlement": {
+   "area": "international",
+   "law": "§ 28 Abs. 1 AufenthG",
+   "title": "Spouse, minor child or custodial parent of a German living in Germany: normally a right to a residence permit",
+   "summary": "If the German lives in Germany, a permit must be issued to their foreign minor unmarried child and to the foreign parent with custody of a German minor, even without secured income. For the foreign spouse of a German it should normally be issued regardless of income; age and basic-German requirements apply, with exceptions.",
+   "keywords": [
+    "married to a german residence permit",
+    "ehegatte eines deutschen aufenthaltserlaubnis",
+    "spouse of german citizen visa",
+    "familiennachzug zu deutschen",
+    "28 abs 1 aufenthg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/aufenthg_2004/__28.html"
+  },
+  "parent_without_custody_of_german_child_permit_possible": {
+   "area": "international",
+   "law": "§ 28 Abs. 1 Satz 4 AufenthG",
+   "title": "Parent without custody of a German child: a permit is possible if you already live as a family here",
+   "summary": "A residence permit may be granted to the non-custodial foreign parent of a minor unmarried German if family life with the child is already being lived in Germany. This is at the authority's discretion, and secured income can be waived.",
+   "keywords": [
+    "father without custody german child visa",
+    "nicht sorgeberechtigter elternteil deutsches kind",
+    "non custodial parent residence permit",
+    "umgang deutsches kind aufenthalt",
+    "28 abs 1 satz 4 aufenthg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/aufenthg_2004/__28.html"
+  },
+  "settlement_permit_after_three_years_family_of_german": {
+   "area": "international",
+   "law": "§ 28 Abs. 2 AufenthG",
+   "title": "Family member of a German: permanent settlement permit normally after 3 years",
+   "summary": "A settlement permit should normally be issued if you have held the permit as a family member of a German for three years, the family life continues in Germany, there is no expulsion interest and you have sufficient German.",
+   "keywords": [
+    "niederlassungserlaubnis ehegatte deutscher 3 jahre",
+    "permanent residency married to german",
+    "settlement permit after three years marriage to german",
+    "unbefristeter aufenthalt deutscher partner",
+    "28 abs 2 aufenthg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/aufenthg_2004/__28.html"
+  },
+  "parent_of_german_child_permit_continues_after_child_turns_18": {
+   "area": "international",
+   "law": "§ 28 Abs. 3 AufenthG",
+   "title": "Your German child turns 18: your permit is extended while they live with you and are still in education",
+   "summary": "A permit held by a parent for custody of a minor German must be extended after the child comes of age as long as the child lives in a family community with the parent and is in training leading to a recognised school, vocational or university qualification.",
+   "keywords": [
+    "german daughter turning 18 starting university living with me parent permit",
+    "kind wird volljährig aufenthaltserlaubnis elternteil",
+    "parent permit after child adulthood",
+    "deutsches kind studium elternteil aufenthalt",
+    "28 abs 3 aufenthg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/aufenthg_2004/__28.html"
+  },
+  "blue_card_holder_and_family_may_stay_abroad_twelve_months": {
+   "area": "international",
+   "law": "§ 51 Abs. 10 AufenthG",
+   "title": "EU Blue Card holders and their family can be abroad up to 12 months without losing the permit",
+   "summary": "Instead of the normal six months, the period after which a permit lapses after you left and did not return is twelve months for an EU Blue Card and for family permits issued to a Blue Card holder's relatives. This does not protect you if you leave for a reason that is not temporary by nature (for example moving away for good): the permit then lapses on departure.",
+   "keywords": [
+    "blue card leave germany 12 months",
+    "blaue karte ausland zwölf monate",
+    "how long outside germany blue card",
+    "blue card family absence",
+    "51 abs 10 aufenthg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/aufenthg_2004/__51.html"
+  },
+  "student_permit_not_lost_during_eu_mobility_abroad": {
+   "area": "international",
+   "law": "§ 51 Abs. 1a AufenthG",
+   "title": "Semester in another EU state under EU student mobility: your German study permit does not lapse",
+   "summary": "A study permit under § 16b does not expire for leaving Germany if you use the option under EU Directive 2016/801 to study part of the time in another EU member state. The same applies to researcher permits.",
+   "keywords": [
+    "erasmus semester german residence permit expire",
+    "auslandssemester eu aufenthaltstitel erlischt nicht",
+    "exchange semester abroad student permit more than six months",
+    "eu directive mobility study permit",
+    "51 abs 1a aufenthg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/aufenthg_2004/__51.html"
+  },
+  "settlement_permit_keeps_after_15_years_or_german_spouse": {
+   "area": "international",
+   "law": "§ 51 Abs. 2 AufenthG",
+   "title": "A settlement permit can survive long absences if you have 15 years here or live in marriage with a German",
+   "summary": "A settlement permit does not lapse through leaving the country if you have lawfully lived in Germany for at least 15 years and your livelihood is secured, or if you live in marital community with a German, provided there is no serious expulsion interest. You can apply for a certificate confirming that the permit remains in force.",
+   "keywords": [
+    "niederlassungserlaubnis erlischt nicht 15 jahre",
+    "settlement permit live abroad long time",
+    "permanent residency lost after moving abroad",
+    "unbefristete aufenthaltserlaubnis ausland",
+    "51 abs 2 aufenthg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/aufenthg_2004/__51.html"
+  },
+  "forced_marriage_abroad_right_to_return_permit_does_not_lapse": {
+   "area": "international",
+   "law": "§ 51 Abs. 4 Satz 2 AufenthG",
+   "title": "Forced into marriage abroad and kept from returning: your permit can survive if you grew up or went to school here long enough",
+   "summary": "Your residence title does not lapse if, before leaving, you had lived lawfully in Germany for 8 years and attended school here for 6 years, you were unlawfully forced into marriage by violence or threat of serious harm and kept from returning, and you come back within three months after the coercion ends and no later than ten years after leaving.",
+   "keywords": [
+    "zwangsheirat rückkehr aufenthaltstitel",
+    "forced marriage abroad return to germany",
+    "prevented from returning forced to marry",
+    "zwangsverheiratung wiederkehr frist",
+    "51 abs 4 aufenthg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/aufenthg_2004/__51.html"
+  },
+  "permit_after_arrival_must_be_applied_in_time_child_born_six_months": {
+   "area": "international",
+   "law": "§ 81 Abs. 2 AufenthG",
+   "title": "Baby born in Germany without a permit of their own: apply within 6 months of birth",
+   "summary": "A residence permit that may be obtained after arrival must be applied for immediately or within the period set by regulation. For a child born in Germany who does not receive a permit automatically, the application must be made within six months of birth.",
+   "keywords": [
+    "baby born in germany residence permit deadline",
+    "kind in deutschland geboren aufenthaltstitel 6 monate",
+    "newborn visa foreign parents",
+    "antrag für neugeborenes ausländerbehörde",
+    "81 abs 2 aufenthg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/aufenthg_2004/__81.html"
+  },
+  "first_permit_application_counts_as_lawful_stay_fiktion": {
+   "area": "international",
+   "law": "§ 81 Abs. 3 und 5 AufenthG",
+   "title": "First permit applied for while lawfully here: you may stay until the decision and get a Fiktionsbescheinigung",
+   "summary": "If you are lawfully in Germany without a residence title and apply for one, your stay is deemed permitted until the authority decides. If the application is late, deportation is only deemed suspended. You are to receive a certificate (Fiktionsbescheinigung) of this effect.",
+   "keywords": [
+    "erlaubnisfiktion ersterteilung visumfrei",
+    "fiktionsbescheinigung first application",
+    "applied for my first residence permit am i still legal",
+    "appointment is after my 90 days",
+    "antrag gestellt aufenthalt gilt als erlaubt",
+    "81 abs 3 aufenthg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/aufenthg_2004/__81.html"
+  },
+  "late_extension_application_authority_may_order_continuation": {
+   "area": "international",
+   "law": "§ 81 Abs. 4 Satz 3 AufenthG",
+   "title": "Applied for the extension after your permit expired: the office can let the old one continue to avoid hardship",
+   "summary": "If the application to extend or change a permit is made late, the foreigners authority may order that the previous permit continues to apply in order to avoid unfair hardship. There is no automatic continuation.",
+   "keywords": [
+    "applied too late residence permit expired",
+    "verlängerung verspätet beantragt härte",
+    "forgot to extend visa germany",
+    "aufenthaltstitel abgelaufen antrag zu spät",
+    "81 abs 4 satz 3 aufenthg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/aufenthg_2004/__81.html"
+  },
+  "new_employment_allowed_while_fiktion_certificate_issued": {
+   "area": "international",
+   "law": "§ 81 Abs. 5a AufenthG",
+   "title": "Waiting for your new permit card: the job in it may start once the authority has ordered the card",
+   "summary": "Where you are covered by § 81(3) or (4), the employment described in your future residence permit (for education or employment purposes) counts as allowed from when the authority has initiated production of the permit document until that document is handed out. Merely having applied, or holding a Fiktionsbescheinigung, is not enough for this. The permission must be entered in the Fiktionsbescheinigung.",
+   "keywords": [
+    "start new job fiktionsbescheinigung",
+    "arbeiten mit fiktionsbescheinigung neuer job",
+    "change from student to work permit start working",
+    "while waiting for work permit can i work",
+    "81 abs 5a aufenthg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/aufenthg_2004/__81.html"
+  },
+  "temporary_purpose_permit_extension_excluded": {
+   "area": "international",
+   "law": "§ 8 Abs. 2 AufenthG",
+   "title": "If your permit was marked as non-extendable because the stay is temporary, it is normally not extended",
+   "summary": "A residence permit generally cannot be extended if, when it was granted or last extended, the authority ruled out extension on the ground that the purpose of stay is only temporary.",
+   "keywords": [
+    "verlängerung ausgeschlossen nebenbestimmung",
+    "permit says extension not possible",
+    "nicht verlängerbarer aufenthaltstitel",
+    "temporary stay residence permit cannot be extended",
+    "8 abs 2 aufenthg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/aufenthg_2004/__8.html"
+  },
+  "integration_course_violations_can_block_permit_extension": {
+   "area": "international",
+   "law": "§ 8 Abs. 3 AufenthG",
+   "title": "Obliged to attend an integration course? Skipping it can cost you your permit extension",
+   "summary": "Before extending a permit the authority checks whether you properly attended a required integration course, and any breach is taken into account. Repeated and gross violations should lead to refusal where you have no legal claim to the permit; where your claim rests only on the Residence Act, extension may be refused unless you prove you have integrated in another way. Until you pass the course or otherwise prove integration, each extension should be for at most one year. These rules do not apply to permits under § 25(1) to (3).",
+   "keywords": [
+    "integrationskurs nicht besucht verlängerung",
+    "skipping integration course visa renewal",
+    "mandatory integration course permit one year",
+    "verpflichtung integrationskurs folgen",
+    "8 abs 3 aufenthg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/aufenthg_2004/__8.html"
+  },
+  "subsidiary_protection_family_reunion_suspended_until_july_2027": {
+   "area": "international",
+   "law": "§ 104 Abs. 14 AufenthG",
+   "title": "Subsidiary protection: family reunion under § 36a is suspended until 23 July 2027",
+   "summary": "For people whose residence permit is based on subsidiary protection, family reunification under § 36a is not granted up to and including 23 July 2027. The separate humanitarian admission routes under §§ 22 and 23 remain unaffected.",
+   "keywords": [
+    "subsidiärer schutz familiennachzug ausgesetzt",
+    "subsidiary protection family reunification suspended",
+    "subsidiary protection can my wife join me",
+    "subsidiär schutzberechtigte nachzug 2027",
+    "104 abs 14 aufenthg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/aufenthg_2004/__104.html"
+  },
+  "child_permit_extended_while_living_with_custodial_parent": {
+   "area": "international",
+   "law": "§ 34 Abs. 1 AufenthG",
+   "title": "A child's permit is extended while they live with a parent who has custody and a residence title, even without income",
+   "summary": "A residence permit granted to a child must be extended, even without secured income or sufficient housing, as long as a parent with custody holds a residence permit, settlement permit or EU long-term permit and the child lives with that parent as a family, or the child would have a right to return.",
+   "keywords": [
+    "kind aufenthaltstitel verlängerung",
+    "child residence permit renewal parents no income",
+    "dependent child permit extension",
+    "kinder aufenthaltsrecht elternteil",
+    "34 abs 1 aufenthg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/aufenthg_2004/__34.html"
+  },
+  "child_permit_becomes_independent_at_18": {
+   "area": "international",
+   "law": "§ 34 Abs. 2 AufenthG",
+   "title": "At 18, a permit you got as a child becomes your own right, no longer tied to your parents",
+   "summary": "When a child reaches the age of majority, the residence permit granted to them becomes an independent right of residence that no longer depends on family reunification. It can still expire: until you meet the requirements for a settlement or EU long-term permit, extending it is at the authority's discretion.",
+   "keywords": [
+    "aufenthaltstitel volljährig eigenständig",
+    "turned 18 dependent visa independent",
+    "family visa as child now adult",
+    "eigenständiges aufenthaltsrecht kind 18",
+    "34 abs 2 aufenthg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/aufenthg_2004/__34.html"
+  },
+  "right_to_return_for_those_who_grew_up_in_germany": {
+   "area": "international",
+   "law": "§ 37 Abs. 1 AufenthG",
+   "title": "Grew up in Germany and left? You may have a right to return between age 15 and 21",
+   "summary": "Someone who lived lawfully in Germany as a minor is to get a residence permit if they stayed 8 years and attended school for 6 years before leaving, their livelihood is secured by work or a 5-year third-party maintenance undertaking, and they apply after turning 15, before 21 and within 5 years of leaving. Hardship exceptions exist.",
+   "keywords": [
+    "recht auf wiederkehr",
+    "right to return grew up in germany",
+    "went to school in germany moved back abroad",
+    "wiederkehr jugendliche aufenthaltstitel",
+    "37 abs 1 aufenthg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/aufenthg_2004/__37.html"
+  },
+  "right_to_return_school_requirement_waived_with_german_diploma": {
+   "area": "international",
+   "law": "§ 37 Abs. 2 AufenthG",
+   "title": "Right to return: a German school-leaving certificate or special hardship can replace some requirements",
+   "summary": "To avoid special hardship, the residence-duration and school-attendance requirements and the age and time limits for applying under the right to return can be waived. If you earned a recognised school-leaving qualification in Germany, both the 8 years of residence and the 6 years of school attendance can be waived.",
+   "keywords": [
+    "wiederkehr härtefall schulabschluss",
+    "return to germany with german school certificate",
+    "missed age limit right to return",
+    "abschluss in deutschland erworben wiederkehr",
+    "37 abs 2 aufenthg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/aufenthg_2004/__37.html"
+  },
+  "former_german_residence_title_six_months_application": {
+   "area": "international",
+   "law": "§ 38 Abs. 1 AufenthG",
+   "title": "Lost German citizenship while living here? Apply for a residence title within six months",
+   "summary": "A former German gets a settlement permit after five years of habitual residence as a German, or a residence permit after at least one year of residence, when citizenship was lost. The application must be made within six months of learning of the loss, and work is permitted during that time.",
+   "keywords": [
+    "verlust deutsche staatsangehörigkeit aufenthaltstitel",
+    "lost my german nationality",
+    "former german six months apply",
+    "ehemalige deutsche niederlassungserlaubnis",
+    "38 abs 1 aufenthg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/aufenthg_2004/__38.html"
+  },
+  "eu_long_term_resident_from_other_state_permit_over_90_days": {
+   "area": "international",
+   "law": "§ 38a Abs. 1 und 3 AufenthG",
+   "title": "EU long-term resident from another member state: you can claim a German permit, also for study, if the general conditions are met",
+   "summary": "A foreigner holding EU long-term resident status in another member state is to be issued a residence permit if they want to stay in Germany for more than 90 days; general requirements such as secured living costs still apply. If it is for study or training, the rules for study and training permits apply accordingly. Otherwise, employment generally needs the Federal Employment Agency's consent. Posted workers, other cross-border service providers, seasonal workers and frontier workers are excluded.",
+   "keywords": [
+    "daueraufenthalt eu anderer mitgliedstaat",
+    "long term resident of italy move to germany",
+    "eu long term residence permit from another country",
+    "aufenthaltserlaubnis langfristig aufenthaltsberechtigte",
+    "38a aufenthg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/aufenthg_2004/__38a.html"
+  },
+  "work_without_ba_approval_after_two_years_job_or_three_years_residence": {
+   "area": "international",
+   "law": "§ 9 Abs. 1 BeschV",
+   "title": "After 2 years of insured work or 3 years in Germany, a permit holder needs no job approval",
+   "summary": "A holder of a residence permit needs no Federal Employment Agency approval for employment after two years of lawful employment subject to social insurance, or after three years of uninterrupted lawful, tolerated or asylum-permitted residence in Germany. Not counted towards the two years: employment that was time-limited under the Residence Act or the Employment Ordinance, employment before you left Germany and gave up your residence here, and employment exempt from approval under an intergovernmental agreement.",
+   "keywords": [
+    "ohne zustimmung bundesagentur drei jahre",
+    "worked two years in germany on a residence permit",
+    "change job freely after three years in germany",
+    "vorbeschäftigungszeiten arbeitserlaubnis",
+    "9 abs 1 beschv"
+   ],
+   "source": "https://www.gesetze-im-internet.de/beschv_2013/__9.html"
+  },
+  "study_years_count_half_for_three_year_residence_rule": {
+   "area": "international",
+   "law": "§ 9 Abs. 3 BeschV",
+   "title": "Time as a student counts only half, at most two years, towards the 3-year no-approval rule",
+   "summary": "For the three-year residence period that removes the need for job approval, stays on a study permit under § 16b count only at half their length and no more than two years are taken into account.",
+   "keywords": [
+    "studienzeit zählt zur hälfte",
+    "do study years count towards three years",
+    "student time counts half beschv",
+    "aufenthalt 16b anrechnung beschäftigung",
+    "9 abs 3 beschv"
+   ],
+   "source": "https://www.gesetze-im-internet.de/beschv_2013/__9.html"
+  },
+  "au_pair_approval_under_27_basic_german_one_year": {
+   "area": "international",
+   "law": "§ 12 BeschV",
+   "title": "Au pair visa: under 27, basic German, up to one year, in a German-speaking host family",
+   "summary": "Approval for au pair work can be given to people under 27 with basic German who work for up to one year in a family where German is the mother tongue. If German is only the family language, the au pair must not come from one of the host parents' home countries.",
+   "keywords": [
+    "au pair visum deutschland voraussetzungen",
+    "au pair age limit germany",
+    "become au pair foreigner visa",
+    "au pair gastfamilie deutsch",
+    "12 beschv"
+   ],
+   "source": "https://www.gesetze-im-internet.de/beschv_2013/__12.html"
+  },
+  "holiday_job_for_foreign_university_students_90_days": {
+   "area": "international",
+   "law": "§ 14 Abs. 2 BeschV",
+   "title": "Students at a foreign university, under 35, can do a holiday job arranged by the Employment Agency for up to 90 days in 12 months",
+   "summary": "No Federal Employment Agency approval is needed for a residence permit for students of foreign universities, until their 35th birthday, who take a holiday job of up to 90 days within twelve months that the Federal Employment Agency arranged.",
+   "keywords": [
+    "ferienbeschäftigung ausländische studierende",
+    "summer job germany foreign university student",
+    "holiday job visa 90 days",
+    "ferienjob bundesagentur vermittelt",
+    "14 abs 2 beschv"
+   ],
+   "source": "https://www.gesetze-im-internet.de/beschv_2013/__14.html"
+  },
+  "mandatory_internship_visa_no_ba_approval": {
+   "area": "international",
+   "law": "§ 15 Nr. 2 BeschV",
+   "title": "An internship that is a required part of your studies needs no Employment Agency approval",
+   "summary": "A residence permit for an internship during school training or studies needs no Federal Employment Agency approval if the internship is a prescribed part of the training or is proven necessary to reach the training goal.",
+   "keywords": [
+    "pflichtpraktikum ausländer ohne zustimmung",
+    "foreign university requires an internship",
+    "compulsory internship approval agentur",
+    "praktikum studium visum",
+    "15 nr 2 beschv"
+   ],
+   "source": "https://www.gesetze-im-internet.de/beschv_2013/__15.html"
+  },
+  "voluntary_internship_foreign_students_after_fourth_semester": {
+   "area": "international",
+   "law": "§ 15 Nr. 6 BeschV",
+   "title": "Foreign-university student after 4th semester: subject-related internship up to 1 year, no formal approval if agreed with the Federal Employment Agency",
+   "summary": "No approval is needed for an internship of up to one year during studies at a foreign university, after the fourth semester, in a field related to the subject, where it has been agreed with the Federal Employment Agency.",
+   "keywords": [
+    "fachbezogenes praktikum ausländische hochschule",
+    "internship after fourth semester from abroad",
+    "foreign student internship one year germany",
+    "praktikum ab dem vierten semester",
+    "15 nr 6 beschv"
+   ],
+   "source": "https://www.gesetze-im-internet.de/beschv_2013/__15.html"
+  },
+  "visa_free_nationals_any_job_with_ba_approval_26": {
+   "area": "international",
+   "law": "§ 26 Abs. 1 BeschV",
+   "title": "US, UK, Japanese, Australian and some other nationals can get approval for any kind of job",
+   "summary": "Nationals of Andorra, Australia, Israel, Japan, Canada, South Korea, Monaco, New Zealand, San Marino, the United Kingdom and the USA may be approved for any employment, subject to a priority check.",
+   "keywords": [
+    "arbeitsvisum ohne fachausbildung usa",
+    "unskilled job work permit american",
+    "any job visa japan canada australia",
+    "vorrangprüfung bestimmte staatsangehörige",
+    "26 abs 1 beschv"
+   ],
+   "source": "https://www.gesetze-im-internet.de/beschv_2013/__26.html"
+  },
+  "western_balkans_work_approval_apply_at_embassy": {
+   "area": "international",
+   "law": "§ 26 Abs. 2 BeschV",
+   "title": "Western Balkans rule: any job is possible, but the first application goes through the German embassy there",
+   "summary": "Nationals of Albania, Bosnia and Herzegovina, Kosovo, Montenegro, North Macedonia and Serbia can be approved for any job with a priority check. A first approval requires applying at the German mission in one of these states, is capped at 50,000 a year, and is excluded after asylum-seeker benefits in the previous 24 months.",
+   "keywords": [
+    "westbalkanregelung arbeit",
+    "western balkan regulation work visa",
+    "serbia albania kosovo job germany",
+    "arbeitsvisum botschaft balkan",
+    "26 abs 2 beschv"
+   ],
+   "source": "https://www.gesetze-im-internet.de/beschv_2013/__26.html"
+  },
+  "tolerated_person_work_permission_after_three_months": {
+   "area": "international",
+   "law": "§ 32 Abs. 1 BeschV",
+   "title": "With a Duldung, permission to work can be approved after three months in Germany",
+   "summary": "People with a toleration (Duldung) can be approved to take up employment once they have been in Germany for three months lawfully, tolerated or with an asylum-procedure permit. Other legal work bans can still apply.",
+   "keywords": [
+    "duldung arbeitserlaubnis wartezeit",
+    "tolerated status work permit",
+    "can i work with duldung",
+    "beschäftigungserlaubnis geduldete",
+    "32 abs 1 beschv"
+   ],
+   "source": "https://www.gesetze-im-internet.de/beschv_2013/__32.html"
+  },
+  "tolerated_person_apprenticeship_and_min_wage_internship_no_approval": {
+   "area": "international",
+   "law": "§ 32 Abs. 2 BeschV",
+   "title": "With a Duldung, vocational training and certain internships need no Employment Agency approval",
+   "summary": "For people with a Duldung or asylum-procedure permit, permission for vocational training in a recognised occupation, certain internships under the minimum wage law, and any employment after four years of uninterrupted stay needs no Federal Employment Agency approval. You still need the foreigners authority's permission, and legal work bans can prevent it.",
+   "keywords": [
+    "duldung ausbildung ohne zustimmung",
+    "asylum seeker apprenticeship permission",
+    "aufenthaltsgestattung praktikum",
+    "gestattung lehrstelle",
+    "32 abs 2 beschv"
+   ],
+   "source": "https://www.gesetze-im-internet.de/beschv_2013/__32.html"
+  },
+  "short_guest_lectures_performances_no_work_approval": {
+   "area": "international",
+   "law": "§ 22 Nr. 1 BeschV",
+   "title": "Visitors living abroad: lectures or performances of special value and sports performances need no job approval (up to 90 days in 12 months)",
+   "summary": "People who keep their residence abroad and give lectures or performances of special scientific or artistic value, or sports performances, in Germany for up to 90 days within twelve months need no Federal Employment Agency approval.",
+   "keywords": [
+    "vortrag darbietung 90 tage ohne zustimmung",
+    "guest lecture foreigner visa germany",
+    "visiting performer 90 days",
+    "künstlerische darbietung ausländer",
+    "22 nr 1 beschv"
+   ],
+   "source": "https://www.gesetze-im-internet.de/beschv_2013/__22.html"
+  },
+  "sick_and_accident_insurance_benefits_tax_free": {
+   "area": "money",
+   "law": "§ 3 Nr. 1 Buchst. a EStG",
+   "title": "Sick pay and accident insurance benefits are tax-free",
+   "summary": "Benefits from health insurance, Pflegeversicherung and statutory accident insurance, for example sickness benefit (Krankengeld), are exempt from income tax. Being tax-free does not mean they are irrelevant for a tax return: some replacement benefits can still raise the tax rate on your other income.",
+   "keywords": [
+    "is krankengeld taxable",
+    "sickness benefit income tax",
+    "krankengeld steuerfrei",
+    "injury benefit taxed",
+    "3 nr 1 estg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/estg/__3.html"
+  },
+  "unemployment_and_buergergeld_benefits_tax_free": {
+   "area": "money",
+   "law": "§ 3 Nr. 2 EStG",
+   "title": "Unemployment benefit, short-time pay and SGB II benefits are not taxed as income",
+   "summary": "Unemployment benefit and short-time work pay under SGB III, insolvency pay in the cases the law names and basic income support under SGB II are tax-free. Comparable benefits from the EU, EEA or Switzerland are covered too. Some of them can still affect the tax rate on your other income.",
+   "keywords": [
+    "is unemployment benefit taxable",
+    "arbeitslosengeld steuerfrei",
+    "kurzarbeitergeld income tax",
+    "buergergeld taxed",
+    "3 nr 2 estg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/estg/__3.html"
+  },
+  "employer_job_ticket_tax_free_reduces_commuting_claim": {
+   "area": "money",
+   "law": "§ 3 Nr. 15 EStG",
+   "title": "A job ticket from your employer can be tax-free, but it lowers your commuting allowance claim",
+   "summary": "Free or cheaper public transport to work and in local public transport, or an employer subsidy for it, is tax-free if given on top of your wages (flights are excluded). The tax-free amount is deducted from the commuting allowance you can claim in your tax return.",
+   "keywords": [
+    "job ticket tax free",
+    "jobticket pendlerpauschale",
+    "employer pays public transport",
+    "deutschlandticket from employer tax",
+    "3 nr 15 estg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/estg/__3.html"
+  },
+  "employer_travel_reimbursement_tax_free": {
+   "area": "money",
+   "law": "§ 3 Nr. 16 EStG",
+   "title": "Your employer can repay work travel and moving costs tax-free up to the deductible amounts",
+   "summary": "Outside the public sector, repayments from your employer for work travel, a job-related move or a second household are tax-free, but only up to the amounts you could otherwise deduct as work expenses. Anything paid above that is not covered by this exemption.",
+   "keywords": [
+    "employer pays back travel expenses tax",
+    "reisekostenerstattung steuerfrei",
+    "moving costs paid by employer",
+    "repayment of work trip taxed",
+    "3 nr 16 estg",
+    "business trip costs",
+    "reimbursement taxed like salary"
+   ],
+   "source": "https://www.gesetze-im-internet.de/estg/__3.html"
+  },
+  "trainer_allowance_needs_public_or_charity_client": {
+   "area": "money",
+   "law": "§ 3 Nr. 26 EStG",
+   "title": "The Übungsleiter allowance only applies to part-time work for public bodies or charities",
+   "summary": "The tax-free Übungsleiterpauschale covers part-time work such as training, instructing, teaching-type supervision, caring or artistic activity, only if it is for a public-law body in the EU, EEA or Switzerland or a tax-privileged organisation and serves charitable or church purposes. The same work for an ordinary company does not qualify.",
+   "keywords": [
+    "übungsleiterpauschale private company",
+    "tutor for a sports association tax free",
+    "who counts for trainer allowance",
+    "gemeinnützig nebenberuflich trainer",
+    "3 nr 26 estg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/estg/__3.html"
+  },
+  "volunteer_allowance_not_on_top_of_trainer_allowance": {
+   "area": "money",
+   "law": "§ 3 Nr. 26a Satz 2 EStG",
+   "title": "You cannot use the Ehrenamt and Übungsleiter allowances for the same activity",
+   "summary": "The Ehrenamtspauschale for side work for charities or public bodies is excluded if the income from that same activity is wholly or partly tax-free as Übungsleiter pay, as a public expense allowance or as a guardian's flat rate.",
+   "keywords": [
+    "combine ehrenamtspauschale and übungsleiterpauschale",
+    "both volunteer allowances same job",
+    "ehrenamtspauschale zusätzlich",
+    "stack tax free allowances association work",
+    "3 nr 26a estg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/estg/__3.html"
+  },
+  "employer_childcare_kindergarten_tax_free": {
+   "area": "money",
+   "law": "§ 3 Nr. 33 EStG",
+   "title": "Employer money for your young child’s daycare can be tax-free",
+   "summary": "Benefits from your employer for looking after and housing your children who are not yet of school age in a kindergarten or similar facility are tax-free, provided they are paid on top of the wages you are owed anyway.",
+   "keywords": [
+    "employer pays kindergarten fee",
+    "kita zuschuss arbeitgeber steuerfrei",
+    "daycare subsidy from employer tax",
+    "childcare benefit on top of salary",
+    "3 nr 33 estg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/estg/__3.html"
+  },
+  "employer_health_promotion_600_euro_tax_free": {
+   "area": "money",
+   "law": "§ 3 Nr. 34 EStG",
+   "title": "Employer health courses can be tax-free up to 600 euros a year",
+   "summary": "Employer benefits for health prevention and workplace health promotion are tax-free up to 600 euros per calendar year if they meet the quality and certification requirements of the statutory health insurance law and are given on top of your wages.",
+   "keywords": [
+    "employer pays health course tax",
+    "betriebliche gesundheitsförderung 600 euro",
+    "certified back course paid by company",
+    "health benefit from employer tax free",
+    "3 nr 34 estg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/estg/__3.html"
+  },
+  "employer_emergency_care_600_euro_tax_free": {
+   "area": "money",
+   "law": "§ 3 Nr. 34a EStG",
+   "title": "Employer-paid emergency childcare or care is tax-free up to 600 euros a year",
+   "summary": "Your employer can tax-free pay a service firm that advises you on, or arranges carers for, your children or relatives in need of care. Short-term care needed for compelling work-related reasons is tax-free up to 600 euros a year if it is for children under 14, children who cannot support themselves because of a disability that arose before age 25, or relatives in need of care. Both must come on top of the wages you are owed anyway.",
+   "keywords": [
+    "emergency childcare paid by employer",
+    "notbetreuung arbeitgeber steuerfrei",
+    "short term care relatives employer 600 euro",
+    "family service from company tax",
+    "3 nr 34a estg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/estg/__3.html"
+  },
+  "company_bicycle_on_top_of_salary_tax_free": {
+   "area": "money",
+   "law": "§ 3 Nr. 37 EStG",
+   "title": "A company bike given on top of your salary is tax-free",
+   "summary": "If your employer lets you use a company bicycle that does not count as a motor vehicle, on top of the wages you are owed anyway, the benefit is tax-free. A bike financed by giving up part of your salary (salary conversion) does not meet the on-top condition of this exemption.",
+   "keywords": [
+    "jobrad tax",
+    "dienstrad steuerfrei",
+    "company bike benefit taxable",
+    "bike leasing salary sacrifice tax",
+    "3 nr 37 estg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/estg/__3.html"
+  },
+  "employee_share_benefit_2000_euro_tax_free": {
+   "area": "money",
+   "law": "§ 3 Nr. 39 EStG",
+   "title": "Employee shares from your employer can be tax-free up to 2,000 euros a year",
+   "summary": "The benefit from getting shares or other participation in your employer free or cheaper is tax-free up to 2,000 euros per calendar year. The offer must be open to at least all employees who have been with the company without a break for one year or longer when it is announced.",
+   "keywords": [
+    "employee shares tax free",
+    "mitarbeiterbeteiligung steuerfrei",
+    "discounted company stock tax",
+    "aktien vom arbeitgeber 2000 euro",
+    "3 nr 39 estg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/estg/__3.html"
+  },
+  "private_use_of_work_laptop_and_phone_tax_free": {
+   "area": "money",
+   "law": "§ 3 Nr. 45 EStG",
+   "title": "Private use of your work laptop or phone is not taxed",
+   "summary": "The benefit of privately using your employer's computers and telecommunication devices, including accessories, software the employer also uses and related services, is tax-free. This covers devices that remain the employer's.",
+   "keywords": [
+    "private use work laptop tax",
+    "diensthandy privat nutzen steuer",
+    "company phone benefit in kind",
+    "use employer computer at home taxed",
+    "3 nr 45 estg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/estg/__3.html"
+  },
+  "charging_ev_at_employer_tax_free": {
+   "area": "money",
+   "law": "§ 3 Nr. 46 EStG",
+   "title": "Charging your electric car at your employer’s charger is tax-free",
+   "summary": "Charging an electric or plug-in hybrid vehicle at a fixed charging point of your employer or an affiliated company, and a company charging device lent to you for private use, are tax-free if provided on top of your wages.",
+   "keywords": [
+    "charge electric car at work tax",
+    "e auto laden beim arbeitgeber steuerfrei",
+    "free charging from employer benefit",
+    "company wallbox for private use",
+    "3 nr 46 estg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/estg/__3.html"
+  },
+  "company_party_110_euro_per_event": {
+   "area": "money",
+   "law": "§ 19 Abs. 1 Satz 1 Nr. 1a EStG",
+   "title": "Company parties: up to 110 euros per employee, for two events a year, is not taxable pay",
+   "summary": "What your employer spends on you and anyone accompanying you at a company event is not wages up to 110 euros per event and participating employee, for up to two events a year, if the event is open to everyone in the company or the part of it. Spending on your companion counts towards your 110 euros.",
+   "keywords": [
+    "company christmas party tax",
+    "betriebsveranstaltung 110 euro",
+    "summer party benefit taxable",
+    "firmenfeier freibetrag",
+    "19 abs 1 estg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/estg/__19.html"
+  },
+  "wages_include_one_off_and_voluntary_payments": {
+   "area": "money",
+   "law": "§ 19 Abs. 1 Satz 2 EStG",
+   "title": "Bonuses and voluntary one-off payments are taxable wages too",
+   "summary": "For tax purposes it makes no difference whether a payment from your job is paid once or regularly, or whether you had any legal claim to it. Salaries, wages, bonuses and other benefits for the employment all count as income from employment.",
+   "keywords": [
+    "is voluntary bonus taxable",
+    "one off payment from employer tax",
+    "einmalzahlung steuerpflichtig",
+    "christmas bonus taxed",
+    "19 estg arbeitslohn"
+   ],
+   "source": "https://www.gesetze-im-internet.de/estg/__19.html"
+  },
+  "benefits_in_kind_50_euro_monthly_limit": {
+   "area": "money",
+   "law": "§ 8 Abs. 2 Satz 11 EStG",
+   "title": "Non-cash perks up to 50 euros a month stay tax-free",
+   "summary": "Benefits in kind valued at normal retail prices are disregarded if the total net advantage, after anything you pay yourself, is not more than 50 euros in a calendar month. It is a threshold: if the total is higher, the whole advantage counts, not just the excess. It does not apply to benefits with their own valuation rules, such as a company car. Vouchers and payment cards only qualify if given on top of the wages you are owed anyway.",
+   "keywords": [
+    "50 euro sachbezug",
+    "employer voucher monthly tax free",
+    "benefit in kind limit",
+    "tankgutschein vom arbeitgeber",
+    "8 abs 2 estg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/estg/__8.html"
+  },
+  "cash_reimbursement_is_not_a_tax_free_benefit_in_kind": {
+   "area": "money",
+   "law": "§ 8 Abs. 1 Satz 2, 3 EStG",
+   "title": "Cash or money repayments from your employer count as money, not as a benefit in kind",
+   "summary": "Earmarked cash, later repayments of your costs, cash substitutes and other benefits expressed as a money amount count as cash income, so they cannot use the rules for benefits in kind. Vouchers and payment cards are treated differently only if they can be used solely for goods or services and meet the legal criteria of the payment services law. Separate tax exemptions, for example for work travel costs, can still apply.",
+   "keywords": [
+    "cash instead of voucher tax",
+    "employer pays for my purchase taxable",
+    "geldleistung statt sachbezug",
+    "prepaid card from employer taxed",
+    "8 abs 1 estg",
+    "pays me the money back",
+    "treated like a voucher"
+   ],
+   "source": "https://www.gesetze-im-internet.de/estg/__8.html"
+  },
+  "staff_discount_1080_euro_tax_free": {
+   "area": "money",
+   "law": "§ 8 Abs. 3 EStG",
+   "title": "Staff discounts on your employer’s own goods are tax-free up to 1,080 euros a year",
+   "summary": "For goods or services your employer offers to customers, the benefit is measured at the normal selling price reduced by 4 percent, minus what you pay. It is tax-free up to 1,080 euros per calendar year. This does not apply where the goods are mainly made for staff or the benefit is flat-rate taxed.",
+   "keywords": [
+    "staff discount tax",
+    "personalrabatt freibetrag 1080",
+    "employee discount shop job",
+    "rabattfreibetrag",
+    "8 abs 3 estg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/estg/__8.html"
+  },
+  "what_on_top_of_salary_means_for_tax_free_perks": {
+   "area": "money",
+   "law": "§ 8 Abs. 4 EStG",
+   "title": "\"On top of salary\" perks: your wage may not be cut or swapped to get the tax benefit",
+   "summary": "Where a tax exemption requires a benefit on top of wages, four conditions apply: it is not credited against your pay, your pay is not reduced for it, it does not replace an agreed future raise, and your pay is not raised when it ends. Having a contractual claim to the benefit does not matter if these are met.",
+   "keywords": [
+    "salary conversion tax free benefit",
+    "zusätzlich zum ohnehin geschuldeten arbeitslohn",
+    "gehaltsumwandlung steuerfrei",
+    "swap part of salary for perk",
+    "8 abs 4 estg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/estg/__8.html"
+  },
+  "cheap_employer_flat_two_thirds_rent_no_tax": {
+   "area": "money",
+   "law": "§ 8 Abs. 2 Satz 12 EStG",
+   "title": "Cheap employer housing is not taxed if you pay at least two thirds of the local rent",
+   "summary": "If you live in a flat provided by your employer, or at the employer's request by an affiliated company (this also works for public-law employers), no taxable benefit is assumed as long as you pay at least two thirds of the usual local rent and that local rent is no more than 25 euros per square metre without allocable operating costs.",
+   "keywords": [
+    "company flat below market rent tax",
+    "werkswohnung sachbezug zwei drittel",
+    "employer housing benefit taxable",
+    "cheap staff apartment tax",
+    "8 abs 2 satz 12 estg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/estg/__8.html"
+  },
+  "tax_class_one_for_single_employees": {
+   "area": "money",
+   "law": "§ 38b Abs. 1 Satz 2 Nr. 1 EStG",
+   "title": "Single employees are in tax class I",
+   "summary": "An employee who is single is normally placed in tax class I. Class I also applies to married, widowed or divorced people who do not meet the conditions for class III or IV, and to people with only limited tax liability in Germany. Exceptions: single parents who qualify for the relief amount get class II, and a second or further job held at the same time is taxed in class VI.",
+   "keywords": [
+    "which tax class am i single",
+    "steuerklasse 1 ledig",
+    "tax class for unmarried student",
+    "lohnsteuerklasse foreigner limited liability",
+    "38b estg",
+    "unmarried with no kids",
+    "which steuerklasse do i get"
+   ],
+   "source": "https://www.gesetze-im-internet.de/estg/__38b.html"
+  },
+  "tax_class_two_for_single_parents": {
+   "area": "money",
+   "law": "§ 38b Abs. 1 Satz 2 Nr. 2 EStG",
+   "title": "Single parents who qualify for the relief amount are in tax class II",
+   "summary": "Tax class II is for employees with unlimited tax liability who otherwise belong in class I and qualify for the single-parent relief amount under § 24b of the income tax law.",
+   "keywords": [
+    "single parent tax class",
+    "steuerklasse 2 alleinerziehend",
+    "student parent raising child alone tax",
+    "entlastungsbetrag class",
+    "38b estg class 2"
+   ],
+   "source": "https://www.gesetze-im-internet.de/estg/__38b.html"
+  },
+  "married_tax_class_four_or_three_five": {
+   "area": "money",
+   "law": "§ 38b Abs. 1 Satz 2 Nr. 3-5 EStG",
+   "title": "Married couples: class IV each by default, III and V only on an application by both",
+   "summary": "Spouses who both have unlimited tax liability and are not permanently separated belong in class IV. One of them gets class III and the other class V only if both apply together. Class IV also applies if one spouse earns no wages and no such application was made.",
+   "keywords": [
+    "tax class after marriage",
+    "steuerklasse 3 und 5",
+    "steuerklasse 4 verheiratet",
+    "spouse not working tax class",
+    "38b estg married"
+   ],
+   "source": "https://www.gesetze-im-internet.de/estg/__38b.html"
+  },
+  "widowed_tax_class_three_following_year": {
+   "area": "money",
+   "law": "§ 38b Abs. 1 Satz 2 Nr. 3 Buchst. b EStG",
+   "title": "After a spouse's death, class III can apply for the following calendar year",
+   "summary": "A widowed employee belongs in tax class III for the calendar year after the year of the spouse's death, if both had unlimited tax liability at the time of death and were not permanently separated.",
+   "keywords": [
+    "tax class after death of spouse",
+    "verwitwet steuerklasse 3",
+    "widowed tax class",
+    "steuerklasse nach tod des partners",
+    "38b estg widowed",
+    "tax class will i have next year"
+   ],
+   "source": "https://www.gesetze-im-internet.de/estg/__38b.html"
+  },
+  "tax_class_six_no_child_allowance_counter": {
+   "area": "money",
+   "law": "§ 38b Abs. 2 EStG",
+   "title": "Child allowances on your wage tax data only count in tax classes I to IV",
+   "summary": "For minor children, child allowances are recorded as a counter for wage tax only in classes I to IV. The counter is 0.5 for one parent's half allowance and 1 where you are entitled to the full one, for example if the other parent died before the year began. In classes III and IV the spouse's children also count.",
+   "keywords": [
+    "child counter payslip 0.5",
+    "kinderfreibetrag lohnsteuerkarte",
+    "why is my child counted as 0.5",
+    "zähler kinderfreibeträge",
+    "38b abs 2 estg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/estg/__38b.html"
+  },
+  "can_request_less_favourable_tax_class": {
+   "area": "money",
+   "law": "§ 38b Abs. 3 EStG",
+   "title": "You can ask to be put in a less favourable tax class, even without your spouse",
+   "summary": "If you ask, you can be given a less favourable tax class or fewer child allowances. Changing from class III or V to class IV can be requested by one spouse alone, and then both are placed in class IV. The request needs the official form and your own signature.",
+   "keywords": [
+    "spouse refuses to change tax class",
+    "switch from class 5 to 4 alone",
+    "steuerklassenwechsel einseitig",
+    "choose higher withholding",
+    "38b abs 3 estg",
+    "steuerklasse 5 to 4",
+    "spouse does not agree"
+   ],
+   "source": "https://www.gesetze-im-internet.de/estg/__38b.html"
+  },
+  "must_report_unfavourable_tax_class_change": {
+   "area": "money",
+   "law": "§ 39 Abs. 5 EStG",
+   "title": "If your tax class or child allowances are now too favourable, you must report it promptly",
+   "summary": "If your recorded tax class or number of child allowances is better than your situation allows, you must tell the tax office and have it changed promptly, unless the change already comes from the residents' registration data. Tax withheld too low can be claimed from you if it is more than 10 euros.",
+   "keywords": [
+    "separated do i have to report tax class",
+    "meldepflicht steuerklasse ändern",
+    "stopped being single parent tax class",
+    "tax class too favourable",
+    "39 abs 5 estg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/estg/__39.html"
+  },
+  "tax_class_change_deadline_30_november": {
+   "area": "money",
+   "law": "§ 39 Abs. 6 EStG",
+   "title": "A change of tax class for this year must be requested by 30 November",
+   "summary": "Spouses can ask for a different tax class during the year. The change applies from the start of the month after the request, and to count for the current year the request must be filed by 30 November.",
+   "keywords": [
+    "deadline change tax class",
+    "steuerklassenwechsel frist 30 november",
+    "when does new tax class apply",
+    "change tax class mid year",
+    "39 abs 6 estg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/estg/__39.html"
+  },
+  "payroll_may_only_use_tax_data_for_wage_tax": {
+   "area": "money",
+   "law": "§ 39 Abs. 8 EStG",
+   "title": "Your employer may use your tax data only for withholding tax, unless you agree",
+   "summary": "Without your consent, and unless another law allows it, your employer may use your electronic wage tax features, such as tax class or church tax data, only to withhold wage tax and church tax.",
+   "keywords": [
+    "can employer use my religion from payroll",
+    "elstam data protection",
+    "boss sees my marital status tax data",
+    "lohnsteuerabzugsmerkmale verwendung",
+    "39 abs 8 estg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/estg/__39.html"
+  },
+  "no_tax_id_given_to_employer_means_class_six": {
+   "area": "money",
+   "law": "§ 39c Abs. 1 Satz 1 EStG",
+   "title": "If you do not give your employer your tax ID and birth date, you are taxed in class VI",
+   "summary": "As long as you, through your own fault, do not give your employer your tax identification number and date of birth, or the federal tax office rejects the data retrieval, the employer must withhold wage tax using tax class VI.",
+   "keywords": [
+    "forgot to give employer tax id",
+    "steuer id nicht angegeben arbeitgeber",
+    "payslip shows class six first job",
+    "missing identification number payroll",
+    "39c abs 1 estg",
+    "never gave my new employer",
+    "so much tax being taken off"
+   ],
+   "source": "https://www.gesetze-im-internet.de/estg/__39c.html"
+  },
+  "missing_tax_id_without_fault_three_month_grace": {
+   "area": "money",
+   "law": "§ 39c Abs. 1 Satz 2-3 EStG",
+   "title": "Missing tax ID through no fault of yours: normal tax class for up to three months",
+   "summary": "If the employer cannot retrieve your tax data because of technical faults, or you are not to blame for not having given your tax ID, the employer has to use your expected tax class for at most three calendar months. If the ID and birth date are still missing after that, class VI applies retroactively.",
+   "keywords": [
+    "waiting for tax id new in germany job",
+    "steuer id noch nicht erhalten lohnabrechnung",
+    "international student no tax number yet salary",
+    "three months grace tax id",
+    "39c estg three months"
+   ],
+   "source": "https://www.gesetze-im-internet.de/estg/__39c.html"
+  },
+  "tell_employer_main_or_side_job_when_starting": {
+   "area": "money",
+   "law": "§ 39e Abs. 4 Satz 1 EStG",
+   "title": "When you start a job you must tell your employer your tax ID, birth date and if it is a second job",
+   "summary": "When you start a job you give your employer your tax identification number and date of birth, say whether it is your first or an additional job, and whether, and in what amount, a second-job allowance entered by the tax office should be retrieved.",
+   "keywords": [
+    "what to tell new employer for tax",
+    "hauptarbeitgeber oder nebenarbeitgeber angeben",
+    "which job is main employer tax",
+    "information for payroll new job",
+    "39e abs 4 estg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/estg/__39e.html"
+  },
+  "payslip_shows_electronic_tax_features": {
+   "area": "money",
+   "law": "§ 39e Abs. 5-6 EStG",
+   "title": "Your payslip must show the electronic tax data your employer used",
+   "summary": "The employer must apply the retrieved electronic wage tax features until changed ones are provided or the job ends, and must show them on the payslip. You can ask the tax office for your features. If they differ from what they should be in your favour, you must tell the tax office promptly.",
+   "keywords": [
+    "where do i see my elstam",
+    "tax class on payslip",
+    "elstam auskunft finanzamt",
+    "wrong data on lohnabrechnung tax",
+    "39e estg payslip",
+    "which tax features",
+    "employer is using for me"
+   ],
+   "source": "https://www.gesetze-im-internet.de/estg/__39e.html"
+  },
+  "can_block_employers_from_retrieving_tax_data": {
+   "area": "money",
+   "law": "§ 39e Abs. 6 Satz 6-8 EStG",
+   "title": "You can block employers from retrieving your tax data, but then class VI applies",
+   "summary": "You can name which employers may or may not retrieve your electronic wage tax features, or block them altogether. If an employer is blocked, it is told so and has to withhold tax using tax class VI.",
+   "keywords": [
+    "block employer access to elstam",
+    "elstam sperren",
+    "stop former employer seeing tax data",
+    "positivliste negativliste arbeitgeber",
+    "39e abs 6 estg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/estg/__39e.html"
+  },
+  "freibetrag_application_window_and_600_euro_minimum": {
+   "area": "money",
+   "law": "§ 39a Abs. 2 EStG",
+   "title": "A tax allowance on your payroll data must be requested by 30 November, usually above 600 euros",
+   "summary": "The application for a wage tax allowance runs from 1 November of the previous year to 30 November of the year concerned, on the official form. For work expenses, special expenses and extraordinary burdens among others, it is only admissible if the qualifying amounts exceed 600 euros in total. Work expenses count here only as far as they are above the employee lump sum (Arbeitnehmer-Pauschbetrag).",
+   "keywords": [
+    "lohnsteuerermäßigung antrag frist",
+    "apply tax allowance payroll",
+    "freibetrag eintragen lassen 600 euro",
+    "less tax monthly high commuting costs",
+    "39a abs 2 estg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/estg/__39a.html"
+  },
+  "freibetrag_can_be_valid_two_years": {
+   "area": "money",
+   "law": "§ 39a Abs. 1 Satz 3-5 EStG",
+   "title": "A payroll tax allowance can last up to two years, and you must report if circumstances worsen",
+   "summary": "Most amounts entered as a wage tax allowance can count for at most two calendar years. You may ask for a change if things move in your favour, and must tell the tax office promptly if the facts change so that the allowance is too high.",
+   "keywords": [
+    "freibetrag two years",
+    "how long is payroll allowance valid",
+    "lohnsteuerfreibetrag zwei jahre",
+    "allowance entered too high report",
+    "39a estg validity",
+    "reapply every year",
+    "freibetrag on my payroll"
+   ],
+   "source": "https://www.gesetze-im-internet.de/estg/__39a.html"
+  },
+  "second_job_allowance_hinzurechnungsbetrag": {
+   "area": "money",
+   "law": "§ 39a Abs. 1 Satz 1 Nr. 7 EStG",
+   "title": "Low-paid first job plus a second job: an allowance can be moved to the second job",
+   "summary": "If your first job pays less than the tax-free amounts built into its tax class, you can apply for an allowance on the second job. The same amount is then added to the first job's wages for tax withholding, so your class VI deductions go down.",
+   "keywords": [
+    "two jobs class six too much tax allowance",
+    "hinzurechnungsbetrag",
+    "transfer basic allowance to second job",
+    "zweiter job freibetrag steuerklasse 6",
+    "39a abs 1 nr 7 estg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/estg/__39a.html"
+  },
+  "employee_is_the_taxpayer_for_wage_tax": {
+   "area": "money",
+   "law": "§ 38 Abs. 2-3 EStG",
+   "title": "You are the one who owes wage tax, your employer withholds it for you",
+   "summary": "The employee is the debtor of the wage tax, which arises when the wage is paid to them. The employer has to withhold it from each payment on the employee's behalf.",
+   "keywords": [
+    "who owes lohnsteuer employee or employer",
+    "schuldner der lohnsteuer",
+    "am i liable for wage tax",
+    "when does wage tax arise",
+    "38 abs 2 estg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/estg/__38.html"
+  },
+  "report_third_party_payments_to_employer": {
+   "area": "money",
+   "law": "§ 38 Abs. 4 Satz 3-4 EStG",
+   "title": "Pay you get from third parties through your job must be reported to your employer",
+   "summary": "If a third party pays you wages in connection with your job, you must tell your employer the amount at the end of each payroll period. If you do not, or give obviously wrong figures, the employer informs the tax office, which can collect missing tax from you.",
+   "keywords": [
+    "third party bonus report to employer",
+    "lohnzahlung durch dritte anzeigen",
+    "payment from another company for my work tax",
+    "prämie von dritten",
+    "38 abs 4 estg",
+    "supplier of my employer",
+    "tell my employer"
+   ],
+   "source": "https://www.gesetze-im-internet.de/estg/__38.html"
+  },
+  "employer_can_correct_wage_tax_next_payday": {
+   "area": "money",
+   "law": "§ 41c Abs. 1 EStG",
+   "title": "Your employer can correct wrongly withheld wage tax with a later payroll",
+   "summary": "An employer may refund wage tax or withhold missing tax with a later payment if backdated tax features become available, or if it notices that it did not withhold correctly, including after a law change applies back in time. Where it got the withholding wrong, it has to correct this if that is economically reasonable for it.",
+   "keywords": [
+    "employer took extra tax from next salary",
+    "lohnsteuer korrektur nachträglich",
+    "wrong tax withheld last month fix",
+    "backdated tax class refund payroll",
+    "41c abs 1 estg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/estg/__41c.html"
+  },
+  "no_payroll_corrections_after_tax_certificate_sent": {
+   "area": "money",
+   "law": "§ 41c Abs. 3 EStG",
+   "title": "Once your annual wage tax certificate is sent, payroll can no longer be changed as usual",
+   "summary": "After the year ends or the job ends, the employer may change the tax withholding only until the wage tax certificate has been transmitted or issued. Later corrections generally have to go through your tax return, with narrow exceptions.",
+   "keywords": [
+    "employer cannot change lohnsteuerbescheinigung",
+    "correct payroll after year end",
+    "tax correction after certificate transmitted",
+    "lohnabrechnung vorjahr korrigieren",
+    "41c abs 3 estg",
+    "certificate has been sent",
+    "still change my tax deductions"
+   ],
+   "source": "https://www.gesetze-im-internet.de/estg/__41c.html"
+  },
+  "factor_procedure_for_married_couples": {
+   "area": "money",
+   "law": "§ 39f Abs. 1-2 EStG",
+   "title": "Married couples can choose class IV with a factor instead of III and V",
+   "summary": "Spouses who are both in class IV can apply together for a factor below 1 to be applied with class IV instead of using classes III and V. The factor reflects the splitting advantage of the couple and is based on both expected incomes.",
+   "keywords": [
+    "faktorverfahren",
+    "steuerklasse 4 mit faktor",
+    "alternative to tax class 3 and 5",
+    "fair split tax between spouses payroll",
+    "39f estg",
+    "fairer option",
+    "steuerklasse 3 and 5"
+   ],
+   "source": "https://www.gesetze-im-internet.de/estg/__39f.html"
+  },
+  "factor_valid_until_end_of_following_year": {
+   "area": "money",
+   "law": "§ 39f Abs. 1 EStG",
+   "title": "The tax class factor for spouses lasts until the end of the following year",
+   "summary": "A factor for the class IV factor procedure is valid until the end of the calendar year after the year in which it first applied or was last changed. Spouses can apply for a new factor if the relevant annual wages change.",
+   "keywords": [
+    "how long is faktor valid",
+    "faktorverfahren gültigkeit",
+    "change factor salary changed",
+    "reapply factor procedure",
+    "39f abs 1 estg duration"
+   ],
+   "source": "https://www.gesetze-im-internet.de/estg/__39f.html"
+  },
+  "employer_must_give_wage_tax_certificate": {
+   "area": "money",
+   "law": "§ 41b Abs. 1 EStG",
+   "title": "Your employer must give you a copy of your annual wage tax certificate",
+   "summary": "When a job ends or at year end, the employer closes your wage account, sends the electronic wage tax certificate to the tax office and must give you a printout or make it available electronically within a reasonable time. This does not apply to pay that was taxed at a flat rate, as in many minijobs.",
+   "keywords": [
+    "lohnsteuerbescheinigung not received",
+    "employer annual tax certificate",
+    "ausdruck lohnsteuerbescheinigung anspruch",
+    "need certificate from old employer tax return",
+    "41b abs 1 estg",
+    "my lohnsteuerbescheinigung",
+    "has not sent me"
+   ],
+   "source": "https://www.gesetze-im-internet.de/estg/__41b.html"
+  },
+  "no_wage_tax_certificate_for_flat_taxed_pay": {
+   "area": "money",
+   "law": "§ 41b Abs. 6 EStG",
+   "title": "Flat-taxed pay, like many minijobs, does not come with a wage tax certificate",
+   "summary": "The rules on the annual wage tax certificate do not apply to wages taxed at a flat rate under the flat-tax provisions of the income tax law.",
+   "keywords": [
+    "minijob lohnsteuerbescheinigung",
+    "no tax certificate for mini job",
+    "pauschal versteuert bescheinigung",
+    "flat taxed wages certificate",
+    "41b abs 6 estg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/estg/__41b.html"
+  },
+  "flat_tax_minijob_two_percent": {
+   "area": "money",
+   "law": "§ 40a Abs. 2 EStG",
+   "title": "A minijob can be taxed at a flat 2 percent, covering wage tax, solidarity and church tax",
+   "summary": "For marginal employment where the employer pays the specified pension contributions, the employer may apply a single flat tax of 2 percent of the pay instead of using your tax features. It covers wage tax, solidarity surcharge and church tax.",
+   "keywords": [
+    "minijob 2 percent tax",
+    "pauschsteuer minijob",
+    "is my mini job taxed",
+    "geringfügige beschäftigung steuer",
+    "40a abs 2 estg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/estg/__40a.html"
+  },
+  "flat_tax_minijob_twenty_percent_without_pension": {
+   "area": "money",
+   "law": "§ 40a Abs. 2a EStG",
+   "title": "Minijob without the employer pension contribution: the employer may use a 20 percent flat wage tax",
+   "summary": "If the employer does not have to pay the specified pension insurance contributions for your marginal job, it may apply a flat wage tax of 20 percent of the pay.",
+   "keywords": [
+    "minijob 20 percent flat tax",
+    "pauschale lohnsteuer 20 prozent",
+    "mini job no pension contribution tax rate",
+    "geringfügig ohne rentenbeitrag steuer",
+    "40a abs 2a estg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/estg/__40a.html"
+  },
+  "short_term_flat_tax_wage_limits": {
+   "area": "money",
+   "law": "§ 40a Abs. 1 and 4 EStG",
+   "title": "The 25 percent flat tax for short jobs has pay limits, such as 19 euros an hour",
+   "summary": "The 25 percent flat rate for short-term work requires occasional, not regularly recurring employment of at most 18 consecutive working days. Average pay must not exceed 150 euros per working day, unless the work became immediately necessary at an unforeseeable time. It is not allowed if average pay exceeds 19 euros per working hour, or if the same employer also pays you for another job taxed the normal way.",
+   "keywords": [
+    "kurzfristige beschäftigung 19 euro stundenlohn",
+    "flat tax event job hourly limit",
+    "150 euro per day short term job tax",
+    "25 percent flat wage tax conditions",
+    "40a abs 4 estg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/estg/__40a.html"
+  },
+  "employer_annual_tax_adjustment_from_ten_employees": {
+   "area": "money",
+   "law": "§ 42b Abs. 1 EStG",
+   "title": "Employers with ten or more staff must do a yearly wage tax adjustment in eligible cases",
+   "summary": "An employer may refund excess wage tax to employees it employed continuously for the whole calendar year. It has to do this if it has at least ten employees on 31 December, unless an exclusion applies.",
+   "keywords": [
+    "lohnsteuerjahresausgleich durch arbeitgeber",
+    "employer refunds tax in december",
+    "annual wage tax adjustment by company",
+    "refund on december payslip",
+    "42b abs 1 estg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/estg/__42b.html"
+  },
+  "no_employer_annual_adjustment_for_class_five_six": {
+   "area": "money",
+   "law": "§ 42b Abs. 1 Satz 3 EStG",
+   "title": "No employer year-end adjustment if you had class V or VI, short-time pay or an allowance",
+   "summary": "The employer may not do the annual wage tax adjustment if, for example, you were in class V or VI for part of the year, had a tax allowance applied, received short-time work pay, or ask for it not to be done. A tax return is then the way to recover overpaid tax.",
+   "keywords": [
+    "why no annual adjustment class six",
+    "lohnsteuerjahresausgleich ausgeschlossen",
+    "employer did not refund tax kurzarbeit",
+    "opt out employer year end adjustment",
+    "42b exclusions estg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/estg/__42b.html"
+  },
+  "riester_who_is_eligible": {
+   "area": "money",
+   "law": "§ 10a Abs. 1, § 79 EStG",
+   "title": "Riester subsidy: you qualify mainly if you pay compulsory statutory pension insurance",
+   "summary": "The Riester subsidy is for people compulsorily insured in the statutory pension insurance, civil servants and some other groups. Civil servants and comparable groups must also consent to the data transfer the law requires. A non-eligible spouse can qualify through the eligible one if further conditions are met. From 1 January 2027 new Riester contracts can no longer be concluded and a new subsidy system applies; existing contracts continue.",
+   "keywords": [
+    "riester eligibility working student",
+    "wer ist riester förderberechtigt",
+    "can i get riester subsidy",
+    "altersvorsorgezulage who qualifies",
+    "10a estg",
+    "eligible for riester",
+    "paying into the state pension"
+   ],
+   "source": "https://www.gesetze-im-internet.de/estg/__10a.html"
+  },
+  "riester_special_expense_deduction_2100": {
+   "area": "money",
+   "law": "§ 10a Abs. 1-2 EStG",
+   "title": "Riester savings can be deducted as special expenses up to 2,100 euros a year (2026)",
+   "summary": "Eligible savers can deduct their contributions plus the state subsidy as special expenses up to 2,100 euros a year, under the law as it stands in 2026. At assessment time the tax office checks whether the deduction or the subsidy alone is better for you. From 1 January 2027 new Riester contracts can no longer be concluded and a new subsidy system applies; existing contracts continue.",
+   "keywords": [
+    "riester 2100 euro",
+    "riester beiträge absetzen",
+    "deduct private pension riester tax return",
+    "günstigerprüfung riester",
+    "10a abs 1 estg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/estg/__10a.html"
+  },
+  "riester_basic_allowance_175": {
+   "area": "money",
+   "law": "§ 84 Satz 1 EStG",
+   "title": "Riester basic allowance: 175 euros a year (2026)",
+   "summary": "Each eligible saver receives a basic allowance of 175 euros per contribution year, under the law as it stands in 2026. It is reduced if you pay less than the required minimum own contribution. From 1 January 2027 new Riester contracts can no longer be concluded and a new subsidy system applies; existing contracts continue.",
+   "keywords": [
+    "riester grundzulage 175",
+    "how much is riester bonus",
+    "basic state allowance pension contract",
+    "riester zulage höhe",
+    "84 estg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/estg/__84.html"
+  },
+  "riester_young_saver_bonus_200": {
+   "area": "money",
+   "law": "§ 84 Satz 2-3 EStG",
+   "title": "Riester starters under 25 get a one-time extra 200 euros",
+   "summary": "Directly eligible savers who have not turned 25 at the start of the contribution year get their basic allowance increased one single time by 200 euros (law as it stands in 2026). From 1 January 2027 new Riester contracts can no longer be concluded and a new subsidy system applies; existing contracts continue.",
+   "keywords": [
+    "riester berufseinsteiger bonus",
+    "200 euro bonus under 25 pension",
+    "riester young person bonus",
+    "einmalig 200 euro riester",
+    "84 satz 2 estg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/estg/__84.html"
+  },
+  "riester_child_allowance_300": {
+   "area": "money",
+   "law": "§ 85 Abs. 1 EStG",
+   "title": "Riester child allowance: 300 euros per child born from 2008, 185 euros for older children",
+   "summary": "For each child for whom Kindergeld is assessed to you, the yearly child allowance is 300 euros if the child was born after 31 December 2007 and 185 euros otherwise (law as it stands in 2026). Special rules apply to parents married to each other or in a registered partnership and not permanently separated: for a married mother and father it goes to the mother unless both apply for the father. It lapses for a year if the Kindergeld for that year is fully reclaimed. From 1 January 2027 new Riester contracts can no longer be concluded and a new subsidy system applies; existing contracts continue.",
+   "keywords": [
+    "riester kinderzulage",
+    "300 euro per child pension",
+    "child bonus riester contract",
+    "zulage je kind altersvorsorge",
+    "85 estg",
+    "extra riester subsidy",
+    "child born in 2021"
+   ],
+   "source": "https://www.gesetze-im-internet.de/estg/__85.html"
+  },
+  "riester_minimum_own_contribution_four_percent": {
+   "area": "money",
+   "law": "§ 86 Abs. 1 EStG",
+   "title": "For the full Riester subsidy, pay in 4 percent of last year’s income minus the allowances, at least 60 euros",
+   "summary": "The minimum own contribution is 4 percent of the previous year's qualifying income, up to the legal maximum, minus the state allowances, but at least 60 euros a year. If you pay less, the subsidy is cut proportionally. From 1 January 2027 new Riester contracts can no longer be concluded and a new subsidy system applies; existing contracts continue.",
+   "keywords": [
+    "riester mindesteigenbeitrag",
+    "how much must i pay for full riester allowance",
+    "sockelbetrag 60 euro",
+    "riester 4 prozent",
+    "86 estg",
+    "pay into riester myself",
+    "full subsidy"
+   ],
+   "source": "https://www.gesetze-im-internet.de/estg/__86.html"
+  },
+  "riester_early_payout_means_repaying_subsidies": {
+   "area": "money",
+   "law": "§ 93 Abs. 1 EStG",
+   "title": "Cashing out a Riester contract early means repaying the state payments and tax benefits",
+   "summary": "If subsidised retirement savings are paid out in a way the certification law does not allow, this counts as harmful use: the state payments and the tax reductions on that money must be repaid. There are exceptions, for example certain survivor and home-ownership cases.",
+   "keywords": [
+    "cancel riester contract early",
+    "riester kündigen zulagen zurückzahlen",
+    "schädliche verwendung",
+    "withdraw riester savings leaving germany",
+    "93 estg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/estg/__93.html"
   }
  },
  "free_help": {
