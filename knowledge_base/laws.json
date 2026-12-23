@@ -27138,7 +27138,8 @@
     "language requirement degree bavaria",
     "sprachkenntnisse satzung hochschule",
     "english taught programme language level required",
-    "88 abs 9 bayhig"
+    "88 abs 9 bayhig",
+    "german or english level"
    ],
    "source": "https://www.gesetze-bayern.de/Content/Document/BayHIG-88",
    "region": "Bayern"
@@ -75436,6 +75437,706 @@
    ],
    "source": "https://www.gesetze-bayern.de/Content/Document/BayVersG08-15",
    "region": "Bayern"
+  },
+  "upload_platform_quote_parody_uploads_allowed": {
+   "area": "copyright",
+   "law": "§ 5 Abs. 1 UrhDaG",
+   "title": "On large upload platforms you may post quotes, parodies, pastiches and other uses that copyright law permits",
+   "summary": "On platforms covered by the German law on upload services, users may publicly reproduce works for quotation, caricature, parody and pastiche and under other statutory copyright exceptions. The platform must state these permissions in its terms.",
+   "keywords": [
+    "parody upload youtube allowed germany",
+    "pastiche upload platform permitted",
+    "parodie auf plattform hochladen erlaubt",
+    "remix meme upload law urhdag",
+    "5 urhdag"
+   ],
+   "source": "https://www.gesetze-im-internet.de/urhdag/BJNR121500021.html"
+  },
+  "upload_platform_licence_covers_noncommercial_users": {
+   "area": "copyright",
+   "law": "§ 6 Abs. 1 UrhDaG",
+   "title": "A platform's licence also covers you if you post non-commercially or without significant income",
+   "summary": "If an upload platform is permitted to publicly reproduce a work (for example under a licence), that permission also works in favour of the user, provided the user does not act commercially or does not earn significant income. A user who acts commercially and also earns significant income is not covered.",
+   "keywords": [
+    "platform licence covers users",
+    "plattform lizenz gilt für nutzer",
+    "licensed music on social media private user",
+    "uploader non commercial covered by platform license",
+    "6 urhdag"
+   ],
+   "source": "https://www.gesetze-im-internet.de/urhdag/BJNR121500021.html"
+  },
+  "upload_blocked_user_must_be_told_and_can_complain": {
+   "area": "copyright",
+   "law": "§ 7 Abs. 3 UrhDaG",
+   "title": "If an upload platform blocks your content for copyright, it must tell you immediately and point to a complaint",
+   "summary": "When a platform blocks your upload at a rightsholder's request, it must notify you immediately and tell you about your right to complain through its complaint procedure.",
+   "keywords": [
+    "upload blocked copyright notification",
+    "video gesperrt urheberrecht benachrichtigung",
+    "content id blocked my upload",
+    "platform blocked my video copyright",
+    "7 abs 3 urhdag"
+   ],
+   "source": "https://www.gesetze-im-internet.de/urhdag/BJNR121500021.html"
+  },
+  "upload_complaint_free_decision_within_one_week": {
+   "area": "copyright",
+   "law": "§ 14 Abs. 1 und 3 UrhDaG",
+   "title": "Copyright blocking complaint on an upload site: it is free and must be decided within one week",
+   "summary": "Upload platforms must offer an effective, free and quick complaint procedure about copyright blocking and public reproduction of uploads. They must tell those involved about a complaint without delay, let them respond and decide no later than one week after it was filed.",
+   "keywords": [
+    "copyright complaint platform one week decision",
+    "beschwerdeverfahren urhdag eine woche",
+    "complaint about blocked upload free of charge",
+    "how long to decide copyright blocking complaint",
+    "14 abs 3 urhdag"
+   ],
+   "source": "https://www.gesetze-im-internet.de/urhdag/BJNR121500021.html"
+  },
+  "upload_complaint_decided_by_humans": {
+   "area": "copyright",
+   "law": "§ 14 Abs. 5 UrhDaG",
+   "title": "Copyright blocking complaints on upload sites must be decided by impartial people",
+   "summary": "Decisions on complaints about copyright blocking or public reproduction on upload platforms must be made by natural persons who are impartial.",
+   "keywords": [
+    "copyright complaint reviewed by a human",
+    "bot decides copyright complaint",
+    "natürliche personen entscheiden urhdag",
+    "bot rejected my blocked upload complaint",
+    "14 abs 5 urhdag"
+   ],
+   "source": "https://www.gesetze-im-internet.de/urhdag/BJNR121500021.html"
+  },
+  "upload_prelabel_use_as_permitted_at_upload": {
+   "area": "copyright",
+   "law": "§ 11 Abs. 1 UrhDaG",
+   "title": "If an upload filter flags your new upload, you must be able to mark the use as legally permitted",
+   "summary": "Where a platform checks uploads automatically and a use is not minor, it must tell you about the blocking request, point out that you need a statutory permission, and let you flag the use as permitted, for example as a quote or parody.",
+   "keywords": [
+    "upload filter flag as permitted use",
+    "pre-flagging quotation parody upload",
+    "uploadfilter nutzung als erlaubt kennzeichnen",
+    "automated filter stopped my upload",
+    "11 urhdag"
+   ],
+   "source": "https://www.gesetze-im-internet.de/urhdag/BJNR121500021.html"
+  },
+  "upload_later_block_request_48_hours_stays_online": {
+   "area": "copyright",
+   "law": "§ 11 Abs. 2 UrhDaG",
+   "title": "A block request made after your upload: the content counts as presumed permitted for 48 hours",
+   "summary": "If your content is to be blocked automatically only after you have uploaded it, the use is presumed permitted for 48 hours even without a label, and you must be informed and able to flag it as permitted. This belongs to the presumption system for user uploads, which covers uses of less than half of third-party works combined with other content (images may be used in full).",
+   "keywords": [
+    "48 hours after upload block request",
+    "48 stunden vermutlich erlaubte nutzung",
+    "rightsholder asks to block already published clip",
+    "later copyright block grace period",
+    "11 abs 2 urhdag"
+   ],
+   "source": "https://www.gesetze-im-internet.de/urhdag/BJNR121500021.html"
+  },
+  "upload_trusted_rightsholder_immediate_block": {
+   "area": "copyright",
+   "law": "§ 14 Abs. 4 UrhDaG",
+   "title": "A trusted rightsholder can get a presumed-permitted upload blocked immediately until the complaint procedure ends",
+   "summary": "Uploads presumed to be permitted normally stay online until the complaint is decided. But if a trustworthy rightsholder, after review by a person, explains that the presumption is wrong and continued use seriously harms exploitation, the platform must block at once while the procedure continues.",
+   "keywords": [
+    "trusted rightsholder immediate blocking",
+    "force immediate removal presumed legal clip",
+    "sofortige blockierung vertrauenswürdiger rechtsinhaber",
+    "film studio immediate block presumed permitted",
+    "14 abs 4 urhdag"
+   ],
+   "source": "https://www.gesetze-im-internet.de/urhdag/BJNR121500021.html"
+  },
+  "upload_minor_use_no_user_liability_during_complaint": {
+   "area": "copyright",
+   "law": "§ 12 Abs. 3 UrhDaG",
+   "title": "For minor clips on upload platforms you are not liable for copyright while the complaint is running",
+   "summary": "While a complaint procedure is running, users are not liable under copyright law for publicly reproducing presumed-permitted minor uses. Minor means up to 15 seconds of a film or audio track, 160 characters of text or 125 KB of a photo or graphic, if the use serves no commercial purpose or earns only insignificant income. The presumption also requires that less than half of the third-party work is used and combined with other content (images may be used in full).",
+   "keywords": [
+    "liability for minor use during complaint",
+    "geringfügige nutzung haftung nutzer",
+    "sued for 10 second clip while appeal open",
+    "short clip user not liable",
+    "12 abs 3 urhdag"
+   ],
+   "source": "https://www.gesetze-im-internet.de/urhdag/BJNR121500021.html"
+  },
+  "upload_false_blocking_claim_damages": {
+   "area": "copyright",
+   "law": "§ 18 Abs. 2 UrhDaG",
+   "title": "Someone falsely claims your work to get it blocked: they can owe you damages",
+   "summary": "A person who intentionally or negligently demands blocking of another's work, or a public domain work, as their own must compensate the platform and the affected user for the resulting damage. Repeat abusers are excluded from the blocking system for a period.",
+   "keywords": [
+    "false copyright claim against my video",
+    "unberechtigte blockierung schadensersatz",
+    "copyfraud damages platform",
+    "someone claimed my own song",
+    "18 urhdag"
+   ],
+   "source": "https://www.gesetze-im-internet.de/urhdag/BJNR121500021.html"
+  },
+  "upload_complaint_body_and_arbitration_voluntary_courts_open": {
+   "area": "copyright",
+   "law": "§ 13 Abs. 1 und 4 UrhDaG",
+   "title": "Platform copyright complaint procedures are voluntary, and you can still go to court",
+   "summary": "Users and rightsholders are free to use the platform's internal complaint procedure and external complaint bodies, or not. Access to the courts is not affected by these procedures.",
+   "keywords": [
+    "can i sue instead of platform appeal",
+    "rechtsweg trotz beschwerdeverfahren urhdag",
+    "court action blocked upload",
+    "voluntary platform complaint court",
+    "13 urhdag"
+   ],
+   "source": "https://www.gesetze-im-internet.de/urhdag/BJNR121500021.html"
+  },
+  "private_copy_by_another_person_only_free_or_paper": {
+   "area": "copyright",
+   "law": "§ 53 Abs. 1 Satz 2 UrhG",
+   "title": "A friend or shop may make your private copy only for free, or if it is a paper photocopy",
+   "summary": "If you are allowed to make a private copy, you may have someone else make it, but only if this happens free of charge or the copy is made on paper or a similar medium by photocopying or a similar process.",
+   "keywords": [
+    "friend makes a copy for me",
+    "copy shop private copy",
+    "privatkopie durch andere herstellen lassen",
+    "pay someone to copy a film for private use",
+    "53 abs 1 satz 2 urhg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/urhg/__53.html"
+  },
+  "copying_whole_book_or_magazine_needs_consent": {
+   "area": "copyright",
+   "law": "§ 53 Abs. 4 Buchst. b UrhG",
+   "title": "Photocopying a whole book or magazine generally needs the rightsholder's consent",
+   "summary": "Copying an essentially complete book or magazine is allowed only with the rightsholder's consent. Exceptions include copying it by hand, certain archive copies, and own use of a work that has been out of print for at least two years.",
+   "keywords": [
+    "copy entire textbook for exam",
+    "ganzes buch kopieren erlaubt",
+    "photocopy a whole library book",
+    "scan complete textbook private use",
+    "53 abs 4 urhg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/urhg/__53.html"
+  },
+  "copying_sheet_music_needs_consent": {
+   "area": "copyright",
+   "law": "§ 53 Abs. 4 Buchst. a UrhG",
+   "title": "Photocopying sheet music generally needs permission, even for private use",
+   "summary": "Copying written notation of musical works, such as sheet music, is generally allowed only with the rightsholder's consent. Copying by hand is not covered by this restriction, and there are narrow exceptions for archives and long out-of-print works.",
+   "keywords": [
+    "photocopy sheet music choir",
+    "noten kopieren verboten",
+    "copy sheet music private use",
+    "copying music scores for practice",
+    "53 abs 4 a urhg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/urhg/__53.html"
+  },
+  "recording_lectures_and_performances_needs_consent": {
+   "area": "copyright",
+   "law": "§ 53 Abs. 7 UrhG",
+   "title": "Recording a public lecture or concert needs the rightsholder's consent, even for your own use",
+   "summary": "Making an audio or video recording of a public lecture, performance or showing of a work is always allowed only with the rightsholder's consent. The private copy exception does not cover it.",
+   "keywords": [
+    "record a lecture without permission copyright",
+    "vorlesung aufnehmen urheberrecht einwilligung",
+    "film a concert with my phone",
+    "record theatre performance for myself",
+    "53 abs 7 urhg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/urhg/__53.html"
+  },
+  "electronic_databases_no_private_copy_exception": {
+   "area": "copyright",
+   "law": "§ 53 Abs. 5 UrhG",
+   "title": "The private copy exception does not apply to electronic databases",
+   "summary": "The permission for private copies and most own-use copies does not apply to database works whose individual elements are accessible electronically.",
+   "keywords": [
+    "download database private copy",
+    "datenbankwerk privatkopie nicht erlaubt",
+    "copy online database for myself",
+    "private copy exception databases",
+    "53 abs 5 urhg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/urhg/__53.html"
+  },
+  "library_terminal_copy_up_to_10_percent": {
+   "area": "copyright",
+   "law": "§ 60e Abs. 4 UrhG",
+   "title": "At a library terminal you may copy up to 10 percent of a work per session for your own non-commercial study",
+   "summary": "Non-commercial public libraries may let you use works from their holdings on terminals on their premises for research or private study. Per session you may make non-commercial copies of up to 10 percent of a work, and of single images, journal articles, small works and out-of-print works.",
+   "keywords": [
+    "library terminal copy 10 percent",
+    "bibliothek terminal kopieren 10 prozent",
+    "copy from digital reading station library",
+    "elektronischer leseplatz ausdrucken",
+    "60e abs 4 urhg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/urhg/__60e.html"
+  },
+  "library_copy_delivery_up_to_10_percent_and_articles": {
+   "area": "copyright",
+   "law": "§ 60e Abs. 5 UrhG",
+   "title": "A library may send you a copy of up to 10 percent of a book, or single journal articles, for non-commercial use",
+   "summary": "On individual orders for non-commercial purposes, non-commercial public libraries may send copies of up to 10 percent of a published work and single articles from specialist or scholarly journals.",
+   "keywords": [
+    "order article copy from library",
+    "kopienversand bibliothek",
+    "library send me a chapter scan",
+    "document delivery journal article student",
+    "60e abs 5 urhg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/urhg/__60e.html"
+  },
+  "copyright_suit_private_person_at_home_court": {
+   "area": "copyright",
+   "law": "§ 104a Abs. 1 UrhG",
+   "title": "A private person sued for copyright infringement must be sued at the court where they live",
+   "summary": "Copyright lawsuits against a natural person who did not use the work for commercial or self-employed purposes can only be brought at the court of their place of residence, or habitual stay. If they have neither in Germany, the place of the act counts.",
+   "keywords": [
+    "which court copyright lawsuit private person",
+    "fliegender gerichtsstand abmahnung",
+    "sued for filesharing in another city",
+    "gerichtsstand wohnsitz urheberrecht",
+    "104a urhg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/urhg/__104a.html"
+  },
+  "site_blocking_claim_no_prelitigation_costs": {
+   "area": "copyright",
+   "law": "§ 8 Abs. 3 DDG",
+   "title": "A WLAN or access provider asked to block copyright content generally owes no pre-court costs",
+   "summary": "If a user has used an internet access or data transmission service, such as a WLAN, to infringe intellectual property, the rightsholder may demand that the provider block the use of the information to prevent repetition, if there is no other way to stop the infringement. Blocking must be reasonable and proportionate. The provider generally does not have to reimburse pre-court or out-of-court costs of this claim, unless it deliberately collaborates with the user.",
+   "keywords": [
+    "blocking claim wlan operator costs",
+    "sperranspruch vorgerichtliche kosten",
+    "rightsholder demands i block websites on my wifi",
+    "open wifi copyright blocking costs",
+    "8 ddg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ddg/BJNR0950B0024.html"
+  },
+  "impressum_supervisory_authority_and_professional_details": {
+   "area": "consumer",
+   "law": "§ 5 Abs. 1 Nr. 3 und 5 DDG",
+   "title": "A commercial website's Impressum must name the supervisory authority and professional details where they apply",
+   "summary": "If an activity needs official authorisation, the Impressum must name the competent supervisory authority. For regulated professions it must also give details such as the chamber, the professional title and the professional rules.",
+   "keywords": [
+    "impressum aufsichtsbehörde",
+    "impressum regulated profession chamber",
+    "imprint supervisory authority required",
+    "berufsbezeichnung kammer im impressum",
+    "5 abs 1 nr 3 ddg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ddg/BJNR0950B0024.html"
+  },
+  "impressum_easily_recognisable_and_directly_reachable": {
+   "area": "consumer",
+   "law": "§ 5 Abs. 1 DDG",
+   "title": "The Impressum must be easy to recognise, directly reachable and always available",
+   "summary": "Providers of business-like digital services, usually offered for payment, must keep their mandatory provider information easily recognisable, directly accessible and permanently available.",
+   "keywords": [
+    "impressum easy to find requirement",
+    "impressum leicht erkennbar unmittelbar erreichbar",
+    "legal notice hard to find on website",
+    "imprint hidden behind several clicks",
+    "5 ddg erreichbarkeit"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ddg/BJNR0950B0024.html"
+  },
+  "parody_pastiche_may_use_the_original_images": {
+   "area": "copyright",
+   "law": "§ 51a UrhG",
+   "title": "Parody, caricature and pastiche of a published work are allowed, including use of its image",
+   "summary": "A published work may be copied, distributed and shared publicly for the purpose of caricature, parody or pastiche. This also covers using a picture or other reproduction of the work, even if that picture is itself protected.",
+   "keywords": [
+    "parody of a protected artwork",
+    "karikatur parodie pastiche erlaubt",
+    "fan art parody allowed germany",
+    "pastiche of a published work",
+    "51a urhg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/urhg/BJNR012730965.html"
+  },
+  "free_nonprofit_event_may_play_published_works": {
+   "area": "copyright",
+   "law": "§ 52 Abs. 1 UrhG",
+   "title": "A free, non-commercial event with unpaid performers needs no permission to play published music, but a fee is usually owed",
+   "summary": "A published work may be performed or played publicly without permission if the organiser has no commercial purpose, entry is free and no performer gets a separate fee. Fair remuneration must still usually be paid. Some social and youth events for a closed group are exempt from payment. Stage performances and film screenings are not covered.",
+   "keywords": [
+    "music at free student party gema",
+    "free entry event play music",
+    "wiedergabe ohne gewinnzweck eintritt frei",
+    "do we pay gema for a free party",
+    "52 abs 1 urhg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/urhg/BJNR012730965.html"
+  },
+  "film_screening_in_public_always_needs_consent": {
+   "area": "copyright",
+   "law": "§ 52 Abs. 3 UrhG",
+   "title": "A public movie night needs the rightsholder's permission, even if entry is free",
+   "summary": "Public screenings of films, public stage performances, making works available online and broadcasting are always allowed only with the rightsholder's consent. The free-event exception does not apply to them.",
+   "keywords": [
+    "public movie night licence",
+    "filmvorführung erlaubnis eintritt frei",
+    "show a netflix film to a public audience",
+    "campus cinema evening permission",
+    "52 abs 3 urhg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/urhg/BJNR012730965.html"
+  },
+  "teaching_exception_excludes_live_recordings_school_books": {
+   "area": "copyright",
+   "law": "§ 60a Abs. 3 UrhG",
+   "title": "The teaching exception can exclude live recordings, school-only textbooks and sheet music",
+   "summary": "The exception for teaching does not cover recording a work while it is being performed or shown live (and communicating it publicly), using at schools works that are suitable, intended and labelled solely for school lessons, or copying sheet music unless this is needed to make it available online under the exception. All three limits apply only if licences for these uses are easily available and findable, meet the needs of educational institutions and permit these uses.",
+   "keywords": [
+    "teaching exception school textbook",
+    "unterrichtsprivileg schulbuch ausgenommen",
+    "lecturer share school book pages",
+    "record live performance for class",
+    "60a abs 3 urhg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/urhg/BJNR012730965.html"
+  },
+  "research_exception_no_recording_of_performances": {
+   "area": "copyright",
+   "law": "§ 60c Abs. 4 UrhG",
+   "title": "The research exception does not let you record a public performance and share it",
+   "summary": "For non-commercial scientific research you may use parts of works, but you may not record public lectures, performances or screenings of a work on audio or video and later make the recording available to the public.",
+   "keywords": [
+    "research exception recording a performance",
+    "wissenschaftliche forschung aufnahme öffentlicher vortrag",
+    "record concert for thesis and upload",
+    "60c abs 4 urhg",
+    "field recording research copyright"
+   ],
+   "source": "https://www.gesetze-im-internet.de/urhg/BJNR012730965.html"
+  },
+  "contracts_cannot_cut_back_teaching_research_exceptions": {
+   "area": "copyright",
+   "law": "§ 60g Abs. 1 UrhG",
+   "title": "A licence or terms of use usually cannot take away the teaching, research and library exceptions",
+   "summary": "A rightsholder cannot rely on contract terms that restrict or ban the uses permitted for teaching, research and libraries to the user's disadvantage. Agreements that only concern library terminal access or delivery of copies on individual order take priority.",
+   "keywords": [
+    "licence forbids copying for research",
+    "nutzungsbedingungen wissenschaftsschranke unwirksam",
+    "database terms override copyright exception",
+    "publisher contract bans teaching use",
+    "60g urhg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/urhg/BJNR012730965.html"
+  },
+  "quotation_allows_single_works_in_scholarly_work": {
+   "area": "copyright",
+   "law": "§ 51 Satz 2 Nr. 1 UrhG",
+   "title": "A scholarly paper may reproduce whole individual works if needed to discuss them",
+   "summary": "Quoting is allowed to the extent the purpose justifies it. In particular, single published works may be included in an independent scientific work to explain its content. The quotation right also covers pictures of the quoted work.",
+   "keywords": [
+    "scientific quotation whole work thesis",
+    "großzitat wissenschaftliche arbeit",
+    "reproduce entire poem in thesis",
+    "include complete picture in academic paper to discuss it",
+    "51 satz 2 nr 1 urhg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/urhg/BJNR012730965.html"
+  },
+  "breaking_copy_protection_needs_rightsholder_consent": {
+   "area": "copyright",
+   "law": "§ 95a Abs. 1 UrhG",
+   "title": "Cracking effective copy protection without permission is not allowed",
+   "summary": "Effective technical protection measures on protected works, such as encryption or copy control, may not be circumvented without the rightsholder's consent if you know or should know that this gives access to or use of the work.",
+   "keywords": [
+    "remove drm from ebook",
+    "kopierschutz umgehen verboten",
+    "bypass copy protection dvd",
+    "crack drm for personal copy",
+    "95a urhg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/urhg/__95a.html"
+  },
+  "circumvention_tools_may_not_be_sold": {
+   "area": "copyright",
+   "law": "§ 95a Abs. 3 UrhG",
+   "title": "Selling or distributing tools that crack copy protection is banned",
+   "summary": "Making, importing, distributing, selling, renting or advertising devices or software meant mainly to get around effective copy protection is prohibited, as is possessing them for commercial purposes and offering such services. Selling or distributing them beyond your personal circle, among other violations, can be fined up to 50,000 euros. Making, importing, distributing, selling or renting them for commercial purposes is also a crime punishable with up to one year in prison or a fine.",
+   "keywords": [
+    "sell drm removal software",
+    "umgehungssoftware verkaufen verboten",
+    "distribute copy protection cracking tool",
+    "offer a service to remove kopierschutz",
+    "95a abs 3 urhg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/urhg/BJNR012730965.html"
+  },
+  "private_drm_circumvention_not_a_crime": {
+   "area": "copyright",
+   "law": "§ 108b Abs. 1 UrhG",
+   "title": "Cracking copy protection purely for private use is not a criminal offence, but it is still not allowed",
+   "summary": "Circumventing copy protection can be punished with up to one year in prison or a fine, but not if it happens only for your own private use or that of people personally connected to you. The civil law ban on circumvention still applies.",
+   "keywords": [
+    "is breaking drm a crime for private use",
+    "kopierschutz knacken privat strafbar",
+    "criminal penalty removing drm at home",
+    "private circumvention punishable",
+    "108b urhg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/urhg/BJNR012730965.html"
+  },
+  "rights_holder_must_enable_exception_despite_copy_protection": {
+   "area": "copyright",
+   "law": "§ 95b Abs. 1 und 2 UrhG",
+   "title": "If copy protection blocks certain legal exceptions, you can demand the means to use them from the rightsholder",
+   "summary": "Rightsholders who use copy protection must give people who lawfully have access the means to benefit from certain exceptions, such as teaching, research or some private copies. If they do not, you can demand this; you may not simply crack the protection. For works offered online under a contract, fewer exceptions are covered.",
+   "keywords": [
+    "drm blocks my legal research use",
+    "kopierschutz schranke anspruch mittel",
+    "copy protection prevents permitted copy",
+    "demand unlocked file for disability or research",
+    "95b urhg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/urhg/__95b.html"
+  },
+  "removing_watermark_or_rights_information_banned": {
+   "area": "copyright",
+   "law": "§ 95c Abs. 1 und 3 UrhG",
+   "title": "Removing electronic author or licence data, such as watermarks, is banned where it enables or hides infringement",
+   "summary": "Electronic information that identifies a work, its author or the terms of use may not be removed or changed without authorisation if you know or must know that this enables or hides an infringement. Such stripped works also may not be knowingly distributed or put online.",
+   "keywords": [
+    "remove watermark from photo",
+    "wasserzeichen entfernen urheberrecht",
+    "strip author metadata from image",
+    "delete copyright information before posting",
+    "95c urhg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/urhg/BJNR012730965.html"
+  },
+  "illegally_made_copy_may_not_be_shared_or_played": {
+   "area": "copyright",
+   "law": "§ 96 Abs. 1 UrhG",
+   "title": "An unlawfully made copy may not be passed on or played in public",
+   "summary": "Copies of a work that were made unlawfully may not be distributed or used for public performance, even by someone who did not make the copy.",
+   "keywords": [
+    "sell burned copy of a film",
+    "rechtswidrig hergestellte kopie weitergeben",
+    "pass on a pirated copy",
+    "play a bootleg copy in public",
+    "96 urhg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/urhg/BJNR012730965.html"
+  },
+  "copyright_claims_limitation_three_year_rules": {
+   "area": "copyright",
+   "law": "§ 102 UrhG",
+   "title": "Old copyright claims can become time-barred under the general limitation rules",
+   "summary": "Copyright infringement claims follow the general limitation rules of the Civil Code: normally three years, starting at the end of the year in which the claim arose and the rightsholder learned, or without gross negligence would have learned, of the facts and who the infringer is. Longer maximum periods apply if the rightsholder does not know. If the infringer gained something at the rightsholder's cost, a claim to return that gain can last longer.",
+   "keywords": [
+    "old filesharing claim time barred",
+    "verjährung abmahnung urheberrecht",
+    "limitation period copyright infringement",
+    "how long can they sue me for a download",
+    "102 urhg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/urhg/BJNR012730965.html"
+  },
+  "winner_may_publish_copyright_judgment": {
+   "area": "copyright",
+   "law": "§ 103 UrhG",
+   "title": "Losing a copyright case can mean the judgment is published at your expense if the court allows it",
+   "summary": "A winning party with a legitimate interest may be allowed by the court to publish the judgment at the losing party's expense. The right lapses if it is not used within three months after the judgment becomes final.",
+   "keywords": [
+    "publish copyright judgment at my cost",
+    "urteil bekanntmachung urheberrecht",
+    "winner publishes verdict infringer pays",
+    "lost copyright lawsuit publication",
+    "103 urhg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/urhg/BJNR012730965.html"
+  },
+  "copyright_offences_only_prosecuted_on_complaint": {
+   "area": "copyright",
+   "law": "§ 109 UrhG",
+   "title": "Non-commercial copyright piracy is usually prosecuted only if the rightsholder asks for it",
+   "summary": "Unauthorised use of works, related-rights offences and copy protection offences are prosecuted only if the injured party requests it, unless the prosecutor sees a special public interest and acts without a request. This does not apply to piracy carried out as a business (gewerbsmäßig), which can be prosecuted without a request.",
+   "keywords": [
+    "police prosecute piracy without rightsholder",
+    "strafantrag urheberrechtsverletzung",
+    "will i be prosecuted for copyright infringement",
+    "piracy prosecution only if rights owner asks",
+    "109 urhg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/urhg/__109.html"
+  },
+  "orphan_works_library_may_put_online": {
+   "area": "copyright",
+   "law": "§ 61 Abs. 1 und 2 UrhG",
+   "title": "Libraries and archives may put orphan works online when the rightsholder cannot be found",
+   "summary": "Publicly accessible libraries, educational institutions, museums, archives and film or sound heritage institutions may copy and put online orphan works from their holdings: published writings such as books, journals and newspapers, films and sound recordings whose rightsholders cannot be identified or found despite a diligent search. They may do so only for their public-interest tasks and under further statutory conditions.",
+   "keywords": [
+    "orphan works library online",
+    "verwaiste werke bibliothek",
+    "rightsholder cannot be found archive",
+    "use of orphan work by university",
+    "61 urhg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/urhg/BJNR012730965.html"
+  },
+  "upload_false_permitted_labels_can_lose_labelling": {
+   "area": "copyright",
+   "law": "§ 18 Abs. 5 UrhDaG",
+   "title": "Repeatedly flagging uploads as permitted when they are not can cost you the flagging option",
+   "summary": "If a user repeatedly and wrongly labels uses as legally permitted, the upload platform must exclude that user from the labelling option for a reasonable period.",
+   "keywords": [
+    "keep flagging copied videos as permitted",
+    "falsche kennzeichnung als erlaubt ausschluss",
+    "lose the pre-flagging option",
+    "abuse of permitted use label",
+    "18 abs 5 urhdag"
+   ],
+   "source": "https://www.gesetze-im-internet.de/urhdag/BJNR121500021.html"
+  },
+  "upload_dispute_private_arbitration_after_complaint": {
+   "area": "copyright",
+   "law": "§ 16 Abs. 1 bis 3 UrhDaG",
+   "title": "Upload copyright dispute: after the complaint you may turn to a recognised arbitration body",
+   "summary": "Users and rightsholders can use a recognised private arbitration body for disputes about blocking or public reproduction of uploads. This is available after the platform's complaint procedure or external review, and only if the platform takes part. The result is not binding.",
+   "keywords": [
+    "arbitration body upload copyright dispute",
+    "schlichtungsstelle urhdag",
+    "out of court copyright block dispute",
+    "platform refused to unblock my video arbitration",
+    "16 urhdag"
+   ],
+   "source": "https://www.gesetze-im-internet.de/urhdag/BJNR121500021.html"
+  },
+  "upload_platform_pays_creators_direct_remuneration": {
+   "area": "copyright",
+   "law": "§ 4 Abs. 3 und 4 UrhDaG",
+   "title": "Creators who sold their rights can still get a fair share from upload platforms via a collecting society",
+   "summary": "If an author has granted the right to a third party, an upload platform licensing the work still owes the author an appropriate separate remuneration, unless the third party is a collecting society or a digital distributor is used. The claim cannot be waived and can only be enforced through a collecting society.",
+   "keywords": [
+    "songwriter share from upload platform",
+    "direktvergütungsanspruch urheber plattform",
+    "i signed away my rights but platform uses my music",
+    "creator remuneration collecting society platform",
+    "4 abs 3 urhdag"
+   ],
+   "source": "https://www.gesetze-im-internet.de/urhdag/BJNR121500021.html"
+  },
+  "quotation_passages_of_texts_in_own_work": {
+   "area": "copyright",
+   "law": "§ 51 Satz 2 Nr. 2 UrhG",
+   "title": "You may quote passages of a published text in your own independent written work",
+   "summary": "Passages of a published work may be quoted in an independent language work, as far as the purpose of the quotation justifies the extent.",
+   "keywords": [
+    "quote passages from a book in my essay",
+    "kleinzitat sprachwerk",
+    "how much may i quote in a text",
+    "zitieren textstellen hausarbeit",
+    "51 satz 2 nr 2 urhg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/urhg/BJNR012730965.html"
+  },
+  "quotation_passages_of_music_in_own_composition": {
+   "area": "copyright",
+   "law": "§ 51 Satz 2 Nr. 3 UrhG",
+   "title": "A new piece of music may quote individual passages of published music",
+   "summary": "Individual passages of a published musical work may be quoted in an independent musical work, as far as the purpose justifies the extent. This is a quotation right, not a general permission to sample or copy songs.",
+   "keywords": [
+    "musical quotation in my composition",
+    "musikzitat eigenes werk",
+    "quote a melody in my new song",
+    "musikalisches zitat erlaubt",
+    "51 satz 2 nr 3 urhg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/urhg/BJNR012730965.html"
+  },
+  "statutory_copyright_remuneration_cannot_be_waived": {
+   "area": "copyright",
+   "law": "§ 63a Abs. 1 UrhG",
+   "title": "Authors cannot waive in advance their statutory remuneration for permitted uses of their works",
+   "summary": "An author cannot waive in advance the statutory remuneration claims that copyright law grants for permitted uses under its exceptions, such as private copying. In advance, these claims can only be assigned to a collecting society; a publisher who was granted a right in the work can receive a share. This is not about royalties agreed in a contract.",
+   "keywords": [
+    "waive author royalties contract",
+    "gesetzliche vergütungsansprüche urheber verzicht",
+    "contract says i waive vg wort money",
+    "assign copyright levy claim to publisher",
+    "63a urhg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/urhg/BJNR012730965.html"
+  },
+  "unauthorised_use_of_photos_recordings_is_punishable": {
+   "area": "copyright",
+   "law": "§ 108 Abs. 1 und 2 UrhG",
+   "title": "Using photos, recordings or performances without permission can be a crime even without a creative work",
+   "summary": "Unlawfully using related-rights material such as simple photographs, performances, sound recordings, broadcasts or databases can be punished with up to three years in prison or a fine. Attempts are punishable too.",
+   "keywords": [
+    "is copying a simple snapshot a crime",
+    "unerlaubte eingriffe verwandte schutzrechte",
+    "use someone's sound recording without permission criminal",
+    "neighbouring rights offence",
+    "108 urhg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/urhg/BJNR012730965.html"
+  },
+  "suspected_infringer_may_have_to_show_documents": {
+   "area": "copyright",
+   "law": "§ 101a Abs. 1 und 5 UrhG",
+   "title": "A rightsholder can demand to inspect items or documents if infringement is reasonably likely",
+   "summary": "Someone who is likely enough to have infringed copyright can be required to present documents or allow inspection of an item if needed to substantiate the claim. This is excluded if disproportionate. If no infringement happened or was threatened, the wrongly accused person can claim damages from the requester.",
+   "keywords": [
+    "inspect my laptop copyright suspicion",
+    "vorlage und besichtigung urheberrecht",
+    "rightsholder demands to see my files",
+    "court order to present documents infringement",
+    "101a urhg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/urhg/BJNR012730965.html"
+  },
+  "copy_protected_works_must_be_labelled": {
+   "area": "copyright",
+   "law": "§ 95d Abs. 1 und 2 UrhG",
+   "title": "Products with copy protection must say so and name the company that applied it",
+   "summary": "Works protected by technical measures must be clearly labelled with information about the properties of the protection. Whoever uses such measures must also state their name or company and an address for service.",
+   "keywords": [
+    "copy protection label on product",
+    "kennzeichnung kopierschutz pflicht",
+    "game disc did not mention drm",
+    "who applied the drm address",
+    "95d urhg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/urhg/BJNR012730965.html"
+  },
+  "complaint_status_via_digital_services_coordinator": {
+   "area": "data",
+   "law": "§ 20 Abs. 1 und 2 DDG",
+   "title": "Complaint about a platform: the Digital Services Coordinator stays your contact even if it is passed on",
+   "summary": "When you complain about a digital service under the EU Digital Services Act, the German Digital Services Coordinator remains your point of contact during the whole procedure, also if the complaint goes to another authority, unless you name that authority instead. It must tell you about this and can ask the responsible authority for the status at your request.",
+   "keywords": [
+    "complain about platform bundesnetzagentur",
+    "digital services coordinator complaint status",
+    "beschwerde digitale dienste koordinator",
+    "who handles my dsa complaint in germany",
+    "20 ddg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ddg/BJNR0950B0024.html"
+  },
+  "digital_services_coordinator_complaint_system_reasoned": {
+   "area": "data",
+   "law": "§ 20 Abs. 3 DDG",
+   "title": "Germany must offer an easy complaint system for Digital Services Act complaints",
+   "summary": "The Digital Services Coordinator has to set up a user-friendly complaint management system through which complaints can be submitted that are sufficiently precise and give reasons.",
+   "keywords": [
+    "how to file a dsa complaint germany",
+    "beschwerde online plattform bundesnetzagentur einreichen",
+    "digital services act complaint form",
+    "report platform to authority",
+    "20 abs 3 ddg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ddg/BJNR0950B0024.html"
   }
  },
  "free_help": {
