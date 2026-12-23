@@ -25610,7 +25610,8 @@
     "care benefits start date application month",
     "pflegeleistungen nur auf antrag",
     "wann beginnt pflegegeld antragstellung",
-    "33 abs 1 sgb xi"
+    "33 abs 1 sgb xi",
+    "back to the time"
    ],
    "source": "https://www.gesetze-im-internet.de/sgb_11/__33.html"
   },
@@ -26369,7 +26370,8 @@
     "gleichberechtigung einbürgerung ausschluss",
     "einbürgerung ausschlussgründe",
     "11 stag",
-    "gründe schließen eine einbürgerung"
+    "gründe schließen eine einbürgerung",
+    "married to two women"
    ],
    "source": "https://www.gesetze-im-internet.de/stag/__11.html"
   },
@@ -35901,7 +35903,8 @@
     "combine care allowance and care service",
     "pflegegeld und pflegedienst kombinieren",
     "bindung sechs monate pflegegeld sachleistung",
-    "38 sgb xi"
+    "38 sgb xi",
+    "grandmother get a nursing"
    ],
    "source": "https://www.gesetze-im-internet.de/sgb_11/__38.html"
   },
@@ -59786,7 +59789,8 @@
     "unpaid family carer tax",
     "pflegegrad steuer angehörige pflegen",
     "care lump sum tax return",
-    "33b abs 6 estg"
+    "33b abs 6 estg",
+    "care for my grandmother"
    ],
    "source": "https://www.gesetze-im-internet.de/estg/__33b.html"
   },
@@ -73379,6 +73383,2059 @@
     "356c abs 4 bgb"
    ],
    "source": "https://www.gesetze-im-internet.de/bgb/__356c.html"
+  },
+  "work_trip_own_car_flat_rate_or_actual_costs": {
+   "area": "money",
+   "law": "§ 9 Abs. 1 Satz 3 Nr. 4a EStG",
+   "title": "Work trips that are not your commute: claim actual costs or the official per-kilometre flat rate",
+   "summary": "Costs of work-related travel that is neither your commute to your first workplace nor a family home trip are Werbungskosten. For your own vehicle you may, instead of the actual costs, use the per-kilometre flat rate that the Federal Travel Expenses Act sets for the highest mileage allowance.",
+   "keywords": [
+    "business trip with own car tax",
+    "mileage for work travel not commuting",
+    "Dienstreise Kilometerpauschale Finanzamt",
+    "Reisekosten Auswärtstätigkeit absetzen",
+    "9 abs 1 satz 3 nr 4a estg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/estg/__9.html"
+  },
+  "double_household_needs_own_home_and_cost_share": {
+   "area": "money",
+   "law": "§ 9 Abs. 1 Satz 3 Nr. 5 Satz 2 und 3 EStG",
+   "title": "Second home for work: you need a real main household elsewhere and must share its running costs",
+   "summary": "A tax-relevant double household requires your own household away from the place of your first workplace and that you also live at that workplace location. Having your own household means you have a flat there and contribute financially to the costs of living; just having a room without paying is not enough.",
+   "keywords": [
+    "double household requirements room at parents",
+    "doppelte Haushaltsführung Voraussetzungen",
+    "eigener Hausstand finanzielle Beteiligung",
+    "second flat near job parents home tax",
+    "9 abs 1 nr 5 eigener hausstand"
+   ],
+   "source": "https://www.gesetze-im-internet.de/estg/__9.html"
+  },
+  "overnight_stays_work_assignment_48_months_cap": {
+   "area": "money",
+   "law": "§ 9 Abs. 1 Satz 3 Nr. 5a EStG",
+   "title": "Overnight stays for work away from your first workplace: actual costs, capped after 48 months in one place",
+   "summary": "Necessary extra costs for work-related overnight stays at a place that is not your first workplace are deductible at actual cost. If you share the accommodation with people who do not work for your employer, only what it would have cost you to use it alone counts. After 48 months of continuous work at the same place the lodging deduction is limited to 1,000 euro a month in Germany; a break of at least six months restarts the period.",
+   "keywords": [
+    "hotel costs for work assignment tax",
+    "Übernachtungskosten Auswärtstätigkeit",
+    "48 Monate Übernachtung Deckelung",
+    "accommodation on temporary assignment deductible",
+    "9 abs 1 nr 5a estg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/estg/__9.html"
+  },
+  "truck_cab_overnight_flat_9_euro": {
+   "area": "money",
+   "law": "§ 9 Abs. 1 Satz 3 Nr. 5b EStG",
+   "title": "Sleeping in the employer's vehicle on work trips: a 9 euro daily flat amount can be claimed",
+   "summary": "If you work away on an employer's vehicle and have extra costs in connection with sleeping overnight in it, you can deduct the actual costs or instead a flat 9 euro per calendar day on which you also qualify for the relevant meal allowance for multi-day trips.",
+   "keywords": [
+    "truck driver sleeping in cab tax",
+    "Berufskraftfahrer Übernachtungspauschale",
+    "LKW Kabine Pauschale 9 Euro",
+    "delivery driver overnight in vehicle deduction",
+    "9 abs 1 nr 5b estg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/estg/__9.html"
+  },
+  "commuting_flat_rate_covers_all_commute_costs": {
+   "area": "money",
+   "law": "§ 9 Abs. 2 Satz 1 EStG",
+   "title": "The commuting allowance covers all costs of your commute, so fuel or repairs cannot be added",
+   "summary": "The distance-based flat rates for commuting and family home trips are deemed to cover all expenses caused by those trips. You cannot deduct fuel, repairs or other commuting costs on top of them; public transport costs above the annual allowance and disability rules are exceptions.",
+   "keywords": [
+    "deduct fuel on top of commuting allowance",
+    "Pendlerpauschale Abgeltungswirkung",
+    "Benzinkosten zusätzlich absetzen",
+    "car repair on way to work tax",
+    "9 abs 2 satz 1 estg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/estg/__9.html"
+  },
+  "first_workplace_48_months_or_employer_assignment": {
+   "area": "money",
+   "law": "§ 9 Abs. 4 Satz 1 bis 3 EStG",
+   "title": "Which site counts as your first workplace: it follows your employer's permanent assignment",
+   "summary": "Your first workplace is a fixed site of the employer, an affiliated company or a designated third party to which you are permanently assigned under your employment terms and instructions. An assignment counts as permanent if it is open-ended, for the length of the employment, or for more than 48 months.",
+   "keywords": [
+    "what is my erste Tätigkeitsstätte",
+    "first workplace assignment tax",
+    "dauerhafte Zuordnung Arbeitgeber 48 Monate",
+    "temporary posting client site commuting",
+    "9 abs 4 erste tätigkeitsstätte zuordnung"
+   ],
+   "source": "https://www.gesetze-im-internet.de/estg/__9.html"
+  },
+  "first_workplace_without_assignment_two_days_or_third": {
+   "area": "money",
+   "law": "§ 9 Abs. 4 Satz 4 bis 7 EStG",
+   "title": "No clear assignment: the site where you work daily, two full days a week or a third of your hours counts",
+   "summary": "If your employer has not clearly assigned you, the first workplace is the site where you permanently work each working day, or at least two full days per working week, or at least one third of your agreed regular hours. There is at most one per job; if several qualify, the employer chooses, otherwise the one closest to your home counts.",
+   "keywords": [
+    "several work locations which counts for tax",
+    "two days a week workplace commuting",
+    "ein Drittel Arbeitszeit erste Tätigkeitsstätte",
+    "working at multiple branches Pendlerpauschale",
+    "9 abs 4 satz 4 estg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/estg/__9.html"
+  },
+  "meal_allowance_abroad_country_specific_rates": {
+   "area": "money",
+   "law": "§ 9 Abs. 4a Satz 5 EStG",
+   "title": "Work trips abroad have country-specific meal allowances instead of 28 and 14 euros",
+   "summary": "For work-related trips abroad, country-specific meal flat rates apply instead of the domestic amounts: 120 percent of the foreign daily allowance rates for full days and 80 percent for arrival, departure and more-than-8-hour days, rounded to whole euros.",
+   "keywords": [
+    "per diem for business trip abroad",
+    "Auslandspauschbeträge Verpflegung",
+    "Verpflegungsmehraufwand Ausland",
+    "meal flat rate foreign work trip",
+    "9 abs 4a satz 5 estg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/estg/__9.html"
+  },
+  "own_training_costs_6000_include_accommodation": {
+   "area": "money",
+   "law": "§ 10 Abs. 1 Nr. 7 Satz 2 bis 4 EStG",
+   "title": "The 6,000 euro training cost limit is per person and also covers accommodation away from home",
+   "summary": "Costs of your own vocational training that count as special expenses are deductible up to 6,000 euro per calendar year. For jointly assessed spouses the limit applies to each spouse separately, and costs of accommodation away from home are included.",
+   "keywords": [
+    "training costs limit per spouse",
+    "Ausbildungskosten 6000 Euro Ehegatten",
+    "auswärtige Unterbringung Sonderausgaben",
+    "rent during studies as special expense limit",
+    "10 abs 1 nr 7 estg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/estg/__10.html"
+  },
+  "health_and_care_insurance_basic_contributions_deductible": {
+   "area": "money",
+   "law": "§ 10 Abs. 1 Nr. 3 Satz 1 EStG",
+   "title": "Your own contributions for basic health and long-term care insurance are special expenses",
+   "summary": "Contributions you pay for health insurance at basic coverage level and for statutory long-term care insurance are deductible as special expenses (Sonderausgaben). Contributions for extras beyond basic coverage are treated differently, and the share for sick-pay entitlement is cut (4 percent for statutory contributions that can lead to sick pay).",
+   "keywords": [
+    "deduct student health insurance on tax return",
+    "Krankenversicherungsbeiträge Sonderausgaben",
+    "Pflegeversicherung absetzen Student",
+    "health coverage premiums tax deductible",
+    "10 abs 1 nr 3 estg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/estg/__10.html"
+  },
+  "parents_can_deduct_childs_health_insurance_premiums": {
+   "area": "money",
+   "law": "§ 10 Abs. 1 Nr. 3 Satz 2 EStG",
+   "title": "Parents can deduct the basic health insurance premiums they pay for a child they get Kindergeld for",
+   "summary": "If parents have borne a child's basic health and long-term care insurance contributions through maintenance (in money or in kind), and they get Kindergeld or the child allowance for that child, they can treat the contributions as their own special expenses, whatever the child earns. The child's tax identification number has to be given.",
+   "keywords": [
+    "parents pay my health insurance who deducts it",
+    "Eltern Krankenversicherung Kind Sonderausgaben",
+    "Studentenbeitrag von Eltern bezahlt Steuer",
+    "child premiums parent tax return",
+    "10 abs 1 nr 3 satz 2 estg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/estg/__10.html"
+  },
+  "other_insurance_liability_accident_as_special_expenses": {
+   "area": "money",
+   "law": "§ 10 Abs. 1 Nr. 3a EStG",
+   "title": "Liability, accident and disability insurance premiums can count as other provision expenses",
+   "summary": "Premiums for liability insurance, accident insurance, unemployment insurance, occupational disability cover, pure death-risk cover and health or care benefits beyond basic coverage are other provision expenses that can be special expenses, but only within the overall annual cap.",
+   "keywords": [
+    "private liability insurance tax deductible",
+    "Haftpflichtversicherung absetzen",
+    "Unfallversicherung Sonderausgaben",
+    "Berufsunfähigkeitsversicherung Steuer",
+    "10 abs 1 nr 3a estg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/estg/__10.html"
+  },
+  "insurance_deduction_cap_2800_or_1900": {
+   "area": "money",
+   "law": "§ 10 Abs. 4 EStG",
+   "title": "Insurance premiums as special expenses are capped at 1,900 or 2,800 euro a year",
+   "summary": "Health, care and other provision premiums are together deductible up to 2,800 euro a year. The limit is 1,900 euro if you are entitled to have illness costs reimbursed or covered, wholly or partly, without paying for that yourself, or if your health insurance is supported by certain tax-free payments, as is usual for employees. Basic health and care contributions above the cap are still deductible, but then no other insurance premiums on top.",
+   "keywords": [
+    "maximum insurance premiums deduct each year",
+    "Vorsorgeaufwendungen Höchstbetrag 1900",
+    "sonstige Vorsorgeaufwendungen 2800",
+    "insurance premiums deduction limit",
+    "10 abs 4 estg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/estg/__10.html"
+  },
+  "statutory_pension_contributions_are_special_expenses": {
+   "area": "money",
+   "law": "§ 10 Abs. 1 Nr. 2 und Abs. 3 EStG",
+   "title": "Your statutory pension insurance contributions count as special expenses",
+   "summary": "Contributions to the statutory pension insurance are deductible as special expenses, up to a high annual maximum. The employer's tax-free share is added in the calculation and then subtracted again, so in effect your own share reduces your taxable income.",
+   "keywords": [
+    "deduct pension contributions werkstudent tax",
+    "Rentenversicherungsbeiträge Sonderausgaben",
+    "Altersvorsorgeaufwendungen absetzen",
+    "working student pension share tax return",
+    "10 abs 1 nr 2 estg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/estg/__10.html"
+  },
+  "maintenance_to_ex_spouse_deductible_13805_with_consent": {
+   "area": "money",
+   "law": "§ 10 Abs. 1a Nr. 1 EStG",
+   "title": "Maintenance to an ex-spouse is deductible up to 13,805 euro a year if the recipient consents",
+   "summary": "Maintenance paid to a divorced or permanently separated spouse who is fully liable to German income tax can be deducted as special expenses up to 13,805 euro per year, if the payer applies for it and the recipient agrees. The limit rises by the basic health and care contributions paid for that spouse, and the recipient's tax ID must be given. The recipient then has to tax the payments.",
+   "keywords": [
+    "alimony ex spouse tax deductible",
+    "Realsplitting Unterhalt Ex-Partner",
+    "Anlage U Zustimmung",
+    "13805 euro Unterhalt",
+    "10 abs 1a nr 1 estg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/estg/__10.html"
+  },
+  "refunded_premiums_or_church_tax_offset_deduction": {
+   "area": "money",
+   "law": "§ 10 Abs. 4b EStG",
+   "title": "A refund of insurance premiums or church tax lowers your special expense deduction",
+   "summary": "Refunds of special expenses such as health premiums or church tax are offset against the same kind of expense in the year of the refund. If a refund of basic health and care premiums or church tax is higher than what you paid that year, the excess is added to your income.",
+   "keywords": [
+    "premium refund health insurance taxable",
+    "Kirchensteuererstattung Sonderausgaben Verrechnung",
+    "Beitragsrückerstattung Steuererklärung",
+    "refund reduces special expenses",
+    "10 abs 4b estg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/estg/__10.html"
+  },
+  "wage_replacement_benefits_raise_your_tax_rate": {
+   "area": "money",
+   "law": "§ 32b Abs. 1 und 2 EStG",
+   "title": "Sick pay, Elterngeld or unemployment benefit are tax-free but raise the rate on your other income",
+   "summary": "Benefits such as Arbeitslosengeld, Kurzarbeitergeld, Krankengeld, Mutterschaftsgeld and Elterngeld are not taxed themselves, but they are added when the tax rate is worked out (Progressionsvorbehalt). Your other taxable income is then taxed at that higher rate, which can lead to a back payment.",
+   "keywords": [
+    "does Elterngeld affect my tax",
+    "Progressionsvorbehalt Lohnersatzleistungen",
+    "Kurzarbeitergeld Steuernachzahlung",
+    "sick pay increases tax rate",
+    "32b estg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/estg/__32b.html"
+  },
+  "progression_uses_benefits_minus_employee_allowance": {
+   "area": "money",
+   "law": "§ 32b Abs. 2 Satz 1 Nr. 1 EStG",
+   "title": "For the rate calculation, unused employee lump sum is subtracted from your wage replacement benefits",
+   "summary": "When wage replacement benefits are added for the tax rate, the employee lump sum for work expenses is subtracted from them, to the extent it has not already been used against your wages.",
+   "keywords": [
+    "Arbeitnehmerpauschbetrag Lohnersatzleistungen abziehen",
+    "only unemployment benefit and lump sum",
+    "how benefits are counted for progression",
+    "Pauschbetrag Progressionsberechnung",
+    "32b abs 2 estg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/estg/__32b.html"
+  },
+  "tax_return_married_both_earning_class_five_or_factor": {
+   "area": "money",
+   "law": "§ 46 Abs. 2 Nr. 3a EStG",
+   "title": "Married and both employed with class V, VI or the factor: a joint tax return is compulsory",
+   "summary": "Jointly assessed spouses who both received wages must file a return if one of them was taxed in class V or VI for all or part of the year, or if class IV with a factor was used.",
+   "keywords": [
+    "married tax class 3 and 5 must file return",
+    "Pflichtveranlagung Steuerklasse V",
+    "Faktorverfahren Steuererklärung Pflicht",
+    "both spouses working compulsory return",
+    "46 abs 2 nr 3a estg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/estg/__46.html"
+  },
+  "small_side_income_up_to_410_deducted_for_employees": {
+   "area": "money",
+   "law": "§ 46 Abs. 3 EStG",
+   "title": "Employees: other income of up to 410 euro a year is effectively left untaxed",
+   "summary": "If an employee is assessed and has other income without wage tax of no more than 410 euro in total, that amount is deducted from income again (Härteausgleich). The deduction is reduced in certain age-related and farming cases, and income taxed at the flat capital rate is not included.",
+   "keywords": [
+    "410 euro side income tax free employee",
+    "Härteausgleich Nebeneinkünfte",
+    "small freelance earnings next to job",
+    "Nebeneinkünfte unter 410 Euro",
+    "46 abs 3 estg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/estg/__46.html"
+  },
+  "tax_return_after_divorce_and_remarriage_same_year": {
+   "area": "money",
+   "law": "§ 46 Abs. 2 Nr. 6 EStG",
+   "title": "Marriage ended and you or your ex remarried the same year: an employee must be assessed",
+   "summary": "An employee whose marriage ended during the year through death, divorce or annulment must be assessed if they or their former spouse married again in that same year.",
+   "keywords": [
+    "divorced and remarried same year tax return",
+    "Scheidung Wiederheirat Veranlagung",
+    "ex remarried must I file",
+    "Pflichtveranlagung Auflösung der Ehe",
+    "46 abs 2 nr 6 estg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/estg/__46.html"
+  },
+  "occasional_income_under_256_euro_tax_free": {
+   "area": "money",
+   "law": "§ 22 Nr. 3 EStG",
+   "title": "Occasional side income such as brokering or renting out your things is tax-free below 256 euro a year",
+   "summary": "Income from occasional services that fit no other income type, for example a one-off brokerage fee or renting out movable items, is not taxed if it is less than 256 euro in the calendar year. It is an exemption limit, not an allowance: from 256 euro the income is taxable.",
+   "keywords": [
+    "renting out my camera occasionally taxed",
+    "256 euro Freigrenze",
+    "gelegentliche Vermittlungen Steuer",
+    "sonstige Leistungen Einkünfte",
+    "22 nr 3 estg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/estg/__22.html"
+  },
+  "expenses_linked_to_tax_free_income_not_deductible": {
+   "area": "money",
+   "law": "§ 3c Abs. 1 EStG",
+   "title": "Costs paid out of or directly linked to tax-free money cannot also be deducted",
+   "summary": "Expenses that are directly and economically connected with tax-free income cannot be deducted as work or business expenses. For example, costs covered in this direct way by a tax-free payment do not count a second time.",
+   "keywords": [
+    "deduct study costs covered by scholarship",
+    "steuerfreie Einnahmen Werbungskosten Abzugsverbot",
+    "double benefit tax free reimbursement",
+    "Stipendium Studienkosten absetzen gekürzt",
+    "3c abs 1 estg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/estg/__3c.html"
+  },
+  "public_education_aid_tax_free": {
+   "area": "money",
+   "law": "§ 3 Nr. 11 EStG",
+   "title": "Public aid to support your education, such as a need-based grant, is tax-free",
+   "summary": "Payments from public funds or a public foundation that are granted because of need or as aid to directly support education, science or art are tax-free. This does not apply if you are bound to a specific service or a particular employment in return.",
+   "keywords": [
+    "public grant for students taxable",
+    "Beihilfe zur Ausbildung steuerfrei",
+    "hardship grant from public funds tax",
+    "need based support income tax",
+    "3 nr 11 estg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/estg/__3.html"
+  },
+  "elterngeld_is_tax_free": {
+   "area": "money",
+   "law": "§ 3 Nr. 67 Buchst. b EStG",
+   "title": "Elterngeld is tax-free, although it can raise the tax rate on your other income",
+   "summary": "Parental allowance (Elterngeld) and comparable state benefits are tax-free. It is still counted for the Progressionsvorbehalt, so it can raise the rate applied to your other taxable income.",
+   "keywords": [
+    "Elterngeld itself income tax free",
+    "Elterngeld steuerfrei",
+    "pay income tax on Elterngeld itself",
+    "is parental allowance taxable",
+    "3 nr 67 estg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/estg/__3.html"
+  },
+  "wohngeld_is_tax_free": {
+   "area": "money",
+   "law": "§ 3 Nr. 58 EStG",
+   "title": "Wohngeld is tax-free income",
+   "summary": "Housing benefit under the Wohngeld law and other public benefits that reduce rent or housing burdens are exempt from income tax.",
+   "keywords": [
+    "is housing benefit taxable",
+    "Wohngeld steuerfrei",
+    "rent subsidy tax return",
+    "Mietzuschuss versteuern",
+    "3 nr 58 estg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/estg/__3.html"
+  },
+  "employer_loyalty_bonus_miles_1080_tax_free": {
+   "area": "money",
+   "law": "§ 3 Nr. 38 EStG",
+   "title": "Loyalty rewards like bonus miles for services you used are tax-free up to 1,080 euro a year",
+   "summary": "Non-cash rewards that you receive free of charge for personally using a company's services, under a loyalty programme open to everyone, are tax-free as long as their value does not exceed 1,080 euro per calendar year.",
+   "keywords": [
+    "bonus miles from business flights private use",
+    "Bonusmeilen steuerfrei 1080",
+    "Kundenbindungsprogramm Prämien Steuer",
+    "loyalty points tax Germany",
+    "3 nr 38 estg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/estg/__3.html"
+  },
+  "employer_reimburses_your_outlays_tax_free": {
+   "area": "money",
+   "law": "§ 3 Nr. 50 EStG",
+   "title": "Money your employer pays back for things you bought for the company is not taxed",
+   "summary": "Amounts your employer gives you to spend on the employer's behalf, and reimbursements of money you laid out for the employer, are tax-free.",
+   "keywords": [
+    "employer paid me back for office supplies tax",
+    "Auslagenersatz steuerfrei",
+    "durchlaufende Gelder Arbeitgeber",
+    "reimbursement of expenses on payslip taxable",
+    "3 nr 50 estg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/estg/__3.html"
+  },
+  "employer_tool_money_and_work_clothing_tax_free": {
+   "area": "money",
+   "law": "§ 3 Nr. 30 und 31 EStG",
+   "title": "Tool money for your own tools and free work clothing from your employer can be tax-free",
+   "summary": "An allowance for using your own tools for work is tax-free as long as it is not obviously higher than your actual costs. Typical work clothing that the employer provides free or at a discount is also tax-free.",
+   "keywords": [
+    "free work clothes from employer taxable",
+    "Werkzeuggeld steuerfrei",
+    "typische Berufskleidung vom Arbeitgeber",
+    "employer gives me work clothes for free",
+    "3 nr 30 31 estg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/estg/__3.html"
+  },
+  "further_training_paid_by_employer_tax_free": {
+   "area": "money",
+   "law": "§ 3 Nr. 19 EStG",
+   "title": "Further training paid by your employer to improve your employability is tax-free",
+   "summary": "Further training that your employer provides or has provided for you, including measures that improve your general employability, is tax-free, as long as it does not mainly serve as a reward.",
+   "keywords": [
+    "employer pays my language course taxed",
+    "Weiterbildung Arbeitgeber steuerfrei",
+    "Beschäftigungsfähigkeit Weiterbildungsleistungen",
+    "company paid certification course tax",
+    "3 nr 19 estg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/estg/__3.html"
+  },
+  "flat_taxed_pay_not_declared_in_tax_return": {
+   "area": "money",
+   "law": "§ 40 Abs. 3 EStG",
+   "title": "Pay your employer taxed at a flat rate stays out of your tax return, and the tax is not credited",
+   "summary": "Where the employer applies a flat wage tax under § 40, the employer owes that tax. The flat-taxed pay and the tax on it are left out of your income tax assessment, and the flat tax is not credited against your income tax.",
+   "keywords": [
+    "flat taxed benefit tax return",
+    "pauschal versteuerter Arbeitslohn Steuererklärung",
+    "Pauschalsteuer anrechnen",
+    "pauschalierte Lohnsteuer Arbeitgeber Schuldner",
+    "40 abs 3 estg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/estg/__40.html"
+  },
+  "job_commute_subsidy_flat_15_percent_reduces_deduction": {
+   "area": "money",
+   "law": "§ 40 Abs. 2 Satz 2 Nr. 1 EStG",
+   "title": "A flat-taxed commuting subsidy from your employer reduces what you can deduct for commuting",
+   "summary": "A commuting subsidy paid on top of your salary that is not already tax-free under § 3 Nr. 15 EStG (which covers, for example, many public transport subsidies) may be taxed by your employer at a flat 15 percent, up to the amount you could otherwise deduct. The flat-taxed amount then reduces your work expense deduction for commuting.",
+   "keywords": [
+    "employer fuel allowance flat tax 15 percent",
+    "Fahrtkostenzuschuss pauschal versteuert",
+    "Pendlerpauschale Kürzung Zuschuss",
+    "commute subsidy reduces deduction",
+    "40 abs 2 satz 2 estg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/estg/__40.html"
+  },
+  "private_living_costs_not_deductible_even_if_helpful_for_job": {
+   "area": "money",
+   "law": "§ 12 Nr. 1 EStG",
+   "title": "Ordinary living costs are not deductible, even if they also help your job or studies",
+   "summary": "Household expenses and costs of your private way of life cannot be deducted from income, even if they also support your work. The law makes exceptions only for the deductions it expressly allows, for example certain special expenses.",
+   "keywords": [
+    "deduct a normal suit bought for work",
+    "Kosten der privaten Lebensführung",
+    "Abzugsverbot private Ausgaben",
+    "normal everyday clothes tax deduction",
+    "12 nr 1 estg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/estg/__12.html"
+  },
+  "fines_and_penalties_not_deductible": {
+   "area": "money",
+   "law": "§ 12 Nr. 4 EStG",
+   "title": "Criminal fines and penalty payments cannot be deducted from your taxes",
+   "summary": "Fines imposed in criminal proceedings, other mainly punitive financial consequences and payments to fulfil conditions or directions cannot be deducted, nor can related expenses. An exception applies to conditions or directions that only serve to make good the damage caused by the offence.",
+   "keywords": [
+    "sentenced to a fine tax return",
+    "Geldstrafe absetzen",
+    "criminal fine tax deductible",
+    "Auflagen Zahlung Einstellung Verfahren Steuer",
+    "12 nr 4 estg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/estg/__12.html"
+  },
+  "tax_back_payment_due_one_month_after_notice": {
+   "area": "money",
+   "law": "§ 36 Abs. 4 EStG",
+   "title": "A back payment on your tax assessment is due within one month of the notice",
+   "summary": "After crediting wage tax and prepayments, any remaining amount from your income tax assessment has to be paid within one month after the tax notice is announced (prepayments already overdue are payable at once). A surplus in your favour is paid out after the notice.",
+   "keywords": [
+    "tax notice back payment deadline",
+    "Nachzahlung Steuerbescheid Zahlungsfrist",
+    "Abschlusszahlung ein Monat",
+    "deadline to pay tax notice",
+    "36 abs 4 estg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/estg/__36.html"
+  },
+  "employee_can_be_pursued_for_missing_wage_tax": {
+   "area": "money",
+   "law": "§ 42d Abs. 3 EStG",
+   "title": "Wage tax your employer failed to pay can in some cases be claimed from you",
+   "summary": "Employer and employee are jointly liable for wage tax within the employer's liability. You can be pursued only if the employer did not withhold the tax properly from your pay, or if you know the employer did not correctly report the withheld tax and you did not tell the tax office promptly.",
+   "keywords": [
+    "employer never sent my wage tax to the finanzamt",
+    "Lohnsteuer nicht abgeführt Arbeitnehmer haftet",
+    "Gesamtschuldner Arbeitgeberhaftung",
+    "employer deducted tax but never paid it",
+    "42d abs 3 estg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/estg/__42d.html"
+  },
+  "free_wage_tax_ruling_anrufungsauskunft": {
+   "area": "money",
+   "law": "§ 42e EStG",
+   "title": "Unsure how payroll tax applies to you? You can ask the employer's tax office for a ruling",
+   "summary": "On request of a party involved, the tax office responsible for the employer's business premises has to say whether and how the wage tax rules apply in the specific case (Anrufungsauskunft).",
+   "keywords": [
+    "ask the tax office how a payment from my job is taxed",
+    "Anrufungsauskunft Lohnsteuer",
+    "Betriebsstättenfinanzamt Auskunft Arbeitnehmer",
+    "ruling on wage tax question",
+    "42e estg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/estg/__42e.html"
+  },
+  "maintenance_received_from_ex_is_taxable_if_deducted": {
+   "area": "money",
+   "law": "§ 22 Nr. 1a EStG",
+   "title": "Maintenance from an ex-spouse is taxable for you if your ex deducts it",
+   "summary": "Maintenance payments you receive count as your taxable income to the extent the payer can deduct them as special expenses under § 10 Abs. 1a, which for spousal maintenance requires your consent.",
+   "keywords": [
+    "is alimony I receive taxable",
+    "Unterhalt vom Ex versteuern",
+    "Anlage SO Unterhaltsleistungen",
+    "consent to Realsplitting tax on me",
+    "22 nr 1a estg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/estg/__22.html"
+  },
+  "interest_on_loans_for_income_is_work_expense": {
+   "area": "money",
+   "law": "§ 9 Abs. 1 Satz 3 Nr. 1 EStG",
+   "title": "Interest on a loan taken out to earn income can count as Werbungskosten, but not for capital income",
+   "summary": "Interest on debts that is economically connected with a type of income is deductible as Werbungskosten for that income. The important exception is capital income such as dividends or bank interest: there actual expenses, including loan interest, cannot be deducted and only the saver's lump sum applies (§ 20 Abs. 9 EStG).",
+   "keywords": [
+    "deduct loan interest for work purchase",
+    "Schuldzinsen Werbungskosten",
+    "Kreditzinsen beruflich absetzen",
+    "interest on rental property loan",
+    "9 abs 1 satz 3 nr 1 estg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/estg/__9.html"
+  },
+  "flat_taxed_meals_and_internet_subsidy_25_percent": {
+   "area": "money",
+   "law": "§ 40 Abs. 2 Satz 1 Nr. 1 und 5 EStG",
+   "title": "Employers may tax cheap staff meals, gifted devices and internet subsidies at a flat 25 percent",
+   "summary": "An employer can apply a 25 percent flat wage tax to free or reduced-price daily meals at work that are not agreed as part of your pay, to computers and similar devices given to you on top of your salary, and to subsidies for your internet use paid on top of your salary.",
+   "keywords": [
+    "employer internet allowance tax",
+    "Internetzuschuss pauschal 25 Prozent",
+    "Essenszuschuss Pauschalversteuerung",
+    "company gives me a laptop to keep taxed",
+    "40 abs 2 estg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/estg/__40.html"
+  },
+  "employer_collective_transport_to_work_tax_free": {
+   "area": "money",
+   "law": "§ 3 Nr. 32 EStG",
+   "title": "A company shuttle to work needed for deployment is tax-free",
+   "summary": "Free or reduced-price collective transport between home and your first workplace in an employer's vehicle is tax-free if it is necessary for the operational deployment of employees.",
+   "keywords": [
+    "company shuttle bus taxable benefit",
+    "Sammelbeförderung Arbeitgeber steuerfrei",
+    "Werksbus Fahrt zur Arbeit",
+    "employer transport to remote site",
+    "3 nr 32 estg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/estg/__3.html"
+  },
+  "maternity_benefit_is_tax_free": {
+   "area": "money",
+   "law": "§ 3 Nr. 1 Buchst. d EStG",
+   "title": "Maternity benefit (Mutterschaftsgeld) is tax-free",
+   "summary": "Maternity benefit under the maternity protection law and the statutory insurance rules is exempt from income tax. It still counts for the Progressionsvorbehalt and can raise the rate on other income.",
+   "keywords": [
+    "is Mutterschaftsgeld taxed as income",
+    "Mutterschaftsgeld steuerfrei",
+    "Mutterschaftsgeld Einkommensteuer",
+    "is maternity pay taxable",
+    "3 nr 1 buchst d estg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/estg/__3.html"
+  },
+  "kita_under_one_place_if_parent_studies": {
+   "area": "money",
+   "law": "§ 24 Abs. 1 SGB VIII",
+   "title": "Baby under one: a childcare place is due if you study, work or are looking for work",
+   "summary": "A child under one is to be cared for in a daycare centre or with a childminder if it needs this for its development, or if the parents work, are starting or seeking work, are in vocational training, school or university, or receive SGB II work-integration benefits. A single parent living with the child only needs to meet this alone. Daily hours depend on individual need.",
+   "keywords": [
+    "childcare for baby under one while studying",
+    "krippenplatz unter einem jahr studium",
+    "daycare place for infant student parent",
+    "betreuung für säugling uni",
+    "24 abs 1 sgb viii",
+    "daycare spot so i can attend lectures",
+    "baby is 8 months old"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_8/__24.html"
+  },
+  "kita_place_right_from_first_birthday": {
+   "area": "money",
+   "law": "§ 24 Abs. 2 SGB VIII",
+   "title": "From the first birthday your child has a legal right to a daycare or childminder place",
+   "summary": "A child who has turned one has a legal right, until the third birthday, to early support in a daycare centre or in childminding (Kindertagespflege). The daily scope of care depends on individual need.",
+   "keywords": [
+    "rechtsanspruch krippenplatz ab einem jahr",
+    "legal right to daycare from age one",
+    "kita platz anspruch 1 jahr",
+    "no krippe place for toddler",
+    "24 abs 2 sgb viii"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_8/__24.html"
+  },
+  "kindergarten_place_right_from_third_birthday_until_school": {
+   "area": "money",
+   "law": "§ 24 Abs. 3 SGB VIII",
+   "title": "From age three your child has a right to a kindergarten place until school starts",
+   "summary": "A child who has turned three has a right to support in a daycare facility until it starts school. The youth welfare authorities must work towards enough full-day places for this age group. With special need, or as a supplement, the child can also be looked after by a childminder.",
+   "keywords": [
+    "kindergartenplatz rechtsanspruch ab 3 jahren",
+    "right to kindergarten place age three",
+    "full day kindergarten place",
+    "ganztagsplatz kindergarten",
+    "24 abs 3 sgb viii"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_8/__24.html"
+  },
+  "grade_school_full_day_care_right_8_hours_from_2026": {
+   "area": "money",
+   "law": "§ 24 Abs. 4 SGB VIII",
+   "title": "First graders from school year 2026/27: right to 8 hours of all-day care each weekday",
+   "summary": "Children who start first grade in school year 2026/2027 or later have a right to all-day support in a facility from school entry until fifth grade begins. It covers eight hours per weekday; lesson time and the offers of all-day primary schools count towards it. During school holidays, the right also counts as met if youth work offers under § 11 SGB VIII are available from a public or recognised independent provider, and state law may allow closing for up to four weeks a year.",
+   "keywords": [
+    "ganztagsanspruch grundschule 2026",
+    "right to after school care primary school",
+    "8 stunden betreuung erstklässler",
+    "hort anspruch erste klasse",
+    "24 abs 4 sgb viii"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_8/__24.html"
+  },
+  "kita_local_places_information_and_advice_right": {
+   "area": "money",
+   "law": "§ 24 Abs. 6 SGB VIII",
+   "title": "The youth welfare office must tell parents about local daycare places and advise them",
+   "summary": "Youth welfare authorities, or bodies they commission, must inform eligible parents about the places available locally and each facility's pedagogical concept, and advise them on choosing. State law may require parents to register their need a set time before the care starts.",
+   "keywords": [
+    "jugendamt kita beratung",
+    "which daycare places are available in my city",
+    "kitaplatz anmelden frist",
+    "advice on choosing a kita",
+    "24 sgb viii information parents"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_8/__24.html"
+  },
+  "daycare_wish_and_choice_right_between_providers": {
+   "area": "money",
+   "law": "§ 5 SGB VIII",
+   "title": "You may choose between daycare providers; your wish counts unless it costs far more",
+   "summary": "People entitled to youth welfare services, including daycare, may choose between facilities of different providers and state wishes about how the help is designed, and must be told about this right. The choice should be followed unless it would cause disproportionate extra costs.",
+   "keywords": [
+    "wunsch und wahlrecht kita",
+    "choose which daycare provider",
+    "can i pick a private kita instead of city one",
+    "wahlrecht jugendhilfe eltern",
+    "5 sgb viii"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_8/__5.html"
+  },
+  "daycare_holiday_closure_alternative_care": {
+   "area": "money",
+   "law": "§ 22a Abs. 3 SGB VIII",
+   "title": "Daycare closed for holidays and you cannot look after your child: other care must be arranged",
+   "summary": "If daycare facilities close during holidays, the public youth welfare authority has to provide another care option for children whose parents cannot look after them. The authority should also work to ensure this standard in facilities run by other providers.",
+   "keywords": [
+    "kita schließzeiten ferien notbetreuung",
+    "daycare closed in summer no one to watch child",
+    "kindergarten holiday closure alternative care",
+    "ferienschließung kita prüfungen",
+    "22a abs 3 sgb viii"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_8/__22a.html"
+  },
+  "childminder_sick_replacement_care_must_be_arranged": {
+   "area": "money",
+   "law": "§ 23 Abs. 4 SGB VIII",
+   "title": "If your childminder is sick or away, replacement care has to be arranged in time",
+   "summary": "For childminding (Kindertagespflege), another care option for the child must be secured in good time when the childminder is absent. Parents and childminders also have a right to advice on all questions about childminding.",
+   "keywords": [
+    "tagesmutter krank ersatzbetreuung",
+    "childminder is sick who looks after my child",
+    "vertretung kindertagespflege",
+    "replacement for day mother",
+    "23 abs 4 sgb viii"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_8/__23.html"
+  },
+  "daycare_fees_must_be_staggered": {
+   "area": "money",
+   "law": "§ 90 Abs. 3 SGB VIII",
+   "title": "Daycare fees must be graduated, for example by parents’ income, number of children and hours",
+   "summary": "Cost contributions for daycare centres and childminding have to be graduated. Possible criteria are the parents' income, the number of children in the family who count for Kindergeld and the daily care hours; other criteria may be used too. The concrete fees are set locally or by state law.",
+   "keywords": [
+    "kita gebühren nach einkommen gestaffelt",
+    "are daycare fees based on income",
+    "elternbeitrag staffelung",
+    "sibling reduction daycare fees",
+    "90 abs 3 sgb viii",
+    "kindergarten fees have to depend",
+    "how much the parents earn"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_8/BJNR111630990.html"
+  },
+  "daycare_fee_waived_with_wohngeld_kinderzuschlag_benefits": {
+   "area": "money",
+   "law": "§ 90 Abs. 4 SGB VIII",
+   "title": "Getting Wohngeld, Kinderzuschlag or basic benefits: your daycare fee is waived if you apply",
+   "summary": "On application, the daycare or childminding fee is waived or taken over if paying it cannot reasonably be expected. That is always the case if parents or children get basic benefits under SGB II, SGB XII or the asylum seekers' benefits act, or the parents get Kinderzuschlag or Wohngeld. The youth welfare provider must advise parents about this application.",
+   "keywords": [
+    "kita beitrag befreiung wohngeld",
+    "cannot afford kindergarten fees waiver",
+    "kinderzuschlag kita kostenlos",
+    "erlass elternbeitrag antrag",
+    "90 abs 4 sgb viii"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_8/BJNR111630990.html"
+  },
+  "muschg_covers_werkstudent_employment": {
+   "area": "work",
+   "law": "§ 1 Abs. 2 Satz 1 MuSchG",
+   "title": "Pregnant working student or mini-jobber: maternity protection applies to your job too",
+   "summary": "The Maternity Protection Act covers anyone in employment within the meaning of social insurance law (§ 7 Abs. 1 SGB IV). It applies to the job itself, separately from the special rules for classes and compulsory internships at university.",
+   "keywords": [
+    "werkstudentin schwanger mutterschutz im nebenjob",
+    "pregnant working student job protection",
+    "minijob schwanger schutzgesetz",
+    "maternity protection for my student job",
+    "1 abs 2 satz 1 muschg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/muschg_2018/__1.html"
+  },
+  "muschg_students_no_pay_and_dismissal_rules_via_studies": {
+   "area": "work",
+   "law": "§ 1 Abs. 2 Satz 2 Nr. 8 MuSchG",
+   "title": "As a student you get no maternity pay or dismissal protection through your studies alone",
+   "summary": "Students are covered where the institution sets the place, time and course of a class, or during a compulsory internship. §§ 17 to 24 MuSchG do not apply to them in that role, which includes the dismissal ban, maternity protection pay and Mutterschaftsgeld supplement. A separate job can give you these rights as an employee.",
+   "keywords": [
+    "students excluded from mutterschutzlohn",
+    "does a student get maternity pay from university",
+    "paragraphs 17 to 24 do not apply students",
+    "mutterschaftsgeld studium ohne job",
+    "1 abs 2 nr 8 muschg ausnahme",
+    "university have to give me maternity pay"
+   ],
+   "source": "https://www.gesetze-im-internet.de/muschg_2018/__1.html"
+  },
+  "muschg_volunteers_fsj_bfd_covered": {
+   "area": "work",
+   "law": "§ 1 Abs. 2 Satz 2 Nr. 4 MuSchG",
+   "title": "Pregnant during an FSJ or federal voluntary service: maternity protection applies",
+   "summary": "People doing voluntary service under the youth voluntary services act (for example FSJ) or the federal voluntary service act are covered by the Maternity Protection Act.",
+   "keywords": [
+    "pregnant during fsj",
+    "schwanger im freiwilligendienst",
+    "bundesfreiwilligendienst mutterschutz",
+    "maternity protection voluntary service year",
+    "1 abs 2 nr 4 muschg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/muschg_2018/__1.html"
+  },
+  "muschg_applies_to_every_pregnant_or_breastfeeding_person": {
+   "area": "work",
+   "law": "§ 1 Abs. 4 MuSchG",
+   "title": "Maternity protection covers anyone who is pregnant or breastfeeding, whatever their gender entry",
+   "summary": "The Maternity Protection Act applies to every person who is pregnant, has given birth or is breastfeeding, not only to people registered as female.",
+   "keywords": [
+    "trans man pregnant maternity protection",
+    "nonbinary pregnant student mutterschutz",
+    "schwanger mit männlichem geschlechtseintrag",
+    "mutterschutz divers",
+    "1 abs 4 muschg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/muschg_2018/__1.html"
+  },
+  "maternity_twelve_weeks_extension_child_disability_on_request": {
+   "area": "work",
+   "law": "§ 3 Abs. 2 MuSchG",
+   "title": "Baby with a disability: you can ask for 12 instead of 8 weeks of protection after birth",
+   "summary": "The protection period after birth is twelve weeks if a disability of the child is medically established before the eight weeks end. This extension applies only if the mother requests it.",
+   "keywords": [
+    "baby born with disability maternity leave longer",
+    "behinderung des kindes schutzfrist verlängern",
+    "12 weeks protection child disability",
+    "mutterschutz zwölf wochen antrag behinderung",
+    "3 abs 2 muschg disability"
+   ],
+   "source": "https://www.gesetze-im-internet.de/muschg_2018/__3.html"
+  },
+  "early_birth_unused_prebirth_days_added_after": {
+   "area": "work",
+   "law": "§ 3 Abs. 2 Satz 3 MuSchG",
+   "title": "Baby came early: the unused days before birth are added to your protection after birth",
+   "summary": "If the birth is earlier than expected, the protection period after birth is extended by the number of days by which the six-week period before birth was shortened.",
+   "keywords": [
+    "baby came before due date lost mutterschutz days",
+    "tage vor der geburt nachholen mutterschutz",
+    "early delivery protection period added",
+    "schutzfrist verlängert frühere entbindung",
+    "3 abs 2 satz 3 muschg",
+    "before the due date",
+    "lose those weeks of maternity"
+   ],
+   "source": "https://www.gesetze-im-internet.de/muschg_2018/__3.html"
+  },
+  "return_after_child_death_two_weeks_on_request": {
+   "area": "work",
+   "law": "§ 3 Abs. 4 MuSchG",
+   "title": "After your baby’s death you may return to work from week 3 if you ask and a doctor agrees",
+   "summary": "If the child has died, the employer may employ the mother again before the protection period ends, but not in the first two weeks after birth, only if she expressly asks for it and a medical certificate raises no objection. She can withdraw the request at any time.",
+   "keywords": [
+    "return to work after stillbirth",
+    "tod des kindes früher wieder arbeiten",
+    "stillborn baby maternity leave shorten",
+    "totgeburt mutterschutz verzichten",
+    "3 abs 4 muschg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/muschg_2018/__3.html"
+  },
+  "miscarriage_from_week_13_two_weeks_protection": {
+   "area": "work",
+   "law": "§ 3 Abs. 5 MuSchG",
+   "title": "Miscarriage from week 13: you have two weeks off work unless you choose to work",
+   "summary": "After a miscarriage from the 13th week of pregnancy, the employer may not employ you for two weeks unless you expressly agree to work. You can withdraw that agreement at any time. From week 17 the period is six weeks, from week 20 eight weeks.",
+   "keywords": [
+    "miscarriage 13th week time off work",
+    "fehlgeburt 13 schwangerschaftswoche schutzfrist",
+    "two weeks protection after miscarriage",
+    "fehlgeburt arbeiten zwei wochen",
+    "3 abs 5 muschg week 13"
+   ],
+   "source": "https://www.gesetze-im-internet.de/muschg_2018/__3.html"
+  },
+  "pregnant_multiple_jobs_hours_added_no_overtime_beyond_contract": {
+   "area": "work",
+   "law": "§ 4 Abs. 1 Satz 4, 5 MuSchG",
+   "title": "Pregnant with two jobs: hours are added up, and no extra hours beyond your contracts",
+   "summary": "A pregnant or breastfeeding woman may not be made to work more than her contracted weekly hours on monthly average. With several employers, the working hours are added together for the legal limits.",
+   "keywords": [
+    "schwanger zwei minijobs arbeitszeit zusammenrechnen",
+    "pregnant overtime ban contract hours",
+    "mehrarbeit schwangerschaft verboten",
+    "4 abs 1 muschg überstunden",
+    "pregnant with several employers"
+   ],
+   "source": "https://www.gesetze-im-internet.de/muschg_2018/__4.html"
+  },
+  "pregnant_students_evening_classes_until_10pm_conditions": {
+   "area": "exams",
+   "law": "§ 5 Abs. 2 MuSchG",
+   "title": "Pregnant or breastfeeding student: classes after 8 pm only if you agree, never after 10 pm",
+   "summary": "A university may not have a pregnant or breastfeeding student take part between 8 pm and 6 am. Until 10 pm it may allow her to attend if she expressly agrees, attendance at that time is necessary for the training and an unacceptable risk from being alone is ruled out. She can withdraw consent at any time.",
+   "keywords": [
+    "pregnant student evening lecture after 8 pm",
+    "schwanger abendvorlesung bis 22 uhr",
+    "breastfeeding student late seminar",
+    "nachtverbot studentin mutterschutz",
+    "5 abs 2 muschg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/muschg_2018/__5.html"
+  },
+  "pregnant_students_sunday_holiday_training_conditions": {
+   "area": "exams",
+   "law": "§ 6 Abs. 2 MuSchG",
+   "title": "Pregnant or breastfeeding student: Sunday or holiday classes only with your express consent",
+   "summary": "A university may not require a pregnant or breastfeeding student to take part on Sundays or public holidays. She may attend if she expressly agrees, it is necessary at that time for her training, she gets a replacement rest day each week after at least 11 hours of night rest, and lone working poses no unacceptable risk. Consent can be withdrawn.",
+   "keywords": [
+    "pregnant student sunday excursion",
+    "blockseminar sonntag schwanger",
+    "feiertag pflichtveranstaltung stillende studentin",
+    "weekend block course while pregnant sunday",
+    "6 abs 2 muschg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/muschg_2018/__6.html"
+  },
+  "pregnancy_miscarriage_counts_as_delivery_from_week_13": {
+   "area": "work",
+   "law": "§ 2 Abs. 6 MuSchG",
+   "title": "Maternity protection treats a stillbirth as a birth, and from week 13 a miscarriage similarly",
+   "summary": "Under the Maternity Protection Act, delivery means a live birth or a stillbirth. The rules on delivery also apply correspondingly to a miscarriage from the 13th week of pregnancy, unless a law says otherwise.",
+   "keywords": [
+    "does stillbirth count as birth mutterschutz",
+    "totgeburt gilt als entbindung",
+    "definition entbindung muschg",
+    "miscarriage treated like delivery",
+    "2 abs 6 muschg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/muschg_2018/__2.html"
+  },
+  "elterngeld_basic_four_conditions": {
+   "area": "money",
+   "law": "§ 1 Abs. 1 BEEG",
+   "title": "Elterngeld: the four basic conditions, from living with your child to not working full-time",
+   "summary": "Elterngeld generally requires that you live or usually stay in Germany, live in one household with your child, care for and raise the child yourself, and do not work or do not work full-time. For twins or other multiples there is only one entitlement per birth. Further rules apply, for example for non-EU citizens and very high incomes.",
+   "keywords": [
+    "who is eligible for elterngeld",
+    "elterngeld basic requirements",
+    "elterngeld anspruchsvoraussetzungen",
+    "live in same household as baby elterngeld",
+    "1 abs 1 beeg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/beeg/__1.html"
+  },
+  "elterngeld_relatives_if_parents_cannot_care": {
+   "area": "money",
+   "law": "§ 1 Abs. 4 BEEG",
+   "title": "Relatives can get Elterngeld if the parents cannot care for the child due to illness or death",
+   "summary": "If the parents cannot care for their child because of a serious illness, severe disability or death, relatives up to the third degree and their spouses can be entitled to Elterngeld. They must meet the normal conditions, and no other entitled person may be claiming it.",
+   "keywords": [
+    "grandparents elterngeld",
+    "elterngeld for relatives caring for the baby",
+    "elterngeld großeltern verwandte",
+    "parents seriously ill who gets parental allowance",
+    "1 abs 4 beeg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/beeg/__1.html"
+  },
+  "elterngeld_foreign_income_not_taxable_not_counted": {
+   "area": "money",
+   "law": "§ 2 Abs. 1 Satz 3 BEEG",
+   "title": "Foreign earnings and Elterngeld: EU, EEA and Swiss taxed income counts, other untaxed income does not",
+   "summary": "Your earnings for calculating Elterngeld are the positive income from employment and self-employment after deductions for taxes and social insurance. The law refers to income taxable in Germany, but under the official guidelines and EU coordination rules, income taxable in another EU or EEA state or in Switzerland is treated the same way and counts. Income taxed only outside these countries, or tax-exempt, is not counted. Without any countable earnings the minimum amount of 300 euro still applies.",
+   "keywords": [
+    "foreign income elterngeld",
+    "elterngeld income earned abroad before birth",
+    "ausländisches einkommen elterngeld",
+    "which income counts for elterngeld taxable in germany",
+    "2 abs 1 satz 3 beeg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/beeg/__2.html"
+  },
+  "elterngeld_rate_falls_to_65_percent_high_earners": {
+   "area": "money",
+   "law": "§ 2 Abs. 2 Satz 2 BEEG",
+   "title": "Earned over 1,200 euro net before the birth? Your Elterngeld rate drops from 67 toward 65 percent",
+   "summary": "If your countable monthly earnings before the birth were above 1,200 euro, the Elterngeld rate of 67 percent falls by 0.1 percentage points for every 2 euro above that amount, down to 65 percent.",
+   "keywords": [
+    "elterngeld 65 percent",
+    "elterngeld rate over 1200 euro",
+    "ersatzrate 65 prozent elterngeld",
+    "2 abs 2 satz 2 beeg",
+    "only 65 percent elterngeld"
+   ],
+   "source": "https://www.gesetze-im-internet.de/beeg/__2.html"
+  },
+  "elterngeld_sibling_bonus_disabled_child_age_14": {
+   "area": "money",
+   "law": "§ 2a Abs. 2 BEEG",
+   "title": "Sibling bonus: for a child with a disability the age limit is 14 instead of 3 or 6",
+   "summary": "The Elterngeld sibling bonus normally depends on older children being under 3 or under 6. For a child with a disability the age limit is 14. For adopted children under 14, age is counted from the day they moved into your household.",
+   "keywords": [
+    "geschwisterbonus disabled child",
+    "geschwisterbonus behindertes kind 14",
+    "sibling bonus age limit 14",
+    "geschwisterbonus adoptiertes kind alter",
+    "2a abs 2 beeg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/beeg/__2a.html"
+  },
+  "elterngeld_assessment_12_months_before_birth": {
+   "area": "money",
+   "law": "§ 2b Abs. 1 Satz 1 BEEG",
+   "title": "Employees: Elterngeld is based on your pay in the 12 calendar months before the birth month",
+   "summary": "For income from employment, Elterngeld is calculated from the twelve calendar months before the month in which your child is born. Certain months are skipped, and different periods apply if you also had self-employed income.",
+   "keywords": [
+    "elterngeld 12 months before birth",
+    "bemessungszeitraum elterngeld angestellte",
+    "which months are used to calculate elterngeld",
+    "elterngeld zwölf kalendermonate",
+    "2b abs 1 beeg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/beeg/__2b.html"
+  },
+  "elterngeld_older_child_months_skipped_in_assessment": {
+   "area": "money",
+   "law": "§ 2b Abs. 1 Satz 2 Nr. 1 BEEG",
+   "title": "Months you got Elterngeld for an older child are skipped when calculating your new Elterngeld",
+   "summary": "Months before the birth in which you received Elterngeld for an older child during that child's first 14 months of life (somewhat longer if the older child was born prematurely) are left out of the 12-month calculation period, so lower income in those months does not reduce the new amount. Later months with ElterngeldPlus are generally not left out for this reason. You can apply to have the left-out months counted anyway.",
+   "keywords": [
+    "elterngeld second child older sibling months excluded",
+    "ausklammerung elterngeld älteres geschwisterkind",
+    "second baby parental allowance calculation",
+    "bemessungszeitraum verschiebt sich zweites kind",
+    "2b abs 1 satz 2 nr 1 beeg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/beeg/__2b.html"
+  },
+  "elterngeld_maternity_and_pregnancy_illness_months_skipped": {
+   "area": "money",
+   "law": "§ 2b Abs. 1 Satz 2 Nr. 2, 3 BEEG",
+   "title": "Maternity leave and pregnancy-related illness do not drag down your Elterngeld calculation",
+   "summary": "Months are left out of the calculation period if you could not work because of the maternity protection periods, received Mutterschaftsgeld, or had an illness mainly caused by the pregnancy. You can apply to have these months counted anyway.",
+   "keywords": [
+    "pregnancy illness elterngeld calculation",
+    "schwangerschaftsbedingte krankheit elterngeld ausklammern",
+    "sick during pregnancy lower parental allowance",
+    "mutterschutz monate bemessungszeitraum",
+    "2b abs 1 satz 2 nr 3 beeg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/beeg/__2b.html"
+  },
+  "elterngeld_self_employed_last_tax_year": {
+   "area": "money",
+   "law": "§ 2b Abs. 2 BEEG",
+   "title": "Self-employed or freelancing? Elterngeld is based on your last completed tax year before the birth",
+   "summary": "For income from self-employment, the profit of the last completed tax assessment year before the birth counts. If that year contained months that would be skipped, such as maternity protection, you can apply to use the year before.",
+   "keywords": [
+    "self employed elterngeld tax year",
+    "elterngeld selbstständige veranlagungszeitraum",
+    "freelancer parental allowance calculation period",
+    "elterngeld gewinn letztes steuerjahr",
+    "2b abs 2 beeg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/beeg/__2b.html"
+  },
+  "elterngeld_small_side_business_under_35_euro": {
+   "area": "money",
+   "law": "§ 2b Abs. 4 BEEG",
+   "title": "Tiny side business under 35 euro a month? You can keep the 12-month employee calculation",
+   "summary": "Normally any self-employed income switches your Elterngeld calculation to the last tax year. If your average profit from self-employment, trade or farming is under 35 euro a month, both in the last tax year and in the birth year up to the month before birth, you can apply to use the 12 months of employment pay instead. Then only the employment income counts.",
+   "keywords": [
+    "elterngeld 35 euro nebengewerbe",
+    "small side hustle elterngeld calculation",
+    "mischeinkünfte elterngeld antrag",
+    "job plus tiny freelance income elterngeld",
+    "2b abs 4 beeg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/beeg/__2b.html"
+  },
+  "elterngeld_mutterschaftsgeld_offset": {
+   "area": "money",
+   "law": "§ 3 Abs. 1 Satz 1 Nr. 1 BEEG",
+   "title": "Mutterschaftsgeld from your health insurer is deducted from Elterngeld after the birth",
+   "summary": "Maternity pay (Mutterschaftsgeld) from statutory health insurance and the employer top-up paid for the period from the birth are offset against Elterngeld. If they cover only part of a month of the child's life, only that part is offset. The separate Mutterschaftsgeld under § 19 Abs. 2 MuSchG is not offset.",
+   "keywords": [
+    "mutterschaftsgeld deducted from elterngeld",
+    "anrechnung mutterschaftsgeld elterngeld",
+    "maternity pay and parental allowance at the same time",
+    "arbeitgeberzuschuss elterngeld verrechnet",
+    "3 abs 1 beeg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/beeg/__3.html"
+  },
+  "elterngeld_small_mutterschaftsgeld_210_not_deducted": {
+   "area": "money",
+   "law": "§ 3 Abs. 1 Satz 1 Nr. 1 Buchst. a BEEG",
+   "title": "The up to 210 euro Mutterschaftsgeld for those without own statutory insurance is not taken off Elterngeld",
+   "summary": "Mutterschaftsgeld under § 19 Abs. 2 MuSchG, paid to employees who are not themselves members of statutory health insurance, is expressly excluded from being offset against Elterngeld.",
+   "keywords": [
+    "210 euro mutterschaftsgeld elterngeld",
+    "bundesamt mutterschaftsgeld not deducted",
+    "family insured mutterschaftsgeld elterngeld anrechnung",
+    "familienversichert minijob mutterschaftsgeld elterngeld",
+    "19 abs 2 muschg 3 beeg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/beeg/__3.html"
+  },
+  "elterngeld_replacement_income_offset_300_free": {
+   "area": "money",
+   "law": "§ 3 Abs. 1 Nr. 5, Abs. 2 BEEG",
+   "title": "Unemployment or other replacement pay after birth can cut Elterngeld, but 300 euro stays protected",
+   "summary": "Income that replaces earnings, such as unemployment or sick pay, can be offset against Elterngeld after the birth. Up to 300 euro of Elterngeld per month is exempt from this offset, plus 300 euro for each additional multiple-birth child. The exemption does not apply where maternity pay and similar benefits must be offset.",
+   "keywords": [
+    "arbeitslosengeld and elterngeld together",
+    "krankengeld elterngeld anrechnung",
+    "lohnersatzleistung elterngeld 300 euro frei",
+    "unemployment benefit reduces parental allowance",
+    "3 abs 2 beeg",
+    "arbeitslosengeld after the baby",
+    "elterngeld reduced by arbeitslosengeld"
+   ],
+   "source": "https://www.gesetze-im-internet.de/beeg/__3.html"
+  },
+  "elterngeld_plus_until_32_months_consecutive": {
+   "area": "money",
+   "law": "§ 4 Abs. 1 Satz 4 BEEG",
+   "title": "ElterngeldPlus can run to the 32nd month, but from month 15 there must be no gap",
+   "summary": "ElterngeldPlus can be drawn until the child completes the 32nd month of life, provided that from the 15th month onwards at least one parent takes it in consecutive months.",
+   "keywords": [
+    "elterngeldplus until 32 months",
+    "elterngeld plus 32 lebensmonate lückenlos",
+    "gap in elterngeldplus after month 15",
+    "how long can elterngeld plus be paid",
+    "4 abs 1 beeg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/beeg/__4.html"
+  },
+  "elterngeld_adopted_child_until_age_8": {
+   "area": "money",
+   "law": "§ 4 Abs. 1 Satz 5 BEEG",
+   "title": "Adoption: Elterngeld runs from the day the child joins you, at the latest until the 8th birthday",
+   "summary": "For adopted children and children taken in with a view to adoption, Elterngeld can be claimed from the time the child is taken into your care, but not beyond the child's 8th birthday.",
+   "keywords": [
+    "elterngeld adoption",
+    "elterngeld adoptivkind",
+    "adopted child parental allowance age limit",
+    "child taken in for adoption 8th birthday",
+    "4 abs 1 satz 5 beeg",
+    "adopting a five year old",
+    "we are adopting"
+   ],
+   "source": "https://www.gesetze-im-internet.de/beeg/__4.html"
+  },
+  "elterngeld_one_basis_month_equals_two_plus": {
+   "area": "money",
+   "law": "§ 4 Abs. 3 Satz 3 BEEG",
+   "title": "One month of Basiselterngeld can be swapped for two months of ElterngeldPlus",
+   "summary": "Instead of one month of Basiselterngeld you can take two months of ElterngeldPlus. This spreads the benefit over a longer time, with a lower maximum monthly amount.",
+   "keywords": [
+    "swap basiselterngeld for elterngeldplus",
+    "ein monat basiselterngeld zwei monate elterngeldplus",
+    "double the months elterngeld plus",
+    "convert basic parental allowance months",
+    "4 abs 3 satz 3 beeg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/beeg/__4.html"
+  },
+  "elterngeld_each_parent_max_12_min_2_months": {
+   "area": "money",
+   "law": "§ 4 Abs. 4 BEEG",
+   "title": "Each parent: at least 2 months and normally at most 12 months of Basiselterngeld",
+   "summary": "One parent can normally receive at most 12 monthly amounts of Basiselterngeld, plus up to 4 partnership bonus months. A parent only gets Elterngeld if they take it for at least two months of the child's life. Higher maximums apply after premature births.",
+   "keywords": [
+    "minimum two months elterngeld",
+    "mindestbezug zwei lebensmonate elterngeld",
+    "maximum months for one parent elterngeld",
+    "can dad take only one month elterngeld",
+    "4 abs 4 beeg",
+    "just a single month of elterngeld",
+    "single month of elterngeld"
+   ],
+   "source": "https://www.gesetze-im-internet.de/beeg/__4.html"
+  },
+  "elterngeld_paid_per_life_month_ends_month_end": {
+   "area": "money",
+   "law": "§ 4 Abs. 2 BEEG",
+   "title": "Elterngeld is paid per month of your child’s life and stops at the end of that month if you no longer qualify",
+   "summary": "Elterngeld is paid in monthly amounts for months of the child's life, counted from the birth date, not calendar months. If a condition for the entitlement ceases to apply, payment ends at the end of the life month in which that happens.",
+   "keywords": [
+    "elterngeld lebensmonat vs calendar month",
+    "elterngeld paid per life month",
+    "anspruch endet ablauf des lebensmonats",
+    "when does elterngeld stop if i no longer qualify",
+    "4 abs 2 beeg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/beeg/__4.html"
+  },
+  "maternity_protection_late_birth_keeps_eight_weeks": {
+   "area": "work",
+   "law": "§ 3 Abs. 1 Satz 3, 4 MuSchG",
+   "title": "Baby overdue? The protection before birth gets longer and you keep the full time after birth",
+   "summary": "The six weeks of protection before birth are calculated from the expected due date in a doctor's or midwife's certificate. If the baby comes earlier or later, the period before birth is shortened or lengthened accordingly; a late birth does not take away from the protection period after birth, which runs from the actual delivery.",
+   "keywords": [
+    "baby overdue maternity protection",
+    "entbindung nach errechnetem termin schutzfrist",
+    "mutterschutz verlängert sich spätere geburt",
+    "due date passed maternity leave",
+    "3 abs 1 muschg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/muschg_2018/__3.html"
+  },
+  "maternity_protection_12_weeks_premature_or_twins": {
+   "area": "work",
+   "law": "§ 3 Abs. 2 Satz 2 Nr. 1, 2 MuSchG",
+   "title": "Twins or a premature birth: maternity protection after birth lasts 12 weeks instead of 8",
+   "summary": "The protection period after birth is normally 8 weeks. It is 12 weeks after a premature birth or a multiple birth such as twins.",
+   "keywords": [
+    "twins maternity leave 12 weeks",
+    "mutterschutz zwillinge 12 wochen",
+    "frühgeburt schutzfrist zwölf wochen",
+    "premature birth maternity protection period",
+    "3 abs 2 satz 2 muschg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/muschg_2018/__3.html"
+  },
+  "maternity_protection_under_18_eight_hours": {
+   "area": "work",
+   "law": "§ 4 Abs. 1 Satz 2 MuSchG",
+   "title": "Pregnant and under 18: no more than 8 hours a day or 80 hours in two weeks",
+   "summary": "A pregnant or breastfeeding woman under 18 may not be employed for more than 8 hours a day or more than 80 hours in a two-week period, Sundays included. For adults the limits are 8.5 and 90 hours.",
+   "keywords": [
+    "pregnant under 18 working hours",
+    "schwanger minderjährig 8 stunden",
+    "80 stunden doppelwoche mutterschutz",
+    "underage pregnant apprentice overtime",
+    "4 abs 1 satz 2 muschg",
+    "i'm 17, pregnant",
+    "17 and pregnant"
+   ],
+   "source": "https://www.gesetze-im-internet.de/muschg_2018/__4.html"
+  },
+  "maternity_economically_dependent_freelancer_limited": {
+   "area": "work",
+   "law": "§ 1 Abs. 2 Satz 2 Nr. 7 MuSchG",
+   "title": "Economically dependent freelancer: maternity protection applies, but not employer maternity pay",
+   "summary": "The Maternity Protection Act also covers self-employed people who count as employee-like because they are economically dependent. However, the rules on Mutterschutzlohn (§ 18), the Mutterschaftsgeld under § 19 Abs. 2 and the employer top-up (§ 20) do not apply to them.",
+   "keywords": [
+    "employee like freelancer maternity protection",
+    "arbeitnehmerähnliche person mutterschutz",
+    "dependent self employed pregnant one client",
+    "schwanger freie mitarbeiterin wirtschaftlich abhängig",
+    "1 abs 2 nr 7 muschg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/muschg_2018/__1.html"
+  },
+  "maternity_mandatory_internship_student_covered": {
+   "area": "work",
+   "law": "§ 1 Abs. 2 Satz 2 Nr. 8 MuSchG",
+   "title": "Pregnant in a mandatory internship: health protection applies, but not pay or dismissal rules",
+   "summary": "Pupils and students are covered by the Maternity Protection Act when they complete an internship that is compulsory as part of their training. The provisions in §§ 17 to 24, including the special dismissal ban and maternity pay rules, do not apply to them on that basis.",
+   "keywords": [
+    "pflichtpraktikum schwanger mutterschutz",
+    "compulsory placement maternity protection student",
+    "praktikum studienordnung schwangerschaft",
+    "pregnant during pflichtpraktikum",
+    "1 abs 2 nr 8 muschg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/muschg_2018/__1.html"
+  },
+  "maternity_protection_not_for_civil_servants": {
+   "area": "work",
+   "law": "§ 1 Abs. 3 MuSchG",
+   "title": "Civil servants and judges are not covered by the Mutterschutzgesetz",
+   "summary": "The Maternity Protection Act does not apply to civil servants (Beamtinnen) or judges, for example a trainee teacher appointed as a civil servant on revocation. Their maternity protection is governed by separate civil service rules.",
+   "keywords": [
+    "beamtin mutterschutz",
+    "referendariat beamte auf widerruf schwanger",
+    "civil servant maternity protection act",
+    "richterin mutterschutzgesetz",
+    "1 abs 3 muschg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/muschg_2018/__1.html"
+  },
+  "unterhaltsvorschuss_student_permit_needs_job_or_leave": {
+   "area": "international",
+   "law": "§ 1 Abs. 2a Nr. 2 UhVorschG",
+   "title": "Non-EU student parent: Unterhaltsvorschuss on a study permit depends on work, parental leave or ALG",
+   "summary": "For non-EU citizens without free movement rights, a study permit (§ 16b AufenthG) allowing work for at least six months counts for Unterhaltsvorschuss only if the holder is employed, on parental leave or receiving ongoing unemployment benefits under SGB III. It is enough if this is true for the child or for the parent the child lives with.",
+   "keywords": [
+    "unterhaltsvorschuss foreigners student visa",
+    "unterhaltsvorschuss aufenthaltserlaubnis 16b",
+    "non eu single parent child maintenance advance",
+    "ausländer unterhaltsvorschuss aufenthaltstitel",
+    "1 abs 2a uhvorschg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/uhvorschg/__1.html"
+  },
+  "unterhaltsvorschuss_child_income_after_school_half": {
+   "area": "money",
+   "law": "§ 2 Abs. 4 UhVorschG",
+   "title": "Child has left general school: their own earnings reduce Unterhaltsvorschuss by half",
+   "summary": "If the child no longer attends a general school, their income from assets and work reduces the Unterhaltsvorschuss. Only half of it is counted. From wages, one twelfth of the employee lump-sum allowance is deducted first, and for apprentices a further 100 euro.",
+   "keywords": [
+    "unterhaltsvorschuss child apprenticeship income",
+    "unterhaltsvorschuss azubi einkommen anrechnung",
+    "teenager left school earnings maintenance advance",
+    "kind nicht mehr auf allgemeinbildender schule unterhaltsvorschuss",
+    "2 abs 4 uhvorschg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/uhvorschg/__2.html"
+  },
+  "unterhaltsvorschuss_orphans_pension_deducted": {
+   "area": "money",
+   "law": "§ 2 Abs. 3 Nr. 2 UhVorschG",
+   "title": "Orphan’s pension is deducted from Unterhaltsvorschuss in the same month",
+   "summary": "A child whose other parent or stepparent has died can receive the benefit, but orphan's benefits (such as a Waisenrente) paid because of that death are deducted if received in the same month.",
+   "keywords": [
+    "waisenrente unterhaltsvorschuss",
+    "halbwaisenrente anrechnung unterhaltsvorschuss",
+    "orphan pension maintenance advance",
+    "other parent died child benefit advance",
+    "2 abs 3 nr 2 uhvorschg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/uhvorschg/__2.html"
+  },
+  "allday_school_care_holiday_closure_four_weeks": {
+   "area": "consumer",
+   "law": "§ 24 Abs. 4 Satz 5 SGB VIII",
+   "title": "All-day care for primary pupils: state law may allow up to four weeks of holiday closure",
+   "summary": "Under the all-day care right for children starting first grade from school year 2026/27, state law may provide for a closing period of up to four weeks per year during the school holidays. In the holidays the right also counts as met if youth work offers under § 11 SGB VIII are available from a public or recognised independent provider.",
+   "keywords": [
+    "ganztag schließzeit ferien",
+    "schließzeit vier wochen grundschule ganztagsbetreuung",
+    "all day school care closed during holidays",
+    "ferienbetreuung rechtsanspruch schließwochen",
+    "24 abs 4 sgb viii schließzeit"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_8/__24.html"
+  },
+  "gewschg_no_contact_order_after_violence": {
+   "area": "discrimination",
+   "law": "§ 1 Abs. 1 GewSchG",
+   "title": "Someone physically attacked you: a court can ban them from your home and from contacting you",
+   "summary": "If someone intentionally and unlawfully injures your body, health, freedom or sexual self-determination, a court must on your application order protective measures, for example a ban on entering your home, coming near it, visiting places you regularly go to or contacting you. Orders should be time-limited and can be extended.",
+   "keywords": [
+    "gewaltschutzanordnung beantragen",
+    "protection order after physical attack",
+    "restraining order germany",
+    "kontaktverbot vom gericht",
+    "ban attacker from contacting me",
+    "1 abs 1 gewschg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/gewschg/__1.html"
+  },
+  "gewschg_stalking_and_threats_order": {
+   "area": "discrimination",
+   "law": "§ 1 Abs. 2 GewSchG",
+   "title": "Threats or persistent harassment: you can apply for a court protection order even without violence",
+   "summary": "Court protection orders are also possible if someone unlawfully threatens your life, body, health, freedom or sexual self-determination, unlawfully and intentionally enters your home or fenced property, or unreasonably harasses you by following you again and again or pursuing you by phone or online against your express wishes.",
+   "keywords": [
+    "nachstellung schutzanordnung",
+    "someone keeps following and messaging me",
+    "threatened but not hit protection order",
+    "ex keeps texting me after i said stop",
+    "belästigung gericht kontaktverbot",
+    "1 abs 2 gewschg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/gewschg/__1.html"
+  },
+  "gewschg_order_even_if_attacker_was_drunk": {
+   "area": "discrimination",
+   "law": "§ 1 Abs. 3 GewSchG",
+   "title": "Protection order is still possible if the attacker was drunk at the time",
+   "summary": "A court can order protective measures even if the person who attacked you was temporarily not accountable because they had put themselves into that state with alcohol or similar substances.",
+   "keywords": [
+    "attacker was drunk protection order",
+    "täter betrunken gewaltschutz",
+    "he says he was drunk and not responsible",
+    "schutzanordnung trotz rausch",
+    "1 abs 3 gewschg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/gewschg/__1.html"
+  },
+  "gewschg_violating_order_is_crime": {
+   "area": "discrimination",
+   "law": "§ 4 GewSchG",
+   "title": "Breaking a court protection order is a criminal offence with up to two years in prison",
+   "summary": "Anyone who violates an enforceable protection order under the Protection Against Violence Act, or a corresponding obligation from a court-confirmed settlement, can be punished with up to two years' imprisonment or a fine. You can report a breach to the police.",
+   "keywords": [
+    "verstoß gegen gewaltschutzanordnung",
+    "breaking a restraining order",
+    "ignores the restraining order",
+    "kontaktverbot verletzt strafbar",
+    "4 gewschg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/gewschg/__4.html"
+  },
+  "gewschg_shared_flat_sole_use": {
+   "area": "housing",
+   "law": "§ 2 Abs. 1 und 2 GewSchG",
+   "title": "Attacked by the person you live with: you can demand to have the shared home to yourself",
+   "summary": "If you had a long-term shared household with the person who injured you, you can demand sole use of the home. If they alone (or with others, but not you) own or rent it, the court limits this to at most six months, extendable by up to six more months if you cannot find suitable housing and no overriding interests oppose it. The claim is lost if you do not demand the home from them in writing within three months of the attack, and it can be excluded for other reasons.",
+   "keywords": [
+    "wohnungszuweisung nach gewalt",
+    "violent partner flat only in their name",
+    "get sole use of shared flat",
+    "gemeinsame wohnung allein nutzen gewalt",
+    "can i stay in the flat after my partner hit me",
+    "2 gewschg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/gewschg/__2.html"
+  },
+  "gewschg_shared_home_written_demand_3_months": {
+   "area": "housing",
+   "law": "§ 2 Abs. 3 GewSchG",
+   "title": "Shared home after violence: demand it in writing within three months or the claim is lost",
+   "summary": "The claim to use the shared home is excluded if you do not demand the home from the other person in writing within three months of the attack. It is also excluded if no further injury is to be feared (unless living together is unreasonable because the act was so serious) or if particularly serious interests of the other person oppose it.",
+   "keywords": [
+    "wohnung schriftlich verlangen drei monate",
+    "deadline to claim the shared flat",
+    "three months written demand home",
+    "gewaltschutz wohnungsüberlassung frist",
+    "2 abs 3 gewschg",
+    "demand in writing shared flat violence"
+   ],
+   "source": "https://www.gesetze-im-internet.de/gewschg/__2.html"
+  },
+  "rvg_first_consultation_text_form_fee_agreement": {
+   "area": "consumer",
+   "law": "§ 3a Abs. 1 RVG",
+   "title": "Lawyer fee agreements generally need text form and a clear label",
+   "summary": "A fee agreement with a lawyer generally needs text form, must be called a fee agreement or similar, be clearly separated from other agreements (apart from the engagement itself) and must not be part of the power of attorney. It must also say that the other side or the state usually only has to reimburse the statutory fee. The text form and labelling rules do not apply to fee agreements for advice or consultation under § 34 RVG.",
+   "keywords": [
+    "vergütungsvereinbarung anwalt textform",
+    "lawyer fee agreement requirements",
+    "lawyer hid hourly rate in power of attorney",
+    "honorarvereinbarung rechtsanwalt",
+    "3a abs 1 rvg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/rvg/BJNR078800004.html"
+  },
+  "rvg_defective_fee_agreement_only_statutory": {
+   "area": "consumer",
+   "law": "§ 4b RVG",
+   "title": "Formally defective fee agreement: the lawyer cannot charge more than the statutory fee",
+   "summary": "If a lawyer's fee agreement does not meet certain form and content rules (for example text form and clear labelling, or required details of a success fee), the lawyer cannot claim more than the statutory fee. The text form and labelling rules do not apply to fee agreements for advice or consultation under § 34 RVG, so this does not protect you from a consultation fee just because it was agreed orally.",
+   "keywords": [
+    "fehlerhafte honorarvereinbarung",
+    "agreed verbally on lawyer hourly rate",
+    "more than the legal fee",
+    "anwalt mündliche gebührenvereinbarung",
+    "4b rvg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/rvg/BJNR078800004.html"
+  },
+  "rvg_success_fee_allowed_up_to_2000": {
+   "area": "consumer",
+   "law": "§ 4a Abs. 1 RVG",
+   "title": "'No win, no fee' with a lawyer is only allowed in certain cases, such as claims up to 2,000 euros",
+   "summary": "A success fee may be agreed if the money claim is at most 2,000 euros, for debt collection outside court or in certain collection proceedings, or if without it you would reasonably be put off from pursuing your rights. The first two cases do not apply to claims that cannot be seized (unpfändbar).",
+   "keywords": [
+    "erfolgshonorar anwalt",
+    "no win no fee lawyer germany",
+    "anwalt nur bezahlen bei erfolg",
+    "contingency fee allowed",
+    "lawyer paid only if we win",
+    "4a rvg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/rvg/BJNR078800004.html"
+  },
+  "rvg_lawyer_bill_required_before_payment": {
+   "area": "consumer",
+   "law": "§ 10 RVG",
+   "title": "You only have to pay a lawyer's fee once you get an itemised bill in text form",
+   "summary": "A lawyer can claim the fee only with a statement sent to you in text form that shows the individual fees and expenses, advances already paid, a short description of each item, the fee schedule numbers and, for value-based fees, the amount in dispute. If you paid without one, you can still ask for it while the lawyer must keep the file.",
+   "keywords": [
+    "anwaltsrechnung aufschlüsselung",
+    "itemised lawyer invoice",
+    "lawyer asks money without invoice",
+    "berechnung der anwaltsvergütung",
+    "lawyer bill breakdown",
+    "10 rvg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/rvg/BJNR078800004.html"
+  },
+  "pauswg_report_lost_id_card": {
+   "area": "data",
+   "law": "§ 27 Abs. 1 Nr. 3 PAuswG",
+   "title": "Lost your German ID card: report it to the ID authority without delay",
+   "summary": "You must tell the ID card authority without delay if your card is lost, and also if you find it again. You must also present the card if an entry is wrong and, if asked, hand in the old one when you receive a new one. Failing to report a loss can be fined.",
+   "keywords": [
+    "personalausweis verloren melden",
+    "lost my german id card",
+    "ausweis wiedergefunden",
+    "report stolen ausweis",
+    "verlustanzeige personalausweis",
+    "27 pauswg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/pauswg/BJNR134610009.html"
+  },
+  "pauswg_eid_pin_keep_secret": {
+   "area": "data",
+   "law": "§ 27 Abs. 2 PAuswG",
+   "title": "Online ID function: keep the PIN secret and never keep it with the card",
+   "summary": "You must take reasonable measures so that nobody else learns your eID secret number. It may not be noted on the card or kept together with it, and if you use the eID on a mobile device, its secret number may not be stored on that device. If others know the number, change it or have the eID function blocked without delay.",
+   "keywords": [
+    "eid pin aufbewahren",
+    "online ausweis pin in phone notes",
+    "save ausweis pin on smartphone",
+    "geheimnummer online ausweis",
+    "someone knows my eid pin",
+    "27 abs 2 pauswg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/pauswg/BJNR134610009.html"
+  },
+  "organ_donation_declaration_from_14_and_16": {
+   "area": "health",
+   "law": "§ 2 Abs. 2 TPG",
+   "title": "Organ donation: you can say yes from age 16 and object from age 14",
+   "summary": "You can consent to organ or tissue donation, object, or leave the decision to a named trusted person. Consent or delegation is possible from 16, objection from 14. You can limit the declaration to certain organs or tissues. If there are several declarations, the latest one counts.",
+   "keywords": [
+    "organspendeausweis ab welchem alter",
+    "organ donor age germany",
+    "object to organ donation",
+    "widerspruch organspende",
+    "choose which organs to donate",
+    "2 abs 2 tpg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/tpg/__2.html"
+  },
+  "organ_donation_declaration_voluntary": {
+   "area": "health",
+   "law": "§ 2 Abs. 2a TPG",
+   "title": "Nobody can force you to make an organ donation declaration",
+   "summary": "No one can be obliged to make a declaration about organ or tissue donation. Doing nothing is allowed, but then your next of kin may be asked to decide.",
+   "keywords": [
+    "organspende pflicht",
+    "do i have to fill out the organ donor card",
+    "is organ donation mandatory in germany",
+    "health insurer keeps sending donor card",
+    "2 abs 2a tpg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/tpg/__2.html"
+  },
+  "schkg_free_anonymous_pregnancy_counselling": {
+   "area": "health",
+   "law": "§ 2 Abs. 1 SchKG",
+   "title": "Questions about contraception or pregnancy: you have a right to counselling, also anonymously",
+   "summary": "Everyone has the right to information and counselling at a recognised counselling centre on sex education, contraception, family planning and all questions connected with pregnancy, and may stay anonymous.",
+   "keywords": [
+    "schwangerschaftsberatung anonym",
+    "pregnancy counselling student",
+    "contraception advice center",
+    "familienplanung beratungsstelle",
+    "anonymous pregnancy advice",
+    "2 abs 1 schkg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/beratungsg/__2.html"
+  },
+  "schkg_pregnant_student_help_with_claims": {
+   "area": "health",
+   "law": "§ 2 Abs. 2 SchKG",
+   "title": "Pregnant students: counselling centres also help with benefits, housing, childcare and education",
+   "summary": "The right to counselling covers family benefits and social and financial help for pregnant women. A pregnant woman is to be supported in enforcing claims, looking for housing and childcare and continuing her education.",
+   "keywords": [
+    "pregnant student advice centre",
+    "help with childcare while pregnant",
+    "schwangerschaftsberatung leistungen studentin",
+    "pregnancy advice on benefits",
+    "2 abs 2 schkg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/beratungsg/__2.html"
+  },
+  "schkg_abortion_counselling_free_certificate": {
+   "area": "health",
+   "law": "§ 6 und § 7 SchKG",
+   "title": "Mandatory counselling before an abortion is free, prompt, can be anonymous and ends with a certificate",
+   "summary": "A woman who seeks pregnancy conflict counselling must be counselled without delay, may remain anonymous and pays nothing. Afterwards the centre issues a dated certificate in her name; it may not be refused if a further session would make the legal deadline impossible to meet.",
+   "keywords": [
+    "schwangerschaftskonfliktberatung bescheinigung",
+    "abortion counselling certificate",
+    "beratungsschein abtreibung",
+    "mandatory counselling cost abortion",
+    "6 7 schkg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/beratungsg/BJNR113980992.html"
+  },
+  "schkg_abortion_cost_coverage_low_income": {
+   "area": "health",
+   "law": "§§ 19, 21 SchKG",
+   "title": "Abortion costs can be covered if your income is low; apply to a statutory health insurer",
+   "summary": "A woman living in Germany can get the costs of an abortion covered if paying would be unreasonable, for example because her income is below a limit that is adjusted yearly and she has no usable assets, or because she receives benefits such as BAföG. You apply to your statutory health insurer, or one of your choice if you have none, before the procedure.",
+   "keywords": [
+    "kostenübernahme schwangerschaftsabbruch",
+    "cannot afford abortion germany",
+    "abortion cost coverage bafög",
+    "abbruch kosten geringes einkommen",
+    "19 schkg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/beratungsg/BJNR113980992.html"
+  },
+  "schkg_confidential_birth": {
+   "area": "health",
+   "law": "§ 25 SchKG",
+   "title": "Pregnant and want to keep your identity secret: confidential birth with counselling is possible",
+   "summary": "A woman who does not want to reveal her identity must be informed that a confidential birth is possible: medically attended delivery without disclosing her identity, with her details recorded separately. If she declines, anonymous counselling and help remain available.",
+   "keywords": [
+    "vertrauliche geburt",
+    "give birth without revealing identity",
+    "secret birth germany",
+    "schwangerschaft geheim halten",
+    "25 schkg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/beratungsg/BJNR113980992.html"
+  },
+  "bayversg_demo_notice_48_hours": {
+   "area": "discrimination",
+   "law": "Art. 13 Abs. 1 BayVersG",
+   "title": "Organising an outdoor demonstration in Bavaria: notify the authority 48 hours before announcing it",
+   "summary": "Whoever plans an open-air assembly in Bavaria must notify the authority at least 48 hours before it is announced; Saturdays, Sundays and public holidays do not count. Notice can be given by phone, in writing, electronically or in person.",
+   "keywords": [
+    "demonstration anmelden bayern",
+    "register a protest in bavaria",
+    "versammlung anzeigen 48 stunden",
+    "organise student demonstration",
+    "art 13 bayversg"
+   ],
+   "source": "https://www.gesetze-bayern.de/Content/Document/BayVersG08-13",
+   "region": "Bayern"
+  },
+  "bayversg_spontaneous_and_urgent_protest": {
+   "area": "discrimination",
+   "law": "Art. 13 Abs. 3 und 4 BayVersG",
+   "title": "Urgent or spontaneous protest in Bavaria: shorter or no notification duty",
+   "summary": "For an urgent assembly arising from a current occasion, notice is due at the latest when it is announced, to the authority or the police. A truly spontaneous assembly that forms from an immediate occasion without an organiser needs no notice.",
+   "keywords": [
+    "spontandemonstration",
+    "eilversammlung anmelden",
+    "spontaneous protest without registration",
+    "urgent demo no time to notify",
+    "art 13 abs 4 bayversg"
+   ],
+   "source": "https://www.gesetze-bayern.de/Content/Document/BayVersG08-13",
+   "region": "Bayern"
+  },
+  "bayversg_no_face_covering_at_demo": {
+   "area": "discrimination",
+   "law": "Art. 16 Abs. 1 und 2 BayVersG",
+   "title": "Demonstrations in Bavaria: covering your face to avoid identification is banned",
+   "summary": "At outdoor assemblies or public events in Bavaria, and on the way there, you may not appear in a disguise meant to prevent identification or carry items intended for that. Protective gear against police measures is also banned. The authority may allow exceptions.",
+   "keywords": [
+    "vermummungsverbot bayern",
+    "wear a mask at a protest",
+    "cover face demonstration illegal",
+    "schutzausrüstung demo",
+    "art 16 bayversg"
+   ],
+   "source": "https://www.gesetze-bayern.de/Content/Document/BayVersG08-16",
+   "region": "Bayern"
+  },
+  "bayversg_no_weapons_at_demo": {
+   "area": "discrimination",
+   "law": "Art. 6 BayVersG",
+   "title": "Demonstrations in Bavaria: no weapons or dangerous objects, also not on the way there",
+   "summary": "Without permission from the authority it is forbidden in Bavaria to carry weapons, or objects suited and intended to injure people or damage property, at an assembly or on the way to it, or to bring or distribute them for use there.",
+   "keywords": [
+    "waffen auf demonstration",
+    "pepper spray to protest",
+    "defend myself at a rally",
+    "waffenverbot versammlung",
+    "art 6 bayversg"
+   ],
+   "source": "https://www.gesetze-bayern.de/Content/Pdf/BayVersG08?all=True",
+   "region": "Bayern"
+  },
+  "bayversg_police_filming_demo_limits": {
+   "area": "data",
+   "law": "Art. 9 BayVersG",
+   "title": "Police filming at Bavarian demonstrations: only openly, under conditions, with deletion deadlines",
+   "summary": "Police in Bavaria may film or record participants of an assembly only openly and only if concrete facts indicate significant dangers to public safety or order. At open-air assemblies they may openly take live overview images if the size or complexity requires it, but may store overview recordings only if there are such facts. Recordings generally have to be deleted within two months unless needed for prosecution or to avert danger from a particular suspect; those kept to avert danger must be deleted after six months at the latest unless needed for prosecution.",
+   "keywords": [
+    "polizei filmt demonstration",
+    "police film me while protesting",
+    "police recording protesters",
+    "löschung aufnahmen versammlung",
+    "art 9 bayversg"
+   ],
+   "source": "https://www.gesetze-bayern.de/Content/Pdf/BayVersG08?all=True",
+   "region": "Bayern"
+  },
+  "bayversg_no_notice_fine": {
+   "area": "discrimination",
+   "law": "Art. 21 Abs. 1 BayVersG",
+   "title": "Holding an open-air demonstration without the required notice can cost up to 3,000 euros",
+   "summary": "In Bavaria, running an outdoor assembly without the required notification is an administrative offence with a fine of up to 3,000 euros. Violating enforceable orders of the authority can also be fined.",
+   "keywords": [
+    "bußgeld nicht angemeldete demo",
+    "fine for unregistered protest",
+    "never notified the protest fine",
+    "unangemeldete versammlung strafe",
+    "art 21 bayversg"
+   ],
+   "source": "https://www.gesetze-bayern.de/Content/Pdf/BayVersG08?all=True",
+   "region": "Bayern"
+  },
+  "waffg_knife_carry_one_hand_12cm": {
+   "area": "consumer",
+   "law": "§ 42a Abs. 1 Nr. 3 WaffG",
+   "title": "Carrying knives: one-hand lockable knives and fixed blades over 12 cm may not be carried",
+   "summary": "It is forbidden to carry knives that open one-handed and lock, whatever the blade length, and fixed-blade knives with a blade over 12 cm. It does not apply when the knife is transported in a closed container, and carrying is allowed with a legitimate interest such as work, sport or custom.",
+   "keywords": [
+    "einhandmesser führen verboten",
+    "pocket knife legal to carry germany",
+    "fixed blade 12 cm",
+    "messer mitführen erlaubt",
+    "42a waffg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/waffg_2002/__42a.html"
+  },
+  "waffg_no_knives_at_public_events": {
+   "area": "consumer",
+   "law": "§ 42 Abs. 1 und 4a WaffG",
+   "title": "No knives at festivals, markets, discos and other public events",
+   "summary": "People attending public events such as folk festivals, sports events, markets, concerts in paid venues, cinemas or discos may not carry weapons or knives. For knives there are exceptions, for example a knife not ready to hand, work use, restaurant customers or another generally recognised purpose.",
+   "keywords": [
+    "messerverbot volksfest",
+    "knife at festival germany",
+    "messer in der disco",
+    "pocket knife christmas market",
+    "42 abs 4a waffg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/waffg_2002/__42.html"
+  },
+  "waffg_no_knives_long_distance_transport": {
+   "area": "consumer",
+   "law": "§ 42b Abs. 1 WaffG",
+   "title": "No knives or weapons on long-distance trains and buses or in enclosed stations serving them",
+   "summary": "Carrying weapons or knives is banned in public long-distance passenger transport and in its enclosed facilities such as buildings and stops. Exceptions include a knife that is not ready to hand and carrying with the transport company's consent for the purpose of your stay.",
+   "keywords": [
+    "messer im ice",
+    "knife on long distance train",
+    "waffenverbot fernverkehr",
+    "take kitchen knife on flixbus",
+    "42b waffg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/waffg_2002/__42b.html"
+  },
+  "tierschg_abandoning_pet_banned": {
+   "area": "consumer",
+   "law": "§ 3 Satz 1 Nr. 3 TierSchG",
+   "title": "You may not abandon a pet to get rid of it, for example when you move or go abroad",
+   "summary": "It is forbidden to abandon or leave behind a pet or other animal kept by humans in order to get rid of it or to escape your duty to keep or care for it.",
+   "keywords": [
+    "haustier aussetzen verboten",
+    "abandon my cat when moving",
+    "leave pet behind going back home",
+    "tier zurücklassen",
+    "3 nr 3 tierschg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/tierschg/__3.html"
+  },
+  "tierschg_keeper_duties_species_appropriate": {
+   "area": "consumer",
+   "law": "§ 2 TierSchG",
+   "title": "Keeping a pet: you must feed, care for and house it according to its species and know how",
+   "summary": "Anyone who keeps or looks after an animal must feed, care for and house it appropriately for its species and needs, may not restrict its natural movement so that it suffers avoidably, and must have the knowledge and skills needed.",
+   "keywords": [
+    "artgerechte tierhaltung",
+    "keeping a pet in a small student room",
+    "dog alone in room all day",
+    "pflichten als tierhalter",
+    "2 tierschg",
+    "keep a rabbit"
+   ],
+   "source": "https://www.gesetze-im-internet.de/tierschg/BJNR012770972.html"
+  },
+  "tierschg_no_pets_to_under_16": {
+   "area": "consumer",
+   "law": "§ 11c TierSchG",
+   "title": "Vertebrate animals may not be given to under-16s without their guardians' consent",
+   "summary": "Vertebrates, such as hamsters, rabbits, fish or birds, may not be handed over to children or young people under 16 without the consent of their legal guardians.",
+   "keywords": [
+    "tiere an minderjährige verkaufen",
+    "selling a pet to a child",
+    "give hamster to 15 year old",
+    "haustier verschenken unter 16",
+    "11c tierschg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/tierschg/BJNR012770972.html"
+  },
+  "tierschg_prizes_animals_banned": {
+   "area": "consumer",
+   "law": "§ 3 Satz 1 Nr. 12 TierSchG",
+   "title": "Animals as raffle or contest prizes are generally banned",
+   "summary": "Offering an animal as a prize or reward in a competition, raffle or similar event is forbidden, unless the winners can be expected to care for the animal properly as its future keepers.",
+   "keywords": [
+    "tier als gewinn tombola",
+    "goldfish as prize",
+    "animal as raffle prize",
+    "preisausschreiben lebende tiere",
+    "3 nr 12 tierschg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/tierschg/__3.html"
+  },
+  "tierschg_animal_cruelty_fine": {
+   "area": "consumer",
+   "law": "§ 18 TierSchG",
+   "title": "Animal welfare violations can be fined up to 25,000 euros",
+   "summary": "Intentionally or negligently causing a vertebrate considerable pain, suffering or harm without a reasonable cause is an administrative offence with a fine of up to 25,000 euros; other violations carry up to 5,000 or 25,000 euros depending on the offence. Serious cruelty can also be a crime.",
+   "keywords": [
+    "tierquälerei bußgeld",
+    "fine for neglecting a dog",
+    "animal cruelty penalty germany",
+    "tier vernachlässigt strafe",
+    "18 tierschg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/tierschg/__18.html"
+  },
+  "postg_parcel_substitute_neighbour": {
+   "area": "consumer",
+   "law": "§ 13 Abs. 1 PostG",
+   "title": "Parcel not handed to you: it may go to a neighbour unless you or the sender said no",
+   "summary": "Parcels are to be handed to the recipient at the address on the label. If that is not possible, the carrier should where possible hand it to a substitute recipient, unless the sender or the recipient has said otherwise.",
+   "keywords": [
+    "paket beim nachbarn abgegeben",
+    "parcel given to neighbour",
+    "ersatzempfänger paket",
+    "stop dhl leaving parcel with neighbour",
+    "13 abs 1 postg",
+    "package with a neighbour"
+   ],
+   "source": "https://www.gesetze-im-internet.de/postg_2024/__13.html"
+  },
+  "postg_parcel_drop_off_location_needs_agreement": {
+   "area": "consumer",
+   "law": "§ 13 Abs. 2 PostG",
+   "title": "A courier may leave your parcel in a box or drop-off spot only if you asked for or agreed to it",
+   "summary": "Instead of handing over a parcel, the carrier may put it in a suitable parcel box or a provider-neutral parcel station only if you have asked for that, and may leave it at a specific place or with a specific person only if you have agreed this with the carrier.",
+   "keywords": [
+    "abstellgenehmigung paket",
+    "parcel left outside my door",
+    "delivery left in hallway without permission",
+    "paketbox zustellung erlaubnis",
+    "13 abs 2 postg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/postg_2024/__13.html"
+  },
+  "postg_parcel_pickup_hold_7_working_days": {
+   "area": "consumer",
+   "law": "§ 13 Abs. 3 PostG",
+   "title": "Missed parcel at a pickup point: it must be held for at least seven working days (Saturdays count)",
+   "summary": "If a parcel cannot be delivered and no new attempt is planned, the carrier must notify you to collect it at the nearest pickup point and keep it there for at least seven working days (Werktage, so Saturdays count). Uncollected parcels are then returned to the sender unless the sender agreed otherwise.",
+   "keywords": [
+    "paket abholfrist filiale",
+    "how long parcel kept at post office",
+    "missed delivery pickup deadline",
+    "benachrichtigungskarte paket abholen",
+    "13 abs 3 postg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/postg_2024/__13.html"
+  },
+  "postg_object_to_locked_parcel_station": {
+   "area": "consumer",
+   "law": "§ 13 Abs. 3 Satz 3 PostG",
+   "title": "You can refuse to have parcels put in a station that opens only with your own device",
+   "summary": "You must be able to object to your parcel being deposited in an automated station that can only be opened with your own technical devices, such as a smartphone app, either for one delivery or permanently. The notification must tell you about this right.",
+   "keywords": [
+    "packstation nur mit app widersprechen",
+    "no smartphone parcel locker",
+    "refuse parcel locker delivery",
+    "app only packstation",
+    "13 abs 3 satz 3 postg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/postg_2024/__13.html"
+  },
+  "postg_schlichtung_lost_or_damaged_mail": {
+   "area": "consumer",
+   "law": "§ 34 PostG",
+   "title": "Lost or damaged mail: the Bundesnetzagentur offers free arbitration with the carrier",
+   "summary": "Senders and recipients can ask the Bundesnetzagentur to mediate a dispute about lost, stolen or damaged mail after an attempt to settle with the carrier has failed. If a consumer applies, the carrier must take part. Mediation is free of charge, though you bear your own costs, and should take at most 90 days.",
+   "keywords": [
+    "schlichtung paket verloren bundesnetzagentur",
+    "dhl refuses to pay for lost parcel",
+    "postal dispute arbitration",
+    "sendung beschädigt schlichtungsstelle",
+    "34 postg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/postg_2024/__34.html"
+  },
+  "postg_delivery_time_standard_3_days": {
+   "area": "consumer",
+   "law": "§ 18 PostG",
+   "title": "Letters and parcels: 95% of domestic items should arrive within three working days",
+   "summary": "The universal postal service must deliver, as a yearly average, at least 95 percent of domestic letters and parcels within three working days and 99 percent within four. This is a general quality standard, not a guaranteed delivery date for your individual item.",
+   "keywords": [
+    "postlaufzeit deutschland",
+    "how long does a letter take in germany",
+    "brief drei werktage",
+    "post delivery time guarantee",
+    "18 postg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/postg_2024/BJNR0EC0B0024.html"
+  },
+  "jveg_witness_claim_within_3_months": {
+   "area": "consumer",
+   "law": "§ 2 Abs. 1 JVEG",
+   "title": "Called as a witness: claim your travel costs and lost pay within three months",
+   "summary": "A witness's claim for compensation lapses if it is not asserted within three months with the court or authority that summoned them; the period starts when the questioning ends. An extension can be requested.",
+   "keywords": [
+    "zeugenentschädigung frist",
+    "witness expenses deadline",
+    "fahrtkosten als zeuge beantragen",
+    "testified in court expenses back",
+    "2 abs 1 jveg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/jveg/BJNR077600004.html"
+  },
+  "jveg_witness_lost_earnings_25_per_hour": {
+   "area": "money",
+   "law": "§ 22 JVEG",
+   "title": "Witness who loses pay: compensation at your gross wage, up to 25 euros an hour",
+   "summary": "A witness who loses earnings is compensated based on regular gross pay including the employer's social security contributions, up to 25 euros per hour, for at most ten hours a day.",
+   "keywords": [
+    "verdienstausfall als zeuge",
+    "lost wages because of witness summons",
+    "zeuge arbeitsausfall erstattung",
+    "paid for missing work to testify",
+    "22 jveg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/jveg/BJNR077600004.html"
+  },
+  "jveg_witness_time_loss_4_euros": {
+   "area": "money",
+   "law": "§ 20 JVEG",
+   "title": "Witness without lost earnings, such as a student: 4 euros per hour for your time",
+   "summary": "A witness who is not owed lost-earnings or household compensation receives 4 euros per hour for lost time, unless they obviously suffered no disadvantage.",
+   "keywords": [
+    "zeitversäumnis zeuge student",
+    "student witness compensation per hour",
+    "zeuge ohne verdienst entschädigung",
+    "4 euro zeuge",
+    "20 jveg",
+    "appear as a witness do i get anything"
+   ],
+   "source": "https://www.gesetze-im-internet.de/jveg/BJNR077600004.html"
+  },
+  "jveg_witness_car_travel_35_cents": {
+   "area": "money",
+   "law": "§ 5 JVEG",
+   "title": "Travelling to court as a witness: 35 cents per kilometre by car, or public transport fare",
+   "summary": "A witness who drives gets 0.35 euros per kilometre plus necessary cash expenses such as parking. Public transport costs are reimbursed, for rail up to the first-class fare.",
+   "keywords": [
+    "kilometergeld zeuge",
+    "witness mileage reimbursement",
+    "anreise gericht erstattung",
+    "train ticket to testify refund",
+    "5 jveg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/jveg/BJNR077600004.html"
+  },
+  "gkg_objection_against_court_fee_bill_free": {
+   "area": "consumer",
+   "law": "§ 66 Abs. 1, 5, 8 GKG",
+   "title": "Wrong court fee bill: you can object for free and without a lawyer",
+   "summary": "Against a court's assessment of fees and expenses you can file an objection (Erinnerung) in writing or on record at the court office, without a lawyer. The court that assessed the costs decides. The proceedings are free of fees, but your own costs are not reimbursed.",
+   "keywords": [
+    "erinnerung gegen kostenansatz",
+    "wrong court fee invoice",
+    "object to gerichtskosten",
+    "gerichtskostenrechnung falsch",
+    "66 gkg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/gkg_2004/BJNR071810004.html"
+  },
+  "gkg_objection_does_not_suspend_payment": {
+   "area": "consumer",
+   "law": "§ 66 Abs. 7 GKG",
+   "title": "Objecting to a court fee bill does not by itself stop the payment obligation",
+   "summary": "An objection or complaint against a court cost assessment has no suspensive effect. You can ask the court to order suspensive effect, in whole or in part.",
+   "keywords": [
+    "aufschiebende wirkung kostenrechnung",
+    "do i still have to pay while objecting to court fees",
+    "suspend court fee payment",
+    "erinnerung zahlung aussetzen",
+    "66 abs 7 gkg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/gkg_2004/BJNR071810004.html"
+  },
+  "gkg_civil_claim_fee_upfront": {
+   "area": "consumer",
+   "law": "§§ 6, 11, 12 Abs. 1, 14 GKG",
+   "title": "Suing in a civil court: your claim is generally served only after you pay the court fee",
+   "summary": "In civil disputes the complaint is as a rule only served on the other side once the general court fee has been paid, and the fee falls due when you file. This advance payment rule does not apply in labour courts (except cases about overlong proceedings). There are also exceptions, for example if you have been granted legal aid (Prozesskostenhilfe) or if immediate payment would be an unreasonable hardship and your case is neither hopeless nor abusive.",
+   "keywords": [
+    "gerichtskostenvorschuss klage",
+    "pay court fee before lawsuit starts",
+    "klage zustellung erst nach zahlung",
+    "advance court fee to sue",
+    "12 gkg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/gkg_2004/BJNR071810004.html"
+  },
+  "gkg_plaintiff_owes_court_fees_even_if_winning_side_liable": {
+   "area": "consumer",
+   "law": "§§ 22, 29, 31 GKG",
+   "title": "Court fees: whoever starts a civil case owes them, even alongside a loser ordered to pay",
+   "summary": "The person who starts a civil proceeding owes the court costs. The person the court orders to pay costs owes them too, and both are jointly liable. The starter is then generally pursued only if enforcement against the ordered party's movable property fails or looks hopeless.",
+   "keywords": [
+    "who owes court costs plaintiff",
+    "zweitschuldner gerichtskosten",
+    "i won but court wants money from me",
+    "kostenschuldner kläger",
+    "22 29 31 gkg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/gkg_2004/BJNR071810004.html"
+  },
+  "passg_report_lost_passport": {
+   "area": "international",
+   "law": "§ 15 Nr. 3 PassG",
+   "title": "German passport gone missing: report it to the passport authority without delay",
+   "summary": "Holders of a German passport must report its loss to the passport authority without delay, and also report if it turns up again. They must present it if an entry other than the residence is wrong.",
+   "keywords": [
+    "reisepass verloren melden",
+    "german passport went missing",
+    "passport found again report",
+    "verlust des passes anzeigen",
+    "15 passg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/pa_g_1986/__15.html"
+  },
+  "passg_refusal_for_maintenance_or_tax_evasion": {
+   "area": "international",
+   "law": "§ 7 Abs. 1 PassG",
+   "title": "A German passport can be refused to someone who wants to evade maintenance, taxes or prosecution",
+   "summary": "A passport must be refused if certain facts justify the assumption that the applicant wants to evade criminal prosecution or sentence enforcement, tax obligations or a legal maintenance duty, or endangers important national interests; the law lists further grounds. It must not be refused if refusal would be disproportionate, for example where limiting where or how long the passport is valid is enough.",
+   "keywords": [
+    "passversagung",
+    "can germany refuse me a passport",
+    "passport refused unpaid child support",
+    "reisepass verweigert steuerschulden",
+    "7 passg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/pa_g_1986/__7.html"
+  },
+  "passg_apply_in_person_no_proxy": {
+   "area": "international",
+   "law": "§ 6 Abs. 1 PassG",
+   "title": "German passport: apply in person, you generally cannot send someone else",
+   "summary": "A passport is issued only on application, and applicants generally have to appear in person and cannot be represented. An exception applies to incapacitated people represented under a notarised power of attorney. Someone who cannot appear can only get a provisional passport.",
+   "keywords": [
+    "reisepass persönlich beantragen",
+    "send a friend to apply for my passport",
+    "passport application proxy germany",
+    "vertretung passantrag",
+    "6 abs 1 passg",
+    "flatmate apply for my passport"
+   ],
+   "source": "https://www.gesetze-im-internet.de/pa_g_1986/__6.html"
+  },
+  "bayversg_disrupting_assembly_banned": {
+   "area": "discrimination",
+   "law": "Art. 8 BayVersG",
+   "title": "Counter-protesting in Bavaria: blocking or violently disrupting a lawful assembly is banned",
+   "summary": "Disruptions aimed at preventing a lawful assembly from taking place are forbidden in Bavaria, in particular violence or threats to stop or disrupt it. It is also forbidden to publicly call for people to attend an assembly that has been banned or dissolved.",
+   "keywords": [
+    "gegendemonstration stören",
+    "disrupt another demonstration",
+    "störungsverbot versammlung",
+    "call to join banned protest",
+    "art 8 bayversg"
+   ],
+   "source": "https://www.gesetze-bayern.de/Content/Pdf/BayVersG08?all=True",
+   "region": "Bayern"
+  },
+  "bayversg_ban_only_on_direct_danger": {
+   "area": "discrimination",
+   "law": "Art. 15 Abs. 1 und 4 BayVersG",
+   "title": "Bavaria: an assembly may be restricted, banned or dissolved only on specific legal grounds",
+   "summary": "The authority may restrict or ban an assembly if, on the facts known at the time, public safety or order is directly endangered, or in certain other cases set by the law. Once it has started, it can be restricted or dissolved under these conditions or for breaching court-ordered restrictions.",
+   "keywords": [
+    "versammlungsverbot voraussetzungen",
+    "can the city ban our protest",
+    "auflösung einer demonstration",
+    "police dissolve demonstration grounds",
+    "art 15 bayversg"
+   ],
+   "source": "https://www.gesetze-bayern.de/Content/Document/BayVersG08-15",
+   "region": "Bayern"
   }
  },
  "free_help": {
