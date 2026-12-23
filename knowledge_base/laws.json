@@ -5968,9 +5968,9 @@
   },
   "patient_file_copy": {
    "area": "health",
-   "law": "BGB § 630g; DSGVO Art. 15",
+   "law": "BGB § 630g Abs. 1",
    "title": "Patient file: you may see it and get a first copy free of charge",
-   "summary": "Under § 630g BGB you can ask your doctor or hospital for prompt access to your complete patient file, without giving a reason, and you can ask for copies. The European Court of Justice ruled in October 2023 (C-307/22) that the first copy must be free of charge because of the GDPR, even though the BGB talks about costs. Further copies can be charged. Access can be limited for significant therapeutic reasons or rights of third parties. Consumer centres provide a template letter.",
+   "summary": "Under § 630g BGB you can ask your doctor or hospital for prompt access to your complete patient file, without giving a reason, and you can ask for copies, including electronic ones. Since 6 February 2026 the law itself says the first copy is free of charge (before that, the European Court of Justice had already required this under the GDPR, case C-307/22). Further copies of the same records can be charged. Access can be limited for significant therapeutic reasons or rights of third parties.",
    "keywords": [
     "patientenakte einsehen",
     "medical records copy",
@@ -9759,7 +9759,8 @@
     "register child germany parents",
     "ummeldung minderjährige wer meldet",
     "newborn registration address",
-    "17 abs 3 bmg"
+    "17 abs 3 bmg",
+    "registers a 14 year"
    ],
    "source": "https://www.gesetze-im-internet.de/bmg/__17.html"
   },
@@ -69690,7 +69691,8 @@
     "verletzung pflichten vermittler verbundener reiseleistungen",
     "broker without payment protection my rights",
     "package rules apply as penalty to broker",
-    "651w abs 4 bgb"
+    "651w abs 4 bgb",
+    "broker of my linked"
    ],
    "source": "https://www.gesetze-im-internet.de/bgb/__651w.html"
   },
@@ -82091,7 +82093,8 @@
     "hospital discharge management",
     "entlassmanagement krankenhaus",
     "sick note when leaving hospital",
-    "follow-up care after hospital stay organised"
+    "follow-up care after hospital stay organised",
+    "give me a sick"
    ],
    "source": "https://www.gesetze-im-internet.de/sgb_5/__39.html"
   },
@@ -85469,6 +85472,1365 @@
     "does the p-konto protect me"
    ],
    "source": "https://www.gesetze-im-internet.de/zpo/__910.html"
+  },
+  "do_not_speed_up_while_being_overtaken": {
+   "area": "consumer",
+   "law": "§ 5 Abs. 6 Satz 1 StVO",
+   "title": "While someone is overtaking you, you must not speed up",
+   "summary": "A driver who is being overtaken may not increase their speed.",
+   "keywords": [
+    "speed up while being overtaken",
+    "accelerate when someone overtakes me",
+    "beim überholtwerden beschleunigen",
+    "überholt werden gas geben",
+    "5 abs 6 stvo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stvo_2013/__5.html"
+  },
+  "pass_left_turning_vehicle_on_the_right": {
+   "area": "consumer",
+   "law": "§ 5 Abs. 7 Satz 1 StVO",
+   "title": "A car waiting to turn left (signalling and lined up) must be overtaken on the right",
+   "summary": "Overtaking is normally done on the left. A driver who has indicated a left turn and has moved into position to turn must instead be overtaken on the right.",
+   "keywords": [
+    "pass a left turning car on the right",
+    "car waiting to turn left overtake",
+    "linksabbieger rechts überholen",
+    "eingeordneter linksabbieger",
+    "5 abs 7 stvo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stvo_2013/__5.html"
+  },
+  "indicate_when_pulling_out_and_back_to_overtake": {
+   "area": "consumer",
+   "law": "§ 5 Abs. 4a StVO",
+   "title": "Use your indicator both when pulling out to overtake and when moving back in",
+   "summary": "When overtaking, both pulling out and pulling back in must be announced in good time and clearly with the turn indicators.",
+   "keywords": [
+    "indicator when overtaking",
+    "blinker beim überholen",
+    "signal when moving back in after overtaking",
+    "wiedereinscheren blinken",
+    "5 abs 4a stvo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stvo_2013/__5.html"
+  },
+  "trucks_over_7_5t_no_overtaking_under_50m_visibility": {
+   "area": "consumer",
+   "law": "§ 5 Abs. 3a StVO",
+   "title": "Trucks over 7.5 t are banned from overtaking in very poor weather visibility",
+   "summary": "Drivers of motor vehicles with a permissible total mass over 7.5 tonnes may not overtake if fog, snowfall or rain reduces visibility to less than 50 metres.",
+   "keywords": [
+    "lkw überholverbot bei nebel",
+    "truck overtaking in fog",
+    "lorry overtaking ban bad weather",
+    "7,5 tonnen überholverbot",
+    "5 abs 3a stvo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stvo_2013/__5.html"
+  },
+  "zipper_merge_alternate_just_before_the_lane_ends": {
+   "area": "consumer",
+   "law": "§ 7 Abs. 4 StVO",
+   "title": "Lane closing? Merge by the zipper method, just before the narrowing",
+   "summary": "On roads with several lanes in one direction, if a lane ends or cannot be driven through, the blocked vehicles must be allowed to change lanes by taking turns immediately before the narrowing.",
+   "keywords": [
+    "zipper merge",
+    "reißverschlussverfahren",
+    "merge just before the lane closes",
+    "einfädeln fahrbahnverengung",
+    "7 abs 4 stvo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stvo_2013/__7.html"
+  },
+  "lane_change_only_without_endangering_and_indicate": {
+   "area": "consumer",
+   "law": "§ 7 Abs. 5 StVO",
+   "title": "Change lanes only if you can rule out endangering others, and indicate",
+   "summary": "A lane change is only allowed if danger to other road users is ruled out. Every lane change must be announced in good time and clearly with the turn indicators.",
+   "keywords": [
+    "changing lanes rules",
+    "spurwechsel blinken",
+    "fahrstreifenwechsel gefährdung",
+    "indicate before lane change",
+    "7 abs 5 stvo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stvo_2013/__7.html"
+  },
+  "overtaking_on_right_when_lanes_queue": {
+   "area": "consumer",
+   "law": "§ 7 Abs. 2 und 2a StVO",
+   "title": "In dense traffic you may pass on the right in some situations",
+   "summary": "If traffic is so dense that queues of vehicles have formed on the lanes for one direction, you may drive faster on the right than on the left. If a queue in the left lane is standing or moving slowly, vehicles may pass it on the right only at slightly higher speed and with extreme care.",
+   "keywords": [
+    "pass on the right in a traffic jam",
+    "rechts überholen im stau",
+    "faster in the right lane than left",
+    "linke spur kolonne rechts vorbeifahren",
+    "7 abs 2a stvo",
+    "left lane is crawling drive past on the right",
+    "autobahn jam passing on the right"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stvo_2013/__7.html"
+  },
+  "free_lane_choice_in_town_up_to_3_5t": {
+   "area": "consumer",
+   "law": "§ 7 Abs. 3 StVO",
+   "title": "In town you may choose any marked lane if your vehicle is up to 3.5 t",
+   "summary": "Inside built-up areas (not on motorways), drivers of motor vehicles up to 3.5 tonnes may freely choose between several marked lanes in one direction, and driving faster on the right than on the left is then allowed.",
+   "keywords": [
+    "free choice of lane in town",
+    "freie fahrstreifenwahl innerorts",
+    "stay in the left lane in the city",
+    "do i have to keep right on a two lane city road",
+    "7 abs 3 stvo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stvo_2013/__7.html"
+  },
+  "cyclist_indirect_left_turn_allowed": {
+   "area": "consumer",
+   "law": "§ 9 Abs. 2 StVO",
+   "title": "Cyclists may turn left by crossing from the right side behind the junction",
+   "summary": "On a bicycle you do not have to move into the middle of the road to turn left if you cross the road behind the junction from the right-hand edge, watching for vehicles from both directions. If a cycle route leads you through the turn, you must follow it.",
+   "keywords": [
+    "indirect left turn on a bike",
+    "indirektes linksabbiegen fahrrad",
+    "turn left on a bicycle without lane",
+    "cyclist left turn from right side",
+    "9 abs 2 stvo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stvo_2013/__9.html"
+  },
+  "left_turner_waits_for_oncoming_right_turner": {
+   "area": "consumer",
+   "law": "§ 9 Abs. 4 Satz 1 StVO",
+   "title": "Turning left? Let oncoming vehicles that are turning right go first",
+   "summary": "If you turn left, you must let oncoming vehicles that want to turn right pass first.",
+   "keywords": [
+    "left turn versus oncoming right turn",
+    "linksabbieger rechtsabbieger vorfahrt",
+    "who goes first turning into the same road",
+    "gegenverkehr biegt rechts ab",
+    "9 abs 4 stvo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stvo_2013/__9.html"
+  },
+  "trucks_turning_right_walking_pace_in_town": {
+   "area": "consumer",
+   "law": "§ 9 Abs. 6 StVO",
+   "title": "Vehicles over 3.5 t must turn right at walking pace in town near cyclists or pedestrians",
+   "summary": "Inside built-up areas, motor vehicles over 3.5 tonnes permissible total mass must turn right at walking pace if cyclists going straight ahead, or pedestrians crossing near the turn, are to be expected.",
+   "keywords": [
+    "truck turning right walking pace",
+    "lkw rechtsabbiegen schrittgeschwindigkeit",
+    "transporter turning right cyclists",
+    "rechtsabbiegen über 3,5 tonnen",
+    "9 abs 6 stvo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stvo_2013/__9.html"
+  },
+  "pass_stopped_bus_with_passengers_walking_pace": {
+   "area": "consumer",
+   "law": "§ 20 Abs. 2 StVO",
+   "title": "Passengers getting on or off a bus or tram: pass on the right only at walking pace",
+   "summary": "At a stop where passengers are boarding or alighting, you may pass on the right only at walking pace and at a distance that rules out endangering them. Passengers must not be obstructed; wait if necessary.",
+   "keywords": [
+    "passing a tram at a stop",
+    "bus haltestelle rechts vorbeifahren",
+    "passengers getting off the tram drive past",
+    "an straßenbahn vorbeifahren einsteigen",
+    "20 abs 2 stvo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stvo_2013/__20.html"
+  },
+  "do_not_overtake_bus_approaching_stop_with_hazards": {
+   "area": "consumer",
+   "law": "§ 20 Abs. 3 StVO",
+   "title": "Never overtake a bus that approaches a stop with its hazard lights on",
+   "summary": "Scheduled buses and marked school buses that are approaching a stop with hazard warning lights switched on may not be overtaken.",
+   "keywords": [
+    "bus with hazard lights approaching stop",
+    "bus warnblinklicht nicht überholen",
+    "school bus flashing lights overtake",
+    "schulbus überholverbot haltestelle",
+    "20 abs 3 stvo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stvo_2013/__20.html"
+  },
+  "bus_stopped_with_hazards_walking_pace_both_ways": {
+   "area": "consumer",
+   "law": "§ 20 Abs. 4 StVO",
+   "title": "Bus standing at a stop with hazards on: walking pace, also for oncoming traffic",
+   "summary": "A scheduled bus or marked school bus stopped at a stop with hazard lights on may only be passed at walking pace and with enough distance to rule out endangering passengers. The walking-pace rule also applies to oncoming traffic on the same carriageway. Passengers must not be obstructed; wait if necessary.",
+   "keywords": [
+    "oncoming traffic bus hazard lights",
+    "gegenverkehr schrittgeschwindigkeit bus warnblinker",
+    "drive past stopped school bus",
+    "haltender bus mit warnblinklicht",
+    "20 abs 4 stvo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stvo_2013/__20.html"
+  },
+  "let_scheduled_bus_pull_away_from_stop": {
+   "area": "consumer",
+   "law": "§ 20 Abs. 5 StVO",
+   "title": "Let buses pull out of a marked stop, and wait if necessary",
+   "summary": "Scheduled buses and school buses must be allowed to pull away from marked stops. Other vehicles must wait if necessary.",
+   "keywords": [
+    "bus leaving the bus stop yield",
+    "bus abfahren ermöglichen",
+    "yield to a bus leaving the stop",
+    "linienbus blinkt losfahren",
+    "20 abs 5 stvo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stvo_2013/__20.html"
+  },
+  "zebra_crossing_let_pedestrians_cross": {
+   "area": "consumer",
+   "law": "§ 26 Abs. 1 StVO",
+   "title": "At a zebra crossing, let pedestrians cross who clearly want to",
+   "summary": "Vehicles (except rail vehicles) must allow pedestrians and wheelchair users who clearly intend to use a pedestrian crossing to cross. Approach at moderate speed and wait if necessary.",
+   "keywords": [
+    "zebra crossing priority",
+    "zebrastreifen vorrang fußgänger",
+    "stop for pedestrians at crosswalk",
+    "fußgängerüberweg anhalten",
+    "26 abs 1 stvo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stvo_2013/__26.html"
+  },
+  "no_overtaking_at_zebra_crossings": {
+   "area": "consumer",
+   "law": "§ 26 Abs. 2 und 3 StVO",
+   "title": "No overtaking at a zebra crossing",
+   "summary": "Overtaking is prohibited at pedestrian crossings. If traffic is backed up, you may also not drive onto the crossing when you would have to wait on it.",
+   "keywords": [
+    "overtaking at zebra crossing",
+    "zebrastreifen überholverbot",
+    "stopping on the crosswalk in traffic",
+    "auf dem fußgängerüberweg warten stau",
+    "26 abs 3 stvo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stvo_2013/__26.html"
+  },
+  "more_than_15_cyclists_may_ride_as_group": {
+   "area": "consumer",
+   "law": "§ 27 Abs. 1 und 3 StVO",
+   "title": "More than 15 cyclists may ride as a closed group, two abreast",
+   "summary": "Cycling groups of more than 15 riders may form a closed formation and then ride two abreast on the carriageway. A formation counts as closed only if other road users can clearly recognise it as one.",
+   "keywords": [
+    "group ride more than 15 cyclists",
+    "radfahrer verband 16",
+    "critical mass rules germany",
+    "geschlossener verband fahrrad",
+    "27 stvo verband"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stvo_2013/__27.html"
+  },
+  "return_right_after_overtaking_without_hindering": {
+   "area": "consumer",
+   "law": "§ 5 Abs. 4 Satz 5 und 6 StVO",
+   "title": "After overtaking, move back right as soon as possible without hindering the other driver",
+   "summary": "After overtaking you must get back into the right-hand side as soon as possible. In doing so, you must not obstruct the vehicle you have just overtaken.",
+   "keywords": [
+    "cutting in after overtaking",
+    "nach dem überholen wieder rechts einordnen",
+    "move back to the right after passing",
+    "schneiden beim einscheren",
+    "5 abs 4 satz 5 stvo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stvo_2013/__5.html"
+  },
+  "flash_or_horn_to_announce_overtaking_outside_town": {
+   "area": "consumer",
+   "law": "§ 5 Abs. 5 StVO",
+   "title": "Outside built-up areas you may briefly honk or flash to announce an overtake",
+   "summary": "Outside built-up areas, overtaking may be announced by a short horn or light signal. If high beam is used for this, oncoming drivers must not be dazzled.",
+   "keywords": [
+    "lichthupe beim überholen",
+    "flash headlights before overtaking",
+    "honk to announce overtaking",
+    "hupen überholen außerorts",
+    "5 abs 5 stvo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stvo_2013/__5.html"
+  },
+  "slow_vehicle_must_let_queue_pass": {
+   "area": "consumer",
+   "law": "§ 5 Abs. 6 Satz 2 und 3 StVO",
+   "title": "Driving a slow vehicle with a queue behind: slow down or wait so others can pass",
+   "summary": "The driver of a slower vehicle must reduce speed at a suitable place, and wait if necessary, if that is the only way several vehicles directly behind can overtake. Suitable hard shoulders may be used for this, but not on the Autobahn.",
+   "keywords": [
+    "slow vehicle holding up a queue",
+    "langsames fahrzeug andere vorbeilassen",
+    "tractor must let cars pass",
+    "schlange hinter mir platz machen",
+    "5 abs 6 satz 2 stvo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stvo_2013/__5.html"
+  },
+  "overtake_trams_on_the_right": {
+   "area": "consumer",
+   "law": "§ 5 Abs. 7 Satz 2 bis 4 StVO",
+   "title": "Trams are normally overtaken on the right",
+   "summary": "Rail vehicles such as trams must be overtaken on the right. Overtaking on the left is allowed only if the tracks lie too far to the right, and on one-way roads trams may also be passed on the left.",
+   "keywords": [
+    "overtake a tram which side",
+    "straßenbahn rechts überholen",
+    "tram overtaking on the left allowed",
+    "schienenfahrzeuge überholen",
+    "5 abs 7 satz 2 stvo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stvo_2013/__5.html"
+  },
+  "middle_lane_cruising_outside_towns_three_lanes": {
+   "area": "consumer",
+   "law": "§ 7 Abs. 3c StVO",
+   "title": "Outside town with three lanes, you may stay in the middle lane if the right lane has vehicles",
+   "summary": "Outside built-up areas with three marked lanes in one direction, you may stay continuously in the middle lane if vehicles are stopped or driving in the right lane, even if only now and then.",
+   "keywords": [
+    "middle lane hogging autobahn",
+    "mittelspur durchgehend fahren",
+    "mittelspurschleicher erlaubt",
+    "stay in the centre lane on motorway",
+    "7 abs 3c stvo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stvo_2013/__7.html"
+  },
+  "trucks_and_trailers_banned_from_left_lane_three_lanes": {
+   "area": "consumer",
+   "law": "§ 7 Abs. 3c Satz 3 StVO",
+   "title": "Towing a trailer? Outside town with three lanes, the far left lane is off limits",
+   "summary": "On the three-lane carriageways outside built-up areas, trucks over 3.5 t and all motor vehicles with a trailer may use the left-hand lane only to get into position for turning left.",
+   "keywords": [
+    "trailer in the left lane autobahn",
+    "anhänger linke spur verboten",
+    "car with trailer three lane motorway",
+    "lkw über 3,5 t linker fahrstreifen",
+    "7 abs 3c satz 3 stvo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stvo_2013/__7.html"
+  },
+  "centre_lane_three_lane_two_way_no_overtaking": {
+   "area": "consumer",
+   "law": "§ 7 Abs. 3a StVO",
+   "title": "Three marked lanes for both directions: do not overtake in the middle lane",
+   "summary": "Where three lanes for both directions together are marked with lane lines, the middle lane (and the oncoming lane) may not be used for overtaking. Drivers turning left may queue in the middle lane.",
+   "keywords": [
+    "three lane road both directions middle lane",
+    "dreistreifige fahrbahn mittlerer streifen überholen",
+    "overtake using the centre lane",
+    "mittelspur gegenverkehr linksabbiegen",
+    "7 abs 3a stvo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stvo_2013/__7.html"
+  },
+  "two_left_turners_pass_in_front_of_each_other": {
+   "area": "consumer",
+   "law": "§ 9 Abs. 4 Satz 2 StVO",
+   "title": "Two oncoming cars both turning left normally turn in front of each other",
+   "summary": "Oncoming vehicles that both want to turn left must turn in front of each other, unless the situation on the road or the layout of the junction requires them to pass each other first and turn afterwards.",
+   "keywords": [
+    "tangential left turn",
+    "voreinander abbiegen",
+    "two cars turning left facing each other",
+    "gegenseitiges linksabbiegen",
+    "9 abs 4 satz 2 stvo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stvo_2013/__9.html"
+  },
+  "turning_let_buses_in_special_lane_pass": {
+   "area": "consumer",
+   "law": "§ 9 Abs. 3 Satz 2 StVO",
+   "title": "When turning, let buses in a marked bus lane going straight on pass first",
+   "summary": "A turning driver must also let scheduled buses and other vehicles using marked special lanes pass when they travel alongside in the same direction.",
+   "keywords": [
+    "turning across a bus lane",
+    "busspur rechtsabbiegen vorrang",
+    "bus lane right of way when turning",
+    "sonderfahrstreifen linienbus durchfahren lassen",
+    "9 abs 3 satz 2 stvo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stvo_2013/__9.html"
+  },
+  "video_glasses_banned_for_drivers": {
+   "area": "consumer",
+   "law": "§ 23 Abs. 1a Satz 3 und 4 StVO",
+   "title": "Drivers may not use a head-mounted screen such as a Videobrille",
+   "summary": "While driving, you may not use a visual output device worn on the head, such as video glasses (Videobrille). A head-up projection into your field of view may be used only for information related to the vehicle, road signs or the journey, including information accompanying the journey.",
+   "keywords": [
+    "videobrille am steuer",
+    "smartglasses driving germany",
+    "head mounted display driver",
+    "augmented reality headset while driving",
+    "23 abs 1a satz 3 stvo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stvo_2013/__23.html"
+  },
+  "passengers_wait_for_bus_on_pavement": {
+   "area": "consumer",
+   "law": "§ 20 Abs. 6 StVO",
+   "title": "Waiting for a bus or tram: stand on the pavement, shoulder or central island",
+   "summary": "People waiting to use public transport must wait at the stop on the pavement, hard shoulder or a central island. Only if none of these exists may they wait at the edge of the road.",
+   "keywords": [
+    "where to wait for the bus",
+    "wartende fahrgäste gehweg",
+    "standing on the road at tram stop",
+    "verkehrsinsel haltestelle warten",
+    "20 abs 6 stvo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stvo_2013/__20.html"
+  },
+  "processions_and_group_rides_leave_gaps": {
+   "area": "consumer",
+   "law": "§ 27 Abs. 2 StVO",
+   "title": "Long processions or group rides must leave gaps for other road users",
+   "summary": "Closed formations, funeral processions and processions must leave gaps for other road users at reasonable intervals if their length requires it. At other points, other traffic may not break through them.",
+   "keywords": [
+    "bike parade",
+    "parade is very long",
+    "let cars through",
+    "bike parade let cars through",
+    "kolonne zwischenräume lassen",
+    "long group ride leave gaps",
+    "prozession verkehr durchlassen",
+    "27 abs 2 stvo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stvo_2013/__27.html"
+  },
+  "autobahn_only_vehicles_faster_than_60": {
+   "area": "consumer",
+   "law": "§ 18 Abs. 1 StVO",
+   "title": "Only vehicles built to go faster than 60 km/h may use the Autobahn",
+   "summary": "Autobahns and Kraftfahrstraßen may only be used by motor vehicles whose design top speed is more than 60 km/h. Trailers pulled along must meet the same requirement.",
+   "keywords": [
+    "autobahn minimum design speed",
+    "mindestgeschwindigkeit autobahn bauartbedingt",
+    "moped on the autobahn",
+    "kraftfahrstraße 60 km/h",
+    "18 abs 1 stvo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stvo_2013/__18.html"
+  },
+  "autobahn_no_u_turn_no_reversing": {
+   "area": "consumer",
+   "law": "§ 18 Abs. 7 StVO",
+   "title": "No U-turns or reversing on the Autobahn, even if you missed your exit",
+   "summary": "Turning around and reversing are prohibited on Autobahns and Kraftfahrstraßen.",
+   "keywords": [
+    "missed my exit on the autobahn",
+    "autobahn rückwärtsfahren verboten",
+    "u-turn on motorway germany",
+    "wenden auf der autobahn",
+    "18 abs 7 stvo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stvo_2013/__18.html"
+  },
+  "autobahn_no_stopping_even_on_shoulder": {
+   "area": "consumer",
+   "law": "§ 18 Abs. 8 StVO",
+   "title": "Stopping on the Autobahn is banned, including on the hard shoulder",
+   "summary": "Stopping (Halten) is prohibited on Autobahns and Kraftfahrstraßen, and this expressly includes the hard shoulder.",
+   "keywords": [
+    "stop on the hard shoulder",
+    "halten auf dem seitenstreifen autobahn",
+    "pull over on autobahn for a break",
+    "standstreifen anhalten erlaubt",
+    "18 abs 8 stvo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stvo_2013/__18.html"
+  },
+  "pedestrians_not_allowed_on_autobahn": {
+   "area": "consumer",
+   "law": "§ 18 Abs. 9 StVO",
+   "title": "Walking on the Autobahn is not allowed",
+   "summary": "Pedestrians may not enter Autobahns. On Kraftfahrstraßen they may only cross at crossings, junctions or other places provided for this.",
+   "keywords": [
+    "walk along the autobahn",
+    "reach the next petrol station",
+    "legal to walk along",
+    "walking on the autobahn",
+    "fußgänger auf der autobahn",
+    "hitchhiking on foot motorway",
+    "autobahn betreten verboten",
+    "18 abs 9 stvo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stvo_2013/__18.html"
+  },
+  "autobahn_car_with_trailer_80_limit": {
+   "area": "consumer",
+   "law": "§ 18 Abs. 5 Satz 2 Nr. 1 StVO",
+   "title": "On the Autobahn a car pulling a trailer may drive at most 80 km/h unless approved for 100",
+   "summary": "On Autobahns, cars, trucks and motorhomes with a trailer are generally limited to 80 km/h, as are vehicles over 3.5 t other than cars. Exception: certain combinations, such as a car with a trailer, may drive 100 km/h if technical conditions are met, the approval is certified in the papers and the trailer carries the 100 km/h plaque (9th StVO exemption ordinance).",
+   "keywords": [
+    "trailer on the autobahn",
+    "rented a trailer for moving",
+    "autobahn with a trailer",
+    "towing a trailer autobahn speed",
+    "anhänger autobahn 80",
+    "rental trailer speed limit motorway",
+    "wohnmobil mit anhänger höchstgeschwindigkeit",
+    "18 abs 5 stvo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stvo_2013/__18.html"
+  },
+  "autobahn_through_traffic_has_priority": {
+   "area": "consumer",
+   "law": "§ 18 Abs. 3 StVO",
+   "title": "Joining the Autobahn: vehicles already on the main carriageway have priority",
+   "summary": "On Autobahns and Kraftfahrstraßen, vehicles on the through carriageway have right of way over vehicles joining it.",
+   "keywords": [
+    "merging onto the autobahn priority",
+    "beschleunigungsstreifen vorfahrt",
+    "acceleration lane who has right of way",
+    "durchgehende fahrbahn vorfahrt",
+    "18 abs 3 stvo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stvo_2013/__18.html"
+  },
+  "opening_car_door_must_not_endanger": {
+   "area": "consumer",
+   "law": "§ 14 Abs. 1 StVO",
+   "title": "Getting in or out of a car, you must rule out endangering others",
+   "summary": "Anyone getting into or out of a vehicle, passengers included, must behave so that danger to other road users is ruled out.",
+   "keywords": [
+    "passenger opens door into cyclist",
+    "beim aussteigen gefährdung ausschließen",
+    "check before opening the car door",
+    "autotür öffnen radfahrer pflicht",
+    "14 abs 1 stvo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stvo_2013/__14.html"
+  },
+  "secure_parked_car_against_unauthorised_use": {
+   "area": "consumer",
+   "law": "§ 14 Abs. 2 StVO",
+   "title": "When you leave a car, secure it against accidents and unauthorised use",
+   "summary": "A driver leaving a vehicle must take the steps needed to avoid accidents and disruption on the road. Motor vehicles must also be secured against unauthorised use.",
+   "keywords": [
+    "leaving car unlocked germany",
+    "auto unverschlossen abstellen",
+    "key left in the parked car",
+    "gegen unbefugte benutzung sichern",
+    "14 abs 2 stvo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stvo_2013/__14.html"
+  },
+  "level_crossing_wait_at_st_andrews_cross": {
+   "area": "consumer",
+   "law": "§ 19 Abs. 2 StVO",
+   "title": "Level crossing: wait when a train approaches, lights flash or barriers come down",
+   "summary": "Vehicles must wait before the St. Andrew's cross, and pedestrians at a safe distance, if a train is approaching, red flashing, yellow or red light signals show, barriers are lowering or closed, a railway employee orders a stop, or an acoustic signal such as a whistle sounds.",
+   "keywords": [
+    "level crossing rules germany",
+    "bahnübergang andreaskreuz warten",
+    "barriers going down can i still cross",
+    "rotes blinklicht bahnschranke",
+    "19 abs 2 stvo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stvo_2013/__19.html"
+  },
+  "do_not_stop_on_level_crossing_in_traffic": {
+   "area": "consumer",
+   "law": "§ 19 Abs. 3 StVO",
+   "title": "Do not drive onto a level crossing if traffic means you cannot clear it",
+   "summary": "If road traffic means you cannot get over a level crossing quickly and without stopping, you have to wait before the St. Andrew's cross.",
+   "keywords": [
+    "stuck on the train tracks in traffic",
+    "auf den gleisen nicht anhalten",
+    "queue across railway crossing",
+    "traffic queue beyond the railway tracks",
+    "19 abs 3 stvo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stvo_2013/__19.html"
+  },
+  "no_ball_games_or_sport_on_roadway_or_cycle_path": {
+   "area": "consumer",
+   "law": "§ 31 Abs. 1 StVO",
+   "title": "Sport and games are generally banned on the road, hard shoulder and cycle paths",
+   "summary": "Sport and games are not allowed on the carriageway, hard shoulders or cycle paths, unless an additional sign permits the particular sport or game. In a marked traffic-calmed area (verkehrsberuhigter Bereich, sign 325.1), children's games are allowed everywhere.",
+   "keywords": [
+    "playing football on the street",
+    "skateboard on cycle path germany",
+    "spielen auf der fahrbahn verboten",
+    "sport auf dem radweg",
+    "31 abs 1 stvo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stvo_2013/__31.html"
+  },
+  "inline_skating_permitted_by_sign_keep_right": {
+   "area": "consumer",
+   "law": "§ 31 Abs. 2 StVO",
+   "title": "Where a sign allows inline skating on the road, skate on the right and let vehicles pass",
+   "summary": "Where a supplementary sign permits inline skating and roller skating, skaters must move with extreme caution and consideration, keep to the right edge in their direction and allow vehicles to overtake.",
+   "keywords": [
+    "inline skating on the road",
+    "inlineskaten zusatzzeichen",
+    "rollschuhfahren auf der straße",
+    "roller skating sign rules",
+    "31 abs 2 stvo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stvo_2013/__31.html"
+  },
+  "idling_engine_and_slamming_doors_prohibited": {
+   "area": "consumer",
+   "law": "§ 30 Abs. 1 Satz 1 und 2 StVO",
+   "title": "Do not leave the engine idling needlessly or slam car doors loudly",
+   "summary": "Unnecessary noise and avoidable exhaust fumes are prohibited when using vehicles. In particular you may not let the engine run unnecessarily or close vehicle doors excessively loudly.",
+   "keywords": [
+    "engine idling while waiting",
+    "motor laufen lassen verboten",
+    "warming up the car in winter",
+    "autotüren knallen lärm",
+    "30 abs 1 stvo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stvo_2013/__30.html"
+  },
+  "pointless_cruising_in_town_prohibited": {
+   "area": "consumer",
+   "law": "§ 30 Abs. 1 Satz 3 StVO",
+   "title": "Driving up and down in town for no reason is banned if it disturbs others",
+   "summary": "Within built-up areas, pointless driving back and forth is prohibited where it disturbs others.",
+   "keywords": [
+    "cruising around the block at night",
+    "unnützes hin und herfahren",
+    "posing with loud car city centre",
+    "autoposer innerorts",
+    "30 abs 1 satz 3 stvo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stvo_2013/__30.html"
+  },
+  "eu_licence_right_restored_on_application": {
+   "area": "international",
+   "law": "§ 28 Abs. 5 FeV",
+   "title": "Lost the right to use your EU licence in Germany? You can apply to get it back",
+   "summary": "Where the right to use an EU or EEA licence in Germany was lost through a withdrawal, refusal or bar, it is granted again on application once the reasons for it no longer exist.",
+   "keywords": [
+    "regain right to drive with eu licence",
+    "recht von der eu fahrerlaubnis gebrauch zu machen",
+    "licence ban over use foreign eu licence again",
+    "eu führerschein nach entzug wieder nutzen",
+    "28 abs 5 fev"
+   ],
+   "source": "https://www.gesetze-im-internet.de/fev_2010/__28.html"
+  },
+  "eu_licence_swap_to_german_without_tests": {
+   "area": "international",
+   "law": "§ 30 Abs. 1 FeV",
+   "title": "Swapping an EU licence for a German one needs no driving test",
+   "summary": "If you hold an EU or EEA licence that allows or allowed you to drive in Germany and apply for a German licence of the same class, no driving test, driver training or first aid course is required, and the standard eye test (Sehtest) does not apply. Medical and vision examinations can still be required for classes with periodic checks, such as truck and bus classes.",
+   "keywords": [
+    "convert my italian driving licence",
+    "italian licence into a german one",
+    "eu licence conversion driving test",
+    "exchange eu licence for german one",
+    "eu führerschein umschreiben ohne prüfung",
+    "convert french licence to german",
+    "umtausch eu fahrerlaubnis",
+    "30 abs 1 fev"
+   ],
+   "source": "https://www.gesetze-im-internet.de/fev_2010/__30.html"
+  },
+  "expired_eu_licence_can_still_be_converted": {
+   "area": "international",
+   "law": "§ 30 Abs. 2 FeV",
+   "title": "Your EU car licence expired after you moved here? You can still get a German one without tests",
+   "summary": "If an EU or EEA licence of classes AM, A1, A2, A, B, BE or B1 expires after you have taken up ordinary residence in Germany, the simplified rules for converting still apply. They also apply if it expired before the move, after the authority has checked why it was not renewed.",
+   "keywords": [
+    "expired eu driving licence germany",
+    "abgelaufener eu führerschein umschreiben",
+    "my home country licence ran out",
+    "eu licence validity ended renew in germany",
+    "30 abs 2 fev"
+   ],
+   "source": "https://www.gesetze-im-internet.de/fev_2010/__30.html"
+  },
+  "eu_licence_conversion_surrender_old_licence": {
+   "area": "international",
+   "law": "§ 30 Abs. 3 FeV",
+   "title": "An EU licence is handed in for the German one and sent back to the country that issued it",
+   "summary": "A German licence is issued on the basis of an EU or EEA licence only in return for that foreign licence. It is then sent back via the Kraftfahrt-Bundesamt to the authority that issued it.",
+   "keywords": [
+    "eu licence sent back to the issuing country",
+    "eu führerschein nach umtausch zurückgeschickt",
+    "zurück an die ausstellungsbehörde",
+    "kraftfahrt-bundesamt ausstellungsbehörde",
+    "30 abs 3 fev"
+   ],
+   "source": "https://www.gesetze-im-internet.de/fev_2010/__30.html"
+  },
+  "first_persistent_violation_ban_usually_one_month": {
+   "area": "consumer",
+   "law": "§ 4 Abs. 2 Satz 1 BKatV",
+   "title": "A first driving ban for repeated violations is generally one month",
+   "summary": "If a driving ban is ordered for the first time because of persistent violations of a driver's duties, it is generally set at one month.",
+   "keywords": [
+    "beharrliche pflichtverletzung",
+    "repeatedly breaking road rules",
+    "first time ban for repeat road offences",
+    "repeat offender first ban",
+    "4 abs 2 bkatv"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bkatv_2013/__4.html"
+  },
+  "fine_raised_when_driving_ban_is_waived": {
+   "area": "consumer",
+   "law": "§ 4 Abs. 4 BKatV",
+   "title": "If a standard driving ban is waived, the fine should be increased",
+   "summary": "Where a driving ban that would normally apply is exceptionally not ordered, the standard fine set for the offence should be raised appropriately.",
+   "keywords": [
+    "avoid driving ban pay higher fine",
+    "fahrverbot absehen höhere geldbuße",
+    "replace driving ban with money",
+    "statt fahrverbot mehr bußgeld",
+    "4 abs 4 bkatv"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bkatv_2013/__4.html"
+  },
+  "treatment_contract_follows_service_contract_rules": {
+   "area": "health",
+   "law": "§ 630b BGB",
+   "title": "Your contract with a doctor follows service contract law unless the patient rules say otherwise",
+   "summary": "The rules for service contracts (Dienstverhältnis) that are not employment relationships apply to the treatment contract between you and a doctor or therapist, unless the special patient rules (§§ 630a ff. BGB) provide something different.",
+   "keywords": [
+    "behandlungsvertrag dienstvertrag",
+    "is a treatment contract a service contract",
+    "arztvertrag kein werkvertrag",
+    "law governing contract with therapist",
+    "630b bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__630b.html"
+  },
+  "patient_and_doctor_should_cooperate_in_treatment": {
+   "area": "health",
+   "law": "§ 630c Abs. 1 BGB",
+   "title": "Patient and doctor are both expected to cooperate to carry out the treatment",
+   "summary": "The law says that the treating person and the patient should work together to carry out the treatment. The duty is framed as cooperation from both sides, not only from the doctor.",
+   "keywords": [
+    "mitwirkungspflicht patient",
+    "zusammenwirken behandlung arzt patient",
+    "do patients have a duty to cooperate",
+    "patient cooperation duty germany",
+    "630c abs 1 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__630c.html"
+  },
+  "doctors_error_admission_not_usable_in_criminal_case_without_consent": {
+   "area": "health",
+   "law": "§ 630c Abs. 2 Satz 3 BGB",
+   "title": "A doctor's disclosure of a mistake can't be used as evidence against them without consent",
+   "summary": "If a doctor tells you about a treatment error made by themselves or a close relative, that information may be used as evidence in criminal or administrative fine proceedings against them or that relative only with the doctor's consent. The duty to tell you still applies.",
+   "keywords": [
+    "behandlungsfehler information strafverfahren verwertung",
+    "doctor admitted mistake use as evidence criminal",
+    "beweisverwertungsverbot arzt fehler",
+    "can i prosecute doctor who admitted error",
+    "630c abs 2 satz 3 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__630c.html"
+  },
+  "no_risk_briefing_needed_if_urgent_or_waived": {
+   "area": "health",
+   "law": "§ 630e Abs. 3 BGB",
+   "title": "The risk briefing before a procedure can be skipped if it can't wait or you expressly waive it",
+   "summary": "The explanation of risks before a medical measure is not needed where special circumstances make it exceptionally dispensable, in particular if the measure cannot be delayed or the patient has expressly waived the explanation.",
+   "keywords": [
+    "verzicht auf aufklärung",
+    "can i waive the risk briefing",
+    "aufklärung entbehrlich notfall",
+    "dont want to hear the surgery risks",
+    "630e abs 3 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__630e.html"
+  },
+  "patient_file_law_leaves_gdpr_rights_unaffected": {
+   "area": "health",
+   "law": "§ 630g Abs. 4 BGB",
+   "title": "Your data protection rights over medical records exist alongside the patient file right",
+   "summary": "The data protection rights of the patient are not affected by the file inspection rules unless § 630g says otherwise. Where data protection law requires access to be free of charge, no fee may be charged for inspection, and the limits on inspection also apply to data protection access requests between patient and provider.",
+   "keywords": [
+    "dsgvo auskunft arzt patientenakte",
+    "gdpr access request to doctor",
+    "datenschutzrechte patientenakte unberührt",
+    "gdpr versus patient record right",
+    "630g abs 4 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__630g.html"
+  },
+  "health_fund_should_help_with_treatment_error_claims": {
+   "area": "health",
+   "law": "§ 66 SGB V",
+   "title": "Suspect a medical mistake? Your statutory health fund should help you pursue damages",
+   "summary": "Health funds are meant to support their insured members in pursuing damages claims that arose from treatment errors, as far as the claims have not passed to the fund itself. Data collected for this with your consent may only be used to support you.",
+   "keywords": [
+    "krankenkasse hilfe behandlungsfehler",
+    "health insurer help with medical malpractice",
+    "unterstützung bei behandlungsfehlern",
+    "doctor made a mistake who helps me",
+    "66 sgb v"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_5/__66.html"
+  },
+  "health_fund_can_get_medical_service_opinion_on_treatment_error": {
+   "area": "health",
+   "law": "§ 66 Satz 2 SGB V",
+   "title": "For a suspected treatment error your health fund can arrange a Medical Service assessment",
+   "summary": "The health fund's support with a treatment error can include checking your documents for completeness and plausibility, requesting further records from providers with your consent, arranging an expert assessment by the Medizinischer Dienst and giving an overall evaluation of the documents.",
+   "keywords": [
+    "medizinischer dienst gutachten behandlungsfehler",
+    "expert opinion malpractice health fund",
+    "mdk gutachten kunstfehler",
+    "health fund assessment of medical error",
+    "66 satz 2 sgb v"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_5/__66.html"
+  },
+  "second_opinion_right_before_certain_planned_operations": {
+   "area": "health",
+   "law": "§ 27b Abs. 1 SGB V",
+   "title": "Planned operation on the G-BA list: you can get an independent second opinion",
+   "summary": "If a planned procedure is recommended to you that carries a risk of being done more often than necessary (as listed by the Federal Joint Committee), you are entitled to an independent medical second opinion as a statutorily insured person.",
+   "keywords": [
+    "zweitmeinung vor operation",
+    "second opinion before surgery insurance",
+    "anspruch zweitmeinung krankenkasse",
+    "independent second medical opinion",
+    "27b sgb v"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_5/__27b.html"
+  },
+  "second_opinion_not_from_the_operating_doctor": {
+   "area": "health",
+   "law": "§ 27b Abs. 1 Satz 2, Abs. 4 SGB V",
+   "title": "The second opinion can't come from the doctor or clinic that would do the operation",
+   "summary": "The formal second opinion may not be obtained from the doctor or the facility that is going to carry out the procedure. It can be given by approved doctors, medical care centres, authorised providers, approved hospitals or doctors joining only for this purpose, if they meet the set requirements.",
+   "keywords": [
+    "zweitmeinung nicht beim operateur",
+    "second opinion same clinic allowed",
+    "wer darf zweitmeinung geben",
+    "who can give the second opinion",
+    "27b abs 1 satz 2 sgb v"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_5/__27b.html"
+  },
+  "doctor_must_tell_about_second_opinion_ten_working_days_before": {
+   "area": "health",
+   "law": "§ 27b Abs. 6 SGB V",
+   "title": "Second opinion right: you should be told at least 10 working days ahead of the planned operation",
+   "summary": "The doctor who recommends a qualifying planned procedure must explain your right to a second opinion orally, give written information on the procedure and alternatives, and point you to information on suitable providers. This should generally happen at least 10 working days before the procedure (15 for procedures where the committee requires proof of a second opinion). For those, the doctor must also tell you that without this proof you would have to bear the costs of the procedure.",
+   "keywords": [
+    "aufklärung zweitmeinung 10 arbeitstage",
+    "second opinion information duty",
+    "frist zweitmeinung vor eingriff",
+    "second opinion notice working days",
+    "27b abs 6 sgb v"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_5/__27b.html"
+  },
+  "records_copies_for_second_opinion_paid_by_health_fund": {
+   "area": "health",
+   "law": "§ 27b Abs. 6 SGB V",
+   "title": "Copies of your records for a second opinion: the health fund pays for putting them together",
+   "summary": "When informing you about a second opinion, the doctor must point out your right to copies of your treatment records for it under § 630g BGB. The health fund bears the cost of compiling these documents.",
+   "keywords": [
+    "unterlagen für zweitmeinung kosten",
+    "records for second opinion who pays",
+    "befunde kopie zweitmeinung krankenkasse",
+    "copies of findings for second opinion",
+    "27b sgb v unterlagen"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_5/__27b.html"
+  },
+  "sick_note_can_state_partial_ability_for_gradual_return": {
+   "area": "health",
+   "law": "§ 74 SGB V",
+   "title": "Still on sick leave but able to do part of your job? The sick note can propose a gradual return",
+   "summary": "If you are unfit for work but, on medical assessment, can do part of your previous job and a step-by-step return would likely help you get back to work, the doctor should state on the sick note the kind and extent of possible activities (stufenweise Wiedereingliederung).",
+   "keywords": [
+    "stufenweise wiedereingliederung",
+    "hamburger modell arbeitsunfähigkeit",
+    "gradual return to work after illness",
+    "phased return on sick note",
+    "74 sgb v"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_5/__74.html"
+  },
+  "gradual_return_assessed_from_six_weeks_of_sickness": {
+   "area": "health",
+   "law": "§ 74 Satz 2 SGB V",
+   "title": "At the latest after six weeks off sick, your doctor must regularly assess a gradual return",
+   "summary": "At the latest once you have been unfit for work for six weeks, the doctor's assessment of whether a step-by-step return to work is possible must regularly be made together with the sick note.",
+   "keywords": [
+    "wiedereingliederung ab 6 wochen",
+    "six weeks sick reintegration check",
+    "feststellung wiedereingliederung au bescheinigung",
+    "long sick leave return assessment",
+    "74 satz 2 sgb v"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_5/__74.html"
+  },
+  "hospital_must_organise_discharge_and_follow_up_care": {
+   "area": "health",
+   "law": "§ 39 Abs. 1a SGB V",
+   "title": "Leaving hospital: you're entitled to discharge management that organises follow-up care",
+   "summary": "Hospital treatment includes discharge management for the move into follow-up care. Statutorily insured patients also have a claim against their health fund for support with it; it covers the services needed after the stay, such as follow-up care and household help.",
+   "keywords": [
+    "entlassmanagement krankenhaus",
+    "discharge planning from hospital",
+    "anschlussversorgung nach klinik",
+    "who organises care after hospital stay",
+    "39 abs 1a sgb v"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_5/__39.html"
+  },
+  "discharge_management_needs_your_consent_and_information": {
+   "area": "health",
+   "law": "§ 39 Abs. 1a SGB V",
+   "title": "Hospital discharge management only happens with your informed, written or electronic consent",
+   "summary": "Discharge management and the processing of personal data connected with it are only allowed with the patient's consent after prior information. Both the information and the consent must be in writing or electronic.",
+   "keywords": [
+    "einwilligung entlassmanagement",
+    "consent form discharge management",
+    "datenweitergabe entlassmanagement",
+    "sign discharge management data sharing",
+    "39 sgb v einwilligung"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_5/__39.html"
+  },
+  "other_hospital_than_referral_may_cost_extra": {
+   "area": "health",
+   "law": "§ 39 Abs. 2 SGB V",
+   "title": "Choosing a different hospital than on your referral without a compelling reason can cost extra",
+   "summary": "If you choose, without a compelling reason, a hospital other than one stated in the doctor's referral, the extra costs can be charged to you wholly or partly.",
+   "keywords": [
+    "anderes krankenhaus als in einweisung",
+    "choose different hospital than referral",
+    "mehrkosten krankenhauswahl",
+    "einweisung klinik wahl",
+    "39 abs 2 sgb v",
+    "go to a different"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_5/__39.html"
+  },
+  "unpaid_copayment_health_fund_collects_after_written_demand": {
+   "area": "health",
+   "law": "§ 43c Abs. 1 SGB V",
+   "title": "Didn't pay a co-payment? After a written demand your health fund collects it",
+   "summary": "Providers collect the co-payments you owe. If you still do not pay after a separate written request from the provider, the health fund has to collect the money (hospital co-payments follow their own procedure).",
+   "keywords": [
+    "zuzahlung nicht bezahlt",
+    "unpaid prescription copayment collection",
+    "mahnung zuzahlung krankenkasse",
+    "who collects unpaid medical copayment",
+    "43c abs 1 sgb v"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_5/__43c.html"
+  },
+  "unpaid_hospital_copayment_hospital_can_issue_collection_notice": {
+   "area": "health",
+   "law": "§ 43c Abs. 3 SGB V",
+   "title": "An unpaid hospital co-payment can be collected by the hospital with an official notice",
+   "summary": "If you do not pay the hospital co-payment despite a separate written request, the hospital collects it on the health fund's behalf and may issue an administrative decision. A lawsuit against it does not suspend enforcement, and there is no prior objection procedure.",
+   "keywords": [
+    "krankenhaus zuzahlung bescheid",
+    "hospital sent official notice for unpaid copayment",
+    "verwaltungsakt krankenhaus zuzahlung",
+    "hospital copayment enforcement",
+    "43c abs 3 sgb v"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_5/__43c.html"
+  },
+  "life_threatening_illness_right_to_non_standard_treatment": {
+   "area": "health",
+   "law": "§ 2 Abs. 1a SGB V",
+   "title": "Life-threatening illness without standard therapy: the fund may have to pay other treatment",
+   "summary": "Insured people with a life-threatening, regularly fatal or comparably serious illness can claim a treatment that does not meet the usual standard of recognised medical knowledge, if no recognised standard treatment is available and there is a not entirely remote prospect of cure or a noticeable positive effect on the course of the disease.",
+   "keywords": [
+    "lebensbedrohliche erkrankung alternative behandlung kostenübernahme",
+    "experimental treatment paid by health insurance",
+    "nikolausbeschluss krankenkasse",
+    "fatal disease no standard therapy",
+    "2 abs 1a sgb v"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_5/__2.html"
+  },
+  "cost_approval_before_non_standard_treatment_on_request": {
+   "area": "health",
+   "law": "§ 2 Abs. 1a SGB V",
+   "title": "For such exceptional treatment you can ask the health fund to approve costs before it starts",
+   "summary": "Where the special rule for life-threatening illnesses applies, the health fund issues a cost coverage declaration before treatment begins if the insured person or the treating provider asks for it. With that declaration the treatment can be billed.",
+   "keywords": [
+    "kostenübernahmeerklärung vor behandlungsbeginn",
+    "get cost approval before experimental therapy",
+    "vorab zusage krankenkasse lebensbedrohlich",
+    "advance approval life threatening treatment",
+    "2 abs 1a satz 2 sgb v"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_5/__2.html"
+  },
+  "show_health_card_or_digital_identity_before_treatment": {
+   "area": "health",
+   "law": "§ 15 Abs. 2 SGB V",
+   "title": "Show your health card (or digital health ID) before a doctor's or therapist's treatment",
+   "summary": "Statutorily insured people receiving medical, dental or psychotherapy treatment must present their electronic health card to the provider before treatment starts as proof of entitlement. Since 2024 a digital identity can be used instead.",
+   "keywords": [
+    "gesundheitskarte vorlegen arzt",
+    "forgot my health insurance card at doctor",
+    "elektronische gesundheitskarte nachweis",
+    "digital health id instead of card",
+    "15 abs 2 sgb v"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_5/__15.html"
+  },
+  "urgent_cases_health_card_can_be_shown_later": {
+   "area": "health",
+   "law": "§ 15 Abs. 5 SGB V",
+   "title": "In an urgent case you can hand in your health card after the treatment",
+   "summary": "In urgent cases the electronic health card or the entitlement certificate may be submitted afterwards, so treatment does not have to wait for it.",
+   "keywords": [
+    "gesundheitskarte nachreichen",
+    "emergency without insurance card",
+    "karte vergessen notfall nachreichen",
+    "submit health card later",
+    "15 abs 5 sgb v"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_5/__15.html"
+  },
+  "replacement_health_card_five_euro_if_your_fault": {
+   "area": "health",
+   "law": "§ 15 Abs. 6 SGB V",
+   "title": "Lost your health card through your own fault? The fund may charge 5 euros for a new one",
+   "summary": "The electronic health card is free when first issued, when you join a fund and when it has to be reissued through no fault of yours. If it has to be reissued through your own fault, a fee of 5 euros can be charged, including for family-insured people.",
+   "keywords": [
+    "gesundheitskarte verloren gebühr",
+    "lost health insurance card fee",
+    "neue versichertenkarte kosten",
+    "replacement health card cost",
+    "15 abs 6 sgb v"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_5/__15.html"
+  },
+  "ask_health_fund_which_services_were_billed_for_you": {
+   "area": "health",
+   "law": "§ 305 Abs. 1 SGB V",
+   "title": "You can ask your health fund which services were billed for you and what they cost",
+   "summary": "On request, your statutory health fund must tell you which services you have received and what they cost.",
+   "keywords": [
+    "versichertenauskunft krankenkasse leistungen kosten",
+    "what did my insurer pay for me",
+    "auskunft abgerechnete leistungen",
+    "check billed medical services",
+    "305 abs 1 sgb v"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_5/__305.html"
+  },
+  "patient_receipt_from_doctor_or_dentist_on_request": {
+   "area": "health",
+   "law": "§ 305 Abs. 2 SGB V",
+   "title": "You can ask your doctor or dentist for a patient receipt showing what they bill",
+   "summary": "On request, contracted doctors, dentists and medical care centres must tell you in understandable form, in writing or electronically, which services they bill to the health fund and the provisional cost. You get this right after the treatment or at least quarterly, no later than four weeks after the quarter; for a quarterly written notice you pay 1 euro plus postage.",
+   "keywords": [
+    "patientenquittung",
+    "itemised bill from doctor statutory insurance",
+    "was rechnet mein arzt ab",
+    "patient receipt 1 euro",
+    "305 abs 2 sgb v"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_5/__305.html"
+  },
+  "hospital_must_report_services_and_fees_within_four_weeks": {
+   "area": "health",
+   "law": "§ 305 Abs. 2 Satz 5 SGB V",
+   "title": "A hospital must tell you on request what it billed, within four weeks after discharge",
+   "summary": "If you ask, the hospital has to inform you in understandable form, in writing or electronically, within four weeks after the end of the treatment about the services provided and the fees your health fund has to pay for them.",
+   "keywords": [
+    "krankenhaus abrechnung auskunft patient",
+    "hospital bill information after discharge",
+    "entgelte krankenhaus einsehen",
+    "what the clinic charged my insurance",
+    "305 abs 2 satz 5 sgb v"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_5/__305.html"
+  },
+  "wrong_diagnosis_in_insurer_data_can_be_corrected": {
+   "area": "health",
+   "law": "§ 305 Abs. 1 Satz 6 SGB V",
+   "title": "Wrong diagnosis in health fund data? With medical proof you can have a corrected version used",
+   "summary": "If a doctor's proof shows that diagnosis data your health fund received about you is wrong, the fund must on your request use the corrected data when it tells you about your services and when it passes that data on to your electronic patient record or to third parties you named. It has to decide on the request within four weeks.",
+   "keywords": [
+    "falsche diagnose krankenkasse berichtigen",
+    "wrong diagnosis on insurance record",
+    "diagnosedaten korrigieren attest",
+    "correct incorrect illness entry insurer",
+    "305 abs 1 satz 6 sgb v"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_5/__305.html"
+  },
+  "epa_access_logs_kept_three_years": {
+   "area": "health",
+   "law": "§ 309 SGB V",
+   "title": "Access to your electronic health data is logged and the logs are kept for three years",
+   "summary": "Access and attempted access to your data in the health telematics applications, including the electronic patient record, must be logged so that it can be checked whether, by whom and which data were processed. The logs may only be used for data protection checks and are deleted after three years.",
+   "keywords": [
+    "epa zugriffsprotokoll",
+    "who looked at my electronic patient record",
+    "protokolldaten patientenakte drei jahre",
+    "access log health data",
+    "309 sgb v"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_5/__309.html"
+  },
+  "epa_objection_window_six_weeks_before_creation": {
+   "area": "health",
+   "law": "§ 342 Abs. 1 SGB V",
+   "title": "New to statutory insurance: you have six weeks to object before an ePA is set up",
+   "summary": "After your health fund has informed you about the electronic patient record, it creates one for you if you do not object within six weeks.",
+   "keywords": [
+    "epa widerspruchsfrist sechs wochen",
+    "six weeks to object to electronic record",
+    "frist widerspruch elektronische patientenakte",
+    "deadline to refuse epa before creation",
+    "342 abs 1 sgb v"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_5/__342.html"
+  },
+  "epa_access_period_can_be_set_by_you": {
+   "area": "health",
+   "law": "§ 342 Abs. 2 SGB V",
+   "title": "You decide how long a practice can access your electronic patient record, from one day to unlimited",
+   "summary": "In the electronic patient record you can set how long authorised providers have access, from at least one day up to unlimited. Default access periods are 90 days for most provider groups and 3 days for some others.",
+   "keywords": [
+    "epa zugriffsdauer einstellen",
+    "how long can doctor see my epa",
+    "zugriffszeitraum 90 tage patientenakte",
+    "limit practice access days epa",
+    "342 abs 2 sgb v"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_5/__342.html"
+  },
+  "epa_document_can_be_hidden_so_only_you_see_it": {
+   "area": "health",
+   "law": "§ 342 Abs. 2 SGB V",
+   "title": "You can restrict single documents in your electronic patient record so only you can see them",
+   "summary": "The electronic patient record must let you restrict the processing of particular documents or groups of documents so that only you can process them, instead of deleting them.",
+   "keywords": [
+    "dokument in epa verbergen",
+    "hide a diagnosis in electronic patient record",
+    "befund sperren patientenakte",
+    "make document private in epa",
+    "342 abs 2 verbergen sgb v"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_5/__342.html"
+  },
+  "epa_can_be_managed_by_a_representative": {
+   "area": "health",
+   "law": "§ 342 Abs. 2 SGB V",
+   "title": "You can appoint a representative to manage your electronic patient record for you",
+   "summary": "The electronic patient record must allow representatives you have chosen to exercise your rights in it, for example giving consent, objecting, setting access periods and restricting documents.",
+   "keywords": [
+    "epa vertreter benennen",
+    "someone else manage my electronic record",
+    "vertretung elektronische patientenakte",
+    "representative for epa app",
+    "342 abs 2 vertreter sgb v"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_5/__342.html"
+  },
+  "epa_without_smartphone_objection_via_ombuds_office": {
+   "area": "health",
+   "law": "§ 342 Abs. 2 SGB V",
+   "title": "No smartphone? You can object to ePA access through your health fund's ombuds office",
+   "summary": "People who do not use their own device can declare their objections concerning the electronic patient record to the ombuds office (Ombudsstelle) that every statutory health fund has to set up.",
+   "keywords": [
+    "ombudsstelle krankenkasse epa",
+    "manage electronic record without smartphone",
+    "widerspruch epa ohne app",
+    "no app object to patient record access",
+    "342a ombudsstelle sgb v"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_5/__342.html"
+  },
+  "epa_moves_with_you_when_switching_health_fund": {
+   "area": "health",
+   "law": "§ 342 Abs. 2 SGB V",
+   "title": "Switching health fund: your electronic patient record data can move to the new one",
+   "summary": "When you change your health insurer, the data in your electronic patient record must be transferable to the record of the new insurer.",
+   "keywords": [
+    "epa kassenwechsel daten mitnehmen",
+    "switch insurer keep electronic patient record",
+    "patientenakte neue krankenkasse übertragen",
+    "transfer epa data new insurance",
+    "342 abs 2 kassenwechsel sgb v"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_5/__342.html"
+  },
+  "epa_can_be_set_up_again_after_objection": {
+   "area": "health",
+   "law": "§ 344 Abs. 5 SGB V",
+   "title": "Objected to the ePA? You can ask your health fund to set it up again at any time",
+   "summary": "Someone who objected to the electronic patient record can request from the health fund at any time that it be set up again, also after changing funds. Data deleted after the earlier objection cannot be restored.",
+   "keywords": [
+    "epa nachträglich einrichten",
+    "changed my mind want electronic patient record",
+    "widerspruch epa rückgängig",
+    "reactivate epa after objecting",
+    "344 abs 5 sgb v"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_5/__344.html"
+  },
+  "epa_deleted_within_twelve_months_after_death": {
+   "area": "health",
+   "law": "§ 344 Abs. 6 SGB V",
+   "title": "After an insured person dies, the ePA is deleted twelve months after the fund learns of it",
+   "summary": "The health fund must delete a deceased member's electronic patient record twelve months after learning of the death, unless opposing legitimate interests of third parties are asserted and proven.",
+   "keywords": [
+    "epa löschung nach tod",
+    "what happens to electronic record after death",
+    "patientenakte verstorbene löschen",
+    "deceased relative epa data",
+    "344 abs 6 sgb v"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_5/__344.html"
+  },
+  "sensitive_data_epa_upload_doctor_must_point_out_objection": {
+   "area": "health",
+   "law": "§ 347 Abs. 1 SGB V",
+   "title": "Before uploading sensitive findings to your ePA, the doctor must tell you that you can object",
+   "summary": "Before data whose disclosure could lead to discrimination or stigma, such as on sexually transmitted infections, mental illness or abortions, is put into the electronic patient record, the provider must inform you of your right to object. An objection has to be noted in the treatment documentation.",
+   "keywords": [
+    "sensible daten epa widerspruch",
+    "mental illness diagnosis uploaded to patient record",
+    "stigmatisierende daten patientenakte",
+    "abortion std record upload object",
+    "347 abs 1 sgb v"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_5/__347.html"
+  },
+  "genetic_test_results_into_epa_only_with_express_consent": {
+   "area": "health",
+   "law": "§ 347 Abs. 1 Satz 3 SGB V",
+   "title": "Genetic test results go into your ePA only with your express written or electronic consent",
+   "summary": "Results of genetic examinations or analyses may be transmitted to the electronic patient record only by the responsible medical person and only with your express consent in written or electronic form.",
+   "keywords": [
+    "gendiagnostik ergebnisse epa einwilligung",
+    "genetic test results electronic record consent",
+    "gentest in patientenakte",
+    "dna analysis upload permission",
+    "347 abs 1 satz 3 sgb v"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_5/__347.html"
+  },
+  "request_full_treatment_file_uploaded_to_epa": {
+   "area": "health",
+   "law": "§ 347 Abs. 5 SGB V",
+   "title": "You can ask your doctor to upload an electronic copy of your treatment file to your ePA",
+   "summary": "On your request, the treating provider must put electronic copies of your treatment file into your electronic patient record, with your consent. Exceptions apply for serious therapeutic reasons, significant rights of others or signs that a child under 15 is at risk.",
+   "keywords": [
+    "behandlungsakte in epa hochladen",
+    "ask doctor to upload file to epa",
+    "kopie der akte in elektronische patientenakte",
+    "put my medical file into the app",
+    "347 abs 5 sgb v"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_5/__347.html"
+  },
+  "provider_must_say_which_data_go_into_epa": {
+   "area": "health",
+   "law": "§ 347 Abs. 3 SGB V",
+   "title": "Your practice must tell you which extra documents it will put into your ePA, and you can object",
+   "summary": "For lab results, imaging reports, procedure reports and electronic doctor's letters from the current treatment, the provider must tell you which data will be uploaded to the electronic patient record. If you object, this is noted in the treatment documentation.",
+   "keywords": [
+    "arzt lädt befunde in epa hoch information",
+    "practice uploading lab results to record",
+    "informationspflicht befundbericht patientenakte",
+    "refuse upload of doctor letter",
+    "347 abs 3 sgb v"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_5/__347.html"
+  },
+  "insurer_billing_data_in_epa_can_be_objected_to": {
+   "area": "health",
+   "law": "§ 350 Abs. 1 SGB V",
+   "title": "Your health fund adds billed services to your ePA, and you can object at any time",
+   "summary": "Unless you objected after being informed, the health fund transfers data on the services billed to it into your electronic patient record. You can object to this at any time, to the fund or in the app.",
+   "keywords": [
+    "abrechnungsdaten krankenkasse epa widerspruch",
+    "insurer billing data in patient record",
+    "leistungsdaten in patientenakte",
+    "stop insurer adding data to epa",
+    "350 abs 1 sgb v"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_5/__350.html"
+  },
+  "delete_data_in_electronic_health_applications_yourself": {
+   "area": "health",
+   "law": "§ 337 Abs. 2 SGB V",
+   "title": "You may delete data from your electronic patient record yourself or have providers delete it",
+   "summary": "Insured people may delete data in their electronic health applications, including the patient record, on their own, and can otherwise require the authorised providers to delete it. Special rules apply to data stored on the health card itself.",
+   "keywords": [
+    "daten in epa löschen",
+    "delete documents from electronic patient record",
+    "löschung patientenakte app",
+    "remove an entry from my epa",
+    "337 abs 2 sgb v"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_5/__337.html"
+  },
+  "object_to_research_use_of_epa_data": {
+   "area": "health",
+   "law": "§ 363 Abs. 5 SGB V",
+   "title": "You can object at any time to your ePA data being sent for research",
+   "summary": "Pseudonymised data from the electronic patient record is passed to the health research data centre unless you object. You can object at any time, in the app or through the ombuds office, and you can limit the objection to particular purposes.",
+   "keywords": [
+    "epa forschungsdaten widerspruch",
+    "opt out research data health record",
+    "forschungsdatenzentrum pseudonymisiert widerspruch",
+    "stop my health data used for research",
+    "363 abs 5 sgb v"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_5/__363.html"
+  },
+  "research_objection_deletes_data_but_running_projects_continue": {
+   "area": "health",
+   "law": "§ 363 Abs. 6 SGB V",
+   "title": "ePA research opt-out: data already sent is deleted, but running projects may keep using it",
+   "summary": "If you object, data already sent to the research data centre is deleted there. Data that was transmitted earlier and is already being used in concrete research projects may still be processed for them, and the GDPR rights to erasure, restriction and objection do not apply to that.",
+   "keywords": [
+    "forschungsdaten löschen nach widerspruch",
+    "epa research opt out deletion",
+    "laufende forschungsvorhaben epa daten",
+    "epa data already used in studies",
+    "363 abs 6 sgb v"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_5/__363.html"
+  },
+  "hospital_discharge_letter_goes_into_epa": {
+   "area": "health",
+   "law": "§ 348 Abs. 3 SGB V",
+   "title": "The hospital must upload your discharge letter to your ePA unless you object",
+   "summary": "Licensed hospitals must put discharge letters and certain other reports from your stay into your electronic patient record if they were collected and processed electronically. They must tell you which data they upload, you can object, and they may not upload if you objected to provider access to the record. The duty does not apply where significant therapeutic reasons or rights of others oppose it, or where there are strong signs that a child under 15 is at risk and the upload would jeopardise their protection.",
+   "keywords": [
+    "entlassbrief in epa",
+    "discharge letter uploaded to patient record",
+    "krankenhaus lädt entlassungsbrief hoch",
+    "hospital reports into my epa",
+    "348 abs 3 sgb v"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_5/__348.html"
+  },
+  "request_extra_documents_uploaded_to_epa_with_consent": {
+   "area": "health",
+   "law": "§ 347 Abs. 4 SGB V",
+   "title": "You can ask your practice to put further documents from your current treatment into your ePA",
+   "summary": "On your request and with your consent, the treating provider must upload certain further data listed in the law, collected electronically during the current treatment, to your electronic patient record, and must inform you of this claim. Exceptions apply, for example for serious therapeutic reasons.",
+   "keywords": [
+    "anspruch befüllung epa auf wunsch",
+    "request practice add documents to epa",
+    "arzt soll dokumente in epa speichern",
+    "patient request upload to electronic record",
+    "347 abs 4 sgb v"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_5/__347.html"
   }
  },
  "free_help": {
