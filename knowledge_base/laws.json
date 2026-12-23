@@ -4452,7 +4452,7 @@
    "area": "health",
    "law": "§ 175 SGB V",
    "title": "Special right to leave your health fund when the Zusatzbeitrag rises",
-   "summary": "If your Krankenkasse raises or newly charges its Zusatzbeitrag, you may switch to another fund until the end of the month in which the increase first applies. The 12-month binding period does not apply, but the two-month notice period does. Since mid-2026 funds no longer have to inform you, so watch for increases yourself.",
+   "summary": "If your Krankenkasse raises or newly charges its Zusatzbeitrag, you may switch to another fund until the end of the month in which the increase first applies; the 12-month binding period does not apply, but the two-month notice period does. From 30 July 2026 the fund no longer had to tell you about this in a separate letter, so check the rate yourself. A later reform brings the duty to inform you by letter or electronic document back (reported as applying from January 2027); the right to switch exists either way.",
    "keywords": [
     "Zusatzbeitrag",
     "Sonderkündigungsrecht",
@@ -7698,7 +7698,8 @@
     "challenge fixed term",
     "three weeks labour court",
     "befristungskontrollklage",
-    "contract end invalid"
+    "contract end invalid",
+    "employer to court over"
    ],
    "source": "https://www.gesetze-im-internet.de/tzbfg/BJNR196610000.html"
   },
@@ -27228,7 +27229,8 @@
     "works agreement employee data processing basis",
     "tarifvertrag datenschutz arbeitnehmer",
     "collective agreement data processing employer",
-    "26 abs 4 bdsg"
+    "26 abs 4 bdsg",
+    "agreement allow my employer"
    ],
    "source": "https://www.gesetze-im-internet.de/bdsg_2018/__26.html"
   },
@@ -61039,7 +61041,8 @@
     "temporary accommodation notice without reason",
     "zwischenmiete kurzzeit kündigungsschutz",
     "interim let hardship objection",
-    "549 abs 2 nr 1 kündigung"
+    "549 abs 2 nr 1 kündigung",
+    "rent a flat just"
    ],
    "source": "https://www.gesetze-im-internet.de/bgb/__549.html"
   },
@@ -77765,7 +77768,8 @@
     "auszubildende jav nicht übernehmen mitteilung",
     "78a übernahme ausbildung betriebsrat",
     "trainee representative not being kept on",
-    "78a abs 1 betrvg"
+    "78a abs 1 betrvg",
+    "apprentice in the jav"
    ],
    "source": "https://www.gesetze-im-internet.de/betrvg/__78a.html"
   },
@@ -77825,7 +77829,8 @@
     "widerspruchsgründe betriebsrat kündigung",
     "betriebsrat widerspruch sozialauswahl weiterbeschäftigung",
     "when can works council oppose firing",
-    "102 abs 3 betrvg"
+    "102 abs 3 betrvg",
+    "grounds can the works"
    ],
    "source": "https://www.gesetze-im-internet.de/betrvg/__102.html"
   },
@@ -78242,7 +78247,8 @@
     "unzumutbarkeit weiterbeschäftigung auszubildendenvertretung",
     "arbeitsgericht auflösung übernahme jav",
     "two weeks after apprenticeship ends employer lawsuit",
-    "78a abs 4 betrvg"
+    "78a abs 4 betrvg",
+    "company go to court"
    ],
    "source": "https://www.gesetze-im-internet.de/betrvg/__78a.html"
   },
@@ -78272,6 +78278,2786 @@
     "abschrift für den betriebsrat"
    ],
    "source": "https://www.gesetze-im-internet.de/kschg/__17.html"
+  },
+  "noncompete_new_earnings_credited_above_110_percent": {
+   "area": "work",
+   "law": "§ 74c Abs. 1 Satz 1 HGB",
+   "title": "Non-compete pay is cut only if it plus your new earnings exceeds 110% of your old pay",
+   "summary": "What you earn elsewhere (or deliberately fail to earn) during a post-employment non-compete is credited against the compensation, but only as far as compensation plus those earnings would exceed your last contractual pay by more than one tenth.",
+   "keywords": [
+    "non compete compensation new job earnings",
+    "karenzentschädigung anrechnung neuer verdienst",
+    "110 percent of old salary non compete",
+    "anderweitiger erwerb wettbewerbsverbot",
+    "74c abs 1 hgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/hgb/__74c.html"
+  },
+  "noncompete_relocation_credit_threshold_125_percent": {
+   "area": "work",
+   "law": "§ 74c Abs. 1 Satz 2 HGB",
+   "title": "Had to move because of your non-compete? New earnings count only above 125% of old pay",
+   "summary": "If the post-employment non-compete forced you to move, your compensation is only reduced for other earnings once compensation plus earnings exceeds your last contractual pay by more than one quarter, instead of one tenth.",
+   "keywords": [
+    "non compete forced me to move",
+    "wettbewerbsverbot wohnsitz verlegen",
+    "relocated because of non compete clause",
+    "anrechnung ein viertel umzug",
+    "74c abs 1 satz 2 hgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/hgb/__74c.html"
+  },
+  "noncompete_you_must_disclose_new_earnings_on_request": {
+   "area": "work",
+   "law": "§ 74c Abs. 2 HGB",
+   "title": "Former employer asks what you earn now during a paid non-compete? You have to tell them",
+   "summary": "While a post-employment non-compete with compensation is running, you must on request tell your former employer how much you earn from other work.",
+   "keywords": [
+    "auskunft über verdienst karenzentschädigung",
+    "former employer asks my new salary non compete",
+    "disclose earnings to old employer",
+    "auskunftspflicht wettbewerbsverbot",
+    "74c abs 2 hgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/hgb/__74c.html"
+  },
+  "noncompete_variable_pay_averaged_three_years": {
+   "area": "work",
+   "law": "§ 74b Abs. 2 HGB",
+   "title": "Commission or bonus pay counts for non-compete compensation as a three-year average",
+   "summary": "Where part of your pay is commission or other variable pay, it is included in the non-compete compensation as the average of the last three years, or of the shorter period if the variable pay rule was in force for less time.",
+   "keywords": [
+    "karenzentschädigung provision durchschnitt",
+    "how is commission counted non compete",
+    "variable pay average of three years",
+    "commission counted when compensation is calculated",
+    "variable bezüge wettbewerbsverbot",
+    "74b abs 2 hgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/hgb/__74b.html"
+  },
+  "noncompete_expense_allowances_not_part_of_compensation": {
+   "area": "work",
+   "law": "§ 74b Abs. 3 HGB",
+   "title": "Expense allowances do not count when your non-compete compensation is calculated",
+   "summary": "Payments that only cover special expenses you have because of doing the job are left out when the compensation for a post-employment non-compete is calculated.",
+   "keywords": [
+    "aufwandsentschädigung karenzentschädigung",
+    "expense allowance non compete calculation",
+    "spesen wettbewerbsverbot berechnung",
+    "reimbursements counted for non compete pay",
+    "74b abs 3 hgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/hgb/__74b.html"
+  },
+  "noncompete_drop_after_you_quit_for_cause_one_month": {
+   "area": "work",
+   "law": "§ 75 Abs. 1 HGB",
+   "title": "Quit without notice over your employer's misconduct? You can drop the non-compete within one month",
+   "summary": "If you end the job for an important reason because your employer broke the contract, the post-employment non-compete becomes void if you declare in writing, within one month of the termination, that you no longer consider yourself bound.",
+   "keywords": [
+    "wettbewerbsverbot fristlose eigenkündigung",
+    "drop non compete after quitting for cause",
+    "schriftlich nicht gebunden erklären ein monat",
+    "employer misconduct non compete release",
+    "75 abs 1 hgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/hgb/__75.html"
+  },
+  "noncompete_lapses_if_employer_dismisses_without_personal_reason": {
+   "area": "work",
+   "law": "§ 75 Abs. 2 HGB",
+   "title": "Dismissed without a reason in your person? You may drop the non-compete within one month",
+   "summary": "If the employer gives notice, you can likewise free yourself from the post-employment non-compete by declaring in writing, within one month of the termination, that you no longer consider yourself bound. This is excluded if there is a significant reason in your person for the termination, or if the employer declares with the notice that it will pay your full last contractual pay for the duration of the ban.",
+   "keywords": [
+    "wettbewerbsverbot bei arbeitgeberkündigung",
+    "employer dismissed me non compete still binding",
+    "betriebsbedingte kündigung konkurrenzverbot",
+    "fired is non compete void",
+    "75 abs 2 hgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/hgb/__75.html"
+  },
+  "noncompete_employer_waiver_ends_payment_after_one_year": {
+   "area": "work",
+   "law": "§ 75a HGB",
+   "title": "Employer waives your non-compete before the job ends: their duty to pay stops one year later",
+   "summary": "Before the employment ends, the employer can give up the post-employment non-compete by written declaration. It is then released from paying compensation once one year has passed since the declaration.",
+   "keywords": [
+    "verzicht auf wettbewerbsverbot arbeitgeber",
+    "employer waives non compete clause",
+    "karenzentschädigung verzicht ein jahr",
+    "cancel non compete before employment ends",
+    "75a hgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/hgb/__75a.html"
+  },
+  "noncompete_contract_penalty_can_be_reduced": {
+   "area": "work",
+   "law": "§ 75c Abs. 1 HGB",
+   "title": "Penalty for breaking a non-compete: an excessively high amount can be reduced",
+   "summary": "If you promised a contractual penalty for breaching a post-employment non-compete, the employer can claim it only within the limits of § 340 BGB, and the BGB rules on reducing a disproportionately high penalty still apply.",
+   "keywords": [
+    "vertragsstrafe wettbewerbsverbot herabsetzen",
+    "non compete penalty too high",
+    "konkurrenzklausel strafe reduzieren",
+    "breach non compete contractual penalty",
+    "75c hgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/hgb/__75c.html"
+  },
+  "noncompete_worse_clauses_cannot_be_enforced": {
+   "area": "work",
+   "law": "§ 75d HGB",
+   "title": "Non-compete terms worse than the law cannot be used against you",
+   "summary": "An employer cannot rely on an agreement that departs from the statutory non-compete rules (§§ 74 to 75c HGB) to your disadvantage. This also covers set-off clauses or other tricks that get around the minimum compensation.",
+   "keywords": [
+    "non compete clause worse than law",
+    "offsets the compensation against other payments",
+    "mindestentschädigung umgehen verrechnung",
+    "unfair non compete terms cannot be enforced",
+    "abweichung zum nachteil konkurrenzklausel",
+    "75d hgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/hgb/__75d.html"
+  },
+  "noncompete_commercial_code_rules_apply_to_all_employees": {
+   "area": "work",
+   "law": "§ 110 GewO",
+   "title": "Non-compete rules of the Commercial Code apply to every employee, not only to sales staff",
+   "summary": "Employer and employee may agree to restrict your professional activity after the job ends. §§ 74 to 75f of the Commercial Code (HGB) then apply accordingly to every employee, including their compensation and form requirements.",
+   "keywords": [
+    "does non compete law apply to all employees",
+    "nachvertragliches wettbewerbsverbot arbeitnehmer gewerbeordnung",
+    "hgb non compete rules for software developer",
+    "§ 110 gewo",
+    "110 gewo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/gewo/__110.html"
+  },
+  "advance_pay_refund_after_early_termination_of_service": {
+   "area": "work",
+   "law": "§ 628 Abs. 1 Satz 3 BGB",
+   "title": "Paid in advance and the service ends early without notice: the excess must be paid back",
+   "summary": "If pay for a later period was paid in advance, it must be returned when the service relationship is ended without notice. If the recipient is not responsible for the reason of termination, repayment follows the milder unjust enrichment rules.",
+   "keywords": [
+    "vorauszahlung zurückzahlen fristlose kündigung dienstvertrag",
+    "refund advance payment service terminated early",
+    "im voraus gezahlte vergütung erstatten",
+    "return prepaid fee tutor quits",
+    "628 abs 1 satz 3 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__628.html"
+  },
+  "employment_contract_clauses_subject_to_terms_control": {
+   "area": "work",
+   "law": "§ 310 Abs. 4 BGB",
+   "title": "Pre-formulated clauses in your employment contract can be checked like other small print",
+   "summary": "The rules on standard terms (AGB control) also apply to employment contracts, taking the special features of labour law into account; the rules on how terms must be brought into the contract (§ 305 Abs. 2 and 3) do not apply. Collective and works agreements are not controlled this way.",
+   "keywords": [
+    "agb kontrolle arbeitsvertrag",
+    "standard clauses in employment contract unfair",
+    "formularklauseln arbeitsvertrag unwirksam",
+    "small print in work contract",
+    "310 abs 4 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__310.html"
+  },
+  "minijob_counts_as_part_time_employment": {
+   "area": "work",
+   "law": "§ 2 Abs. 2 TzBfG",
+   "title": "A minijob counts as part-time work under the Part-Time and Fixed-Term Act",
+   "summary": "Someone in marginal employment (Minijob) is also a part-time employee in the sense of the TzBfG, so the Act's part-time rules apply to them.",
+   "keywords": [
+    "is a minijob part time work",
+    "minijob teilzeitbeschäftigt",
+    "geringfügig beschäftigt teilzeitrechte",
+    "minijobber part time rights",
+    "2 abs 2 tzbfg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/tzbfg/__2.html"
+  },
+  "on_call_work_three_hours_per_call_if_daily_time_unset": {
+   "area": "work",
+   "law": "§ 12 Abs. 1 Satz 4 TzBfG",
+   "title": "On-call job with no daily hours agreed: each call-in must be at least 3 hours in a row",
+   "summary": "If an on-call work agreement does not fix the daily working time, the employer has to use your work for at least three consecutive hours each time. A collective agreement may set different rules, even less favourable ones.",
+   "keywords": [
+    "arbeit auf abruf drei stunden",
+    "called in for only one hour",
+    "mindestens 3 stunden am stück abruf",
+    "on call shift minimum length",
+    "12 abs 1 tzbfg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/tzbfg/__12.html"
+  },
+  "on_call_extra_25_percent_reduction_20_percent": {
+   "area": "work",
+   "law": "§ 12 Abs. 2 TzBfG",
+   "title": "On-call work: at most 25% more than the minimum hours, or 20% less than the maximum",
+   "summary": "If a minimum weekly time is agreed for on-call work, the employer may call you for no more than 25 percent extra. If a maximum weekly time is agreed, the employer may cut it by no more than 20 percent.",
+   "keywords": [
+    "abrufarbeit 25 prozent zusätzlich",
+    "on call contract extra hours limit",
+    "wöchentliche mindestarbeitszeit abruf 20 prozent weniger",
+    "minimum weekly hours how many more can they call",
+    "12 abs 2 tzbfg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/tzbfg/__12.html"
+  },
+  "on_call_reference_days_and_hours_must_be_set": {
+   "area": "work",
+   "law": "§ 12 Abs. 3 TzBfG",
+   "title": "On-call work: the employer must set reference days and hours, with 4 days' notice",
+   "summary": "The employer has to define a time frame of reference days and reference hours for on-call work. You only have to work if the call falls inside that frame and you are told at least four days in advance. A collective agreement may set a different notice period.",
+   "keywords": [
+    "referenztage referenzstunden abruf",
+    "call outside agreed time window on call job",
+    "zeitrahmen arbeit auf abruf",
+    "do I have to work a shift called tomorrow",
+    "12 abs 3 tzbfg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/tzbfg/__12.html"
+  },
+  "on_call_sick_pay_based_on_three_month_average": {
+   "area": "work",
+   "law": "§ 12 Abs. 4 TzBfG",
+   "title": "Sick on an on-call contract: sick pay is based on your average hours of the last 3 months",
+   "summary": "For continued pay during illness, the relevant working time of an on-call worker is the average of the three months before the illness began, or of the shorter time if employed less than three months. Short-time work, absence that was not your fault, work stoppages and holiday in that period are left out. Rules that are better for you prevail.",
+   "keywords": [
+    "krank bei arbeit auf abruf entgeltfortzahlung",
+    "sick pay on call contract average",
+    "durchschnitt drei monate abruf krankheit",
+    "zero hours job sick pay calculation",
+    "12 abs 4 tzbfg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/tzbfg/__12.html"
+  },
+  "on_call_public_holiday_pay_three_month_average": {
+   "area": "work",
+   "law": "§ 12 Abs. 5 TzBfG",
+   "title": "On-call job and a public holiday: holiday pay is also based on your 3-month average",
+   "summary": "The three-month average used for sick pay on on-call contracts applies accordingly to continued pay for public holidays.",
+   "keywords": [
+    "feiertagsvergütung arbeit auf abruf",
+    "public holiday pay on call job",
+    "feiertag abrufarbeit bezahlung",
+    "variable hours holiday pay germany",
+    "12 abs 5 tzbfg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/tzbfg/__12.html"
+  },
+  "job_sharing_cover_only_if_agreed_or_urgent": {
+   "area": "work",
+   "law": "§ 13 Abs. 1 TzBfG",
+   "title": "Job sharing: you only cover for your partner if you agreed to it or the contract allows it",
+   "summary": "In job sharing, if one person is unable to work, the others must step in only if they agreed for that particular case, or if the contract provides for cover in urgent operational cases and it is reasonable in the case at hand. Collective agreements may differ.",
+   "keywords": [
+    "jobsharing vertretungspflicht",
+    "do i have to cover for my job share partner",
+    "arbeitsplatzteilung vertretung krank",
+    "job sharing substitute duty",
+    "13 abs 1 tzbfg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/tzbfg/__13.html"
+  },
+  "job_sharing_partner_leaving_no_dismissal_for_that": {
+   "area": "work",
+   "law": "§ 13 Abs. 2 TzBfG",
+   "title": "Your job-share partner quits: you cannot be dismissed just because of that",
+   "summary": "If one employee leaves a job-sharing arrangement, a dismissal of another participant for that reason is invalid. A dismissal offering changed terms for this reason, and dismissals for other reasons, remain possible.",
+   "keywords": [
+    "jobsharing partner kündigt",
+    "job share partner leaves can i be fired",
+    "arbeitsplatzteilung ausscheiden kündigung unwirksam",
+    "änderungskündigung jobsharing",
+    "13 abs 2 tzbfg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/tzbfg/__13.html"
+  },
+  "fixed_term_ordinary_notice_only_if_agreed": {
+   "area": "work",
+   "law": "§ 15 Abs. 4 TzBfG",
+   "title": "Fixed-term job: ordinary notice is only possible if your contract or a collective agreement says so",
+   "summary": "A fixed-term employment relationship can be ended with ordinary notice only if this is agreed in the individual contract or in the applicable collective agreement. Termination without notice for an important reason is a separate matter.",
+   "keywords": [
+    "befristeter vertrag ordentlich kündbar",
+    "can i quit a fixed term contract early",
+    "kündigungsklausel befristeter arbeitsvertrag",
+    "leave fixed term job before end date",
+    "15 abs 4 tzbfg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/tzbfg/__15.html"
+  },
+  "invalid_fixed_term_means_permanent_contract": {
+   "area": "work",
+   "law": "§ 16 Satz 1 TzBfG",
+   "title": "An invalid fixed-term clause makes your contract permanent",
+   "summary": "If the time limit in your employment contract is legally invalid, the contract counts as concluded for an indefinite period. The employer can then give ordinary notice at the earliest to the agreed end date, unless ordinary notice was allowed earlier. To rely on the invalidity you generally have to file a claim with the labour court within three weeks after the agreed end date (§ 17 TzBfG).",
+   "keywords": [
+    "unwirksame befristung unbefristet",
+    "fixed term limitation is invalid",
+    "fixed term clause invalid permanent job",
+    "limitation turns out to be invalid",
+    "befristung unwirksam folgen",
+    "16 tzbfg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/tzbfg/__16.html"
+  },
+  "fixed_term_only_writing_defect_notice_before_end": {
+   "area": "work",
+   "law": "§ 16 Satz 2 TzBfG",
+   "title": "Fixed term invalid only because it wasn't in proper written form: both sides may give notice early",
+   "summary": "If the time limit is invalid solely because written form was missing, the contract can also be ended with ordinary notice before the originally agreed end date.",
+   "keywords": [
+    "befristung schriftform fehlt kündigung",
+    "fixed term not signed can they give notice earlier",
+    "mündliche befristung unwirksam kündbar",
+    "missing signature fixed term clause",
+    "16 satz 2 tzbfg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/tzbfg/__16.html"
+  },
+  "fixed_term_staff_access_to_training": {
+   "area": "work",
+   "law": "§ 19 TzBfG",
+   "title": "Fixed-term contract: you must also be able to join suitable further education",
+   "summary": "The employer has to make sure fixed-term employees can take part in appropriate training that helps their career development and mobility, unless urgent operational reasons or other employees' training wishes stand in the way.",
+   "keywords": [
+    "befristet beschäftigt weiterbildung",
+    "fixed term employee further education access",
+    "fortbildung befristeter vertrag",
+    "refused because my contract is temporary",
+    "19 tzbfg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/tzbfg/__19.html"
+  },
+  "contract_ending_on_condition_gets_fixed_term_protection": {
+   "area": "work",
+   "law": "§ 21 TzBfG",
+   "title": "Contract that ends if some event happens: much of the fixed-term protection applies to it too",
+   "summary": "For an employment contract under a resolutory condition (it ends when an uncertain event occurs), key fixed-term rules apply accordingly, including the need for an objective reason and written form, the two-week expiry notice and the rules on invalid time limits and challenging them.",
+   "keywords": [
+    "auflösende bedingung arbeitsvertrag",
+    "contract ends automatically if condition happens",
+    "arbeitsvertrag endet bei ereignis",
+    "resolutory condition employment",
+    "21 tzbfg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/tzbfg/__21.html"
+  },
+  "written_terms_must_state_overtime_rules": {
+   "area": "work",
+   "law": "§ 2 Abs. 1 Satz 7 Nr. 7 und 10 NachwG",
+   "title": "Your written job terms must show overtime pay and whether overtime can be ordered",
+   "summary": "The written record must show the make-up and amount of pay, listing overtime pay, supplements, allowances and bonuses separately with due date and payment method. If overtime can be ordered, that and its conditions must be stated.",
+   "keywords": [
+    "überstunden anordnung nachweis arbeitsbedingungen",
+    "overtime rule written contract requirement",
+    "überstundenvergütung getrennt angeben",
+    "contract says nothing about overtime duty",
+    "nachwg überstunden"
+   ],
+   "source": "https://www.gesetze-im-internet.de/nachwg/__2.html"
+  },
+  "written_terms_must_state_training_and_pension_provider": {
+   "area": "work",
+   "law": "§ 2 Abs. 1 Satz 7 Nr. 12 und 13 NachwG",
+   "title": "Written job terms must mention training entitlement and the company pension provider",
+   "summary": "Any entitlement to training provided by the employer must be recorded. If the employer promises an occupational pension through a pension provider, its name and address must be listed, unless the provider itself has to give that information.",
+   "keywords": [
+    "versorgungsträger im arbeitsvertrag",
+    "company pension provider written terms",
+    "anspruch auf fortbildung nachweisen",
+    "training entitlement in contract",
+    "nachwg betriebliche altersversorgung"
+   ],
+   "source": "https://www.gesetze-im-internet.de/nachwg/__2.html"
+  },
+  "written_terms_must_describe_shift_system": {
+   "area": "work",
+   "law": "§ 2 Abs. 1 Satz 7 Nr. 8 NachwG",
+   "title": "Shift workers: the written terms must describe the shift system and when it can change",
+   "summary": "The employer must record the agreed working hours, rest breaks and rest periods and, for shift work, the shift system, the shift rhythm and the conditions for changing shifts. This is due on the first day of work.",
+   "keywords": [
+    "schichtsystem schichtrhythmus nachweis",
+    "shift system must be in written contract",
+    "ruhepausen ruhezeiten arbeitsvertrag angeben",
+    "shift rotation written down",
+    "2 abs 1 nr 8 nachwg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/nachwg/__2.html"
+  },
+  "missing_written_terms_can_be_requested_later": {
+   "area": "work",
+   "law": "§ 2 Abs. 1 Satz 3 bis 5 NachwG",
+   "title": "Job terms only by email, or not at all? You can demand a signed record, even after the job ends",
+   "summary": "If you got your essential terms only in text form, or not at all, the employer must on your request give you a signed written record without delay. The limitation period for this claim only starts at the end of the calendar year in which the employment ends. In sectors listed in § 2a(1) SchwarzArbG these request rules do not apply, because text form is not allowed there in the first place.",
+   "keywords": [
+    "nachweis arbeitsbedingungen nachfordern",
+    "demand the job terms record after leaving",
+    "verjährung nachweisanspruch",
+    "record of essential terms time bar",
+    "nachwg anspruch auf niederschrift"
+   ],
+   "source": "https://www.gesetze-im-internet.de/nachwg/__2.html"
+  },
+  "written_terms_may_be_sent_as_text_form_file": {
+   "area": "work",
+   "law": "§ 2 Abs. 1 Satz 2 und 6 NachwG",
+   "title": "Job terms by email or PDF can be enough if you can save and print them",
+   "summary": "The record of essential terms may be given in text form and sent electronically if you can access, save and print it and the employer asks you to confirm receipt. You can still demand a signed written version. Text form is not enough in sectors listed in § 2a(1) SchwarzArbG.",
+   "keywords": [
+    "arbeitsbedingungen per e-mail textform",
+    "employment terms sent as pdf valid",
+    "nachweis elektronisch empfangsbestätigung",
+    "do i need paper signature for job terms",
+    "nachwg textform"
+   ],
+   "source": "https://www.gesetze-im-internet.de/nachwg/__2.html"
+  },
+  "written_terms_before_working_abroad_over_four_weeks": {
+   "area": "work",
+   "law": "§ 2 Abs. 2 NachwG",
+   "title": "Sent abroad for more than four weeks? You must get extra written details before you leave",
+   "summary": "If you are to work outside Germany for more than four consecutive weeks, the employer must give you before departure a record that also covers the country, planned duration, currency of pay, any foreign-assignment benefits and whether and how you will return.",
+   "keywords": [
+    "auslandseinsatz mehr als vier wochen nachweis",
+    "employer sending me abroad",
+    "sending me abroad what do they have to give me in writing",
+    "assignment abroad written information before departure",
+    "entsendung arbeitsvertrag angaben",
+    "2 abs 2 nachwg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/nachwg/__2.html"
+  },
+  "pre_august_2022_employees_can_request_terms": {
+   "area": "work",
+   "law": "§ 5 NachwG",
+   "title": "Job started before August 2022? You can request written terms, the first part due within seven days",
+   "summary": "Employees whose job began before 1 August 2022 get the written key terms on request: the items in numbers 1 to 10 within seven days and the rest within one month, unless an earlier record or written contract already contains them.",
+   "keywords": [
+    "arbeitsverhältnis vor august 2022 niederschrift",
+    "old contract request written terms",
+    "altvertrag nachweisgesetz sieben tage",
+    "job started 2021 written conditions",
+    "5 nachwg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/nachwg/__5.html"
+  },
+  "employee_invention_claimed_reasonable_compensation": {
+   "area": "work",
+   "law": "§ 9 ArbnErfG",
+   "title": "Your employer claims your job invention: you are entitled to reasonable compensation",
+   "summary": "Once the employer claims a service invention, you have a right to appropriate compensation. It depends mainly on the invention's economic usability, your tasks and position, and the company's share in creating it.",
+   "keywords": [
+    "arbeitnehmererfindung vergütung",
+    "invented something at work compensation",
+    "diensterfindung angemessene vergütung",
+    "employer takes my invention payment",
+    "9 arbnerfg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/arbnerfg/__9.html"
+  },
+  "released_service_invention_belongs_to_you_freely": {
+   "area": "work",
+   "law": "§ 8 ArbnErfG",
+   "title": "Employer releases your invention in text form: you can use it yourself",
+   "summary": "A service invention becomes free when the employer releases it by a declaration in text form. You can then dispose of it without the restrictions that apply to free inventions.",
+   "keywords": [
+    "diensterfindung freigabe textform",
+    "employer released my invention can i patent it",
+    "frei gewordene erfindung",
+    "invention given back to employee",
+    "8 arbnerfg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/arbnerfg/__8.html"
+  },
+  "private_invention_during_job_must_be_notified": {
+   "area": "work",
+   "law": "§ 18 Abs. 1 und 3 ArbnErfG",
+   "title": "Invented something privately while employed? Tell your employer in text form",
+   "summary": "An employee who makes a free invention during the employment must notify the employer without delay in text form, with enough detail to judge whether it is really free. No notice is needed if the invention is obviously of no use in the employer's field.",
+   "keywords": [
+    "freie erfindung mitteilungspflicht",
+    "invention in my free time tell employer",
+    "private erfindung arbeitgeber melden",
+    "side project invention while employed",
+    "18 abs 1 arbnerfg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/arbnerfg/__18.html"
+  },
+  "free_invention_uncontested_after_three_months": {
+   "area": "work",
+   "law": "§ 18 Abs. 2 ArbnErfG",
+   "title": "Employer doesn't dispute in 3 months that your invention is private: they can no longer claim it",
+   "summary": "If the employer does not dispute in text form, within three months of receiving your notice, that the reported invention is a free invention, it can no longer be claimed as a service invention.",
+   "keywords": [
+    "freie erfindung drei monate bestreiten",
+    "employer silent about my private invention",
+    "nicht bestritten diensterfindung inanspruchnahme",
+    "can employer claim my invention later",
+    "18 abs 2 arbnerfg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/arbnerfg/__18.html"
+  },
+  "private_invention_offer_employer_first": {
+   "area": "work",
+   "law": "§ 19 ArbnErfG",
+   "title": "Before using a private invention in your employer's field, offer them a licence first",
+   "summary": "Before exploiting a free invention during the employment, you must offer the employer at least a non-exclusive right of use on reasonable terms, if it falls within the company's existing or planned field. The employer's priority right lapses if the offer is not accepted within three months.",
+   "keywords": [
+    "anbietungspflicht freie erfindung",
+    "sell my own invention while employed",
+    "nichtausschließliches benutzungsrecht anbieten",
+    "license private invention to employer first",
+    "19 arbnerfg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/arbnerfg/__19.html"
+  },
+  "invention_law_cannot_be_waived_to_your_disadvantage": {
+   "area": "work",
+   "law": "§ 22 ArbnErfG",
+   "title": "Contract clauses giving up your inventor rights in advance are not allowed",
+   "summary": "The Employee Inventions Act cannot be changed by agreement to your disadvantage. Agreements are only allowed about a service invention after you have reported it, and about free inventions or improvement suggestions after you have notified them.",
+   "keywords": [
+    "erfinderrechte im voraus abtreten",
+    "contract says all inventions belong to company",
+    "arbnerfg unabdingbarkeit",
+    "waive inventor compensation in advance",
+    "22 arbnerfg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/arbnerfg/__22.html"
+  },
+  "unfair_invention_agreement_six_months_after_job": {
+   "area": "work",
+   "law": "§ 23 ArbnErfG",
+   "title": "Grossly unfair invention deal: it is void, but object within 6 months after the job ends",
+   "summary": "Permitted agreements about employee inventions, and compensation set by the employer, are void if considerably unfair. This can only be invoked by declaring it in text form to the other side no later than six months after the employment ends.",
+   "keywords": [
+    "unbillige vereinbarung erfindervergütung",
+    "tiny payment for my invention",
+    "challenge invention agreement after leaving",
+    "unbilligkeit geltend machen sechs monate",
+    "unfair inventor agreement",
+    "23 arbnerfg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/arbnerfg/__23.html"
+  },
+  "service_invention_must_be_kept_confidential": {
+   "area": "work",
+   "law": "§ 24 ArbnErfG",
+   "title": "Keep your job invention secret until the employer releases it",
+   "summary": "You must keep a service invention confidential as long as it has not become free. The employer in turn must keep your reported invention confidential as long as your legitimate interests require.",
+   "keywords": [
+    "geheimhaltung diensterfindung",
+    "can i publish my invention from work in my thesis",
+    "erfindung nicht veröffentlichen arbeitgeber",
+    "confidentiality employee invention",
+    "24 arbnerfg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/arbnerfg/__24.html"
+  },
+  "invention_rights_survive_end_of_job": {
+   "area": "work",
+   "law": "§ 26 ArbnErfG",
+   "title": "Leaving the company does not end invention rights and duties",
+   "summary": "Ending the employment relationship does not affect the rights and duties under the Employee Inventions Act, such as a claim to compensation.",
+   "keywords": [
+    "erfindervergütung nach ausscheiden",
+    "invention compensation after i left the company",
+    "auflösung arbeitsverhältnis erfindung rechte",
+    "inventor rights after resignation",
+    "26 arbnerfg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/arbnerfg/__26.html"
+  },
+  "noncompete_not_binding_if_it_blocks_career_unfairly": {
+   "area": "work",
+   "law": "§ 74a Abs. 1 Satz 2 HGB",
+   "title": "A non-compete that unfairly blocks your career despite the compensation is not binding",
+   "summary": "A post-employment non-compete is not binding as far as, taking the compensation into account, it unreasonably hampers your professional advancement by its area, duration or subject matter.",
+   "keywords": [
+    "non compete unreasonably restricts career",
+    "unbillige erschwerung des fortkommens",
+    "wettbewerbsverbot räumlich zu weit",
+    "non compete covers whole industry",
+    "74a abs 1 satz 2 hgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/hgb/__74a.html"
+  },
+  "no_poach_agreement_between_employers_not_enforceable": {
+   "area": "work",
+   "law": "§ 75f HGB",
+   "title": "Two companies agreeing not to hire each other's staff: usually not enforceable",
+   "summary": "If one business agrees with another not to hire an employee who works or worked for the other, or only on conditions, either side may withdraw and the agreement cannot be sued on or raised as a defence. Courts make exceptions where such a clause is only a side term of a wider cooperation or deal that needs protection, generally for no more than two years. The provision is written for commercial employees and referred to by § 110 GewO.",
+   "keywords": [
+    "sperrabrede arbeitgeber",
+    "no poach agreement germany",
+    "abwerbeverbot zwischen firmen",
+    "companies agreed not to hire each other's employees",
+    "75f hgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/hgb/__75f.html"
+  },
+  "business_transfer_new_owner_takes_over_your_contract": {
+   "area": "work",
+   "law": "§ 613a Abs. 1 Satz 1 BGB",
+   "title": "Your employer's business is sold: the new owner takes over your employment contract as it is",
+   "summary": "If a business or part of it passes to a new owner by legal transaction, the new owner steps into the rights and duties of the employment relationships existing at that moment.",
+   "keywords": [
+    "betriebsübergang neuer inhaber arbeitsvertrag",
+    "café sold to new owner do i need a new contract",
+    "company bought does my job continue",
+    "new owner takes over employees",
+    "613a abs 1 satz 1 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__613a.html"
+  },
+  "business_transfer_old_employer_liable_one_year": {
+   "area": "work",
+   "law": "§ 613a Abs. 2 BGB",
+   "title": "Business sold: your old employer can still be liable for claims that arose before the transfer",
+   "summary": "The previous employer is jointly liable with the new owner for obligations that arose before the transfer and fall due within one year after it; for those falling due after the transfer only pro rata. This does not apply if the old company ceases to exist through a restructuring.",
+   "keywords": [
+    "betriebsübergang haftung alter arbeitgeber",
+    "unpaid wages from old owner after sale",
+    "gesamtschuldner ein jahr betriebsübergang",
+    "christmas bonus after business transfer who pays",
+    "613a abs 2 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__613a.html"
+  },
+  "business_transfer_information_in_text_form": {
+   "area": "work",
+   "law": "§ 613a Abs. 5 BGB",
+   "title": "Before your job moves to a new owner you must be informed in text form",
+   "summary": "The old or new employer must inform affected employees in text form, before the transfer, about its date or planned date, the reason, the legal, economic and social consequences, and any planned measures concerning them.",
+   "keywords": [
+    "unterrichtung betriebsübergang textform",
+    "information letter transfer of business",
+    "was muss im informationsschreiben stehen betriebsübergang",
+    "told nothing about company takeover",
+    "613a abs 5 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__613a.html"
+  },
+  "collective_agreement_must_be_in_writing": {
+   "area": "work",
+   "law": "§ 1 TVG",
+   "title": "A collective agreement must be in writing and can set rules on hiring, job terms and ending jobs",
+   "summary": "A collective agreement (Tarifvertrag) governs the rights and duties of the parties to it and can contain binding rules on the content, start and end of employment relationships and on workplace and works constitution matters. It must be in writing.",
+   "keywords": [
+    "what is a tarifvertrag",
+    "what can a collective agreement regulate",
+    "tarifvertrag schriftform",
+    "inhalt eines tarifvertrags",
+    "1 tvg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/tvg/__1.html"
+  },
+  "collective_agreement_binds_union_members_and_bound_employer": {
+   "area": "work",
+   "law": "§ 3 Abs. 1 TVG",
+   "title": "A collective agreement normally binds you by law only if you are a union member and your employer is bound too",
+   "summary": "Those bound by a collective agreement are the members of the parties to it (for staff, union members) and an employer that signed it itself or belongs to the signing employers' association. Exceptions: rules on workplace and works constitution matters apply in every business whose employer is bound, and an agreement declared generally binding also covers non-members within its scope. Otherwise it can still apply if your contract refers to it.",
+   "keywords": [
+    "collective agreement if not a union member",
+    "am i covered by the tarifvertrag",
+    "tarifgebundenheit",
+    "tarifbindung gewerkschaftsmitglied",
+    "3 abs 1 tvg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/tvg/__3.html"
+  },
+  "collective_agreement_binding_lasts_until_it_ends": {
+   "area": "work",
+   "law": "§ 3 Abs. 3 TVG",
+   "title": "Leaving the union or employers' association does not free anyone from a running collective agreement",
+   "summary": "Once an employer or employee is bound by a collective agreement, that binding effect continues until the agreement ends, so leaving the union or the employers' association does not end it straight away.",
+   "keywords": [
+    "employer left employers association tarifvertrag",
+    "leaving the union still bound by agreement",
+    "nachbindung tarifvertrag",
+    "verbandsaustritt arbeitgeber",
+    "3 abs 3 tvg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/tvg/__3.html"
+  },
+  "collective_agreement_applies_directly_and_mandatorily": {
+   "area": "work",
+   "law": "§ 4 Abs. 1 TVG",
+   "title": "If you and your employer are both bound, collective agreement rules apply directly, even if not in your contract",
+   "summary": "The rules of a collective agreement on the content, start and end of employment apply directly and mandatorily between those who are bound on both sides and fall within its scope. They do not need to be written into your individual contract.",
+   "keywords": [
+    "tarif rules not written in my contract",
+    "collective agreement applies automatically",
+    "unmittelbare wirkung tarifvertrag",
+    "zwingende wirkung tarifnormen",
+    "4 abs 1 tvg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/tvg/__4.html"
+  },
+  "collective_agreement_better_contract_terms_allowed": {
+   "area": "work",
+   "law": "§ 4 Abs. 3 TVG",
+   "title": "Your contract may be better than the collective agreement, but not worse unless the agreement allows it",
+   "summary": "Where a collective agreement applies to you, deviating arrangements are only allowed if the agreement itself permits them or if the change is in the employee's favour.",
+   "keywords": [
+    "contract worse than collective agreement",
+    "contract pays more than tarif",
+    "günstigkeitsprinzip",
+    "abweichung vom tarifvertrag",
+    "4 abs 3 tvg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/tvg/__4.html"
+  },
+  "collective_agreement_rights_cannot_be_waived_alone": {
+   "area": "work",
+   "law": "§ 4 Abs. 4 Satz 1 und 2 TVG",
+   "title": "You cannot simply sign away rights you already earned under a collective agreement",
+   "summary": "Waiving collective agreement rights that have already arisen is only possible in a settlement approved by the parties to the collective agreement. Forfeiture through waiting (Verwirkung) is excluded for these rights, although time limits in the agreement can still apply.",
+   "keywords": [
+    "waive tarif claims",
+    "signed away my collective agreement pay",
+    "verzicht auf tarifliche rechte",
+    "verwirkung tarifliche ansprüche",
+    "4 abs 4 tvg",
+    "give up back pay",
+    "owed under the tarifvertrag"
+   ],
+   "source": "https://www.gesetze-im-internet.de/tvg/__4.html"
+  },
+  "collective_agreement_exclusion_periods_only_in_agreement": {
+   "area": "work",
+   "law": "§ 4 Abs. 4 Satz 3 TVG",
+   "title": "Deadlines for claiming collective agreement rights can only be set in the collective agreement itself",
+   "summary": "Exclusion periods (Ausschlussfristen) for asserting rights that come from a collective agreement can only be agreed in that collective agreement. Such deadlines can be short, so check the agreement that applies to you.",
+   "keywords": [
+    "deadline to claim tarif pay",
+    "ausschlussfrist im tarifvertrag",
+    "exclusion period for collective agreement claims",
+    "tarifliche ansprüche verfallen",
+    "4 abs 4 satz 3 tvg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/tvg/__4.html"
+  },
+  "expired_collective_agreement_keeps_applying": {
+   "area": "work",
+   "law": "§ 4 Abs. 5 TVG",
+   "title": "An expired collective agreement's rules keep applying until a new arrangement replaces them",
+   "summary": "After a collective agreement has expired, its rules continue to apply until they are replaced by another agreement. That replacement can be a new collective agreement, and also another arrangement.",
+   "keywords": [
+    "collective agreement expired what applies",
+    "tarifvertrag abgelaufen",
+    "nachwirkung tarifvertrag",
+    "old tarif terms after expiry",
+    "4 abs 5 tvg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/tvg/__4.html"
+  },
+  "generally_binding_collective_agreement_covers_everyone": {
+   "area": "work",
+   "law": "§ 5 Abs. 4 TVG",
+   "title": "A generally binding collective agreement covers you even without union membership if you are within its scope",
+   "summary": "The Federal Labour Ministry can declare a collective agreement generally binding (allgemeinverbindlich). Its rules then also cover employers and employees within its scope who were not bound before, whether or not they belong to a union or employers' association.",
+   "keywords": [
+    "generally binding collective agreement",
+    "allgemeinverbindlicher tarifvertrag",
+    "allgemeinverbindlichkeit",
+    "sector agreement applies to non members",
+    "5 abs 4 tvg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/tvg/__5.html"
+  },
+  "employer_must_display_applicable_collective_agreements": {
+   "area": "work",
+   "law": "§ 8 TVG",
+   "title": "Your employer must make the collective agreements that apply in your workplace available there",
+   "summary": "Employers must publicise in the workplace the collective agreements that apply to the business, together with certain final court decisions about which agreement applies.",
+   "keywords": [
+    "employer must post the tarifvertrag",
+    "where can i read the collective agreement at work",
+    "bekanntgabe tarifvertrag",
+    "tarifvertrag aushang betrieb",
+    "8 tvg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/tvg/__8.html"
+  },
+  "trainees_and_remote_staff_count_as_employees_for_works_council": {
+   "area": "work",
+   "law": "§ 5 Abs. 1 BetrVG",
+   "title": "Trainees, field staff and remote workers count as employees for works council purposes",
+   "summary": "Under the Works Constitution Act, employees are workers and salaried staff including those in vocational training, whether they work inside the business, in the field or by telework. Senior executives (leitende Angestellte) are generally excluded.",
+   "keywords": [
+    "do remote workers count for works council",
+    "home office employees betriebsrat",
+    "arbeitnehmerbegriff betrvg",
+    "auszubildende betriebsverfassung",
+    "5 abs 1 betrvg",
+    "i work remotely",
+    "still count as an employee"
+   ],
+   "source": "https://www.gesetze-im-internet.de/betrvg/__5.html"
+  },
+  "union_representatives_may_enter_workplace": {
+   "area": "work",
+   "law": "§ 2 Abs. 2 BetrVG",
+   "title": "Union representatives may enter your workplace for works constitution tasks after telling the employer",
+   "summary": "Representatives of a union represented in the business have a right of access to carry out their tasks under the Works Constitution Act, after informing the employer. Access can be refused for unavoidable operational needs, mandatory safety rules or protection of trade secrets.",
+   "keywords": [
+    "can union representatives visit my workplace",
+    "zugangsrecht gewerkschaft betrieb",
+    "union access to company premises",
+    "gewerkschaftssekretär betreten",
+    "2 abs 2 betrvg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/betrvg/__2.html"
+  },
+  "works_council_size_depends_on_headcount": {
+   "area": "work",
+   "law": "§ 9 BetrVG",
+   "title": "How big the works council is depends on staff numbers: from 1 member at 5-20 eligible employees",
+   "summary": "The works council has 1 member where there are usually 5 to 20 employees entitled to vote and 3 with 21 to 50 entitled to vote. It has 5 members from 51 employees entitled to vote up to 100 employees, and 7 with 101 to 200 employees (the last two upper limits count all employees). The number keeps rising in larger businesses.",
+   "keywords": [
+    "how many works council members",
+    "size of the betriebsrat",
+    "anzahl betriebsratsmitglieder",
+    "works council seats per employees",
+    "9 betrvg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/betrvg/__9.html"
+  },
+  "works_council_elections_every_four_years_spring": {
+   "area": "work",
+   "law": "§ 13 Abs. 1 BetrVG",
+   "title": "Regular works council elections take place every four years between 1 March and 31 May",
+   "summary": "Regular works council elections are held every four years in the period from 1 March to 31 May. Outside that window, an election is held only in the cases the law lists, for example where there is no works council yet.",
+   "keywords": [
+    "when are works council elections",
+    "betriebsratswahl zeitraum",
+    "alle vier jahre betriebsratswahl",
+    "next betriebsrat election",
+    "13 abs 1 betrvg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/betrvg/__13.html"
+  },
+  "works_council_can_be_elected_anytime_if_none_exists": {
+   "area": "work",
+   "law": "§ 13 Abs. 2 Nr. 6 BetrVG",
+   "title": "If your workplace has no works council, one can be elected at any time of the year",
+   "summary": "A works council election can be held outside the regular spring period if the business has no works council. The business must still meet the size requirement for having one.",
+   "keywords": [
+    "no betriebsrat can we elect one now",
+    "erstmalige betriebsratswahl außerhalb wahlzeitraum",
+    "found a works council outside election period",
+    "no works council at my workplace",
+    "13 abs 2 nr 6 betrvg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/betrvg/__13.html"
+  },
+  "works_council_election_secret_and_direct": {
+   "area": "work",
+   "law": "§ 14 Abs. 1 BetrVG",
+   "title": "The works council election is a secret and direct ballot",
+   "summary": "The works council is elected by secret and direct vote, so you vote for it yourself and your choice stays confidential.",
+   "keywords": [
+    "is the betriebsrat vote secret",
+    "geheime betriebsratswahl",
+    "secret ballot works council",
+    "geheime und unmittelbare wahl",
+    "14 abs 1 betrvg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/betrvg/__14.html"
+  },
+  "works_council_nomination_supporting_signatures": {
+   "area": "work",
+   "law": "§ 14 Abs. 4 BetrVG",
+   "title": "Candidate lists for the works council need few or no supporting signatures",
+   "summary": "In businesses with up to 20 eligible employees, nominations need no signatures. With 21 to 100 they need at least two supporting signatures, and above that at least one twentieth of eligible employees, with 50 signatures always being enough.",
+   "keywords": [
+    "signatures to stand for works council",
+    "stützunterschriften",
+    "wahlvorschlag betriebsratswahl",
+    "nominate candidate betriebsrat",
+    "14 abs 4 betrvg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/betrvg/__14.html"
+  },
+  "small_business_simplified_works_council_election": {
+   "area": "work",
+   "law": "§ 14a Abs. 1, 3 und 5 BetrVG",
+   "title": "Businesses with 5 to 100 eligible employees elect their works council in a simplified procedure",
+   "summary": "Where there are usually 5 to 100 eligible employees, a simplified procedure applies. If the staff first have to elect the election committee, this happens at a first meeting, and the works council is elected by secret, direct vote at a second meeting one week later. If the election committee was already appointed, for example by the existing works council or the labour court, there is only one election meeting. With 101 to 200, the election committee and employer can agree to use the simplified procedure.",
+   "keywords": [
+    "simplified works council election",
+    "vereinfachtes wahlverfahren",
+    "betriebsratswahl kleinbetrieb",
+    "small company set up betriebsrat",
+    "14a betrvg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/betrvg/__14a.html"
+  },
+  "simplified_election_written_vote_if_absent": {
+   "area": "work",
+   "law": "§ 14a Abs. 4 BetrVG",
+   "title": "Can't attend the works council election meeting? In the simplified procedure you can vote in writing",
+   "summary": "In the simplified works council election, eligible employees who cannot attend the election meeting must be given the opportunity to cast their vote in writing.",
+   "keywords": [
+    "miss betriebsrat election meeting",
+    "schriftliche stimmabgabe",
+    "nachträgliche stimmabgabe betriebsratswahl",
+    "absentee vote works council",
+    "14a abs 4 betrvg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/betrvg/__14a.html"
+  },
+  "three_employees_can_start_first_works_council_election": {
+   "area": "work",
+   "law": "§ 17 Abs. 3 BetrVG",
+   "title": "Three eligible employees can start the process for a first works council election",
+   "summary": "If there is no works council and no company-wide or group works council appoints an election committee, the employees elect one at a works meeting. Three eligible employees of the business, or a union represented there, can issue the invitation and propose who should be on the committee.",
+   "keywords": [
+    "how to start a betriebsrat",
+    "how to set up a works council",
+    "betriebsrat gründen",
+    "17 abs 3 betrvg",
+    "wahlvorstand bestellen"
+   ],
+   "source": "https://www.gesetze-im-internet.de/betrvg/__17.html"
+  },
+  "labour_court_appoints_election_committee_if_meeting_fails": {
+   "area": "work",
+   "law": "§ 17 Abs. 4 BetrVG",
+   "title": "If the staff meeting fails to pick an election committee, the labour court can appoint one",
+   "summary": "If no works meeting takes place despite an invitation, or the meeting elects no election committee, the labour court appoints one on application by at least three eligible employees or a union represented in the business.",
+   "keywords": [
+    "employer blocking works council election",
+    "arbeitsgericht bestellt wahlvorstand",
+    "court appoints election committee",
+    "betriebsversammlung wählt keinen wahlvorstand",
+    "17 abs 4 betrvg",
+    "failed to elect an election committee",
+    "elect an election committee"
+   ],
+   "source": "https://www.gesetze-im-internet.de/betrvg/__17.html"
+  },
+  "works_council_election_challenge_two_weeks": {
+   "area": "work",
+   "law": "§ 19 BetrVG",
+   "title": "A flawed works council election must be challenged within two weeks of the result being announced",
+   "summary": "If key rules on voting rights, eligibility or procedure were broken, this was not corrected and it could have changed the result, the election can be challenged at the labour court by at least three eligible voters, a union represented in the business or the employer, within two weeks of the announcement of the result. Employees generally cannot rely on errors in the voter list unless they first objected to the list, unless they were prevented from doing so.",
+   "keywords": [
+    "challenge works council election",
+    "anfechtung betriebsratswahl",
+    "wahlanfechtung frist",
+    "betriebsrat election irregularities",
+    "19 betrvg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/betrvg/__19.html"
+  },
+  "no_obstruction_or_pressure_in_works_council_election": {
+   "area": "work",
+   "law": "§ 20 Abs. 1 und 2 BetrVG",
+   "title": "Nobody may block a works council election or push your vote with threats or rewards",
+   "summary": "No one may obstruct the election of the works council or restrict employees' right to vote or stand. Influencing the election by threatening or imposing disadvantages, or by offering or granting benefits, is forbidden.",
+   "keywords": [
+    "boss threatens us before betriebsrat election",
+    "behinderung der betriebsratswahl",
+    "wahlbeeinflussung arbeitgeber",
+    "employer bribes staff not to vote",
+    "20 abs 2 betrvg",
+    "lose shifts if i vote",
+    "hinted i'd lose"
+   ],
+   "source": "https://www.gesetze-im-internet.de/betrvg/__20.html"
+  },
+  "no_pay_deduction_for_voting_works_council": {
+   "area": "work",
+   "law": "§ 20 Abs. 3 BetrVG",
+   "title": "Your employer may not dock pay for work time you miss to vote for the works council",
+   "summary": "The employer bears the costs of the works council election. Working time missed to vote or to serve on the election committee does not entitle the employer to reduce pay.",
+   "keywords": [
+    "wage cut for voting betriebsrat",
+    "lohnabzug betriebsratswahl",
+    "who pays for works council election",
+    "wahlvorstand arbeitszeit bezahlt",
+    "20 abs 3 betrvg",
+    "cut my wage",
+    "voting for the betriebsrat during"
+   ],
+   "source": "https://www.gesetze-im-internet.de/betrvg/__20.html"
+  },
+  "works_council_term_is_four_years": {
+   "area": "work",
+   "law": "§ 21 BetrVG",
+   "title": "A works council's regular term of office is four years",
+   "summary": "The regular term of a works council is four years. It starts when the election result is announced, or when the previous council's term ends if one still exists.",
+   "keywords": [
+    "how long is betriebsrat term",
+    "works council term of office",
+    "betriebsrat wie lange gewählt",
+    "21 betrvg",
+    "how many years is a betriebsrat",
+    "before its term ends",
+    "dauer einer wahlperiode"
+   ],
+   "source": "https://www.gesetze-im-internet.de/betrvg/__21.html"
+  },
+  "works_council_member_paid_training_weeks": {
+   "area": "work",
+   "law": "§ 37 Abs. 7 BetrVG",
+   "title": "Works council members get three weeks of paid training leave per term, four for most first-time members",
+   "summary": "Each works council member can take a total of three weeks of paid leave per regular term for officially approved training events. Members in their first term who were not previously youth and trainee representatives get four weeks. This is on top of training needed for council work.",
+   "keywords": [
+    "paid training leave works council member",
+    "bildungsurlaub für betriebsräte",
+    "schulungsanspruch betriebsratsmitglied",
+    "new betriebsrat seminar weeks",
+    "37 abs 7 betrvg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/betrvg/__37.html"
+  },
+  "full_time_released_works_council_from_200_staff": {
+   "area": "work",
+   "law": "§ 38 Abs. 1 BetrVG",
+   "title": "From 200 employees, the equivalent of at least one works council member is released from normal work",
+   "summary": "In businesses with usually 200 to 500 employees at least one works council member must be released from work duties, and two with 501 to 900. A release can also be split into partial releases among several members. More are released in larger businesses, and collective or works agreements can set other arrangements.",
+   "keywords": [
+    "full time works council member",
+    "freigestellter betriebsrat",
+    "freistellung betriebsratsmitglieder",
+    "released from work for betriebsrat",
+    "38 betrvg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/betrvg/__38.html"
+  },
+  "works_council_consultation_hours": {
+   "area": "work",
+   "law": "§ 39 Abs. 1 BetrVG",
+   "title": "The works council may hold consultation hours during working time",
+   "summary": "The works council can set up consultation hours (Sprechstunde) during working time where employees can come with questions. Time and place are agreed with the employer, and if they disagree a conciliation board decides.",
+   "keywords": [
+    "betriebsrat sprechstunde",
+    "works council office hours",
+    "sprechstunde während der arbeitszeit",
+    "talk to works council during shift",
+    "39 abs 1 betrvg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/betrvg/__39.html"
+  },
+  "visiting_works_council_is_paid_time": {
+   "area": "work",
+   "law": "§ 39 Abs. 3 BetrVG",
+   "title": "Seeing the works council during work does not cost you pay",
+   "summary": "Working time you miss to attend the works council's consultation hours, or for other necessary contact with the works council, does not entitle your employer to reduce your pay.",
+   "keywords": [
+    "pay deducted for visiting betriebsrat",
+    "lohn kürzen betriebsratsbesuch",
+    "is time with works council paid",
+    "aufsuchen des betriebsrats bezahlt",
+    "39 abs 3 betrvg",
+    "went to the betriebsrat",
+    "pay be reduced because"
+   ],
+   "source": "https://www.gesetze-im-internet.de/betrvg/__39.html"
+  },
+  "employer_bears_works_council_costs": {
+   "area": "work",
+   "law": "§ 40 BetrVG",
+   "title": "The employer pays the works council's costs and must provide rooms, equipment and IT",
+   "summary": "The employer bears the costs of the works council's work and must provide, as far as necessary, rooms, material resources, information and communication technology and office staff.",
+   "keywords": [
+    "who pays for the betriebsrat",
+    "kosten des betriebsrats",
+    "sachaufwand betriebsrat",
+    "works council office and laptop",
+    "40 betrvg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/betrvg/__40.html"
+  },
+  "no_employee_contributions_for_works_council": {
+   "area": "work",
+   "law": "§ 41 BetrVG",
+   "title": "Employees may not be charged any fee to fund the works council",
+   "summary": "Collecting and paying contributions from employees for the purposes of the works council is prohibited. Union membership dues are a separate matter.",
+   "keywords": [
+    "fee for betriebsrat deducted from wages",
+    "umlageverbot",
+    "beiträge für den betriebsrat",
+    "do employees pay for works council",
+    "41 betrvg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/betrvg/__41.html"
+  },
+  "youth_and_trainee_representation_from_five": {
+   "area": "work",
+   "law": "§ 60 BetrVG",
+   "title": "Workplaces with a works council and 5 or more under-18s or trainees can elect a youth and trainee representation (JAV)",
+   "summary": "A youth and trainee representation is elected in businesses that usually have at least five employees who are under 18 or in vocational training. The election is organised by an election committee that the works council appoints, so a works council is needed. The representation looks after the special interests of these employees.",
+   "keywords": [
+    "jugend und auszubildendenvertretung",
+    "jav wahl voraussetzungen",
+    "representation for apprentices",
+    "youth representative at work",
+    "60 betrvg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/betrvg/__60.html"
+  },
+  "works_council_must_prevent_discrimination": {
+   "area": "discrimination",
+   "law": "§ 75 Abs. 1 BetrVG",
+   "title": "Employer and works council must see that all staff are treated fairly, e.g. regardless of nationality",
+   "summary": "Employer and works council must ensure all people working in the business are treated fairly, in particular without unequal treatment because of race or ethnic origin, descent, nationality, religion or belief, disability, age, political or union activity or views, sex or sexual identity.",
+   "keywords": [
+    "treated worse because of my nationality at work betriebsrat",
+    "gleichbehandlung im betrieb",
+    "benachteiligung wegen gewerkschaftlicher betätigung",
+    "75 abs 1 betrvg",
+    "betriebsrat gleiche behandlung"
+   ],
+   "source": "https://www.gesetze-im-internet.de/betrvg/__75.html"
+  },
+  "works_agreements_must_be_displayed": {
+   "area": "work",
+   "law": "§ 77 Abs. 2 BetrVG",
+   "title": "Works agreements must be written and posted where staff can see them",
+   "summary": "Works agreements (Betriebsvereinbarungen) are agreed jointly by employer and works council and put in writing or signed electronically. The employer must post them at a suitable place in the business.",
+   "keywords": [
+    "where can i read betriebsvereinbarung",
+    "betriebsvereinbarung aushang",
+    "works agreement must be accessible",
+    "betriebsvereinbarung schriftlich",
+    "77 abs 2 betrvg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/betrvg/__77.html"
+  },
+  "works_agreement_cannot_override_collective_pay": {
+   "area": "work",
+   "law": "§ 77 Abs. 3 BetrVG",
+   "title": "A works agreement cannot regulate pay normally set by collective agreement unless that agreement allows it",
+   "summary": "Pay and other working conditions that are regulated, or usually regulated, by collective agreement cannot be the subject of a works agreement, unless the collective agreement expressly allows supplementary works agreements.",
+   "keywords": [
+    "betriebsvereinbarung vs tarifvertrag",
+    "tarifvorbehalt",
+    "works agreement lowers tarif pay",
+    "tarifsperre betriebsvereinbarung",
+    "77 abs 3 betrvg",
+    "different wage than the collective agreement",
+    "in a works agreement"
+   ],
+   "source": "https://www.gesetze-im-internet.de/betrvg/__77.html"
+  },
+  "works_agreement_applies_directly_waiver_needs_consent": {
+   "area": "work",
+   "law": "§ 77 Abs. 4 BetrVG",
+   "title": "Rights from a works agreement apply to you directly and you can only waive them with works council consent",
+   "summary": "Works agreements apply directly and mandatorily to employment relationships. An employee can waive rights granted by them only with the works council's consent, and these rights cannot be forfeited just through delay (Verwirkung). However, deadlines for claiming them (exclusion periods) can apply if a collective agreement or works agreement sets them.",
+   "keywords": [
+    "waive rights under works agreement",
+    "verzicht betriebsvereinbarung",
+    "unmittelbare und zwingende geltung betriebsvereinbarung",
+    "works agreement automatically applies",
+    "77 abs 4 betrvg",
+    "benefit that a works agreement",
+    "works agreement gives me"
+   ],
+   "source": "https://www.gesetze-im-internet.de/betrvg/__77.html"
+  },
+  "works_agreement_terminable_three_months": {
+   "area": "work",
+   "law": "§ 77 Abs. 5 und 6 BetrVG",
+   "title": "A works agreement can be terminated with three months' notice unless agreed otherwise",
+   "summary": "Unless something else has been agreed, either side can terminate a works agreement with three months' notice. In matters where a conciliation board could impose a ruling, the old rules keep applying until replaced.",
+   "keywords": [
+    "terminate betriebsvereinbarung",
+    "betriebsvereinbarung kündigen",
+    "nachwirkung betriebsvereinbarung",
+    "employer cancels works agreement",
+    "77 abs 5 betrvg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/betrvg/__77.html"
+  },
+  "works_council_promotes_foreign_employees": {
+   "area": "work",
+   "law": "§ 80 Abs. 1 Nr. 7 BetrVG",
+   "title": "The works council is tasked with helping foreign employees integrate and opposing racism",
+   "summary": "One of the works council's general duties is to promote the integration of foreign employees and understanding between them and German colleagues, and to request measures against racism and xenophobia in the business.",
+   "keywords": [
+    "works council help for foreign employees",
+    "integration ausländischer arbeitnehmer",
+    "rassismus im betrieb betriebsrat",
+    "international student worker support betriebsrat",
+    "80 abs 1 nr 7 betrvg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/betrvg/__80.html"
+  },
+  "works_council_may_inspect_payroll_lists": {
+   "area": "work",
+   "law": "§ 80 Abs. 2 Satz 2 BetrVG",
+   "title": "A works council committee may look at the gross pay lists of employees",
+   "summary": "The employer must inform the works council fully and in good time and on request provide the documents it needs to carry out its tasks. Within this limit, the works committee or a designated committee of the works council may inspect the lists of gross wages and salaries.",
+   "keywords": [
+    "can betriebsrat see salaries",
+    "bruttolohnlisten einsicht",
+    "works council access to payroll",
+    "gehaltslisten betriebsrat",
+    "80 abs 2 betrvg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/betrvg/__80.html"
+  },
+  "codetermination_only_without_law_or_collective_rule": {
+   "area": "work",
+   "law": "§ 87 Abs. 1 BetrVG",
+   "title": "Works council co-determination on social matters only applies where no law or collective agreement rules it",
+   "summary": "The co-determination rights in social matters, such as working hours, leave principles or pay structure, exist only as far as there is no statutory or collective agreement provision governing the matter.",
+   "keywords": [
+    "limits of works council co-determination",
+    "mitbestimmung gesetzliche oder tarifliche regelung",
+    "tarifvorrang soziale angelegenheiten",
+    "betriebsrat no say if tarif regulates",
+    "87 abs 1 betrvg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/betrvg/__87.html"
+  },
+  "works_council_codetermines_social_facilities": {
+   "area": "work",
+   "law": "§ 87 Abs. 1 Nr. 8 BetrVG",
+   "title": "Staff canteen and similar social facilities: the works council co-decides how they are run",
+   "summary": "Unless law or a collective agreement already regulates it, the works council co-determines the form, design and administration of social facilities limited to the business, company or group.",
+   "keywords": [
+    "staff canteen works council say",
+    "sozialeinrichtungen mitbestimmung",
+    "betriebskantine betriebsrat",
+    "company daycare co-determination",
+    "87 abs 1 nr 8 betrvg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/betrvg/__87.html"
+  },
+  "works_council_codetermines_company_housing": {
+   "area": "work",
+   "law": "§ 87 Abs. 1 Nr. 9 BetrVG",
+   "title": "Housing rented to you because of your job: the works council co-decides allocation and terms",
+   "summary": "Unless law or a collective agreement already regulates it, the works council co-determines the allocation and termination of living space rented to employees because of their employment, and the general conditions of use.",
+   "keywords": [
+    "employer provided housing works council",
+    "werkswohnung mitbestimmung",
+    "zuweisung von wohnräumen betriebsrat",
+    "company flat for employees",
+    "87 abs 1 nr 9 betrvg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/betrvg/__87.html"
+  },
+  "works_council_codetermines_bonus_and_piece_rates": {
+   "area": "work",
+   "law": "§ 87 Abs. 1 Nr. 11 BetrVG",
+   "title": "The works council co-decides piece rates, bonus rates and similar performance pay",
+   "summary": "Unless law or a collective agreement already regulates it, the works council co-determines the setting of piece rates, premium rates and comparable performance-related pay, including the money values.",
+   "keywords": [
+    "performance bonus works council",
+    "akkordlohn mitbestimmung",
+    "prämiensätze betriebsrat",
+    "leistungsbezogene entgelte",
+    "87 abs 1 nr 11 betrvg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/betrvg/__87.html"
+  },
+  "works_council_can_demand_internal_job_posting": {
+   "area": "work",
+   "law": "§ 93 BetrVG",
+   "title": "The works council can require open jobs to be advertised inside the company first",
+   "summary": "The works council can demand that positions to be filled are advertised within the business, either generally or for certain kinds of work, before they are filled.",
+   "keywords": [
+    "internal job posting works council",
+    "innerbetriebliche stellenausschreibung",
+    "ausschreibung von arbeitsplätzen",
+    "vacancy filled without advertising internally",
+    "93 betrvg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/betrvg/__93.html"
+  },
+  "works_council_one_week_to_refuse_consent": {
+   "area": "work",
+   "law": "§ 99 Abs. 3 BetrVG",
+   "title": "The works council has one week to refuse a hire or transfer, otherwise it counts as approved",
+   "summary": "In companies with usually more than 20 eligible employees, a refusal of consent to a hiring, grading or transfer must reach the employer in writing with reasons within one week of the information. Otherwise consent is deemed given.",
+   "keywords": [
+    "works council silent on transfer",
+    "zustimmungsverweigerung frist eine woche",
+    "zustimmung gilt als erteilt",
+    "how long to object to a transfer",
+    "99 abs 3 betrvg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/betrvg/__99.html"
+  },
+  "passing_over_fixed_term_employee_ground_to_refuse_hire": {
+   "area": "work",
+   "law": "§ 99 Abs. 2 Nr. 3 BetrVG",
+   "title": "Works council can refuse consent to a permanent hire that passes over an equally suited fixed-term colleague",
+   "summary": "In companies with usually more than 20 eligible employees, the works council may refuse consent where facts suggest staff will suffer disadvantages that are not justified by operational or personal reasons. For a permanent hire, not considering an equally suitable employee on a fixed-term contract counts as such a disadvantage. The employer can ask the labour court to replace the missing consent.",
+   "keywords": [
+    "fixed term employee passed over for permanent job",
+    "befristet beschäftigte übergangen",
+    "unbefristete einstellung externer betriebsrat",
+    "permanent post given to outsider",
+    "99 abs 2 nr 3 betrvg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/betrvg/__99.html"
+  },
+  "provisional_hire_or_transfer_employee_must_be_told": {
+   "area": "work",
+   "law": "§ 100 Abs. 1 und 2 BetrVG",
+   "title": "An employer can transfer or hire provisionally in urgent cases but must explain the situation to you",
+   "summary": "If objectively urgently necessary, the employer may carry out a personnel measure such as a transfer provisionally before the works council agrees, or after it refused. The employer must inform the affected employee about the factual and legal position and tell the works council promptly.",
+   "keywords": [
+    "provisional transfer without works council consent",
+    "vorläufige personelle maßnahme",
+    "vorläufige einstellung betriebsrat",
+    "urgent transfer before approval",
+    "100 betrvg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/betrvg/__100.html"
+  },
+  "works_council_objection_deadlines_for_dismissal": {
+   "area": "work",
+   "law": "§ 102 Abs. 2 BetrVG",
+   "title": "Works council deadlines on a dismissal: one week for ordinary, three days for summary dismissal",
+   "summary": "For an ordinary dismissal the works council must send written objections within one week, otherwise its consent is deemed given. For an extraordinary dismissal it must respond without delay and at the latest within three days. Where needed it should hear the affected employee first.",
+   "keywords": [
+    "how long does betriebsrat have on dismissal",
+    "anhörung betriebsrat frist",
+    "bedenken gegen kündigung drei tage",
+    "works council response to termination",
+    "102 abs 2 betrvg",
+    "how many days does the works council",
+    "works council have to respond"
+   ],
+   "source": "https://www.gesetze-im-internet.de/betrvg/__102.html"
+  },
+  "copy_of_works_council_objection_with_dismissal": {
+   "area": "work",
+   "law": "§ 102 Abs. 4 BetrVG",
+   "title": "If you are dismissed despite a works council objection, you must get a copy of it",
+   "summary": "If the employer gives notice although the works council objected under the listed grounds, the employer must send the employee a copy of the works council's statement together with the dismissal.",
+   "keywords": [
+    "copy of betriebsrat objection",
+    "stellungnahme des betriebsrats abschrift",
+    "dismissed although works council objected",
+    "widerspruch betriebsrat kopie",
+    "102 abs 4 betrvg",
+    "written objection together with",
+    "with my termination letter"
+   ],
+   "source": "https://www.gesetze-im-internet.de/betrvg/__102.html"
+  },
+  "continued_employment_during_dismissal_lawsuit": {
+   "area": "work",
+   "law": "§ 102 Abs. 5 BetrVG",
+   "title": "After a works council objection you can ask to keep working while your dismissal case runs",
+   "summary": "If the works council objected properly and on time to an ordinary dismissal and you filed an unfair dismissal claim, the employer must on your request keep employing you on unchanged terms after the notice period until the case is finally decided. A court can release the employer, for example if the claim has no reasonable prospect.",
+   "keywords": [
+    "keep working during unfair dismissal case",
+    "weiterbeschäftigungsanspruch",
+    "weiterbeschäftigung bis zum urteil",
+    "stay employed while suing employer",
+    "102 abs 5 betrvg",
+    "objected to my termination"
+   ],
+   "source": "https://www.gesetze-im-internet.de/betrvg/__102.html"
+  },
+  "works_council_can_demand_removal_of_disruptive_colleague": {
+   "area": "work",
+   "law": "§ 104 BetrVG",
+   "title": "The works council can demand action against someone who repeatedly and seriously disrupts workplace peace",
+   "summary": "If an employee repeatedly and seriously disrupts the peace at work through unlawful conduct or gross breaches of fair treatment principles, especially racist or xenophobic acts, the works council can demand that the employer dismiss or transfer that person. A labour court can enforce this.",
+   "keywords": [
+    "racist colleague betriebsrat",
+    "störung des betriebsfriedens",
+    "entfernung betriebsstörender arbeitnehmer",
+    "colleague keeps harassing people works council",
+    "104 betrvg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/betrvg/__104.html"
+  },
+  "works_constitution_act_not_for_religious_communities": {
+   "area": "work",
+   "law": "§ 118 Abs. 2 BetrVG",
+   "title": "Jobs at churches and their charities have no works council under the Works Constitution Act",
+   "summary": "The Works Constitution Act does not apply to religious communities or their charitable and educational institutions, whatever their legal form. This paragraph does not say what representation exists instead, so check whether your employer has its own church rules on employee representation.",
+   "keywords": [
+    "church employer betriebsrat",
+    "caritas diakonie works council",
+    "religionsgemeinschaften betriebsverfassungsgesetz",
+    "student job at a church institution representation",
+    "118 abs 2 betrvg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/betrvg/__118.html"
+  },
+  "purpose_driven_employers_limited_works_rules": {
+   "area": "work",
+   "law": "§ 118 Abs. 1 BetrVG",
+   "title": "At political, charitable, research or media employers, works council rights can be restricted",
+   "summary": "For businesses that directly and mainly pursue political, denominational, charitable, educational, scientific, artistic or journalistic aims (Tendenzbetriebe), the Works Constitution Act does not apply where their particular character conflicts with it. Rules on the economic committee do not apply at all.",
+   "keywords": [
+    "tendenzbetrieb mitbestimmung",
+    "tendenzschutz",
+    "works council at a newspaper or ngo",
+    "restricted co-determination at charity",
+    "118 abs 1 betrvg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/betrvg/__118.html"
+  },
+  "obstructing_works_council_is_a_crime": {
+   "area": "work",
+   "law": "§ 119 BetrVG",
+   "title": "Sabotaging a works council election or its work is a criminal offence",
+   "summary": "Influencing works council elections with threats or benefits, obstructing the works council's work, or disadvantaging or favouring members because of their role can be punished with up to one year in prison or a fine. It is only prosecuted if a body such as the works council, election committee, a union or the employer files a complaint.",
+   "keywords": [
+    "is union busting a crime in germany",
+    "behinderung der betriebsratsarbeit strafbar",
+    "employer sabotages betriebsrat penalty",
+    "straftat gegen betriebsrat",
+    "119 betrvg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/betrvg/__119.html"
+  },
+  "gdpr_basis_contract_processing_without_consent": {
+   "area": "data",
+   "law": "Art. 6 Abs. 1 Buchst. b DSGVO",
+   "title": "No consent needed for data a company requires to carry out your contract",
+   "summary": "A company may process your data without separate consent where this is necessary to perform a contract with you, or to take steps you asked for before entering into one. It covers what is necessary for that, not every use the company would like.",
+   "keywords": [
+    "data needed for my order contract without asking consent",
+    "processing necessary to perform a contract",
+    "Vertragserfüllung Datenverarbeitung ohne Einwilligung",
+    "shop needs my address for the order",
+    "pre-contract steps personal data",
+    "6 abs 1 b dsgvo"
+   ],
+   "source": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02016R0679-20160504"
+  },
+  "gdpr_basis_legal_obligation_of_company": {
+   "area": "data",
+   "law": "Art. 6 Abs. 1 Buchst. c DSGVO",
+   "title": "A company may process your data when a law obliges it to, even without your consent",
+   "summary": "Processing is lawful where it is necessary for the organisation to comply with a legal obligation. Your consent is then not needed. The obligation itself has to be laid down in EU law or in the law of an EU member state.",
+   "keywords": [
+    "legal obligation to process my data",
+    "company says the law requires my data",
+    "rechtliche Verpflichtung Datenverarbeitung",
+    "processing required by law without consent",
+    "6 abs 1 c dsgvo"
+   ],
+   "source": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02016R0679-20160504"
+  },
+  "gdpr_basis_vital_interests_emergency": {
+   "area": "data",
+   "law": "Art. 6 Abs. 1 Buchst. d DSGVO",
+   "title": "In an emergency your data may be used to protect your life or someone else's",
+   "summary": "Personal data may be processed without consent where this is necessary to protect the vital interests of you or another person. For sensitive data such as health information, additional special rules apply.",
+   "keywords": [
+    "vital interests data processing",
+    "data shared in a medical emergency",
+    "lebenswichtige Interessen Datenschutz",
+    "emergency disclosure of personal data without consent",
+    "6 abs 1 d dsgvo"
+   ],
+   "source": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02016R0679-20160504"
+  },
+  "gdpr_public_task_processing_needs_law_basis": {
+   "area": "data",
+   "law": "Art. 6 Abs. 3 DSGVO",
+   "title": "Data use for a public task or legal duty needs a basis in EU or national law",
+   "summary": "Where processing rests on a legal obligation or a public-interest task, that basis must be laid down in EU law or the law of the member state. The law must serve a public-interest objective and be proportionate to it.",
+   "keywords": [
+    "public task needs a legal basis in law",
+    "Rechtsgrundlage für behördliche Datenverarbeitung",
+    "law must be proportionate data processing",
+    "which law allows the office to process my data",
+    "6 abs 3 dsgvo"
+   ],
+   "source": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02016R0679-20160504"
+  },
+  "gdpr_parental_consent_must_be_verified": {
+   "area": "data",
+   "law": "Art. 8 Abs. 2 DSGVO",
+   "title": "Online services must make reasonable efforts to check that a parent really consented",
+   "summary": "Where a child's consent for an online service needs a parent, the provider must make reasonable efforts, taking available technology into account, to verify that the holder of parental responsibility gave or authorised the consent.",
+   "keywords": [
+    "verify parental consent online",
+    "app checks parent permission",
+    "elterliche Einwilligung überprüfen",
+    "my little sibling ticked parent consent themselves",
+    "8 abs 2 dsgvo"
+   ],
+   "source": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02016R0679-20160504"
+  },
+  "gdpr_information_clear_plain_language": {
+   "area": "data",
+   "law": "Art. 12 Abs. 1 DSGVO",
+   "title": "Privacy information and answers must be clear, easy to understand and easy to access",
+   "summary": "Organisations must give data protection information and answers to your requests in a concise, transparent, intelligible and easily accessible form, in clear and plain language, especially for information addressed to children. If you ask, information can be given orally, provided your identity is proven by other means.",
+   "keywords": [
+    "privacy policy impossible to understand",
+    "clear and plain language privacy",
+    "Datenschutzerklärung unverständlich",
+    "oral information about my data on request",
+    "12 abs 1 dsgvo"
+   ],
+   "source": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02016R0679-20160504"
+  },
+  "gdpr_company_must_explain_why_no_action": {
+   "area": "data",
+   "law": "Art. 12 Abs. 4 DSGVO",
+   "title": "If a company refuses to act on your data request, it must say why within one month",
+   "summary": "If an organisation does not take action on your data protection request, it must tell you without delay, at the latest within one month, the reasons and that you can complain to a supervisory authority and go to court.",
+   "keywords": [
+    "company refuses my data request",
+    "no action taken on my GDPR request reasons",
+    "Antrag abgelehnt Begründung DSGVO",
+    "refusal must mention right to complain",
+    "12 abs 4 dsgvo"
+   ],
+   "source": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02016R0679-20160504"
+  },
+  "gdpr_data_requests_free_of_charge": {
+   "area": "data",
+   "law": "Art. 12 Abs. 5 Satz 1 DSGVO",
+   "title": "Using your data protection rights is free of charge",
+   "summary": "Information under the GDPR and actions on your requests for access, correction, erasure, objection and so on are generally provided free of charge. A fee is only possible in the exceptional cases the law names, such as manifestly unfounded or excessive requests.",
+   "keywords": [
+    "fee for GDPR request",
+    "company charges money to delete my data",
+    "DSGVO Antrag kostenlos",
+    "free of charge data protection rights",
+    "12 abs 5 satz 1 dsgvo"
+   ],
+   "source": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02016R0679-20160504"
+  },
+  "gdpr_excessive_requests_fee_or_refusal_burden_on_company": {
+   "area": "data",
+   "law": "Art. 12 Abs. 5 Satz 2 DSGVO",
+   "title": "Clearly unfounded or excessive data requests can be charged or refused, but the company must prove it",
+   "summary": "If requests are manifestly unfounded or excessive, for example because they are repetitive, the organisation may charge a reasonable fee or refuse to act. It bears the burden of showing that the request is of this kind.",
+   "keywords": [
+    "excessive or repetitive GDPR requests",
+    "manifestly unfounded access request",
+    "exzessive Anfragen DSGVO Entgelt",
+    "company says I ask too often about my data",
+    "12 abs 5 satz 2 dsgvo"
+   ],
+   "source": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02016R0679-20160504"
+  },
+  "gdpr_identity_check_only_on_reasonable_doubt": {
+   "area": "data",
+   "law": "Art. 12 Abs. 6 DSGVO",
+   "title": "A company may ask for proof of identity only if it has reasonable doubts who you are",
+   "summary": "Where an organisation has reasonable doubts about the identity of the person making a request for access, correction, erasure, restriction, portability or objection, it may ask for additional information needed to confirm identity.",
+   "keywords": [
+    "company demands ID for data request",
+    "proof of identity GDPR request",
+    "Ausweiskopie für Auskunft verlangt",
+    "reasonable doubts about my identity",
+    "12 abs 6 dsgvo"
+   ],
+   "source": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02016R0679-20160504"
+  },
+  "gdpr_electronic_request_electronic_answer": {
+   "area": "data",
+   "law": "Art. 12 Abs. 3 Satz 4 DSGVO",
+   "title": "If you send your data request electronically, the answer should come electronically too",
+   "summary": "When you make a data protection request by electronic means, the information is to be provided electronically where possible, unless you ask for another form.",
+   "keywords": [
+    "answer to email data request by post",
+    "electronic reply GDPR",
+    "elektronische Antwort auf Auskunftsersuchen",
+    "I asked by email and want a digital answer",
+    "12 abs 3 satz 4 dsgvo"
+   ],
+   "source": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02016R0679-20160504"
+  },
+  "gdpr_access_purposes_and_recipients": {
+   "area": "data",
+   "law": "Art. 15 Abs. 1 Buchst. a-c DSGVO",
+   "title": "An access request gets you the purposes, data categories and recipients, not just the data",
+   "summary": "Besides your data you can demand the purposes of processing, the categories of data and the recipients or categories of recipients to whom it has been or will be disclosed, in particular in third countries.",
+   "keywords": [
+    "who has my data been shared with",
+    "find out who my data was shared with",
+    "list of recipients of my data",
+    "an wen wurden meine Daten weitergegeben",
+    "access request purposes and categories",
+    "15 abs 1 c dsgvo"
+   ],
+   "source": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02016R0679-20160504"
+  },
+  "gdpr_access_storage_period": {
+   "area": "data",
+   "law": "Art. 15 Abs. 1 Buchst. d DSGVO",
+   "title": "You can ask how long a company will keep your data",
+   "summary": "With an access request you can demand the planned storage period for your data, or, if that is not possible, the criteria used to decide it.",
+   "keywords": [
+    "how long will they keep my data",
+    "storage period access request",
+    "Speicherdauer Auskunft",
+    "criteria for data retention tell me",
+    "15 abs 1 d dsgvo"
+   ],
+   "source": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02016R0679-20160504"
+  },
+  "gdpr_access_source_of_data": {
+   "area": "data",
+   "law": "Art. 15 Abs. 1 Buchst. g DSGVO",
+   "title": "You can ask where a company got your data from",
+   "summary": "If the data was not collected from you, your right of access includes any available information about its source.",
+   "keywords": [
+    "where did they get my address from",
+    "source of my data access request",
+    "Herkunft meiner Daten Auskunft",
+    "how did this company get my contact details",
+    "15 abs 1 g dsgvo"
+   ],
+   "source": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02016R0679-20160504"
+  },
+  "gdpr_access_logic_of_automated_decisions": {
+   "area": "data",
+   "law": "Art. 15 Abs. 1 Buchst. h DSGVO",
+   "title": "You can ask how an automated decision about you is made",
+   "summary": "Where automated decision-making including profiling under Art. 22 takes place, access includes meaningful information about the logic involved and the significance and expected consequences for you.",
+   "keywords": [
+    "explain the algorithm that rejected me",
+    "logic involved automated decision access",
+    "Logik automatisierte Entscheidung Auskunft",
+    "how does their profiling of me work",
+    "15 abs 1 h dsgvo"
+   ],
+   "source": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02016R0679-20160504"
+  },
+  "gdpr_access_copy_first_free_further_fee": {
+   "area": "data",
+   "law": "Art. 15 Abs. 3 DSGVO",
+   "title": "You are entitled to a copy of your data, further copies can cost a reasonable fee",
+   "summary": "The organisation must provide a copy of the personal data it is processing. For additional copies it may charge a reasonable fee based on administrative costs. If you ask electronically, you get it in a commonly used electronic form unless you request otherwise.",
+   "keywords": [
+    "copy of my personal data",
+    "second copy fee access request",
+    "Datenkopie anfordern",
+    "get my data as a file",
+    "15 abs 3 dsgvo"
+   ],
+   "source": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02016R0679-20160504"
+  },
+  "gdpr_access_copy_limited_by_rights_of_others": {
+   "area": "data",
+   "law": "Art. 15 Abs. 4 DSGVO",
+   "title": "Your data copy must not harm other people's rights and freedoms",
+   "summary": "The right to obtain a copy of your data must not adversely affect the rights and freedoms of others, so information about other people or comparable protected interests can limit what the copy contains.",
+   "keywords": [
+    "data copy blacked out because of other people",
+    "rights of others limit access",
+    "geschwärzte Auskunft Rechte anderer Personen",
+    "copy redacted third party names",
+    "15 abs 4 dsgvo"
+   ],
+   "source": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02016R0679-20160504"
+  },
+  "gdpr_access_safeguards_for_transfer_abroad": {
+   "area": "data",
+   "law": "Art. 15 Abs. 2 DSGVO",
+   "title": "If your data goes outside the EU, you can ask what safeguards protect it",
+   "summary": "Where personal data is transferred to a third country or an international organisation, you have the right to be informed of the appropriate safeguards under Art. 46 that apply to the transfer.",
+   "keywords": [
+    "what safeguards protect my data abroad",
+    "transfer safeguards information request",
+    "Garantien bei Drittlandübermittlung Auskunft",
+    "my data is stored outside the EU how is it protected",
+    "15 abs 2 dsgvo"
+   ],
+   "source": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02016R0679-20160504"
+  },
+  "gdpr_erasure_after_withdrawing_consent": {
+   "area": "data",
+   "law": "Art. 17 Abs. 1 Buchst. b DSGVO",
+   "title": "After you withdraw consent, the data must be erased unless another legal ground applies",
+   "summary": "If processing was based on your consent and you withdraw it, you can require erasure, provided there is no other legal ground for keeping or using the data.",
+   "keywords": [
+    "delete data after I withdraw consent",
+    "Widerruf der Einwilligung Löschung",
+    "I revoked permission now erase everything",
+    "no other legal ground erasure",
+    "17 abs 1 b dsgvo"
+   ],
+   "source": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02016R0679-20160504"
+  },
+  "gdpr_erasure_unlawfully_processed_data": {
+   "area": "data",
+   "law": "Art. 17 Abs. 1 Buchst. d DSGVO",
+   "title": "Data processed unlawfully must be erased",
+   "summary": "You can require erasure where your personal data has been processed unlawfully, for example without any valid legal basis. Exceptions apply, for example legal retention duties or legal claims.",
+   "keywords": [
+    "processed my data unlawfully force them to erase it",
+    "erasure of unlawfully processed data",
+    "they collected my data illegally delete it",
+    "unrechtmäßig verarbeitete Daten löschen",
+    "17 abs 1 d dsgvo"
+   ],
+   "source": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02016R0679-20160504"
+  },
+  "gdpr_erasure_of_data_collected_from_you_as_child": {
+   "area": "data",
+   "law": "Art. 17 Abs. 1 Buchst. f DSGVO",
+   "title": "Data an online service collected from you as a child can be erased",
+   "summary": "The right to erasure expressly covers data collected in connection with online services offered to a child under the consent rules of Art. 8(1). The usual exceptions in Art. 17(3) still apply.",
+   "keywords": [
+    "delete account data from when I was a child",
+    "posts I made as a kid erase",
+    "Daten als Kind erhoben löschen",
+    "signed up at 13 remove my data",
+    "17 abs 1 f dsgvo"
+   ],
+   "source": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02016R0679-20160504"
+  },
+  "gdpr_public_data_erasure_others_informed": {
+   "area": "data",
+   "law": "Art. 17 Abs. 2 DSGVO",
+   "title": "If published data must be erased, the publisher has to try to inform others who copied it",
+   "summary": "Where an organisation made your data public and has to erase it, it must take reasonable steps, considering technology and cost, to tell other controllers processing the data that you want links, copies or replications erased.",
+   "keywords": [
+    "data copied to other websites erase",
+    "right to be forgotten links and copies",
+    "Recht auf Vergessenwerden Kopien und Links",
+    "publisher must inform other sites",
+    "17 abs 2 dsgvo"
+   ],
+   "source": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02016R0679-20160504"
+  },
+  "gdpr_erasure_limit_freedom_of_expression": {
+   "area": "data",
+   "law": "Art. 17 Abs. 3 Buchst. a DSGVO",
+   "title": "Erasure can be refused where freedom of expression and information requires keeping the data",
+   "summary": "The right to erasure does not apply to the extent processing is necessary for exercising the right of freedom of expression and information.",
+   "keywords": [
+    "article about me not deleted press freedom",
+    "erasure freedom of expression exception",
+    "Meinungsfreiheit Löschung abgelehnt",
+    "newspaper refuses to remove my name",
+    "17 abs 3 a dsgvo"
+   ],
+   "source": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02016R0679-20160504"
+  },
+  "gdpr_erasure_limit_legal_duty_or_legal_claims": {
+   "area": "data",
+   "law": "Art. 17 Abs. 3 Buchst. b, e DSGVO",
+   "title": "A company can keep data despite your deletion request for legal duties or legal claims",
+   "summary": "Erasure does not apply where processing is necessary to comply with a legal obligation or public-interest task, or to establish, exercise or defend legal claims.",
+   "keywords": [
+    "company refuses deletion legal retention",
+    "keep data to defend legal claims",
+    "Aufbewahrungspflicht Löschung abgelehnt",
+    "invoice data cannot be deleted",
+    "17 abs 3 b dsgvo"
+   ],
+   "source": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02016R0679-20160504"
+  },
+  "gdpr_portability_not_for_public_task_and_others_rights": {
+   "area": "data",
+   "law": "Art. 20 Abs. 3, 4 DSGVO",
+   "title": "No data portability for public-task processing, and it must not harm others",
+   "summary": "Portability does not apply to processing needed for a task in the public interest or for official authority, it does not affect your separate right to erasure, and it must not adversely affect the rights and freedoms of others.",
+   "keywords": [
+    "portability from a public authority",
+    "Datenübertragbarkeit bei Behörden ausgeschlossen",
+    "move my records from a government office",
+    "portability affects rights of others",
+    "20 abs 3 dsgvo"
+   ],
+   "source": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02016R0679-20160504"
+  },
+  "gdpr_object_online_by_automated_signal": {
+   "area": "data",
+   "law": "Art. 21 Abs. 5 DSGVO",
+   "title": "Online, you may exercise your right to object by automated technical means",
+   "summary": "In connection with online services you may exercise your right to object by automated means using technical specifications.",
+   "keywords": [
+    "object by browser signal",
+    "automated objection technical specifications",
+    "Widerspruch durch Browsereinstellung",
+    "do not track style objection online",
+    "21 abs 5 dsgvo"
+   ],
+   "source": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02016R0679-20160504"
+  },
+  "gdpr_object_to_research_or_statistics_use": {
+   "area": "data",
+   "law": "Art. 21 Abs. 6 DSGVO",
+   "title": "You can object to use of your data for research or statistics for personal reasons",
+   "summary": "Where your data is processed for scientific or historical research or statistical purposes, you can object on grounds relating to your particular situation, unless the processing is necessary for a task carried out for reasons of public interest.",
+   "keywords": [
+    "object to my data in a research study",
+    "opt out of statistics processing",
+    "Widerspruch Forschungszwecke Daten",
+    "university research uses my data I object",
+    "21 abs 6 dsgvo"
+   ],
+   "source": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02016R0679-20160504"
+  },
+  "gdpr_automated_decisions_sensitive_data_restricted": {
+   "area": "data",
+   "law": "Art. 22 Abs. 4 DSGVO",
+   "title": "Permitted automated decisions generally may not use sensitive data like health or religion",
+   "summary": "Automated decisions allowed under the exceptions may not be based on special categories of data unless you gave explicit consent or there is a substantial public interest basis in law, and suitable safeguards are in place.",
+   "keywords": [
+    "algorithm uses health data to decide",
+    "automated decision special categories",
+    "automatisierte Entscheidung sensible Daten",
+    "computer judged me by ethnicity",
+    "22 abs 4 dsgvo"
+   ],
+   "source": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02016R0679-20160504"
+  },
+  "gdpr_rights_can_be_restricted_by_law": {
+   "area": "data",
+   "law": "Art. 23 DSGVO",
+   "title": "Laws may limit your GDPR rights for reasons like security, crime prosecution or others' rights",
+   "summary": "EU or national law may restrict data subject rights where this respects the essence of fundamental rights and is necessary and proportionate, for example for national or public security, criminal prosecution, tax and health matters, others' rights or enforcing civil claims.",
+   "keywords": [
+    "can a law limit my GDPR rights",
+    "restrictions on data subject rights",
+    "Einschränkung Betroffenenrechte durch Gesetz",
+    "exceptions for public security data access",
+    "23 dsgvo"
+   ],
+   "source": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02016R0679-20160504"
+  },
+  "gdpr_breach_report_to_authority_72_hours": {
+   "area": "data",
+   "law": "Art. 33 Abs. 1 DSGVO",
+   "title": "A company must report a risky data breach to the authority, where feasible within 72 hours",
+   "summary": "After becoming aware of a personal data breach, the organisation must notify the supervisory authority without undue delay and where feasible within 72 hours, unless the breach is unlikely to result in a risk to people. A later report must give reasons for the delay.",
+   "keywords": [
+    "72 hours data breach notification",
+    "company hid a data leak from the authority",
+    "Datenpanne melden 72 Stunden",
+    "deadline to report a breach",
+    "33 abs 1 dsgvo"
+   ],
+   "source": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02016R0679-20160504"
+  },
+  "gdpr_processor_must_report_breach_to_company": {
+   "area": "data",
+   "law": "Art. 33 Abs. 2 DSGVO",
+   "title": "A service provider handling data for a company must report a breach to that company without delay",
+   "summary": "A processor, meaning a service provider handling personal data on behalf of an organisation, must notify that organisation without undue delay after becoming aware of a personal data breach.",
+   "keywords": [
+    "processor notify controller of breach",
+    "service provider found a leak who to tell",
+    "Auftragsverarbeiter Datenpanne melden",
+    "freelance IT job discovered data breach at client",
+    "33 abs 2 dsgvo"
+   ],
+   "source": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02016R0679-20160504"
+  },
+  "gdpr_breach_documentation_duty": {
+   "area": "data",
+   "law": "Art. 33 Abs. 5 DSGVO",
+   "title": "Companies must document every data breach, including its effects and what they did",
+   "summary": "The organisation must record each personal data breach with the facts, its effects and the remedial action taken, so that the supervisory authority can check compliance.",
+   "keywords": [
+    "breach log requirement",
+    "every data leak must be documented",
+    "Dokumentation Datenschutzverletzung",
+    "record of incidents and remedial action",
+    "33 abs 5 dsgvo"
+   ],
+   "source": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02016R0679-20160504"
+  },
+  "gdpr_company_must_tell_you_about_high_risk_breach": {
+   "area": "data",
+   "law": "Art. 34 Abs. 1 DSGVO",
+   "title": "A company must tell you about a data breach that is likely to put you at high risk",
+   "summary": "When a personal data breach is likely to result in a high risk to the rights and freedoms of individuals, the organisation must inform those affected without undue delay. Exceptions apply, for example if the data was effectively encrypted.",
+   "keywords": [
+    "do they have to tell me my data was leaked",
+    "notified about hack of my account data",
+    "Benachrichtigung bei Datenleck Betroffene",
+    "high risk breach inform affected people",
+    "34 abs 1 dsgvo"
+   ],
+   "source": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02016R0679-20160504"
+  },
+  "gdpr_breach_letter_required_contents": {
+   "area": "data",
+   "law": "Art. 34 Abs. 2 DSGVO",
+   "title": "A breach notice must explain what happened, likely consequences and countermeasures",
+   "summary": "The notice must describe the nature of the breach in clear and plain language and give at least a contact point such as the data protection officer, the likely consequences and the measures taken or proposed, including to reduce harm.",
+   "keywords": [
+    "what must a data breach letter contain",
+    "breach notice contents",
+    "Inhalt Benachrichtigung Datenpanne",
+    "leak email too vague consequences and measures",
+    "34 abs 2 dsgvo"
+   ],
+   "source": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02016R0679-20160504"
+  },
+  "gdpr_no_breach_notice_if_data_encrypted_or_risk_removed": {
+   "area": "data",
+   "law": "Art. 34 Abs. 3 Buchst. a, b DSGVO",
+   "title": "No breach notice to you if the data was unreadable or the high risk has been removed",
+   "summary": "An organisation does not have to inform you if protective measures such as encryption made the affected data unintelligible to unauthorised people, or if later measures mean the high risk is no longer likely.",
+   "keywords": [
+    "encrypted data lost no notification",
+    "company did not tell me because data was encrypted",
+    "verschlüsselte Daten keine Benachrichtigung",
+    "risk removed afterwards breach",
+    "34 abs 3 a dsgvo"
+   ],
+   "source": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02016R0679-20160504"
+  },
+  "gdpr_breach_public_notice_instead_of_individual": {
+   "area": "data",
+   "law": "Art. 34 Abs. 3 Buchst. c DSGVO",
+   "title": "If telling everyone individually is disproportionate, a public breach announcement can replace it",
+   "summary": "Where individual notification would involve disproportionate effort, the organisation must instead make a public communication or take a similar measure that informs those affected equally effectively.",
+   "keywords": [
+    "breach announced only on website",
+    "public announcement instead of email leak",
+    "Datenleck nur per Aushang oder Website",
+    "disproportionate effort to notify users",
+    "34 abs 3 c dsgvo"
+   ],
+   "source": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02016R0679-20160504"
+  },
+  "gdpr_authority_can_order_breach_notice": {
+   "area": "data",
+   "law": "Art. 34 Abs. 4 DSGVO",
+   "title": "The data protection authority can require a company to notify you of a breach",
+   "summary": "If the organisation has not yet told those affected, the supervisory authority may, after considering the likelihood of high risk, require it to do so or decide that an exception applies.",
+   "keywords": [
+    "authority forces company to inform victims",
+    "company refuses to notify me of leak",
+    "Aufsichtsbehörde Benachrichtigung anordnen",
+    "who can make them disclose the hack",
+    "34 abs 4 dsgvo"
+   ],
+   "source": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02016R0679-20160504"
+  },
+  "gdpr_sue_company_directly_besides_complaint": {
+   "area": "data",
+   "law": "Art. 79 Abs. 1 DSGVO",
+   "title": "You can take a company to court for breaching your data rights, not only complain",
+   "summary": "If you consider that your GDPR rights were infringed, you have a right to an effective judicial remedy against the controller or processor. This exists alongside the right to complain to a supervisory authority.",
+   "keywords": [
+    "take company to court for GDPR violation",
+    "lawsuit without complaining to authority first",
+    "gegen Unternehmen wegen Datenschutz klagen",
+    "judicial remedy against controller",
+    "79 abs 1 dsgvo"
+   ],
+   "source": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02016R0679-20160504"
+  },
+  "gdpr_compensation_also_non_material_damage": {
+   "area": "data",
+   "law": "Art. 82 Abs. 1 DSGVO",
+   "title": "Compensation for GDPR breaches can cover non-material harm, not only money losses",
+   "summary": "Anyone who has suffered material or non-material damage as a result of an infringement of the GDPR has a right to compensation from the controller or processor. Actual damage from the infringement is required.",
+   "keywords": [
+    "GDPR immaterial harm claim",
+    "immaterieller Schaden Datenschutzverstoß",
+    "privacy violated but no money lost",
+    "Schmerzensgeld DSGVO Verstoß",
+    "82 abs 1 dsgvo"
+   ],
+   "source": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02016R0679-20160504"
+  },
+  "gdpr_compensation_company_must_prove_not_responsible": {
+   "area": "data",
+   "law": "Art. 82 Abs. 3 DSGVO",
+   "title": "To escape paying data damages, the company must prove it is in no way responsible",
+   "summary": "A controller or processor is exempt from liability only if it proves that it is not in any way responsible for the event that caused the damage.",
+   "keywords": [
+    "company says hackers are to blame not them",
+    "burden of proof data damages",
+    "Beweislast Datenschutz Schadensersatz Verschulden",
+    "exempt from liability not responsible",
+    "82 abs 3 dsgvo"
+   ],
+   "source": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02016R0679-20160504"
+  },
+  "gdpr_compensation_each_party_liable_in_full": {
+   "area": "data",
+   "law": "Art. 82 Abs. 4, 5 DSGVO",
+   "title": "If several companies caused your data damage, each can be held liable for all of it",
+   "summary": "Where more than one controller or processor involved in the same processing is responsible for the damage, each is liable for the entire damage, to ensure you are effectively compensated. They settle shares among themselves.",
+   "keywords": [
+    "two companies caused my data damage",
+    "claim the whole data damage amount from one company",
+    "Gesamtschuld Datenschutz Schaden",
+    "app and its service provider both leaked my data",
+    "82 abs 4 dsgvo"
+   ],
+   "source": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02016R0679-20160504"
+  },
+  "gdpr_compensation_when_processor_liable": {
+   "area": "data",
+   "law": "Art. 82 Abs. 2 DSGVO",
+   "title": "A service provider handling data is liable to you only for breaching its own duties or instructions",
+   "summary": "A controller involved in the processing is liable for damage caused by processing that infringes the GDPR. A processor is liable only if it broke obligations aimed specifically at processors or acted outside or against the controller's lawful instructions.",
+   "keywords": [
+    "can I sue the processor for data damage",
+    "service provider liability GDPR",
+    "Haftung Auftragsverarbeiter Schadensersatz",
+    "outsourced vendor ignored instructions my data",
+    "82 abs 2 dsgvo"
+   ],
+   "source": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02016R0679-20160504"
+  },
+  "bdsg_no_information_on_new_purpose_if_legal_claims_impaired": {
+   "area": "data",
+   "law": "§ 32 Abs. 1 Nr. 4 BDSG",
+   "title": "A company may skip telling you about a new data use if that would hamper its legal claims",
+   "summary": "Beyond the GDPR exception, the duty to inform you before using your data for a new purpose does not apply if informing you would impair the assertion, exercise or defence of legal claims and the company's interest in not informing outweighs yours.",
+   "keywords": [
+    "not informed about new purpose because of legal claims",
+    "Information unterbleibt Rechtsansprüche",
+    "company secretly reused my data for a lawsuit",
+    "exception to purpose change notice",
+    "32 abs 1 bdsg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bdsg_2018/__32.html"
+  },
+  "bdsg_postponed_information_within_two_weeks": {
+   "area": "data",
+   "law": "§ 32 Abs. 3 BDSG",
+   "title": "A temporarily postponed privacy notice must be caught up within two weeks after the obstacle ends",
+   "summary": "If information about a new use of your data is omitted only because of a temporary obstacle, the organisation must provide it within a reasonable period after the obstacle ends, at the latest within two weeks.",
+   "keywords": [
+    "postponed privacy information deadline",
+    "temporary obstacle notice two weeks",
+    "Information nachholen zwei Wochen",
+    "when must they inform me after the delay reason ends",
+    "32 abs 3 bdsg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bdsg_2018/__32.html"
+  },
+  "bdsg_no_notice_of_third_party_data_for_legal_claims": {
+   "area": "data",
+   "law": "§ 33 Abs. 1 Nr. 2 Buchst. a BDSG",
+   "title": "A private company may not have to tell you it holds third-party data if that would hurt its civil-law claims",
+   "summary": "For private organisations, the duty to inform you about data obtained elsewhere does not apply if informing would impair the assertion, exercise or defence of civil-law claims, or if the data comes from civil-law contracts and serves to prevent harm from crimes, unless your legitimate interest in being informed outweighs.",
+   "keywords": [
+    "not told that company got my data because of legal claims",
+    "Informationspflicht entfällt zivilrechtliche Ansprüche",
+    "data from third party for fraud prevention not disclosed",
+    "exception to indirect collection notice Germany",
+    "33 abs 1 bdsg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bdsg_2018/__33.html"
+  },
+  "bdsg_access_excluded_where_no_information_duty": {
+   "area": "data",
+   "law": "§ 34 Abs. 1 Nr. 1 BDSG",
+   "title": "Your access right can fall away where German law lets the body keep the data secret",
+   "summary": "The GDPR right of access does not apply where you need not be informed because informing would endanger public safety or order or harm the federation or a state (as determined for private bodies by a competent authority), or in certain other public-body cases.",
+   "keywords": [
+    "access refused on grounds of public safety",
+    "Auskunftsantrag abgelehnt wegen Gefahrenabwehr",
+    "authority says my data is secret so no access",
+    "disclosure endangers public order",
+    "34 abs 1 nr 1 bdsg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bdsg_2018/__34.html"
+  },
+  "bdsg_restriction_instead_of_erasure_if_deletion_harms_you": {
+   "area": "data",
+   "law": "§ 35 Abs. 2 BDSG",
+   "title": "If deleting your data would harm your own interests, it is frozen instead and you are told",
+   "summary": "Where data is no longer needed or was processed unlawfully, it is restricted rather than erased as long as the organisation has reason to believe erasure would impair your protected interests. It must inform you of this unless that is impossible or disproportionate.",
+   "keywords": [
+    "deletion would harm my interests",
+    "freeze my data because deletion would harm me",
+    "Sperrung statt Löschung schutzwürdige Interessen",
+    "company froze my data instead of deleting to protect me",
+    "35 abs 2 bdsg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bdsg_2018/__35.html"
+  },
+  "bdsg_no_access_to_data_under_secrecy": {
+   "area": "data",
+   "law": "§ 29 Abs. 1 BDSG",
+   "title": "You get no access to information that must stay secret, such as to protect others",
+   "summary": "The access right does not apply to the extent it would disclose information that must be kept secret under a legal provision or by its nature, particularly because of overriding legitimate interests of a third party.",
+   "keywords": [
+    "confidential information excluded from access",
+    "secret by law access request",
+    "Geheimhaltung Auskunftsrecht ausgeschlossen",
+    "informant identity access request overriding third party interest",
+    "29 abs 1 bdsg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bdsg_2018/__29.html"
+  },
+  "bdsg_objection_against_public_body_limited": {
+   "area": "data",
+   "law": "§ 36 BDSG",
+   "title": "Objecting to a public body's data use fails if the public interest is compelling or a law requires it",
+   "summary": "The right to object under Art. 21(1) GDPR does not apply against a public body where a compelling public interest in the processing outweighs your interests or a legal provision requires the processing.",
+   "keywords": [
+    "object to a public body processing my data",
+    "Widerspruch gegen Behörde Datenverarbeitung",
+    "public office ignores my objection",
+    "compelling public interest objection",
+    "36 bdsg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bdsg_2018/__36.html"
+  },
+  "consent_management_services_recognised_requirements": {
+   "area": "data",
+   "law": "§ 26 Abs. 1 TDDDG",
+   "title": "Recognised cookie consent managers must have no own economic interest in your consent",
+   "summary": "Services that manage your consent choices can be recognised by an independent body if they offer user-friendly and competition-compliant procedures, have no economic self-interest in the consent or data and are independent of companies that might have one, use the data only for consent management and provide a security concept.",
+   "keywords": [
+    "consent management service for cookie settings",
+    "PIMS cookie preferences once",
+    "anerkannte Dienste zur Einwilligungsverwaltung",
+    "tool that stores my cookie choices for all websites",
+    "26 abs 1 tdddg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ttdsg/__26.html"
+  },
+  "provider_must_warn_you_of_security_disruption": {
+   "area": "data",
+   "law": "§ 19 Abs. 5 TDDDG",
+   "title": "A digital service provider must tell you if your use of its service caused a disruption",
+   "summary": "If a provider learns of a disruption arising from a user's use of its service, it must notify that user without delay, if the user is known to it. For commercially offered services it should also, where technically possible and economically reasonable, point to technical means to detect and remove the disruption.",
+   "keywords": [
+    "provider warns me my account is causing disruption",
+    "malware notification from service provider",
+    "Anbieter Störung Nutzer informieren",
+    "help to remove infection from my website hosting",
+    "19 abs 5 tdddg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ttdsg/__19.html"
+  },
+  "digital_service_must_show_forwarding_to_another_provider": {
+   "area": "data",
+   "law": "§ 19 Abs. 3 TDDDG",
+   "title": "A website or app must show you when you are being passed on to another provider",
+   "summary": "If you are redirected from one digital service to another provider, this must be indicated to you.",
+   "keywords": [
+    "redirected to another provider without notice",
+    "app forwards me to third party service",
+    "Weitervermittlung anderer Anbieter anzeigen",
+    "told when leaving to a different provider",
+    "19 abs 3 tdddg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ttdsg/__19.html"
+  },
+  "trader_must_explain_repair_choice_before_fixing": {
+   "area": "consumer",
+   "law": "§ 475 Abs. 4 BGB",
+   "title": "Before fixing your faulty item, the shop must tell you that you choose repair or replacement",
+   "summary": "In a consumer sale, before the trader carries out a repair or replacement, they must inform you that you have the right to choose between the two, and that if the item is repaired, the original limitation period for defect claims is extended once by 12 months.",
+   "keywords": [
+    "shop did not tell me i can choose repair or replacement",
+    "seller information duty before repair",
+    "informationspflicht nacherfüllung wahlrecht",
+    "hinweispflicht verkäufer vor reparatur",
+    "475 abs 4 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__475.html"
+  },
+  "replacement_with_refurbished_only_on_your_request": {
+   "area": "consumer",
+   "law": "§ 475 Abs. 6 Satz 3 BGB",
+   "title": "A shop may send a refurbished item as your replacement only if you expressly ask for that",
+   "summary": "If a trader replaces faulty goods you bought as a consumer, they may deliver refurbished goods instead only if you have expressly requested this.",
+   "keywords": [
+    "got refurbished replacement instead of new",
+    "generalüberholtes austauschgerät",
+    "refurbished as warranty replacement",
+    "überholte ware nachlieferung",
+    "refurbished one under warranty",
+    "for a refurbished one",
+    "475 abs 6 satz 3 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__475.html"
+  },
+  "own_courier_booked_by_buyer_risk_passes_at_handover": {
+   "area": "consumer",
+   "law": "§ 475 Abs. 2 BGB",
+   "title": "If you book your own courier that the shop never suggested, transport damage can be your risk",
+   "summary": "In a consumer sale with shipping, the risk of loss or damage passes to you already on handover to the carrier only if you yourself commissioned that carrier and the trader had not previously named that company or person to you.",
+   "keywords": [
+    "i booked my own courier and parcel got lost",
+    "selbst beauftragte spedition schaden",
+    "arranged my own shipping company from a shop",
+    "eigener frachtführer gefahrübergang",
+    "475 abs 2 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__475.html"
+  },
+  "defect_is_judged_at_time_you_receive_item": {
+   "area": "consumer",
+   "law": "§ 434 Abs. 1 BGB",
+   "title": "Whether something was defective is judged by its state when the risk passed to you, not later",
+   "summary": "Goods are free of defects if they meet the subjective, objective and assembly requirements at the moment the risk passes to you, which is usually when they are handed over. Damage caused only afterwards is not in itself a defect. In a purchase by a consumer from a trader, however, a fault showing up within one year of handover is generally presumed to have existed at handover (§ 477 BGB).",
+   "keywords": [
+    "damage happened after i received it",
+    "sachmangel zeitpunkt gefahrübergang",
+    "broke later is it a defect",
+    "mangel bei übergabe",
+    "434 abs 1 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__434.html"
+  },
+  "shop_terms_cannot_cut_defect_rights_before_complaint": {
+   "area": "consumer",
+   "law": "§ 476 Abs. 1 Satz 1 BGB",
+   "title": "A shop cannot take away your defect rights in advance with a clause like no returns for faults",
+   "summary": "In a consumer sale, a trader cannot rely on an agreement made before you report a defect that departs to your disadvantage from the statutory rules on defects, such as repair, replacement, withdrawal or price reduction. Damages claims are treated separately.",
+   "keywords": [
+    "clearance items without any warranty clause",
+    "gewährleistungsausschluss händler unwirksam",
+    "store terms exclude defect rights",
+    "sale items no exchange even if broken",
+    "476 abs 1 satz 1 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__476.html"
+  },
+  "known_flaw_b_stock_needs_separate_express_agreement": {
+   "area": "consumer",
+   "law": "§ 476 Abs. 1 Satz 2 BGB",
+   "title": "B-stock with a flaw: the shop must point it out specifically and agree it separately",
+   "summary": "A trader can agree that goods fall short of the usual quality only if, before you commit, you were specifically told that a particular feature deviates, and the deviation was expressly and separately agreed in the contract. A general note in the terms is not what the law describes.",
+   "keywords": [
+    "b-ware mit kratzern gekauft",
+    "negative beschaffenheitsvereinbarung",
+    "b-stock defect hidden in terms",
+    "abweichung gesondert vereinbaren",
+    "476 abs 1 satz 2 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__476.html"
+  },
+  "used_goods_one_year_needs_specific_separate_agreement": {
+   "area": "consumer",
+   "law": "§ 476 Abs. 2 BGB",
+   "title": "Used items from a shop: warranty drops to one year only if you were told and agreed separately",
+   "summary": "In a consumer sale the limitation period for used goods can be shortened to no less than one year. This works only if you were specifically informed of the shorter period before committing and it was expressly and separately agreed in the contract.",
+   "keywords": [
+    "one year warranty only in terms and conditions",
+    "verkürzte verjährung gebrauchtware",
+    "refurbished phone only 12 months warranty",
+    "gebraucht gekauft händler ein jahr gewährleistung",
+    "476 abs 2 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__476.html"
+  },
+  "new_goods_warranty_cannot_be_shortened_below_two_years": {
+   "area": "consumer",
+   "law": "§ 476 Abs. 2 Satz 1 BGB",
+   "title": "A shop cannot shorten the defect claim period for new goods below two years",
+   "summary": "Before you report a defect, a trader cannot by agreement shorten the limitation period for your defect claims on new goods to less than two years from the statutory start of the period.",
+   "keywords": [
+    "only six months warranty on new item",
+    "gewährleistung neuware verkürzen",
+    "shop gives one year on new electronics",
+    "verjährung neuware zwei jahre agb",
+    "476 abs 2 satz 1 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__476.html"
+  },
+  "agreement_after_defect_report_can_deviate": {
+   "area": "consumer",
+   "law": "§ 476 Abs. 1, 2 BGB",
+   "title": "After you report a defect, a deal you then agree to with the shop can bind you",
+   "summary": "The ban on agreements to your disadvantage in consumer sales covers those made before you notify the trader of a defect. Agreements reached after you have reported it are not caught by that ban, so read a settlement or voucher offer carefully before accepting.",
+   "keywords": [
+    "accepted voucher offer for faulty item",
+    "vergleich nach mängelanzeige",
+    "settlement offer after complaint",
+    "einigung nach reklamation bindend",
+    "476 abs 1, 2 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__476.html"
+  },
+  "shop_can_limit_damages_only_within_terms_control": {
+   "area": "consumer",
+   "law": "§ 476 Abs. 3 BGB",
+   "title": "A shop may limit damages claims for defects, but standard terms rules still apply",
+   "summary": "The consumer sale ban on unfavourable agreements does not cover excluding or limiting claims for damages. Such clauses in standard terms are still checked under the rules on general terms and conditions (§§ 307-309 BGB).",
+   "keywords": [
+    "terms exclude damages for faulty product",
+    "haftungsausschluss schadensersatz agb kauf",
+    "limitation of liability clause purchase",
+    "shop excludes compensation",
+    "476 abs 3 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__476.html"
+  },
+  "workarounds_to_avoid_consumer_warranty_rules_fail": {
+   "area": "consumer",
+   "law": "§ 476 Abs. 4 BGB",
+   "title": "A shop cannot get around the consumer warranty rules through other contract arrangements",
+   "summary": "The protective rules on agreements in consumer sales also apply when a trader tries to circumvent them through other arrangements.",
+   "keywords": [
+    "dealer pretends to sell privately",
+    "umgehungsgeschäft gewährleistung",
+    "fake private sale by car dealer",
+    "händler verkauft im kundenauftrag umgehen",
+    "476 abs 4 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__476.html"
+  },
+  "no_formal_deadline_needed_to_withdraw_after_reporting": {
+   "area": "consumer",
+   "law": "§ 475d Abs. 1 Nr. 1 BGB",
+   "title": "No formal deadline needed: if the shop does not fix a reported fault in reasonable time, withdraw",
+   "summary": "As a consumer you do not have to set the trader a deadline before withdrawing if they have not repaired or replaced the goods within a reasonable period after you told them about the defect.",
+   "keywords": [
+    "shop has not repaired for weeks",
+    "rücktritt ohne fristsetzung verbraucher",
+    "seller ignores my defect report",
+    "reparatur dauert zu lange rücktritt",
+    "475d abs 1 nr 1 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__475d.html"
+  },
+  "serious_defect_allows_immediate_withdrawal_from_shop_purchase": {
+   "area": "consumer",
+   "law": "§ 475d Abs. 1 Nr. 3 BGB",
+   "title": "A very serious fault can let you withdraw from a shop purchase immediately",
+   "summary": "In a consumer sale no deadline for repair or replacement is needed before withdrawal if the defect is so serious that immediate withdrawal is justified.",
+   "keywords": [
+    "severe defect immediate refund",
+    "schwerwiegender mangel sofortiger rücktritt",
+    "dangerous fault do i have to accept repair",
+    "sofort vom kaufvertrag zurücktreten",
+    "475d abs 1 nr 3 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__475d.html"
+  },
+  "refused_or_hopeless_repair_no_deadline_consumer": {
+   "area": "consumer",
+   "law": "§ 475d Abs. 1 Nr. 4, 5 BGB",
+   "title": "If the shop refuses to fix it properly, or clearly will not, you need no deadline to withdraw",
+   "summary": "A consumer can withdraw without setting a deadline if the trader has refused proper repair or replacement, or if it is obvious from the circumstances that they will not carry it out properly.",
+   "keywords": [
+    "shop refuses to repair or replace",
+    "händler verweigert nacherfüllung",
+    "obviously will not fix it",
+    "verkäufer lehnt reklamation ab rücktritt",
+    "flatly refuses",
+    "refuses to repair or exchange",
+    "retailer flatly",
+    "475d abs 1 nr 4, 5 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__475d.html"
+  },
+  "consumer_damages_for_defect_without_deadline": {
+   "area": "consumer",
+   "law": "§ 475d Abs. 2 BGB",
+   "title": "Claiming damages for a faulty shop purchase needs no deadline in the same cases as withdrawal",
+   "summary": "For a consumer's damages claim over defective goods, no deadline is required in the cases where withdrawal needs none, for example when the trader did not fix the reported fault in reasonable time or refused to.",
+   "keywords": [
+    "damages for faulty goods without fristsetzung",
+    "schadensersatz statt leistung verbraucher ohne frist",
+    "compensation after shop failed to repair",
+    "mangel schadensersatz verbraucherkauf",
+    "475d abs 2 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__475d.html"
+  },
+  "smart_device_promised_updates_for_agreed_period": {
+   "area": "consumer",
+   "law": "§ 475b Abs. 3 Nr. 2 BGB",
+   "title": "Updates promised for a smart device must be delivered for as long as the contract says",
+   "summary": "Goods with digital elements are defective if the updates agreed in the sales contract are not provided during the period set out in the contract.",
+   "keywords": [
+    "promised update years cut short",
+    "vereinbarte updates zeitraum",
+    "seller promised software updates",
+    "zugesagte aktualisierungen ware",
+    "475b abs 3 nr 2 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__475b.html"
+  },
+  "seller_must_tell_you_about_smart_device_updates": {
+   "area": "consumer",
+   "law": "§ 475b Abs. 4 Nr. 2 BGB",
+   "title": "For smart devices you must be informed about the updates that keep them working",
+   "summary": "Goods with digital elements meet the objective requirements only if you receive the necessary updates during the period you can reasonably expect and are also informed about those updates.",
+   "keywords": [
+    "not informed about device update",
+    "information über aktualisierungen smart tv",
+    "firmware update never announced",
+    "hinweis auf updates verkäufer",
+    "475b abs 4 nr 2 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__475b.html"
+  },
+  "smart_device_bad_software_installation_is_defect": {
+   "area": "consumer",
+   "law": "§ 475b Abs. 6 Nr. 2 BGB",
+   "title": "Smart device software installed wrongly by the seller or via bad instructions is a defect",
+   "summary": "Where installation is required for goods with digital elements, a faulty installation counts against the goods if it stems from the seller's improper installation or from defective instructions supplied by the seller or by whoever provided the digital elements.",
+   "keywords": [
+    "shop set up smart home wrong",
+    "fehlerhafte installationsanleitung smartes gerät",
+    "installer messed up device software",
+    "installationsanforderungen digitale elemente",
+    "475b abs 6 nr 2 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__475b.html"
+  },
+  "guarantee_text_must_contain_key_information": {
+   "area": "consumer",
+   "law": "§ 479 Abs. 1 BGB",
+   "title": "A guarantee for consumers must be clear and state your legal rights, the guarantor and how to claim",
+   "summary": "A guarantee declaration to a consumer must be simple and understandable. It must say that your statutory defect rights are free to use and not limited by the guarantee, give the guarantor's name and address, the claim procedure, the goods covered and the terms, especially duration and geographic scope.",
+   "keywords": [
+    "what must a warranty card say",
+    "inhalt garantieerklärung",
+    "guarantee terms missing address",
+    "garantiebedingungen dauer geltungsbereich",
+    "guarantee card have to include",
+    "what information does",
+    "guarantee card",
+    "479 abs 1 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__479.html"
+  },
+  "guarantee_must_be_given_on_durable_medium": {
+   "area": "consumer",
+   "law": "§ 479 Abs. 2 BGB",
+   "title": "You must get the guarantee in writing or another durable form by the time the item is delivered",
+   "summary": "The guarantee declaration has to be made available to you on a durable medium, for example on paper or by email, no later than when the goods are delivered.",
+   "keywords": [
+    "guarantee document never handed over",
+    "garantieerklärung dauerhafter datenträger",
+    "guarantee merely shown online",
+    "garantie schriftlich bei lieferung",
+    "479 abs 2 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__479.html"
+  },
+  "manufacturer_durability_guarantee_gives_repair_claim": {
+   "area": "consumer",
+   "law": "§ 479 Abs. 3 BGB",
+   "title": "A maker's durability guarantee gives you at least repair or replacement directly from the maker",
+   "summary": "If a manufacturer gives a consumer a durability guarantee, you have at least a claim to subsequent performance (repair or replacement) directly against the manufacturer for the guarantee period.",
+   "keywords": [
+    "claim directly from manufacturer",
+    "haltbarkeitsgarantie hersteller nacherfüllung",
+    "maker durability guarantee rights",
+    "herstellergarantie haltbarkeit reparatur",
+    "479 abs 3 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__479.html"
+  },
+  "guarantee_valid_even_if_formalities_missed": {
+   "area": "consumer",
+   "law": "§ 479 Abs. 4 BGB",
+   "title": "A guarantee still binds even if the guarantee document does not meet the legal form rules",
+   "summary": "A guarantee obligation remains effective even if the required information is missing or the declaration was not given to you on a durable medium in time.",
+   "keywords": [
+    "incomplete guarantee still valid",
+    "garantie unwirksam formfehler",
+    "guarantee card missing details",
+    "garantie trotz fehlender angaben",
+    "479 abs 4 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__479.html"
+  },
+  "pledge_auction_purchase_limited_defect_rights": {
+   "area": "consumer",
+   "law": "§ 445 BGB",
+   "title": "Item sold as a pledge at public auction: defect claims can be very limited",
+   "summary": "If an item is sold at a public auction because of a pledge and is described as a pledge, the buyer has defect rights only if the seller fraudulently concealed the defect or gave a guarantee for the quality of the item. This limit does not apply where a consumer buys from a trader in a consumer sale (§ 475 Abs. 3 BGB).",
+   "keywords": [
+    "pawnshop auction item broken",
+    "pfandversteigerung mangel",
+    "bought at pfandleihe auction",
+    "versteigerung pfandsache gewährleistung",
+    "445 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__445.html"
+  },
+  "sale_of_rights_follows_goods_sale_rules": {
+   "area": "consumer",
+   "law": "§ 453 Abs. 1 Satz 1 BGB",
+   "title": "Buying a right or other non-physical thing is covered by the sales rules too",
+   "summary": "The rules on buying goods also apply to the sale of rights and other objects. Special rules apply when a trader sells digital content to a consumer.",
+   "keywords": [
+    "buying a right not a physical thing",
+    "rechtskauf gewährleistung",
+    "bought a domain from someone",
+    "kauf von rechten und sonstigen gegenständen",
+    "453 abs 1 satz 1 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__453.html"
+  },
+  "digital_content_purchase_uses_digital_product_rules": {
+   "area": "consumer",
+   "law": "§ 453 Abs. 1 Satz 2, 3 BGB",
+   "title": "Faulty ebook or download bought from a company: the digital product rules apply instead",
+   "summary": "When a consumer buys digital content from a trader, the goods-sale rules on delivery and defects do not apply. The special rules on digital products (§§ 327 ff. BGB) apply in their place.",
+   "keywords": [
+    "ebook purchase defective which law",
+    "kauf digitaler inhalte verbraucher",
+    "bought music files defect rules",
+    "digitale inhalte statt kaufrecht",
+    "453 abs 1 satz 2, 3 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__453.html"
+  },
+  "trial_purchase_binding_only_after_your_approval": {
+   "area": "consumer",
+   "law": "§ 454 BGB",
+   "title": "Buying on trial (Kauf auf Probe): you decide, and usually nothing binds until you approve",
+   "summary": "In a purchase on trial or on inspection, it is up to you whether to approve the item, and in case of doubt the contract only takes effect once you approve. The seller must let you examine the item.",
+   "keywords": [
+    "kauf auf probe",
+    "try before you buy purchase",
+    "gerät zur probe gekauft",
+    "kauf auf besichtigung billigung",
+    "454 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__454.html"
+  },
+  "trial_purchase_silence_after_receiving_counts_as_yes": {
+   "area": "consumer",
+   "law": "§ 455 BGB",
+   "title": "Item received on trial: staying silent past the deadline counts as buying it",
+   "summary": "A trial purchase can only be approved within the agreed period, or otherwise within a reasonable period set by the seller. If the item was handed to you for the trial, your silence counts as approval.",
+   "keywords": [
+    "forgot to return trial item",
+    "billigungsfrist probekauf schweigen",
+    "trial period expired silence",
+    "schweigen gilt als billigung",
+    "455 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__455.html"
+  },
+  "smart_goods_seller_presumed_to_owe_digital_part": {
+   "area": "consumer",
+   "law": "§ 327a Abs. 3 BGB",
+   "title": "Smart device: the seller is presumed to owe the software or online service it needs to work",
+   "summary": "If you buy goods that cannot perform their functions without built-in or linked digital content or services, the special digital product rules for goods (§ 327a Abs. 2 BGB) do not apply to that sale, so sales law applies. In case of doubt the seller's duty includes providing that digital content or service.",
+   "keywords": [
+    "device useless without app who is responsible",
+    "ware mit digitalen elementen verkäufer pflicht",
+    "seller says app is manufacturer problem",
+    "gerät funktioniert nicht ohne app",
+    "327a abs 3 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__327a.html"
+  },
+  "new_delivery_date_for_digital_product_only_expressly": {
+   "area": "consumer",
+   "law": "§ 327c Abs. 1 Satz 2 BGB",
+   "title": "After you demand a late digital product, a new delivery date needs your express agreement",
+   "summary": "Once you have asked the company to provide an overdue digital product, a different time for providing it can only be agreed expressly.",
+   "keywords": [
+    "company keeps postponing access",
+    "neue bereitstellungszeit ausdrücklich vereinbaren",
+    "download delayed new date",
+    "anbieter verschiebt freischaltung",
+    "327c abs 1 satz 2 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__327c.html"
+  },
+  "damages_for_undelivered_digital_product_after_demand": {
+   "area": "consumer",
+   "law": "§ 327c Abs. 2 BGB",
+   "title": "Digital product never delivered: you may also claim damages or wasted expenses",
+   "summary": "If you demanded an overdue digital product and it was still not provided without delay, you can claim damages or reimbursement of wasted expenses where the general legal requirements are met. Your demand replaces the usual deadline.",
+   "keywords": [
+    "wasted money because course access never came",
+    "schadensersatz nichtbereitstellung digitales produkt",
+    "compensation download never provided",
+    "vergebliche aufwendungen app",
+    "327c abs 2 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__327c.html"
+  },
+  "leave_whole_bundle_if_digital_part_never_delivered": {
+   "area": "consumer",
+   "law": "§ 327c Abs. 6 BGB",
+   "title": "Bundle deal: if the digital part never arrives and the rest is useless to you, leave it all",
+   "summary": "If you may terminate because a digital product was not provided, you can also get out of all parts of a bundle contract if you have no interest in the rest without it. This does not apply where the other part is a telecommunications service.",
+   "keywords": [
+    "bundle digital part never activated",
+    "paketvertrag nicht bereitgestellt lösen",
+    "cancel whole package because app missing",
+    "kein interesse am restlichen paket",
+    "327c abs 6 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__327c.html"
+  },
+  "goods_unusable_without_missing_digital_part_exit_all": {
+   "area": "consumer",
+   "law": "§ 327c Abs. 7 BGB",
+   "title": "Goods unusable because their digital service never came: you can exit the whole contract",
+   "summary": "Where the digital rules apply to a digital product linked to goods, and you may terminate because it was not provided, you can get out of the whole contract if the goods are unfit for ordinary use without it.",
+   "keywords": [
+    "hardware useless because service not provided",
+    "ware ungeeignet ohne digitales produkt",
+    "return gadget service never launched",
+    "vertrag insgesamt lösen ware",
+    "327c abs 7 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__327c.html"
+  },
+  "defective_digital_part_exit_whole_bundle": {
+   "area": "consumer",
+   "law": "§ 327m Abs. 4 BGB",
+   "title": "Faulty digital part of a bundle: you can leave the whole package if the rest is useless to you",
+   "summary": "If a defect lets you terminate the digital part of a package contract, you can also get out of all its parts if you have no interest in the rest without the defective digital product. Bundles where the other part is a telecom service are excluded.",
+   "keywords": [
+    "bundle streaming faulty cancel everything",
+    "paketvertrag mangelhaftes digitales produkt",
+    "faulty software in a combo offer",
+    "gesamtes paket kündigen mangel",
+    "327m abs 4 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__327m.html"
+  },
+  "faulty_software_makes_goods_unfit_exit_contract": {
+   "area": "consumer",
+   "law": "§ 327m Abs. 5 BGB",
+   "title": "Goods unfit for normal use due to a faulty linked digital product: exit the whole contract",
+   "summary": "For goods connected with a digital product to which the digital rules apply, if you may terminate over its defect and the defect makes the goods unfit for ordinary use, you can get out of all parts of the contract.",
+   "keywords": [
+    "gadget unusable due to buggy service",
+    "sache nicht gewöhnlich verwendbar wegen softwarefehler",
+    "faulty linked service makes product useless",
+    "rücktritt ganzer vertrag digitales produkt",
+    "327m abs 5 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__327m.html"
+  },
+  "terminate_digital_contract_by_clear_declaration": {
+   "area": "consumer",
+   "law": "§ 327o Abs. 1 BGB",
+   "title": "To end a faulty digital product contract, just tell the company clearly that you are ending it",
+   "summary": "Termination happens by a declaration to the company that shows your decision to end the contract. The text does not require particular words or a particular form, so keep proof that you sent it.",
+   "keywords": [
+    "how to declare vertragsbeendigung digital",
+    "erklärung vertragsbeendigung formlos",
+    "end contract for broken app by email",
+    "beendigung digitales produkt erklären",
+    "formally end the contract",
+    "saying i terminate",
+    "email saying",
+    "327o abs 1 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__327o.html"
+  },
+  "digital_termination_refund_due_within_14_days": {
+   "area": "consumer",
+   "law": "§ 327o Abs. 4 BGB",
+   "title": "After ending a digital product contract, your money must come back within 14 days",
+   "summary": "The company must repay you without delay and at the latest within 14 days of the company receiving your declaration, using the same payment method unless otherwise expressly agreed at no cost to you, and without charging you for the refund.",
+   "keywords": [
+    "app contract repayment deadline",
+    "erstattung 14 tage vertragsbeendigung",
+    "company only offers credit after termination",
+    "rückzahlung gleiches zahlungsmittel digital",
+    "terminated my faulty software",
+    "send my money back",
+    "how many days does the company",
+    "327o abs 4 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__327o.html"
+  },
+  "advance_notice_for_change_that_worsens_digital_service": {
+   "area": "consumer",
+   "law": "§ 327r Abs. 2 BGB",
+   "title": "A change that makes an online service noticeably worse must be announced in advance",
+   "summary": "If a change to an ongoing digital product impairs your access or use more than insignificantly, the company may make it only after informing you in reasonable time beforehand on a durable medium, stating what changes, when, and your rights.",
+   "keywords": [
+    "feature removed without warning",
+    "änderung digitales produkt vorher informieren",
+    "service downgrade notice",
+    "leistungsänderung abo dauerhafter datenträger",
+    "327r abs 2 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__327r.html"
+  },
+  "free_exit_within_30_days_after_worsening_change": {
+   "area": "consumer",
+   "law": "§ 327r Abs. 3 BGB",
+   "title": "If a change noticeably worsens your digital service, you may end the contract free within 30 days",
+   "summary": "Where a change impairs your access to or use of an ongoing digital product, you can terminate free of charge within 30 days. The period starts when you receive the information about the change, or when the change happens if that is later. There is no such right if the impairment is insignificant or you keep the unchanged product at no extra cost, and it does not apply to bundles with internet access or number-based phone or messaging services (§ 327r Abs. 4, 6 BGB).",
+   "keywords": [
+    "cancel subscription because service changed",
+    "30 tage sonderkündigung änderung digitales produkt",
+    "free termination after app change",
+    "kostenlos beenden nach leistungsänderung",
+    "changing things for the worse",
+    "cancel for free",
+    "for the worse",
+    "327r abs 3 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__327r.html"
+  },
+  "no_exit_if_change_minor_or_old_version_kept": {
+   "area": "consumer",
+   "law": "§ 327r Abs. 4 BGB",
+   "title": "No special exit if the change is minor or you can keep the old version at no extra cost",
+   "summary": "The free termination right after a change to a digital product does not exist if the impairment is only insignificant, or if you keep access to and use of the unchanged product without extra cost.",
+   "keywords": [
+    "old version still available after update change",
+    "sonderkündigungsrecht ausgeschlossen unerheblich",
+    "company offers to keep previous version",
+    "unveränderte version behalten",
+    "327r abs 4 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__327r.html"
+  },
+  "change_exit_rule_not_for_internet_bundles": {
+   "area": "consumer",
+   "law": "§ 327r Abs. 6 BGB",
+   "title": "Bundles with internet or phone service: the digital change rules of the BGB do not apply",
+   "summary": "The rules on changes to digital products, including the free 30-day exit, do not apply to package contracts where the other part is an internet access service or a public number-based communication service.",
+   "keywords": [
+    "internet bundle tv app changed",
+    "paketvertrag internetzugang änderung",
+    "phone contract included streaming changed",
+    "telekommunikationspaket 327r",
+    "327r abs 6 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__327r.html"
+  },
+  "digital_terms_worse_than_law_cannot_be_used": {
+   "area": "consumer",
+   "law": "§ 327s Abs. 1 BGB",
+   "title": "App or software terms cannot cut your legal defect rights before you have complained",
+   "summary": "A company cannot rely on an agreement that departs from the digital product rules to your disadvantage, unless it was made after you reported the non-delivery or the defect. Specifically agreed lower quality under § 327h and damages clauses are treated separately.",
+   "keywords": [
+    "eula says no warranty for app",
+    "agb digitale produkte gewährleistung ausschließen",
+    "software licence excludes defect rights",
+    "nutzungsbedingungen mängelrechte unwirksam",
+    "terms of use say",
+    "no warranty at all",
+    "exclude my rights",
+    "327s abs 1 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__327s.html"
+  },
+  "digital_change_clause_cannot_weaken_your_rights": {
+   "area": "consumer",
+   "law": "§ 327s Abs. 2 BGB",
+   "title": "Terms cannot widen a company's right to change your digital service at your expense",
+   "summary": "An agreement about changes to a digital product that departs from the law to your disadvantage cannot be relied on by the company, unless it was made after you were informed about the change. Damages clauses are treated separately.",
+   "keywords": [
+    "terms allow changing service anytime",
+    "agb änderungsvorbehalt digitales produkt",
+    "provider may change features at any time clause",
+    "einseitige änderung abo klausel",
+    "327s abs 2 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__327s.html"
   }
  },
  "free_help": {
