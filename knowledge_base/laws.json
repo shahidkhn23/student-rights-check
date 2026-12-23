@@ -9401,7 +9401,8 @@
     "tierhalterhaftung hund",
     "hund beschädigt auto haftung",
     "pet damage liability owner",
-    "833 bgb"
+    "833 bgb",
+    "dog bit a stranger"
    ],
    "source": "https://www.gesetze-im-internet.de/bgb/__833.html"
   },
@@ -21146,7 +21147,8 @@
     "magazine subscription withdrawal 14 days",
     "zeitung einzelheft kein widerruf",
     "312g abs 2 nr 7 bgb",
-    "abonnement zeitung online bestellt widerrufen"
+    "abonnement zeitung online bestellt widerrufen",
+    "online bestelltes zeitschriften-abo innerhalb"
    ],
    "source": "https://www.gesetze-im-internet.de/bgb/__312g.html"
   },
@@ -23448,7 +23450,8 @@
     "unmittelbare erhebliche gefahr arbeitsplatz verlassen",
     "fire evacuation no disadvantage employee",
     "gefahr arbeit verlassen kündigung",
-    "9 abs 3 arbschg"
+    "9 abs 3 arbschg",
+    "walk off the job"
    ],
    "source": "https://www.gesetze-im-internet.de/arbschg/__9.html"
   },
@@ -28154,7 +28157,8 @@
     "boss tells me to discriminate",
     "3 abs 5 agg",
     "benachteiligung anweisen",
-    "order to discriminate employee"
+    "order to discriminate employee",
+    "told me to turn"
    ],
    "source": "https://www.gesetze-im-internet.de/agg/__3.html"
   },
@@ -54653,7 +54657,8 @@
     "who gets kindergeld after separation",
     "kindergeld obhutsprinzip",
     "kindergeld which parent",
-    "64 estg"
+    "64 estg",
+    "separated and i live"
    ],
    "source": "https://www.gesetze-im-internet.de/estg/__64.html"
   },
@@ -57199,7 +57204,8 @@
     "own salary pension after quitting",
     "keep salary conversion pension",
     "short job pension money kept",
-    "1b abs 5 betravg"
+    "1b abs 5 betravg",
+    "quit after eight months"
    ],
    "source": "https://www.gesetze-im-internet.de/betravg/__1b.html"
   },
@@ -70476,6 +70482,2903 @@
     "291 bgb"
    ],
    "source": "https://www.gesetze-im-internet.de/bgb/__291.html"
+  },
+  "flatmates_joint_debt_equal_internal_shares": {
+   "area": "housing",
+   "law": "§ 426 Abs. 1 Satz 1 BGB",
+   "title": "Flatmates who owe a debt together: between themselves each usually owes an equal share",
+   "summary": "People who are jointly and severally liable, such as co-tenants for the same debt, owe equal shares between themselves unless the law or an agreement says something else. So a flatmate who paid more than their share can ask the others for theirs.",
+   "keywords": [
+    "i paid the whole bill can flatmates pay me back",
+    "recover share from flatmate",
+    "mitbewohner anteil zurückfordern",
+    "gesamtschuldnerausgleich wg",
+    "equal shares between joint debtors",
+    "426 abs 1 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__426.html"
+  },
+  "flatmate_cannot_pay_share_others_cover_shortfall": {
+   "area": "housing",
+   "law": "§ 426 Abs. 1 Satz 2 BGB",
+   "title": "One flatmate cannot pay their share: the shortfall is split among the others",
+   "summary": "If a joint debtor's share cannot be collected from them, the shortfall must be borne by the other debtors who have to contribute, you included.",
+   "keywords": [
+    "one flatmate cannot pay their share",
+    "flatmate is broke who covers",
+    "mitbewohner zahlt anteil nicht ausfall",
+    "ausfall eines gesamtschuldners",
+    "split the shortfall between flatmates",
+    "426 abs 1 satz 2 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__426.html"
+  },
+  "paying_joint_debtor_takes_over_creditor_claim": {
+   "area": "money",
+   "law": "§ 426 Abs. 2 BGB",
+   "title": "Paid a joint debt for others: the creditor's claim passes to you for what they owe you",
+   "summary": "If you satisfy the creditor and can demand contribution from the other joint debtors, the creditor's claim against them passes to you to that extent. This transfer may not be used to the creditor's disadvantage.",
+   "keywords": [
+    "creditor claim passes to me after paying",
+    "forderungsübergang gesamtschuldner",
+    "subrogation joint debtor germany",
+    "step into the shoes of the creditor",
+    "gesetzlicher forderungsübergang mitschuldner",
+    "426 abs 2 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__426.html"
+  },
+  "payment_by_one_joint_debtor_frees_all": {
+   "area": "money",
+   "law": "§ 422 Abs. 1 BGB",
+   "title": "One of you paid the joint debt: the others no longer owe the creditor that amount",
+   "summary": "Performance by one joint debtor also works for the others, so the creditor cannot collect the same amount again. The same applies to a substitute performance accepted instead, a deposit and a set-off. The debtors may still have to settle among themselves.",
+   "keywords": [
+    "collect it from me a second time",
+    "can creditor collect twice",
+    "erfüllung durch einen gesamtschuldner",
+    "mitschuldner hat schon bezahlt",
+    "co-debtor already paid",
+    "422 abs 1 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__422.html"
+  },
+  "cannot_set_off_flatmates_claim_against_joint_debt": {
+   "area": "money",
+   "law": "§ 422 Abs. 2 BGB",
+   "title": "You cannot offset your flatmate's own claim against a debt you owe together",
+   "summary": "A claim that belongs to one joint debtor cannot be used by the others for set-off against the creditor. Only the person who holds the counterclaim can declare the set-off.",
+   "keywords": [
+    "use flatmate's counterclaim to set off",
+    "offset someone else's claim",
+    "aufrechnung mit forderung des mitschuldners",
+    "fremde forderung aufrechnen",
+    "co debtor's claim set off",
+    "422 abs 2 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__422.html"
+  },
+  "release_of_one_joint_debtor_usually_only_them": {
+   "area": "money",
+   "law": "§ 423 BGB",
+   "title": "One co-debtor is released from the debt: the others are only freed if the whole debt was meant to end",
+   "summary": "A release agreed between the creditor and one joint debtor also works for the others only if the two intended to cancel the entire debt. Otherwise it does not automatically free the rest.",
+   "keywords": [
+    "agreed to waive the debt",
+    "release of one joint debtor",
+    "erlass gegenüber einem gesamtschuldner",
+    "schuldenerlass mitschuldner",
+    "does a waiver help the other debtors",
+    "423 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__423.html"
+  },
+  "default_or_fault_of_one_joint_debtor_stays_personal": {
+   "area": "money",
+   "law": "§ 425 BGB",
+   "title": "A co-debtor's default, fault or suspended limitation generally affects only that person",
+   "summary": "Apart from payment, release and creditor's delay, events concerning one joint debtor generally affect only that debtor, for example default, fault, termination, limitation or a court judgment. The contract or obligation can provide otherwise.",
+   "keywords": [
+    "am i bound by judgment against my flatmate",
+    "reminder sent only to one debtor",
+    "einzelwirkung gesamtschuld",
+    "verzug nur eines gesamtschuldners",
+    "limitation suspended against one co debtor",
+    "425 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__425.html"
+  },
+  "joint_promise_in_contract_means_each_owes_all": {
+   "area": "consumer",
+   "law": "§ 427 BGB",
+   "title": "Signed a contract together for something divisible: in doubt each of you owes all of it",
+   "summary": "If several people jointly commit by contract to a divisible performance, such as a sum of money, they are in doubt jointly and severally liable. The other side can then demand the whole amount from any one of you, unless the contract clearly says otherwise.",
+   "keywords": [
+    "we signed a contract together who has to pay",
+    "friends booked together one refuses to pay",
+    "gemeinschaftlich vertraglich verpflichtet",
+    "zusammen unterschrieben haftung",
+    "jointly signed contract whole amount",
+    "427 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__427.html"
+  },
+  "refund_owed_to_group_indivisible_pay_all_together": {
+   "area": "money",
+   "law": "§ 432 Abs. 1 BGB",
+   "title": "Something that cannot be split is owed to a group: it must be handed to all of them together",
+   "summary": "Where an indivisible performance is owed to several people who are not joint and several creditors, it can only be rendered to all of them jointly. Any one of them may ask for this, or ask that the item be deposited for all.",
+   "keywords": [
+    "owed to me and my friends together",
+    "just for themselves",
+    "unteilbare leistung mehrere gläubiger",
+    "leistung an alle gemeinsam",
+    "indivisible performance several creditors",
+    "432 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__432.html"
+  },
+  "debtor_may_pick_which_joint_creditor_to_pay": {
+   "area": "money",
+   "law": "§ 428 BGB",
+   "title": "Several people can each claim the whole sum: the debtor chooses whom to pay",
+   "summary": "If several creditors are each entitled to demand the whole performance but the debtor only has to perform once (Gesamtgläubiger), the debtor may choose which of them to pay, even if one has already sued.",
+   "keywords": [
+    "debtor chooses which creditor to pay",
+    "joint and several creditors germany",
+    "gesamtgläubiger zahlung an wen",
+    "whole sum can be claimed by either of us",
+    "schuldner kann wählen an welchen gläubiger",
+    "428 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__428.html"
+  },
+  "co_owners_shares_presumed_equal": {
+   "area": "consumer",
+   "law": "§ 742 BGB",
+   "title": "Bought something together: in doubt each co-owner holds an equal share",
+   "summary": "Where a right belongs to several people in fractional shares, for example jointly bought furniture, it is presumed in case of doubt that their shares are equal.",
+   "keywords": [
+    "we bought a couch together who owns how much",
+    "shared furniture ownership flatmates",
+    "bruchteilsgemeinschaft gleiche anteile",
+    "gemeinsam gekauft miteigentum anteile",
+    "co owners equal shares",
+    "742 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__742.html"
+  },
+  "co_owner_may_use_shared_item_without_blocking_others": {
+   "area": "consumer",
+   "law": "§ 743 Abs. 2 BGB",
+   "title": "Jointly owned item: you may use it, but not in a way that stops the other owners using it",
+   "summary": "Every co-owner is allowed to use the shared object as long as this does not impair the other co-owners' use of it.",
+   "keywords": [
+    "we co-own a tv",
+    "keep it in their room",
+    "flatmate hogs the shared appliance we bought",
+    "using jointly owned things",
+    "mitgebrauch gemeinschaftlicher gegenstand",
+    "gebrauchsbefugnis miteigentümer",
+    "co owner right to use shared item",
+    "743 abs 2 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__743.html"
+  },
+  "co_owner_may_take_urgent_preservation_steps_alone": {
+   "area": "consumer",
+   "law": "§ 744 Abs. 2 BGB",
+   "title": "Shared item needs saving: one co-owner may take the necessary steps without the others",
+   "summary": "Co-owners manage the shared object together, but each may take the measures necessary to preserve it without the others' consent, and may ask them to agree to such measures in advance.",
+   "keywords": [
+    "repair shared item without asking other owners",
+    "notwendige erhaltungsmaßnahmen miteigentümer",
+    "notverwaltungsrecht teilhaber",
+    "co owner emergency repair consent",
+    "jointly owned thing breaking",
+    "744 abs 2 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__744.html"
+  },
+  "co_owners_majority_decides_use_by_share_size": {
+   "area": "consumer",
+   "law": "§ 745 Abs. 1, 3 BGB",
+   "title": "Co-owners can decide by majority how to use a shared item, weighted by shares",
+   "summary": "A majority, counted by the size of the shares, can decide on proper management and use of a shared object. A substantial change to the object cannot be decided or demanded this way, and nobody's share of the benefits may be cut without their consent.",
+   "keywords": [
+    "co-owners outvote me",
+    "outvote me on how",
+    "majority vote among co owners",
+    "stimmenmehrheit miteigentümer",
+    "mehrheitsbeschluss teilhaber",
+    "outvoted on jointly owned thing",
+    "745 abs 1 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__745.html"
+  },
+  "co_owner_can_sell_own_share_not_whole_item": {
+   "area": "consumer",
+   "law": "§ 747 BGB",
+   "title": "Co-owner of an item: you can sell your share alone, but the whole item only all together",
+   "summary": "Each co-owner may dispose of their own share. The shared object as a whole can only be disposed of by all co-owners together.",
+   "keywords": [
+    "flatmate sold our shared furniture without asking",
+    "can one co owner sell the whole thing",
+    "verfügung über gemeinschaftlichen gegenstand",
+    "miteigentum verkaufen ohne zustimmung",
+    "sell my share only",
+    "747 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__747.html"
+  },
+  "co_owners_share_running_and_upkeep_costs": {
+   "area": "consumer",
+   "law": "§ 748 BGB",
+   "title": "Costs of a jointly owned item are shared in proportion to each person's share",
+   "summary": "Each co-owner must bear the burdens of the shared object and the costs of maintaining, managing and jointly using it in proportion to their share.",
+   "keywords": [
+    "pay for keeping it in repair",
+    "own a car half and half",
+    "who pays repair of jointly owned thing",
+    "split upkeep costs of shared car with friend",
+    "lasten und kosten teilhaber",
+    "instandhaltungskosten miteigentum",
+    "co ownership costs by share",
+    "748 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__748.html"
+  },
+  "co_owner_can_demand_end_of_co_ownership_anytime": {
+   "area": "consumer",
+   "law": "§ 749 BGB",
+   "title": "Stuck co-owning something: you can generally demand that the co-ownership be ended at any time",
+   "summary": "Each co-owner can demand dissolution of the co-ownership at any time. An agreement can exclude this, but an important reason still allows it, and terms that restrict the right beyond that are void.",
+   "keywords": [
+    "end the co-ownership",
+    "want to end the co-ownership",
+    "end co ownership with ex flatmate",
+    "get out of jointly owned item",
+    "aufhebung der gemeinschaft verlangen",
+    "miteigentum auflösen",
+    "dissolve co ownership germany",
+    "749 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__749.html"
+  },
+  "lender_liable_only_for_intent_or_gross_negligence": {
+   "area": "consumer",
+   "law": "§ 599 BGB",
+   "title": "A friend lent you something for free and it harmed you: they answer only for intent or gross negligence",
+   "summary": "Someone who lends an item free of charge is liable only for intent and gross negligence, not for ordinary carelessness.",
+   "keywords": [
+    "borrowed item from friend injured me",
+    "liability of the lender free loan",
+    "haftung des verleihers",
+    "leihe grobe fahrlässigkeit",
+    "lent me a faulty thing for free",
+    "599 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__599.html"
+  },
+  "borrower_pays_ordinary_upkeep_of_borrowed_thing": {
+   "area": "consumer",
+   "law": "§ 601 BGB",
+   "title": "Borrowed something for free: you pay its ordinary upkeep",
+   "summary": "The borrower bears the usual costs of keeping the borrowed item, for a pet or animal in particular the food. Other expenses are reimbursed only under the rules on acting without a mandate, and the borrower may remove fittings they added.",
+   "keywords": [
+    "who pays upkeep of borrowed item",
+    "borrowed dog food costs",
+    "gewöhnliche kosten der erhaltung leihe",
+    "verwendungsersatz entleiher",
+    "running costs when borrowing from friend",
+    "601 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__601.html"
+  },
+  "no_payment_for_normal_wear_of_borrowed_item": {
+   "area": "consumer",
+   "law": "§ 602 BGB",
+   "title": "Borrowed item shows normal wear from agreed use: you do not have to pay for it",
+   "summary": "The borrower is not responsible for changes or deterioration of the borrowed item that are caused by using it as agreed.",
+   "keywords": [
+    "scratches on borrowed laptop normal use",
+    "wear on borrowed thing from friend",
+    "abnutzung der leihsache",
+    "vertragsmäßiger gebrauch entleiher",
+    "do i owe for wear and tear on borrowed item",
+    "602 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__602.html"
+  },
+  "borrowed_item_may_not_be_passed_on": {
+   "area": "consumer",
+   "law": "§ 603 BGB",
+   "title": "You may not pass a borrowed item on to someone else without the lender's permission",
+   "summary": "A borrower may use the item only as agreed and may not let a third person use it without the lender's permission.",
+   "keywords": [
+    "lend borrowed thing to someone else",
+    "pass on borrowed camera",
+    "leihsache weiterverleihen",
+    "gebrauch an dritte überlassen leihe",
+    "sublend without permission",
+    "603 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__603.html"
+  },
+  "lender_can_demand_item_back_anytime_without_agreed_term": {
+   "area": "consumer",
+   "law": "§ 604 BGB",
+   "title": "Lent something with no end date or clear purpose: you can demand it back at any time",
+   "summary": "Borrowed items must be returned when the agreed time is over, or after the use they were lent for. If neither a period nor a purpose fixes the duration, the lender can ask for the item back at any time.",
+   "keywords": [
+    "friend will not give back what i lent",
+    "get back lent item no date agreed",
+    "rückgabe verliehener sachen",
+    "leihe jederzeit zurückfordern",
+    "when must borrowed things be returned",
+    "604 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__604.html"
+  },
+  "borrowed_item_damage_claims_expire_after_six_months": {
+   "area": "consumer",
+   "law": "§ 606 BGB",
+   "title": "Claims for damage to a lent item expire after only six months",
+   "summary": "The lender's claims for changes or damage to the lent item become time-barred after six months, counted from when the lender gets the item back. The borrower's claims for expenses or for removing fittings also become time-barred after six months, but counted from the end of the loan.",
+   "keywords": [
+    "something i borrowed",
+    "damage to something i borrowed",
+    "claim time-barred borrowed",
+    "damaged borrowed item how long can owner claim",
+    "verjährung leihe sechs monate",
+    "limitation damage to lent thing",
+    "ersatzanspruch des verleihers verjährt",
+    "old claim for broken borrowed thing"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__606.html"
+  },
+  "free_storage_favour_lower_standard_of_care": {
+   "area": "consumer",
+   "law": "§ 690 BGB; § 277 BGB",
+   "title": "Storing a friend's things for free: you only owe the care you take with your own things",
+   "summary": "Whoever keeps something for someone without payment is only liable for the care they usually apply to their own affairs. Gross negligence is never excused.",
+   "keywords": [
+    "storing friend's boxes for free damaged",
+    "unentgeltliche verwahrung haftung",
+    "looking after someone's stuff as a favour",
+    "eigenübliche sorgfalt verwahrer",
+    "keeping a suitcase for a friend liability",
+    "690 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__690.html"
+  },
+  "own_affairs_standard_still_covers_gross_negligence": {
+   "area": "consumer",
+   "law": "§ 277 BGB",
+   "title": "Even where you only owe your usual care, you are still liable for gross negligence",
+   "summary": "Where the law or a contract only requires the care you normally take in your own affairs, this never releases you from liability for gross negligence.",
+   "keywords": [
+    "i am always careless with my own things excuse",
+    "eigenübliche sorgfalt grobe fahrlässigkeit",
+    "diligence in own affairs standard",
+    "sorgfalt in eigenen angelegenheiten",
+    "sloppy with my own stuff too",
+    "277 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__277.html"
+  },
+  "depositor_reimburses_necessary_storage_expenses": {
+   "area": "consumer",
+   "law": "§ 693 BGB",
+   "title": "You spent money to keep someone's stored item safe: they must repay necessary expenses",
+   "summary": "If a custodian spends money for the purpose of safekeeping and may reasonably consider it necessary, the person who handed over the item must reimburse it.",
+   "keywords": [
+    "costs of storing someone's things reimbursement",
+    "verwahrer aufwendungsersatz",
+    "spent money keeping friend's item safe",
+    "hinterleger muss kosten ersetzen",
+    "expenses while minding belongings",
+    "693 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__693.html"
+  },
+  "depositor_liable_for_damage_caused_by_stored_item": {
+   "area": "consumer",
+   "law": "§ 694 BGB",
+   "title": "Something you left with a friend damages their things: you can be liable",
+   "summary": "The person who hands over an item for safekeeping must compensate damage caused by its condition, unless they neither knew nor should have known of the danger, or told the custodian, or the custodian already knew.",
+   "keywords": [
+    "my stored item damaged the keeper's flat",
+    "hinterleger haftung beschaffenheit der sache",
+    "leaking thing left with friend",
+    "dangerous item given for storage",
+    "schaden durch verwahrte sache",
+    "694 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__694.html"
+  },
+  "can_reclaim_stored_item_anytime_despite_fixed_period": {
+   "area": "consumer",
+   "law": "§ 695 BGB",
+   "title": "Gave something to a friend to keep: you can ask for it back at any time",
+   "summary": "Someone who has left an item for safekeeping can demand it back at any time, even if a fixed storage period was agreed. The limitation period for this claim starts only with the demand.",
+   "keywords": [
+    "storing my furniture",
+    "can i collect it earlier",
+    "get my stored things back early",
+    "friend keeping my furniture refuses return",
+    "hinterleger jederzeit zurückfordern",
+    "herausgabe verwahrter sachen",
+    "left belongings for safekeeping want them back",
+    "695 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__695.html"
+  },
+  "keeper_of_stored_things_can_ask_you_to_collect": {
+   "area": "consumer",
+   "law": "§ 696 BGB",
+   "title": "Storing things with no end date: the keeper can ask you to take them back at any time",
+   "summary": "If no storage period was agreed, the custodian can demand at any time that the item be taken back. With a fixed period, early return can only be demanded for an important reason.",
+   "keywords": [
+    "demand they collect them",
+    "boxes are still with me",
+    "friend wants me to pick up my stored boxes",
+    "verwahrer rücknahme verlangen",
+    "can i return stored items to owner early",
+    "rücknahmeanspruch verwahrung",
+    "how long must i keep someone's stuff",
+    "696 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__696.html"
+  },
+  "helper_against_owners_will_liable_even_without_fault": {
+   "area": "consumer",
+   "law": "§ 678 BGB",
+   "title": "Acting for someone against their wishes: you can owe damages even for careful work",
+   "summary": "If you take over another person's affair although this goes against their real or presumable will, and you should have recognised that, you must compensate resulting damage even if you were not otherwise at fault.",
+   "keywords": [
+    "knew they did not want me to",
+    "did not want me to",
+    "did something for flatmate they did not want",
+    "unasked help caused damage",
+    "übernahmeverschulden geschäftsführung ohne auftrag",
+    "gegen den willen des geschäftsherrn",
+    "meddling in someone's affairs liability",
+    "678 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__678.html"
+  },
+  "emergency_helper_liable_only_for_gross_negligence": {
+   "area": "health",
+   "law": "§ 680 BGB",
+   "title": "Helped in an emergency and caused damage: you answer only for intent or gross negligence",
+   "summary": "Whoever acts for another person to avert an urgent danger threatening them is liable only for intent and gross negligence, not for ordinary mistakes.",
+   "keywords": [
+    "damaged something while helping in an emergency",
+    "first aid mistake liability",
+    "geschäftsführung zur gefahrenabwehr",
+    "nothelfer haftung grobe fahrlässigkeit",
+    "good samaritan germany",
+    "680 bgb",
+    "broke a stranger's glasses"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__680.html"
+  },
+  "unasked_helper_can_claim_necessary_expenses": {
+   "area": "money",
+   "law": "§ 683 BGB",
+   "title": "Paid something for someone without being asked: you can reclaim it if it matched their interest and wishes",
+   "summary": "A person who takes care of another's affair without a mandate can demand reimbursement of expenses if taking it on matched the other's interest and real or presumable will. Their opposing will does not remove the claim where, without the help, a duty of theirs in the public interest or a statutory maintenance duty would not have been met in time (§ 679 BGB).",
+   "keywords": [
+    "paid for absent flatmate without being asked",
+    "locksmith cost for neighbour reimbursement",
+    "aufwendungsersatz geschäftsführung ohne auftrag",
+    "ohne auftrag ausgelegt geld zurück",
+    "reimbursement for unrequested help",
+    "683 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__683.html"
+  },
+  "release_from_debt_taken_on_for_someone_else": {
+   "area": "money",
+   "law": "§ 257 BGB",
+   "title": "Took on a debt that someone else must reimburse: you can ask them to free you from it",
+   "summary": "Someone entitled to reimbursement of expenses who has incurred a debt for that purpose can demand to be released from the debt. If it is not yet due, the other side may give security instead.",
+   "keywords": [
+    "free me from debt i took on for someone",
+    "befreiungsanspruch verbindlichkeit",
+    "freistellung statt erstattung",
+    "invoice in my name for someone else's cost",
+    "release instead of paying first",
+    "257 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__257.html"
+  },
+  "payer_for_lost_item_can_demand_your_third_party_claims": {
+   "area": "consumer",
+   "law": "§ 255 BGB",
+   "title": "Paid for a lost item: the payer can require your claims against others to be assigned to them",
+   "summary": "Someone who must pay damages for the loss of a thing or right only has to pay in exchange for the assignment of the claims the injured person has against third parties because of ownership of that thing or right. This avoids being paid twice.",
+   "keywords": [
+    "i lost friend's item paid then it turned up with thief",
+    "abtretung der ersatzansprüche",
+    "assign claims against the finder or thief",
+    "schadensersatz zug um zug abtretung",
+    "paid replacement for lost thing what about claims",
+    "255 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__255.html"
+  },
+  "farm_or_work_animal_keeper_can_avoid_liability": {
+   "area": "consumer",
+   "law": "§ 833 Satz 2 BGB",
+   "title": "Damage by a farm or working animal: the keeper can escape liability by proving proper care",
+   "summary": "The no-fault liability for animals does not apply to a domestic animal that serves the keeper's job, business or livelihood if the keeper supervised it with the necessary care, or the damage would have happened even with that care. Animals kept for leisure are not covered by this exception.",
+   "keywords": [
+    "working dog on a farm",
+    "working animal liability exception",
+    "nutztier haftung entlastung",
+    "berufstier tierhalterhaftung",
+    "farmer's working dog",
+    "833 satz 2 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__833.html"
+  },
+  "building_maintainer_liable_for_falling_parts": {
+   "area": "housing",
+   "law": "§ 838 BGB",
+   "title": "Falling building parts: whoever has taken on the upkeep can be liable like the possessor",
+   "summary": "A person who has agreed to maintain a building for its possessor, or must maintain it because of their right of use, is responsible for damage from collapsing or detaching parts in the same way as the possessor.",
+   "keywords": [
+    "property manager liable roof tile fell",
+    "gebäudeunterhaltungspflichtiger haftung",
+    "facade piece hit my bike who maintains",
+    "dachziegel hausverwaltung schaden",
+    "maintenance company falling parts",
+    "838 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__838.html"
+  },
+  "supervisor_internal_share_when_other_also_at_fault": {
+   "area": "consumer",
+   "law": "§ 840 Abs. 2, 3 BGB",
+   "title": "Liable only through a supervision or keeper rule next to the real wrongdoer: internally the wrongdoer pays",
+   "summary": "Someone liable under the rules on supervisors, helpers, animals or buildings (§§ 831 to 838), alongside another person who is responsible for the same damage, can generally leave the whole burden to that other person between the two. Under § 829 the supervisor bears it alone instead. The injured person's claims are not affected.",
+   "keywords": [
+    "provoked by someone else who bears the cost",
+    "innenausgleich mehrere schädiger",
+    "recourse against the third party who caused it",
+    "gesamtschuld aufsichtspflichtiger und dritter",
+    "who ultimately bears the damage",
+    "840 abs 3 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__840.html"
+  },
+  "taker_of_item_liable_even_for_accidental_loss": {
+   "area": "consumer",
+   "law": "§ 848 BGB",
+   "title": "Took someone's item unlawfully: you are liable even if it is then destroyed by chance",
+   "summary": "Whoever must return an item taken from another by a tort is also liable for accidental destruction, impossibility of return or deterioration, unless this would have happened without the taking.",
+   "keywords": [
+    "took a bike without permission then it got stolen",
+    "zufallshaftung deliktische entziehung",
+    "unauthorised borrowing accidental damage",
+    "sache unbefugt genommen und zerstört",
+    "accident with item taken without asking",
+    "848 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__848.html"
+  },
+  "paying_possessor_discharges_damage_claim": {
+   "area": "consumer",
+   "law": "§ 851 BGB",
+   "title": "Paid damages to the person who had the item: you are released even if someone else owned it",
+   "summary": "If you compensate the person who possessed a movable item when it was taken or damaged, you are released even if a third person owned it, unless you knew of their right or were grossly negligent in not knowing.",
+   "keywords": [
+    "damaged borrowed item paid borrower not owner",
+    "paid the wrong person for damage",
+    "leistung an den besitzer befreit",
+    "ersatz an nichtberechtigten",
+    "owner shows up after i paid compensation",
+    "851 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__851.html"
+  },
+  "may_refuse_claim_obtained_by_tort_even_if_time_barred": {
+   "area": "consumer",
+   "law": "§ 853 BGB",
+   "title": "Someone got a claim against you by a wrongful act: you can still refuse to pay later",
+   "summary": "If someone obtains a claim against you through a tort, for example by deceiving you, you may refuse performance even after your right to have that claim cancelled has become time-barred.",
+   "keywords": [
+    "tricked into owing money long ago",
+    "arglisteinrede",
+    "claim obtained by fraud can i refuse",
+    "forderung durch unerlaubte handlung erlangt",
+    "leistung verweigern trotz verjährung",
+    "853 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__853.html"
+  },
+  "right_to_inspect_item_to_check_claim": {
+   "area": "consumer",
+   "law": "§ 809 BGB",
+   "title": "You can demand to inspect an item someone else holds if you need it to check a claim about it",
+   "summary": "If you have a claim against the holder concerning a thing, or want to find out whether you have one, you can require them to show it or let you inspect it, provided the inspection is of real interest to you.",
+   "keywords": [
+    "see the damaged item before paying for it",
+    "besichtigung der sache verlangen",
+    "vorlegung und besichtigung",
+    "inspect the thing they claim i broke",
+    "right to view an item held by someone",
+    "809 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__809.html"
+  },
+  "overhanging_branches_cut_after_deadline": {
+   "area": "housing",
+   "law": "§ 910 BGB",
+   "title": "Neighbour's branches hang over: you may cut them after a deadline, if they actually bother you",
+   "summary": "A property owner may cut off and keep intruding roots from a neighbouring tree. Overhanging branches may be cut only after the neighbour did not remove them within a reasonable deadline. There is no such right if they do not impair use of the land. Public tree protection rules can apply separately.",
+   "keywords": [
+    "neighbour tree branches over my garden",
+    "überhang äste abschneiden",
+    "wurzeln vom nachbarn",
+    "selbsthilferecht überhängende zweige",
+    "cut roots growing from next door",
+    "910 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__910.html"
+  },
+  "fallen_fruit_belongs_to_the_land_it_falls_on": {
+   "area": "housing",
+   "law": "§ 911 BGB",
+   "title": "Fruit that falls from the neighbour's tree counts as fruit of the land it lands on",
+   "summary": "Fruit that falls from a tree or shrub onto a neighbouring property is treated as fruit of that property. This does not apply if that property serves public use.",
+   "keywords": [
+    "apples fall from neighbour tree into my garden",
+    "überfall obst vom nachbarbaum",
+    "fallobst wem gehört",
+    "can i keep fallen fruit",
+    "neighbour's plums on my lawn",
+    "911 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__911.html"
+  },
+  "disturbed_possession_demand_stop_even_as_tenant": {
+   "area": "housing",
+   "law": "§ 862 BGB",
+   "title": "Unlawful disturbance of your room or flat: as possessor you can demand it stops, even as a tenant",
+   "summary": "If your possession is disturbed by unlawful self-help, you can require the disturber to remove the disturbance and, if repetition is feared, sue them to stop. You need not be the owner. An exception applies if you yourself recently took the possession from them unlawfully.",
+   "keywords": [
+    "flatmate keeps entering my room and putting things there",
+    "besitzstörung anspruch mieter",
+    "unterlassung verbotene eigenmacht",
+    "someone disturbs my possession",
+    "not the owner but disturbed in my flat",
+    "862 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__862.html"
+  },
+  "employer_not_liable_for_work_accident_injury_unless_intent": {
+   "area": "work",
+   "law": "§ 104 Abs. 1 SGB VII",
+   "title": "Work accident: your employer usually owes no extra personal injury damages unless intentional",
+   "summary": "Employers are liable to their insured workers for personal injury from a work accident only if they caused it intentionally or it happened on certain insured commuting routes. Benefits come from statutory accident insurance.",
+   "keywords": [
+    "sue employer for work accident pain money",
+    "arbeitgeberhaftung arbeitsunfall schmerzensgeld",
+    "unternehmerhaftung ausgeschlossen",
+    "injured at my student job claim against boss",
+    "haftungsprivileg arbeitgeber",
+    "104 sgb vii"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_7/__104.html"
+  },
+  "train_or_tram_operator_liable_without_fault": {
+   "area": "consumer",
+   "law": "§§ 1, 4 HaftPflG",
+   "title": "Hurt or property damaged by a train or tram: the operator is liable even if nobody was careless",
+   "summary": "The company running a railway or suspension railway must pay for injury to life or health and for property damage arising from its operation. Liability is excluded in cases of force majeure. For property, it also does not cover transported goods (except what a passenger wears or carries) or items accepted for storage. Your own share of fault can reduce the claim.",
+   "keywords": [
+    "injured in tram emergency braking",
+    "hurt on a train who pays",
+    "gefährdungshaftung bahn",
+    "straßenbahn unfall schadensersatz",
+    "tram braked hard",
+    "1 haftpflg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/haftpflg/__1.html"
+  },
+  "train_damage_to_luggage_only_if_carried_with_you": {
+   "area": "consumer",
+   "law": "§ 1 Abs. 3 Nr. 2 HaftPflG",
+   "title": "Train or tram damages goods: strict liability covers carried items only if you had them with you",
+   "summary": "The no-fault liability of rail operators does not cover damage to transported goods, except things a passenger is wearing or carrying with them. Items accepted for storage are excluded too. Other legal bases can still apply.",
+   "keywords": [
+    "backpack i was carrying",
+    "crushed in a train accident",
+    "my laptop bag damaged on the train",
+    "luggage damaged in tram accident",
+    "beförderte sache haftpflichtgesetz",
+    "handgepäck schaden bahn gefährdungshaftung",
+    "carried items rail accident",
+    "1 abs 3 haftpflg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/haftpflg/__1.html"
+  },
+  "car_accident_injury_damages_and_pain_money": {
+   "area": "health",
+   "law": "§§ 7, 8, 9, 11 StVG",
+   "title": "Injured in a road accident: no-fault liability of the vehicle keeper can cover treatment, lost earnings and pain money",
+   "summary": "The keeper of a motor vehicle is generally liable for injuries caused by its operation, even without fault. Compensation includes treatment costs, loss from reduced or lost ability to earn and increased needs, plus a fair sum for non-financial harm. There are exceptions, for example force majeure and some vehicles that cannot go faster than 20 km/h, and your own share of fault can reduce the claim.",
+   "keywords": [
+    "hit by a car schmerzensgeld without fault of driver",
+    "straßenverkehrsgesetz körperverletzung ersatz",
+    "treatment costs and lost wages after traffic accident",
+    "pain money keeper liability",
+    "verkehrsunfall verdienstausfall halter",
+    "11 stvg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stvg/__11.html"
+  },
+  "hotel_liable_for_guest_belongings": {
+   "area": "consumer",
+   "law": "§§ 701, 703 BGB",
+   "title": "Your things are stolen or damaged at a hotel: the host is liable even without fault, with exceptions",
+   "summary": "A commercial accommodation provider must compensate loss, destruction or damage of items guests bring in. No liability applies if the damage is caused by you, your companions or visitors, the nature of the item or force majeure; vehicles, things left in them and live animals are not covered. Tell the host without delay: otherwise the claim lapses, unless the host had taken the item into safekeeping or the host or staff were at fault.",
+   "keywords": [
+    "things stolen from hotel room",
+    "hostel theft who pays",
+    "gastwirtshaftung eingebrachte sachen",
+    "hotel haftet für gepäck",
+    "belongings damaged at accommodation",
+    "701 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__701.html"
+  },
+  "hotel_liability_cap_without_fault": {
+   "area": "consumer",
+   "law": "§ 702 Abs. 1, 2 BGB",
+   "title": "Hotel liability without fault is capped: 100 nightly rates, between 600 and 3,500 euros",
+   "summary": "The host's liability is limited to 100 times the price of one night, at least 600 and at most 3,500 euros; for money, securities and valuables the upper limit is 800 euros instead of 3,500. It is unlimited if the host or staff are at fault, or if the host accepted the items for safekeeping or wrongly refused to do so.",
+   "keywords": [
+    "hotel maximum compensation stolen luggage",
+    "haftungshöchstbetrag gastwirt",
+    "how much does a hotel pay for stolen cash",
+    "beherbergung wertsachen 800 euro",
+    "hundredfold room rate cap",
+    "702 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__702.html"
+  },
+  "vwvfg_qualified_signature_can_replace_written_form": {
+   "area": "consumer",
+   "law": "§ 3a Abs. 2 VwVfG",
+   "title": "Federal authority wants written form: an e-mail with a qualified electronic signature can replace it",
+   "summary": "Where federal law requires written form in an administrative procedure, electronic form can generally replace it unless a law says otherwise. The document then needs a qualified electronic signature. Other routes exist, such as an authority's online form with electronic ID. State authorities follow state law.",
+   "keywords": [
+    "written form federal authority email signature",
+    "qualified electronic signature authority",
+    "schriftform elektronisch ersetzen bundesbehörde",
+    "qualifizierte elektronische signatur antrag",
+    "3a abs 2 vwvfg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/vwvfg/__3a.html"
+  },
+  "vwvfg_authority_must_say_if_it_cannot_open_your_file": {
+   "area": "consumer",
+   "law": "§ 3a Abs. 4 VwVfG",
+   "title": "The authority can't open your electronic document: it must tell you promptly and name the technical requirements",
+   "summary": "If a federal authority cannot process an electronic document you sent, it must tell you without delay and state the technical requirements that apply. The other way round, if you say you cannot process the authority's electronic document, it must send it again in a suitable format or on paper.",
+   "keywords": [
+    "authority cannot open my attachment",
+    "unreadable file sent to authority",
+    "bundesbehörde kann datei nicht öffnen",
+    "elektronisches dokument nicht lesbar",
+    "3a abs 4 vwvfg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/vwvfg/__3a.html"
+  },
+  "vwvfg_proxy_must_show_written_power_on_request": {
+   "area": "consumer",
+   "law": "§ 14 Abs. 1 VwVfG",
+   "title": "Someone acts for you at a federal authority: they must show written proof of authority if asked",
+   "summary": "You can let an authorised person act for you in a federal administrative procedure. The power of attorney covers all procedural steps unless limited, and the representative must prove it in writing if the authority asks. A revocation only counts for the authority once it receives it.",
+   "keywords": [
+    "power of attorney federal authority",
+    "friend deal with authority for me",
+    "vollmacht bundesbehörde schriftlich nachweisen",
+    "vollmacht widerrufen bundesbehörde",
+    "14 abs 1 vwvfg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/vwvfg/__14.html"
+  },
+  "vwvfg_official_with_personal_stake_must_not_decide": {
+   "area": "consumer",
+   "law": "§ 20 Abs. 1 und 3 VwVfG",
+   "title": "The official handling your case is involved or related to a party: they are not allowed to act",
+   "summary": "A person may not act for a federal authority in a procedure if they are a party, a relative of a party, represent a party, are paid by a party or gave an outside opinion on the matter. Anyone who could directly gain or lose from the decision counts like a party. In urgent cases unavoidable measures are still allowed.",
+   "keywords": [
+    "official is related to the other party",
+    "conflict of interest civil servant",
+    "ausgeschlossene person verwaltungsverfahren",
+    "sachbearbeiter verwandt mit beteiligtem",
+    "20 abs 1 vwvfg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/vwvfg/__20.html"
+  },
+  "vwvfg_concern_of_bias_official_must_report_and_step_back": {
+   "area": "consumer",
+   "law": "§ 21 Abs. 1 VwVfG",
+   "title": "You doubt the official's impartiality: once you raise it, they must inform the head of the authority",
+   "summary": "If there is a reason to doubt that a federal official is impartial, or a party claims there is one, the official must tell the head of the authority or a delegate and stay out of the case if so instructed. If the concern is about the head, the supervisory authority decides unless the head steps back.",
+   "keywords": [
+    "biased official complaint",
+    "befangenheit sachbearbeiter melden",
+    "besorgnis der befangenheit bundesbehörde",
+    "doubt impartiality of caseworker",
+    "21 abs 1 vwvfg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/vwvfg/__21.html"
+  },
+  "vwvfg_official_language_german_translation_can_be_demanded": {
+   "area": "consumer",
+   "law": "§ 23 Abs. 1 und 2 VwVfG",
+   "title": "Federal authorities work in German: for foreign-language documents they can demand a translation",
+   "summary": "The official language is German. If you file a foreign-language application or document, the authority should promptly ask for a translation and may in justified cases require a certified or sworn one. If you don't supply it quickly, the authority can get it at your cost.",
+   "keywords": [
+    "german official language documents translation",
+    "amtssprache deutsch übersetzung bundesbehörde",
+    "submit english documents to federal authority",
+    "beglaubigte übersetzung verlangt",
+    "23 abs 2 vwvfg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/vwvfg/__23.html"
+  },
+  "vwvfg_foreign_language_filing_keeps_deadline_if_translated": {
+   "area": "consumer",
+   "law": "§ 23 Abs. 4 VwVfG",
+   "title": "Filed in another language before a deadline: it can still count if you deliver the translation in time",
+   "summary": "A foreign-language application or declaration meant to meet your deadline counts as filed when received, provided you submit a translation within the reasonable period the authority sets. Otherwise the date the translation arrives counts, unless international agreements provide otherwise. The authority must point out this consequence.",
+   "keywords": [
+    "application in english before deadline",
+    "fremdsprachiger antrag fristwahrung",
+    "frist übersetzung nachreichen bundesbehörde",
+    "foreign language filing meets deadline",
+    "23 abs 4 vwvfg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/vwvfg/__23.html"
+  },
+  "vwvfg_authority_investigates_facts_including_in_your_favour": {
+   "area": "consumer",
+   "law": "§ 24 Abs. 1 und 2, § 26 Abs. 2 VwVfG",
+   "title": "The authority must investigate the facts itself, including those that speak in your favour",
+   "summary": "A federal authority establishes the facts on its own initiative and is not bound by the parties' submissions or requests for evidence. It must consider all circumstances that matter for the case, including those favourable to the parties. You are still expected to help by naming facts and evidence.",
+   "keywords": [
+    "untersuchungsgrundsatz amtsermittlung",
+    "authority ignores facts in my favour",
+    "bundesbehörde muss sachverhalt ermitteln",
+    "entlastende umstände berücksichtigen",
+    "24 vwvfg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/vwvfg/__24.html"
+  },
+  "vwvfg_authority_may_not_refuse_to_accept_application": {
+   "area": "consumer",
+   "law": "§ 24 Abs. 3 VwVfG",
+   "title": "A federal office may not turn away your paperwork just because it thinks it will fail",
+   "summary": "An authority may not refuse to accept declarations or filings within its area of responsibility just because it considers them inadmissible or unfounded. Accepting them does not mean they will be granted.",
+   "keywords": [
+    "office refuses to accept my form",
+    "bundesbehörde verweigert annahme",
+    "antrag nicht entgegengenommen",
+    "refused to take my form at the counter",
+    "24 abs 3 vwvfg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/vwvfg/__24.html"
+  },
+  "vwvfg_authority_should_help_correct_obvious_application_mistakes": {
+   "area": "consumer",
+   "law": "§ 25 Abs. 1 VwVfG",
+   "title": "You made an obvious mistake or forgot something: the authority should prompt you to fix it",
+   "summary": "A federal authority should suggest that you file or correct declarations or applications if they were obviously left out or done wrongly only by mistake or ignorance. Where necessary it must also tell you about your rights and duties in the procedure.",
+   "keywords": [
+    "mistake in application authority should help",
+    "behördliche beratungspflicht",
+    "fehler im antrag korrigieren bundesbehörde hinweis",
+    "authority duty to advise applicant",
+    "25 abs 1 vwvfg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/vwvfg/__25.html"
+  },
+  "vwvfg_ask_before_applying_which_documents_are_needed": {
+   "area": "consumer",
+   "law": "§ 25 Abs. 2 VwVfG",
+   "title": "Before you apply: the authority should discuss which documents you need and how to speed things up",
+   "summary": "Where necessary, a federal authority should discuss with you before an application which proofs and documents are required and how the procedure can be sped up. After you apply, it should promptly tell you the expected duration and whether your documents are complete if this helps speed things up.",
+   "keywords": [
+    "how long will my application take authority",
+    "which documents needed before applying authority",
+    "unterlagen vollständig auskunft bundesbehörde",
+    "bearbeitungsdauer auskunft antrag",
+    "25 abs 2 vwvfg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/vwvfg/__25.html"
+  },
+  "vwvfg_duty_to_cooperate_state_facts_and_evidence": {
+   "area": "consumer",
+   "law": "§ 26 Abs. 2 VwVfG",
+   "title": "You should help establish the facts, but must appear or testify only if a law requires it",
+   "summary": "Parties to a federal administrative procedure should help establish the facts, in particular by naming the facts and evidence they know. A further duty to help, especially to appear in person or give a statement, exists only where a law specifically provides it.",
+   "keywords": [
+    "do i have to appear in person at authority",
+    "mitwirkungspflicht verwaltungsverfahren",
+    "persönlich erscheinen bundesbehörde pflicht",
+    "duty to cooperate administrative procedure",
+    "26 abs 2 vwvfg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/vwvfg/__26.html"
+  },
+  "vwvfg_hearing_can_be_skipped_for_urgency_or_own_facts": {
+   "area": "consumer",
+   "law": "§ 28 Abs. 2 VwVfG",
+   "title": "No hearing before the decision? It can be skipped, e.g. in urgent cases or if it follows your own facts",
+   "summary": "A federal authority may skip the hearing if it isn't warranted in the circumstances, for example where immediate action is needed, a decisive deadline would be at risk, it won't depart from your own statements to your disadvantage, for mass or automated decisions, or in enforcement.",
+   "keywords": [
+    "decision without hearing me federal",
+    "anhörung entbehrlich ausnahmen",
+    "hearing skipped urgent decision",
+    "ohne anhörung bescheid bundesbehörde",
+    "28 abs 2 vwvfg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/vwvfg/__28.html"
+  },
+  "vwvfg_authority_deadline_starts_day_after_notice": {
+   "area": "consumer",
+   "law": "§ 31 Abs. 2 VwVfG",
+   "title": "A deadline set by a federal authority starts the day after you are told about it",
+   "summary": "A period set by a federal authority begins on the day after it is made known to you, unless you are told otherwise. Otherwise deadlines are counted under §§ 187 to 193 BGB, subject to special rules in § 31 VwVfG.",
+   "keywords": [
+    "deadline set by federal authority starts when",
+    "behördlich gesetzte frist beginn",
+    "fristbeginn bundesbehörde schreiben",
+    "counting a deadline in an authority letter",
+    "31 abs 2 vwvfg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/vwvfg/__31.html"
+  },
+  "vwvfg_deadline_on_weekend_runs_to_next_working_day": {
+   "area": "consumer",
+   "law": "§ 31 Abs. 3 und 6 VwVfG",
+   "title": "A federal authority deadline ending on a Saturday, Sunday or holiday runs to the next working day",
+   "summary": "If a period ends on a Sunday, public holiday or Saturday, it runs to the end of the next working day. This does not apply if you were told a specific end date with a reference to this exception. For deadlines set in hours, weekends and holidays are counted.",
+   "keywords": [
+    "federal authority deadline falls on sunday",
+    "frist endet samstag bundesbehörde",
+    "fristende feiertag nächster werktag vwvfg",
+    "deadline ends on public holiday federal office",
+    "31 abs 3 vwvfg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/vwvfg/__31.html"
+  },
+  "vwvfg_authority_deadline_can_be_extended_retroactively": {
+   "area": "consumer",
+   "law": "§ 31 Abs. 7 VwVfG",
+   "title": "You can ask a federal authority to extend its deadline, even one that has already passed",
+   "summary": "Deadlines set by an authority can be extended. An expired one may be extended with retroactive effect, especially if it would be unfair to let the consequences stand. The authority may attach conditions. This concerns deadlines the authority set, not statutory ones.",
+   "keywords": [
+    "ask for deadline extension federal authority",
+    "fristverlängerung bundesbehörde beantragen",
+    "abgelaufene behördenfrist rückwirkend verlängern",
+    "missed authority-set deadline extension",
+    "31 abs 7 vwvfg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/vwvfg/__31.html"
+  },
+  "vwvfg_reinstatement_after_missed_statutory_deadline": {
+   "area": "consumer",
+   "law": "§ 32 Abs. 1 und 2 VwVfG",
+   "title": "Illness or similar made you miss a statutory time limit at a federal authority: ask to be reinstated",
+   "summary": "If you were prevented, through no blame of your own, from meeting a statutory time limit in a federal administrative procedure, you can apply for reinstatement. The application is due within two weeks after the obstacle ends, with credible reasons, and the missed step has to be caught up in that time. A representative's blame counts as yours.",
+   "keywords": [
+    "federal authority reinstatement statutory time limit",
+    "hospital missed time limit federal office",
+    "gesetzliche frist bundesbehörde versäumt krankenhaus",
+    "reinstatement federal administrative procedure",
+    "32 abs 2 vwvfg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/vwvfg/__32.html"
+  },
+  "vwvfg_reinstatement_barred_after_one_year": {
+   "area": "consumer",
+   "law": "§ 32 Abs. 3 und 5 VwVfG",
+   "title": "Reinstatement at a federal authority is normally impossible more than one year after the missed deadline",
+   "summary": "One year after the end of the missed deadline you can no longer apply for reinstatement or catch up the missed step, unless force majeure made it impossible before that year ran out. Some laws exclude reinstatement altogether.",
+   "keywords": [
+    "reinstatement one year limit authority",
+    "wiedereinsetzung ausschlussfrist ein jahr bundesbehörde",
+    "höhere gewalt wiedereinsetzung",
+    "too late to ask for reinstatement federal office",
+    "32 abs 3 vwvfg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/vwvfg/__32.html"
+  },
+  "vwvfg_authority_certifies_copies_of_its_own_documents": {
+   "area": "consumer",
+   "law": "§ 33 Abs. 1 VwVfG",
+   "title": "Need a certified copy of an authority's document: the authority that issued it may certify it",
+   "summary": "Every federal authority may certify copies of documents it issued itself. Federal authorities designated by regulation, and authorities competent under state law, may also certify copies if the original was issued by an authority or the copy is needed for submission to an authority. This wider power does not apply where a law reserves certified copies from official registers and archives to other authorities.",
+   "keywords": [
+    "certified copy from issuing authority",
+    "amtliche beglaubigung abschrift bundesbehörde",
+    "beglaubigte kopie zeugnis bundesbehörde",
+    "who can certify my document copy",
+    "33 abs 1 vwvfg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/vwvfg/__33.html"
+  },
+  "vwvfg_no_conditions_on_decisions_you_are_entitled_to": {
+   "area": "consumer",
+   "law": "§ 36 Abs. 1 VwVfG",
+   "title": "If you have a legal right to a decision, the authority may add conditions only in limited cases",
+   "summary": "A decision you are legally entitled to may only carry an ancillary provision (such as a condition or obligation) if a law permits it or if it is meant to make sure the legal requirements of the decision are met.",
+   "keywords": [
+    "conditions attached to approval i am entitled to",
+    "nebenbestimmung gebundener verwaltungsakt",
+    "auflage trotz anspruch auf bewilligung",
+    "authority added condition to permit",
+    "36 abs 1 vwvfg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/vwvfg/__36.html"
+  },
+  "vwvfg_discretionary_approval_can_be_limited_or_conditional": {
+   "area": "consumer",
+   "law": "§ 36 Abs. 2 und 3 VwVfG",
+   "title": "Discretionary approvals can come with a time limit, condition, obligation or right to revoke",
+   "summary": "For discretionary decisions, a federal authority may add a time limit, a condition, a reservation of revocation, an obligation (Auflage) or a reservation to add obligations later. These must not run against the purpose of the decision.",
+   "keywords": [
+    "approval with time limit and obligation",
+    "befristung bedingung auflage bescheid",
+    "widerrufsvorbehalt bewilligung",
+    "discretionary permit expiry date condition",
+    "36 abs 2 vwvfg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/vwvfg/__36.html"
+  },
+  "vwvfg_oral_decision_written_confirmation_on_request": {
+   "area": "consumer",
+   "law": "§ 37 Abs. 2 VwVfG",
+   "title": "A federal authority's spoken decision: with a legitimate interest and a prompt request you get it confirmed in writing",
+   "summary": "A federal administrative decision may be given in any form, including by word of mouth. A spoken one must be confirmed in writing or electronically if you have a legitimate interest and request this without delay.",
+   "keywords": [
+    "spoken federal ruling confirmation",
+    "mündlicher verwaltungsakt bundesbehörde",
+    "federal official ruling by word of mouth",
+    "federal oral ruling on paper",
+    "37 abs 2 vwvfg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/vwvfg/__37.html"
+  },
+  "vwvfg_decision_must_include_appeal_instruction": {
+   "area": "consumer",
+   "law": "§ 37 Abs. 6 VwVfG",
+   "title": "A written federal decision you can challenge must tell you which remedy, where, and by when",
+   "summary": "A written or electronic federal administrative decision that can be contested must include an instruction on legal remedies naming the remedy, the authority or court to file with, its seat and the deadline. If it is missing or wrong, longer periods can apply under § 58 VwGO.",
+   "keywords": [
+    "decision has no appeal information",
+    "rechtsbehelfsbelehrung pflicht bescheid",
+    "rechtsmittelbelehrung fehlt bundesbehörde",
+    "letter does not say how to appeal",
+    "37 abs 6 vwvfg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/vwvfg/__37.html"
+  },
+  "vwvfg_promise_of_decision_binding_only_in_writing": {
+   "area": "consumer",
+   "law": "§ 38 Abs. 1 VwVfG",
+   "title": "An official's promise of a future decision only binds the authority if it is in writing",
+   "summary": "A federal authority's assurance that it will later issue, or not issue, a particular decision is only effective if given in writing by the competent authority. A spoken promise on the phone or at the counter is not enough.",
+   "keywords": [
+    "official promised approval on phone",
+    "zusicherung schriftform bundesbehörde",
+    "mündliche zusage sachbearbeiter verbindlich",
+    "verbal promise from authority binding",
+    "38 abs 1 vwvfg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/vwvfg/__38.html"
+  },
+  "vwvfg_promise_lapses_if_facts_or_law_change": {
+   "area": "consumer",
+   "law": "§ 38 Abs. 3 VwVfG",
+   "title": "A written assurance stops binding the authority if the facts or law change in a decisive way",
+   "summary": "If the facts or the law change after a written assurance so that the authority would not have given it, or could not lawfully have given it, had it known, the authority is no longer bound by it.",
+   "keywords": [
+    "written assurance no longer valid after change",
+    "zusicherung bindung entfällt änderung sachlage",
+    "authority withdraws written promise circumstances changed",
+    "rechtslage geändert zusage",
+    "38 abs 3 vwvfg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/vwvfg/__38.html"
+  },
+  "vwvfg_written_decision_needs_reasons": {
+   "area": "consumer",
+   "law": "§ 39 Abs. 1 VwVfG",
+   "title": "A written decision from a federal authority must state its main factual and legal reasons",
+   "summary": "A written or electronic administrative decision must give reasons, stating the essential factual and legal grounds. For discretionary decisions it should also show the considerations the authority relied on. § 39 Abs. 2 lists exceptions.",
+   "keywords": [
+    "rejection letter gives no reasons federal",
+    "begründungspflicht bescheid bundesbehörde",
+    "ermessen begründung bescheid",
+    "federal authority must explain its refusal",
+    "39 abs 1 vwvfg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/vwvfg/__39.html"
+  },
+  "vwvfg_decision_takes_effect_with_announced_content": {
+   "area": "consumer",
+   "law": "§ 43 Abs. 1 und 2 VwVfG",
+   "title": "A federal decision takes effect when you are notified and stays effective until annulled or expired",
+   "summary": "An administrative decision becomes effective for you when it is announced to you, with the content announced. It stays effective as long as it is not withdrawn, revoked, otherwise annulled, or settled by lapse of time or in another way. A void decision has no effect.",
+   "keywords": [
+    "wirksamkeit verwaltungsakt bekanntgabe bund",
+    "when does a federal decision take effect",
+    "bescheid bleibt wirksam bis aufgehoben",
+    "decision still valid until cancelled",
+    "43 vwvfg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/vwvfg/__43.html"
+  },
+  "vwvfg_online_retrieval_of_decision_needs_consent": {
+   "area": "consumer",
+   "law": "§ 41 Abs. 2a VwVfG",
+   "title": "Decision provided for download: needs your consent and counts as notified the day after you retrieve it",
+   "summary": "With your consent a federal authority may announce a decision by making it available for online retrieval after you authenticate. It counts as announced the day after retrieval. If not retrieved within ten days after the notification was sent, the announcement has not happened.",
+   "keywords": [
+    "decision in online portal not downloaded",
+    "bescheid zum abruf bereitgestellt portal",
+    "online abruf bekanntgabe zehn tage",
+    "download notification from authority portal",
+    "41 abs 2a vwvfg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/vwvfg/__41.html"
+  },
+  "vwvfg_public_announcement_effective_after_two_weeks": {
+   "area": "consumer",
+   "law": "§ 41 Abs. 3 und 4 VwVfG",
+   "title": "A publicly announced federal decision normally counts as notified two weeks after publication",
+   "summary": "A decision may only be announced publicly where law permits it; a general order may also be when individual notice is impractical. It is deemed announced two weeks after local publication. A general order may name another day, but at the earliest the day after publication.",
+   "keywords": [
+    "public announcement of decision",
+    "allgemeinverfügung bekanntmachung zwei wochen",
+    "ortsübliche bekanntmachung bescheid",
+    "general order published when does it apply",
+    "41 abs 4 vwvfg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/vwvfg/__41.html"
+  },
+  "vwvfg_obvious_typos_in_decision_must_be_corrected": {
+   "area": "consumer",
+   "law": "§ 42 VwVfG",
+   "title": "Typo or calculation error in a federal decision: it can be corrected any time, and must be if you have a legitimate interest",
+   "summary": "A federal authority may correct spelling mistakes, arithmetic errors and similar obvious inaccuracies in a decision at any time. If you have a legitimate interest, it must correct them. It may ask you to hand in the document for this.",
+   "keywords": [
+    "name misspelled by federal authority",
+    "federal decision typo correction",
+    "tippfehler bundesbehörde berichtigung",
+    "wrong spelling in federal ruling",
+    "42 vwvfg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/vwvfg/__42.html"
+  },
+  "vwvfg_requested_permit_deemed_granted_after_three_months": {
+   "area": "consumer",
+   "law": "§ 42a Abs. 1 und 2 VwVfG",
+   "title": "Silence counts as approval only if a law says so; the standard period is then three months",
+   "summary": "A permit you applied for is deemed granted when the decision period expires only if a legal provision orders this and your application is sufficiently specific. The period is three months unless the law says otherwise, starts when documents are complete, and may be extended once with reasons.",
+   "keywords": [
+    "no answer means approved permit",
+    "genehmigungsfiktion drei monate",
+    "antrag gilt als genehmigt",
+    "authority silent is my permit granted",
+    "42a vwvfg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/vwvfg/__42a.html"
+  },
+  "vwvfg_void_decision_seriously_and_obviously_wrong": {
+   "area": "consumer",
+   "law": "§ 44 Abs. 1 VwVfG",
+   "title": "A federal decision is void only if it has a particularly serious and obvious defect",
+   "summary": "A decision is void (nichtig), and therefore has no effect, if it suffers from a particularly serious defect that is obvious on a sensible assessment of all circumstances. An ordinary mistake only makes it unlawful, so you still need to challenge it in time.",
+   "keywords": [
+    "is a wrong decision automatically invalid",
+    "nichtiger verwaltungsakt offensichtlicher fehler",
+    "nichtigkeit bescheid besonders schwerwiegend",
+    "void administrative decision",
+    "44 abs 1 vwvfg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/vwvfg/__44.html"
+  },
+  "vwvfg_listed_cases_always_void": {
+   "area": "consumer",
+   "law": "§ 44 Abs. 2 VwVfG",
+   "title": "Some decisions are always void, e.g. if the issuing authority cannot be identified",
+   "summary": "A decision is void, among other cases, if it is written but does not show which authority issued it, if nobody can actually carry it out, if it requires an act that is a crime or fine offence, or if it violates good morals.",
+   "keywords": [
+    "letter does not show which authority sent it",
+    "nichtig bundesbehörde nicht erkennbar",
+    "unmöglich auszuführender bescheid",
+    "decision orders something impossible",
+    "44 abs 2 vwvfg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/vwvfg/__44.html"
+  },
+  "vwvfg_missing_reasons_or_hearing_can_be_cured_later": {
+   "area": "consumer",
+   "law": "§ 45 Abs. 1 und 2 VwVfG",
+   "title": "Missing reasons or hearing at a federal authority can be made up later, even during a court case",
+   "summary": "If a decision is not void, certain procedural errors are disregarded once remedied: for example when the required hearing or reasons are provided later. This can be done up to the end of the last court instance that examines the facts.",
+   "keywords": [
+    "federal authority gave reasons later",
+    "reasons added after i went to court",
+    "heilung verfahrensfehler bundesbehörde",
+    "anhörung nachholen gerichtsverfahren",
+    "45 abs 2 vwvfg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/vwvfg/__45.html"
+  },
+  "vwvfg_missed_deadline_due_to_missing_hearing_not_your_fault": {
+   "area": "consumer",
+   "law": "§ 45 Abs. 3 VwVfG",
+   "title": "Federal authority left out reasons or a hearing and you then ran out of time: you are not blamed",
+   "summary": "If a federal decision lacked the required reasons or you were not heard, and this is why you did not challenge it in time, the delay counts as not culpable. The period for requesting reinstatement runs from when the omitted step is made up.",
+   "keywords": [
+    "federal decision without reasons challenged too late",
+    "federal authority no hearing so challenged late",
+    "bundesbehörde fehlende begründung zu spät angefochten",
+    "federal late appeal not culpable",
+    "45 abs 3 vwvfg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/vwvfg/__45.html"
+  },
+  "vwvfg_procedural_error_without_effect_no_annulment": {
+   "area": "consumer",
+   "law": "§ 46 VwVfG",
+   "title": "A procedural mistake alone won't get a federal decision annulled if it clearly changed nothing",
+   "summary": "You cannot demand that a decision which is not void be annulled solely because rules on procedure, form or local jurisdiction were broken, if it is obvious that the breach did not affect the outcome.",
+   "keywords": [
+    "federal authority procedural error annulment",
+    "federal form mistake cancel decision",
+    "verfahrensfehler bundesbehörde unbeachtlich",
+    "authority made a form mistake can i cancel",
+    "46 vwvfg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/vwvfg/__46.html"
+  },
+  "vwvfg_unlawful_benefit_protected_if_relied_on": {
+   "area": "consumer",
+   "law": "§ 48 Abs. 2 VwVfG",
+   "title": "Money granted by mistake: withdrawal is barred if your reliance deserves protection",
+   "summary": "An unlawful decision granting money may not be withdrawn where you relied on it and your reliance outweighs the public interest. Reliance usually deserves protection if you have spent the benefit or made arrangements you cannot undo without unreasonable loss.",
+   "keywords": [
+    "spent the money granted by mistake federal",
+    "vertrauensschutz rücknahme geldleistung verbraucht",
+    "rücknahme bewilligung bundesbehörde vertrauen",
+    "mistaken grant already used up",
+    "48 abs 2 vwvfg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/vwvfg/__48.html"
+  },
+  "vwvfg_no_reliance_protection_after_false_information": {
+   "area": "consumer",
+   "law": "§ 48 Abs. 2 Satz 3 VwVfG",
+   "title": "No protection of trust if you got a federal benefit through false information or knew it was unlawful",
+   "summary": "You cannot rely on an unlawful benefit decision if you obtained it by deception, threat or bribery, by information that was materially wrong or incomplete, or if you knew it was unlawful or did not know through gross negligence.",
+   "keywords": [
+    "gave wrong information to get federal grant",
+    "unrichtige angaben rücknahme bewilligung",
+    "grob fahrlässig rechtswidrigkeit nicht erkannt",
+    "incomplete information grant withdrawn",
+    "48 abs 2 satz 3 vwvfg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/vwvfg/__48.html"
+  },
+  "vwvfg_one_year_limit_for_withdrawing_unlawful_decision": {
+   "area": "consumer",
+   "law": "§ 48 Abs. 4 VwVfG",
+   "title": "A federal authority has one year from learning the facts to withdraw an unlawful decision",
+   "summary": "If the authority learns of facts that justify withdrawing an unlawful decision, withdrawal is only allowed within one year of learning them. The limit does not apply if the decision was obtained by fraudulent deception, threat or bribery.",
+   "keywords": [
+    "how long can federal authority withdraw approval",
+    "rücknahmefrist ein jahr ab kenntnis vwvfg",
+    "jahresfrist rücknahme bundesbehörde",
+    "old approval withdrawn years later",
+    "48 abs 4 vwvfg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/vwvfg/__48.html"
+  },
+  "vwvfg_compensation_for_trust_when_other_benefit_withdrawn": {
+   "area": "consumer",
+   "law": "§ 48 Abs. 3 VwVfG",
+   "title": "A non-money approval is withdrawn: you may claim compensation for losses from relying on it",
+   "summary": "If an unlawful favourable decision that does not grant money or a divisible benefit in kind is withdrawn, the authority must on application compensate the financial disadvantage you suffered by relying on it, as far as your reliance deserves protection. It is capped at your interest in the decision staying in place. The claim must be made within one year after the authority points this deadline out.",
+   "keywords": [
+    "losses after permit withdrawn compensation",
+    "vermögensnachteil ausgleich rücknahme genehmigung",
+    "entschädigung vertrauensschaden rücknahme",
+    "approval cancelled i already spent money on it",
+    "48 abs 3 vwvfg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/vwvfg/__48.html"
+  },
+  "vwvfg_lawful_favourable_decision_revocable_only_on_grounds": {
+   "area": "consumer",
+   "law": "§ 49 Abs. 2 und 3 VwVfG",
+   "title": "A lawful favourable federal decision can only be revoked on specific grounds",
+   "summary": "Under § 49 Abs. 2 a lawful favourable decision may be revoked, for the future, only if a law or the decision reserves this, you did not meet an imposed obligation (in time), later facts would justify refusal and the public interest would be endangered, a law change would do so and you have not yet used the benefit, or serious harm to the common good must be prevented. Purpose-bound money grants can also be revoked retroactively, e.g. if misused (§ 49 Abs. 3).",
+   "keywords": [
+    "can authority take back a lawful approval",
+    "widerruf begünstigender verwaltungsakt gründe",
+    "genehmigung widerrufen auflage nicht erfüllt",
+    "lawful permit revoked later",
+    "49 abs 2 vwvfg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/vwvfg/__49.html"
+  },
+  "vwvfg_compensation_after_revocation_for_changed_facts": {
+   "area": "consumer",
+   "law": "§ 49 Abs. 6 VwVfG",
+   "title": "Lawful approval revoked because circumstances or law changed: you can apply for compensation",
+   "summary": "If a lawful favourable decision is revoked because of later facts, changed law or to prevent serious harm to the common good, the authority must on application compensate the loss you suffered by relying on it, as far as your reliance deserves protection. Claim within one year after the authority points this deadline out. Disputes over compensation go to the ordinary courts.",
+   "keywords": [
+    "compensation after revocation of approval",
+    "entschädigung nach widerruf genehmigung",
+    "widerruf wegen rechtsänderung ausgleich",
+    "revoked because the law changed money back",
+    "49 abs 6 vwvfg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/vwvfg/__49.html"
+  },
+  "vwvfg_refund_of_benefits_after_backdated_cancellation": {
+   "area": "consumer",
+   "law": "§ 49a Abs. 1 und 2 VwVfG",
+   "title": "A federal grant is cancelled retroactively: benefits received generally have to be repaid",
+   "summary": "If a decision is withdrawn or revoked with effect for the past, benefits already provided must be refunded, and the amount is set by written decision. The BGB rules on unjust enrichment decide how much, so having used up the money in good faith can matter. You cannot rely on that if you knew, or through gross negligence did not know, the circumstances that led to the cancellation.",
+   "keywords": [
+    "have to pay back federal grant after cancellation",
+    "erstattung bereits erbrachter leistungen vwvfg",
+    "rückforderung zuwendung entreicherung",
+    "money already spent repay authority",
+    "49a vwvfg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/vwvfg/__49a.html"
+  },
+  "vwvfg_interest_on_refunded_grant_five_points_above_base": {
+   "area": "consumer",
+   "law": "§ 49a Abs. 3 VwVfG",
+   "title": "Repaying a cancelled federal grant: interest is 5 points above the base rate",
+   "summary": "Refund amounts bear interest of five percentage points above the base rate per year from the date the decision became ineffective. The authority may waive interest, especially if you are not responsible for the reasons and pay within the deadline it sets.",
+   "keywords": [
+    "interest on federal grant i give back",
+    "how much interest federal grant repayment",
+    "zinsen erstattung zuwendung bund",
+    "waive interest federal grant",
+    "49a abs 3 vwvfg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/vwvfg/__49a.html"
+  },
+  "vwvfg_reopen_final_decision_three_grounds": {
+   "area": "consumer",
+   "law": "§ 51 Abs. 1 VwVfG",
+   "title": "A final federal decision can be reopened for changed facts, new evidence or retrial grounds",
+   "summary": "On your application the authority must decide whether to annul or change a final decision if the facts or law changed in your favour, new evidence would have led to a better decision, or grounds for retrial under § 580 ZPO exist.",
+   "keywords": [
+    "reopen final decision federal authority",
+    "wiederaufgreifen des verfahrens antrag",
+    "bestandskräftiger bescheid neue beweismittel",
+    "new evidence after deadline passed federal",
+    "51 abs 1 vwvfg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/vwvfg/__51.html"
+  },
+  "vwvfg_reopening_needs_no_gross_fault_and_three_months": {
+   "area": "consumer",
+   "law": "§ 51 Abs. 2 und 3 VwVfG",
+   "title": "Reopening a final federal decision: apply within three months, and only if you couldn't raise it earlier",
+   "summary": "An application to reopen is only admissible if, without gross fault, you were unable to raise the ground in the earlier procedure, especially by appeal. It must be filed within three months, counted from the day you learned of the ground.",
+   "keywords": [
+    "reopening application deadline federal",
+    "wiederaufgreifen drei monate frist vwvfg",
+    "grobes verschulden wiederaufgreifen",
+    "how soon to apply for reopening",
+    "51 abs 3 vwvfg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/vwvfg/__51.html"
+  },
+  "vwgo_objection_required_before_court_action": {
+   "area": "consumer",
+   "law": "§ 68 Abs. 1 und 2 VwGO",
+   "title": "Court action over a decision: a prior review by the authority (Vorverfahren) is usually required",
+   "summary": "Before a court action to annul a decision, or to obtain a refused one, the authority normally has to review it in a preliminary procedure. This is not needed where a law says so, or where a supreme federal or state authority decided. Some states, including Bavaria, have largely abolished it.",
+   "keywords": [
+    "preliminary review before suing",
+    "vorverfahren vor klage erforderlich",
+    "prior review by authority before lawsuit",
+    "anfechtungsklage verpflichtungsklage vorverfahren",
+    "68 vwgo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/vwgo/__68.html"
+  },
+  "vwgo_objection_authority_remedies_and_decides_costs": {
+   "area": "consumer",
+   "law": "§ 72 VwGO",
+   "title": "If the authority agrees with your objection, it grants relief and also decides who pays the costs",
+   "summary": "If the authority that issued the decision considers your objection justified, it remedies it (Abhilfe) itself and decides on the costs. Only if it does not do so does the matter go on to a formal objection decision.",
+   "keywords": [
+    "authority accepts my objection costs",
+    "abhilfe widerspruch kostenentscheidung",
+    "widerspruch erfolgreich kosten",
+    "what happens if objection is successful",
+    "72 vwgo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/vwgo/__72.html"
+  },
+  "vwgo_next_higher_authority_decides_objection": {
+   "area": "consumer",
+   "law": "§ 73 Abs. 1 VwGO",
+   "title": "If your objection isn't upheld, usually the next higher authority decides it",
+   "summary": "If the issuing authority does not grant your objection, the next higher authority normally issues the objection decision. If that would be a supreme federal or state authority, the issuing authority decides itself, and in self-government matters the self-government body does. Laws can provide otherwise.",
+   "keywords": [
+    "who decides on my objection",
+    "office does not change its mind objection",
+    "widerspruchsbehörde nächsthöhere bundesbehörde",
+    "wer entscheidet über meinen widerspruch",
+    "73 abs 1 vwgo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/vwgo/__73.html"
+  },
+  "vwgo_no_court_application_on_fees_before_authority_refuses": {
+   "area": "consumer",
+   "law": "§ 80 Abs. 6 VwGO",
+   "title": "Public fees: ask the authority to suspend payment before asking the court",
+   "summary": "For public charges and costs, an urgent court application for suspensive effect is generally only admissible after the authority has refused a request to suspend enforcement in whole or part. This does not apply if the authority doesn't decide in reasonable time without reason or enforcement is imminent.",
+   "keywords": [
+    "urgent court application against fee notice",
+    "aussetzung der vollziehung antrag abgaben zuerst bundesbehörde",
+    "gebührenbescheid eilantrag vollstreckung droht",
+    "suspend payment of public charges",
+    "80 abs 6 vwgo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/vwgo/__80.html"
+  },
+  "student_living_with_parents_with_bafoeg_can_top_up_sgb2": {
+   "area": "money",
+   "law": "§ 7 Abs. 6 Nr. 2 SGB II",
+   "title": "Living with your parents on BAföG: the study exclusion from Grundsicherungsgeld may not apply",
+   "summary": "Students whose BAföG need is set under the rate for living with parents (§ 13 Abs. 1 with Abs. 2 Nr. 1 BAföG) are not excluded by the study rule if they receive BAföG, get none only because of the income and asset rules, or have applied and are still awaiting a decision (if BAföG is then refused, the exclusion applies from the following month). The other conditions for Grundsicherungsgeld, such as financial need, must still be met.",
+   "keywords": [
+    "aufstockendes grundsicherungsgeld bei eltern wohnend",
+    "bafög top up living with parents",
+    "student living at home jobcenter top up",
+    "bafög aufstocken jobcenter elternhaus",
+    "7 abs 6 nr 2 sgb ii"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_2/__7.html"
+  },
+  "evening_school_students_without_bafoeg_not_excluded_sgb2": {
+   "area": "money",
+   "law": "§ 7 Abs. 6 Nr. 3 SGB II",
+   "title": "Too old for BAföG at evening Gymnasium or Realschule: you are not shut out of Grundsicherung",
+   "summary": "Trainees attending an evening Hauptschule, evening Realschule or evening Gymnasium who have no BAföG entitlement because of § 10 Abs. 3 BAföG (the age limit rule) are not excluded from SGB II living-cost benefits by the study exclusion. The usual conditions for Grundsicherungsgeld still apply.",
+   "keywords": [
+    "abendgymnasium grundsicherungsgeld",
+    "abendrealschule jobcenter",
+    "evening school student jobseeker benefit",
+    "abendschule kein bafög bürgergeld",
+    "7 abs 6 nr 3 sgb ii"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_2/__7.html"
+  },
+  "eu_citizens_no_sgb2_first_three_months": {
+   "area": "money",
+   "law": "§ 7 Abs. 1 Satz 2 Nr. 1 SGB II",
+   "title": "Foreigners new in Germany without a job: no Grundsicherungsgeld for the first three months",
+   "summary": "Foreigners who are not employed or self-employed in Germany and do not keep that status under EU free-movement law, and their family members, get no SGB II benefits for the first three months of their stay. This does not apply to people with a residence permit under Chapter 2 Section 5 of the Residence Act (humanitarian reasons).",
+   "keywords": [
+    "eu citizen benefits first three months",
+    "grundsicherung erste drei monate ausländer",
+    "just moved to germany jobcenter money",
+    "eu bürger ohne arbeit leistungsausschluss",
+    "7 abs 1 satz 2 nr 1 sgb ii"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_2/__7.html"
+  },
+  "foreigners_job_or_study_search_permit_no_sgb2": {
+   "area": "money",
+   "law": "§ 7 Abs. 1 Satz 2 Nr. 2 SGB II",
+   "title": "Residence only to search for a job, training or study place: no Grundsicherungsgeld",
+   "summary": "Foreigners who have no right of residence, or whose right of residence exists only for searching for a job, training place or study place (or under § 20a of the Residence Act, the Chancenkarte), and their family members, are excluded from SGB II benefits. A later exception exists after at least five years of habitual residence.",
+   "keywords": [
+    "job search visa benefits germany",
+    "chancenkarte jobcenter money",
+    "arbeitssuche visum leistungsausschluss jobcenter",
+    "study place search visa welfare",
+    "7 abs 1 satz 2 nr 2 sgb ii"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_2/__7.html"
+  },
+  "foreigners_five_years_residence_sgb2_access": {
+   "area": "money",
+   "law": "§ 7 Abs. 1 Satz 4 und 5 SGB II",
+   "title": "Five years living in Germany can open Grundsicherung despite the foreigner exclusion",
+   "summary": "Foreigners excluded because they have no residence right or only one for job or study search can receive SGB II benefits after at least five years of habitual residence in Germany. The period starts with registration at the residents' registration office; time spent here unlawfully while obliged to leave does not count. The exception does not apply if loss of EU free-movement rights has been formally established.",
+   "keywords": [
+    "five years residence jobcenter",
+    "fünf jahre gewöhnlicher aufenthalt grundsicherung",
+    "anmeldung five years benefits eu",
+    "eu citizen living here 5 years benefits",
+    "7 abs 1 satz 4 sgb ii"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_2/__7.html"
+  },
+  "under_25_with_parents_one_benefit_household": {
+   "area": "money",
+   "law": "§ 7 Abs. 3 Nr. 2 und 4 SGB II",
+   "title": "Under 25, unmarried and living with parents: you usually count as one benefit household with them",
+   "summary": "For Grundsicherung, unmarried children under 25 living in their parents' household belong to the same Bedarfsgemeinschaft as the parents (and a parent's partner), as long as they cannot cover their own living costs from their own income or assets.",
+   "keywords": [
+    "bedarfsgemeinschaft unter 25 bei eltern",
+    "living with parents under 25 benefit household",
+    "parents income jobcenter adult child",
+    "u25 elternhaus jobcenter",
+    "7 abs 3 sgb ii"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_2/__7.html"
+  },
+  "partners_living_together_one_year_presumed_benefit_household": {
+   "area": "money",
+   "law": "§ 7 Abs. 3a SGB II",
+   "title": "Living with your partner for over a year: the jobcenter presumes you support each other",
+   "summary": "A will to take responsibility for each other, which makes partners one Bedarfsgemeinschaft, is presumed if they have lived together for more than one year, live with a common child, care for children or relatives in the household, or may dispose of each other's income or assets.",
+   "keywords": [
+    "einstehensgemeinschaft ein jahr zusammenleben",
+    "boyfriend girlfriend income counted jobcenter",
+    "unmarried partner benefit household",
+    "wg partner jobcenter vermutung",
+    "7 abs 3a sgb ii"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_2/__7.html"
+  },
+  "pregnant_or_young_parent_at_home_parents_income_ignored_sgb2": {
+   "area": "money",
+   "law": "§ 9 Abs. 3 SGB II",
+   "title": "Pregnant, or caring for your child under six at your parents': their income is not counted",
+   "summary": "Normally the income and assets of parents count for an unmarried child in their household who cannot support themselves. This does not apply to a child who is pregnant, or who is caring for their own child until that child turns six, when the jobcenter assesses need.",
+   "keywords": [
+    "schwanger bei den eltern wohnen jobcenter",
+    "pregnant living with parents benefits",
+    "parents income not counted pregnant",
+    "eigenes kind unter sechs elterneinkommen",
+    "9 abs 3 sgb ii"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_2/__9.html"
+  },
+  "relatives_in_household_presumed_to_support_sgb2": {
+   "area": "money",
+   "law": "§ 9 Abs. 5 SGB II",
+   "title": "Living with relatives: the jobcenter may presume they support you if they can afford it",
+   "summary": "If a person in need lives in a household with relatives or in-laws, it is presumed that they receive support from them, to the extent this can be expected given the relatives' income and assets.",
+   "keywords": [
+    "haushaltsgemeinschaft verwandte vermutung unterstützung",
+    "living with uncle aunt benefits",
+    "relatives support presumption jobcenter",
+    "wohnen bei geschwistern grundsicherung",
+    "9 abs 5 sgb ii"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_2/__9.html"
+  },
+  "sgb2_income_counted_in_month_received": {
+   "area": "money",
+   "law": "§ 11 Abs. 2 und 3 SGB II",
+   "title": "Jobcenter counts income in the month it reaches you; some back payments are spread over six",
+   "summary": "Income is taken into account in the month in which it is received, including pay from short jobs. If a back payment would end your entitlement completely in the month it arrives, it is instead divided equally over six months.",
+   "keywords": [
+    "zuflussprinzip jobcenter",
+    "nachzahlung auf sechs monate verteilt",
+    "when is salary counted jobcenter",
+    "back payment spread six months benefits",
+    "11 abs 3 sgb ii"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_2/__11.html"
+  },
+  "pupils_holiday_job_pay_not_counted_sgb2": {
+   "area": "money",
+   "law": "§ 11a Abs. 7 SGB II",
+   "title": "Pupils under 25: holiday job earnings are not counted against Grundsicherung",
+   "summary": "Income that pupils under 25 earn from work during school holidays is not counted as income for SGB II benefits. This does not cover apprenticeship pay to which a pupil is entitled.",
+   "keywords": [
+    "ferienjob jobcenter anrechnung",
+    "schüler ferienarbeit grundsicherung",
+    "school holiday job family benefits",
+    "pupil summer job not counted",
+    "11a abs 7 sgb ii"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_2/__11a.html"
+  },
+  "maternity_benefit_and_inheritance_not_income_sgb2": {
+   "area": "money",
+   "law": "§ 11a Abs. 1 SGB II",
+   "title": "Maternity benefit and one-off inheritances are not counted as income by the jobcenter",
+   "summary": "For SGB II benefits, maternity benefit (Mutterschaftsgeld) and one-off receipts from inheritances, legacies and compulsory shares are not counted as income. Money kept can still matter under the separate asset rules.",
+   "keywords": [
+    "erbschaft anrechnung jobcenter",
+    "mutterschaftsgeld grundsicherungsgeld",
+    "inheritance while on benefits germany",
+    "maternity pay counted jobcenter",
+    "11a abs 1 sgb ii"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_2/__11a.html"
+  },
+  "sgb2_earnings_first_100_euro_free": {
+   "area": "money",
+   "law": "§ 11b Abs. 2 SGB II",
+   "title": "Working while on Grundsicherung: a flat 100 euro of your pay is deducted before counting",
+   "summary": "For employed recipients, a flat 100 euros a month is deducted from work income in place of certain private or voluntary insurance and pension contributions and job expenses; taxes and compulsory social insurance contributions are deducted separately. If you earn more than 400 euros and prove that the costs covered by the flat amount exceed 100 euros, the higher amount can be deducted. A different, higher allowance applies to certain under-25s in training.",
+   "keywords": [
+    "grundfreibetrag 100 euro jobcenter",
+    "werbungskostenpauschale grundsicherungsgeld",
+    "first 100 euros free benefits",
+    "minijob on jobcenter benefits allowance",
+    "11b abs 2 sgb ii"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_2/__11b.html"
+  },
+  "sgb2_earnings_graduated_allowance_20_30_10": {
+   "area": "money",
+   "law": "§ 11b Abs. 3 SGB II",
+   "title": "Earnings above 100 euro: you keep 20, 30 and 10 percent extra in set bands",
+   "summary": "Employed recipients get an additional deduction from monthly gross work income: 20 percent of the part from 100 to 520 euros, 30 percent from 520 to 1,000 euros and 10 percent from 1,000 to 1,200 euros (up to 1,500 euros if you have a minor child or live with one in your benefit household). Different rules apply to certain under-25s in training.",
+   "keywords": [
+    "erwerbstätigenfreibetrag grundsicherungsgeld",
+    "how much can i keep from salary on benefits",
+    "freibetrag 20 30 10 prozent",
+    "earnings disregard jobcenter percentage",
+    "11b abs 3 sgb ii"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_2/__11b.html"
+  },
+  "sgb2_under_25_in_training_minijob_threshold_free": {
+   "area": "money",
+   "law": "§ 11b Abs. 2b SGB II",
+   "title": "Under 25 and in training or school: earnings up to the minijob limit can stay free",
+   "summary": "For recipients under 25 in training that is eligible in principle for BAföG or vocational training aid (including apprenticeships), in pre-vocational schemes, subsidised entry qualifications or federal or youth voluntary service, and for pupils working outside the school holidays, an amount equal to the minijob threshold (§ 8 Abs. 1a SGB IV) is deducted from work income instead of the flat 100 euros. For pupils this continues for three months after leaving general school.",
+   "keywords": [
+    "minijob freibetrag unter 25 jobcenter",
+    "apprenticeship pay stays free family grundsicherung",
+    "schülerjob bedarfsgemeinschaft freibetrag",
+    "trainee earnings disregard minijob limit",
+    "11b abs 2b sgb ii"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_2/__11b.html"
+  },
+  "sgb2_asset_allowance_by_age": {
+   "area": "money",
+   "law": "§ 12 Abs. 2 SGB II",
+   "title": "Savings allowed with Grundsicherung depend on age: 5,000 euro under 30, more when older",
+   "summary": "Each person in the benefit household has an asset allowance: 5,000 euros up to the 30th birthday, 10,000 euros from then, 12,500 euros from the 40th and 20,000 euros from the 50th birthday (law in force in 2026). Unused allowances of other household members can be transferred.",
+   "keywords": [
+    "schonvermögen grundsicherungsgeld alter",
+    "how much savings allowed jobcenter",
+    "asset limit benefits germany age",
+    "vermögensfreibetrag 5000 euro",
+    "12 abs 2 sgb ii"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_2/__12.html"
+  },
+  "sgb2_one_appropriate_car_not_counted": {
+   "area": "money",
+   "law": "§ 12 Abs. 1 SGB II",
+   "title": "One reasonable car per working-age person does not count as assets for Grundsicherung",
+   "summary": "An appropriate motor vehicle for each employable person in the benefit household is not counted as assets. If the applicant declares in the application that the vehicle is appropriate, this is presumed.",
+   "keywords": [
+    "auto schonvermögen jobcenter",
+    "can i keep my car on benefits",
+    "kfz angemessen grundsicherungsgeld",
+    "car counted as asset jobcenter",
+    "12 abs 1 sgb ii"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_2/__12.html"
+  },
+  "sgb2_under_25_move_out_without_assurance_lower_rate": {
+   "area": "money",
+   "law": "§ 20 Abs. 3 SGB II",
+   "title": "Under 25 and moved out without the jobcenter's assurance: lower standard rate until 25",
+   "summary": "Recipients under 25 who move without the prior assurance required by § 22 Abs. 5 receive only the standard need of Regelbedarfsstufe 3, not the single-adult rate, until they turn 25.",
+   "keywords": [
+    "auszug unter 25 ohne zusicherung regelbedarf",
+    "moved out under 25 reduced rate",
+    "u25 ausgezogen weniger geld jobcenter",
+    "regelbedarfsstufe 3 nach auszug",
+    "20 abs 3 sgb ii"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_2/__20.html"
+  },
+  "sgb2_under_25_moving_out_needs_prior_assurance": {
+   "area": "money",
+   "law": "§ 22 Abs. 5 SGB II",
+   "title": "Under 25 on benefits and want to move out? Get the jobcenter's assurance first",
+   "summary": "For recipients under 25 who move, housing and heating costs are recognised only if the municipal provider assured this before the lease was signed. It must give the assurance if there are serious social reasons, the move is needed to get into the labour market, or a similarly weighty reason exists. In those cases the prior assurance can be waived if there was an important reason why you could not reasonably obtain it first.",
+   "keywords": [
+    "u25 auszug zusicherung miete jobcenter",
+    "under 25 move out of parents rent paid",
+    "jobcenter rent for first flat under 25",
+    "schwerwiegende soziale gründe auszug",
+    "22 abs 5 sgb ii"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_2/__22.html"
+  },
+  "sgb2_housing_costs_first_year_grace_period": {
+   "area": "money",
+   "law": "§ 22 Abs. 1 SGB II",
+   "title": "Grundsicherung rent: a one-year grace period, but with an upper cap",
+   "summary": "In the first year of receiving benefits (Karenzzeit), actual housing costs (not heating) are recognised even if higher than the local reasonable level, but costs above one and a half times that level are generally not recognised; more can be accepted if unavoidable or for households with children. The grace period does not protect rent that exceeds a local per-square-metre cap or the rent-brake limit (§§ 556d to 556g BGB). A new grace period starts only after at least three years without benefits under SGB II or SGB XII.",
+   "keywords": [
+    "karenzzeit unterkunftskosten grundsicherungsgeld",
+    "is my expensive rent paid first year jobcenter",
+    "angemessene miete anderthalbfache",
+    "rent too high benefits grace period",
+    "22 abs 1 sgb ii"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_2/__22.html"
+  },
+  "students_excluded_from_sozialhilfe_living_costs": {
+   "area": "money",
+   "law": "§ 22 Abs. 1 Satz 1 SGB XII",
+   "title": "Sozialhilfe as a student: BAföG-eligible courses are generally excluded",
+   "summary": "Trainees whose training is in principle eligible for BAföG, or for vocational training aid under §§ 51, 57 and 58 SGB III, have no claim to Sozialhilfe living-cost benefits or basic security under chapters 3 and 4 of SGB XII. Exceptions and a hardship clause exist.",
+   "keywords": [
+    "sozialhilfe studenten ausschluss",
+    "can students get sozialhilfe",
+    "social assistance while studying germany",
+    "grundsicherung erwerbsminderung studium",
+    "22 abs 1 sgb xii"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_12/__22.html"
+  },
+  "sozialhilfe_student_hardship_grant_or_loan": {
+   "area": "money",
+   "law": "§ 22 Abs. 1 Satz 2 SGB XII",
+   "title": "Sozialhilfe for a student in a particular hardship case: possible as grant or loan",
+   "summary": "Although students in BAföG-eligible training are generally excluded from Sozialhilfe living-cost benefits, in particular hardship cases such benefits can be granted as a non-repayable grant or as a loan.",
+   "keywords": [
+    "sozialhilfe härtefall studierende",
+    "welfare office hardship help student",
+    "beihilfe oder darlehen sozialamt studium",
+    "sozialamt student notlage",
+    "22 abs 1 satz 2 sgb xii"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_12/__22.html"
+  },
+  "sozialhilfe_student_exclusion_exceptions": {
+   "area": "money",
+   "law": "§ 22 Abs. 2 SGB XII",
+   "title": "Some trainees are not excluded from Sozialhilfe, for example certain pupils and evening students",
+   "summary": "The Sozialhilfe exclusion does not apply to trainees without BAföG because of § 2 Abs. 1a BAföG (or without training aid under § 60 SGB III), those whose need is set under § 12 Abs. 1 Nr. 1 BAföG or § 62 Abs. 1 SGB III, and evening secondary school students who get no BAföG due to § 10 Abs. 3 BAföG.",
+   "keywords": [
+    "ausnahmen ausschluss sozialhilfe auszubildende",
+    "schüler ohne bafög sozialamt",
+    "exceptions trainee social assistance exclusion",
+    "abendschule sozialhilfe",
+    "22 abs 2 sgb xii"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_12/__22.html"
+  },
+  "employable_people_and_families_go_to_jobcenter_not_sozialamt": {
+   "area": "money",
+   "law": "§ 21 SGB XII",
+   "title": "Entitled to jobcenter benefits yourself or as a family member: no Sozialhilfe for living costs",
+   "summary": "People entitled to benefits under SGB II, either as employable persons or as their family members, receive no living-cost benefits under Sozialhilfe. An exception allows certain help under § 36 SGB XII (for example with debts) for people who are not in need under SGB II.",
+   "keywords": [
+    "sozialamt oder jobcenter zuständig",
+    "erwerbsfähig keine sozialhilfe",
+    "welfare office or jobcenter which one",
+    "able to work social assistance excluded",
+    "21 sgb xii"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_12/__21.html"
+  },
+  "sozialhilfe_starts_when_office_learns_of_need": {
+   "area": "money",
+   "law": "§ 18 SGB XII",
+   "title": "Sozialhilfe starts once the office learns of your need, even via a non-responsible welfare office or town hall",
+   "summary": "Sozialhilfe (except basic security in old age and reduced earning capacity) begins as soon as the responsible body, or an agency it has commissioned, learns that the conditions are met. If a social welfare provider or municipality that is not responsible learns of it, it must forward the information, and if the conditions are met benefits count from when it first knew.",
+   "keywords": [
+    "kenntnisgrundsatz sozialhilfe",
+    "when does social assistance start",
+    "sozialhilfe ab kenntnis sozialamt",
+    "do i need a formal application for sozialhilfe",
+    "18 sgb xii"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_12/__18.html"
+  },
+  "sozialhilfe_foreigners_exclusions_and_bridging_benefit": {
+   "area": "money",
+   "law": "§ 23 Abs. 3 SGB XII",
+   "title": "Foreigners excluded from Sozialhilfe may still get short bridging help until they leave",
+   "summary": "Foreigners without work or free-movement status in their first three months, without a residence right or with one only for job or study search, or who entered to obtain social assistance, are excluded from Sozialhilfe. Holders of humanitarian permits (Chapter 2 Section 5 Residence Act) are not affected by the three-month and entry grounds, and the no-right or search-only ground generally ends after five years' residence. Excluded people in need can get limited bridging benefits until departure, normally for at most one month once in two years, longer only in special hardship.",
+   "keywords": [
+    "überbrückungsleistungen ausländer",
+    "bridging benefits foreigner welfare",
+    "sozialhilfe ausschluss eu bürger",
+    "emergency help before leaving germany",
+    "23 abs 3 sgb xii"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_12/__23.html"
+  },
+  "wohngeld_apprentices_with_bab_eligibility_excluded": {
+   "area": "money",
+   "law": "§ 20 Abs. 2 Satz 1 Nr. 2 WoGG",
+   "title": "Apprentices eligible for vocational training aid (BAB) generally get no Wohngeld",
+   "summary": "There is no Wohngeld if all household members are entitled in principle to support such as Berufsausbildungsbeihilfe under § 56 SGB III or training allowance under § 122 SGB III, or would be on application, even if the amount would be zero. Support paid only as a loan does not count.",
+   "keywords": [
+    "wohngeld azubi berufsausbildungsbeihilfe",
+    "apprentice housing benefit bab",
+    "ausbildungsgeld wohngeld ausschluss",
+    "azubi wohngeld anspruch",
+    "20 abs 2 wogg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/wogg/__20.html"
+  },
+  "wohngeld_loan_only_benefit_does_not_exclude": {
+   "area": "money",
+   "law": "§ 7 Abs. 1 WoGG",
+   "title": "Receiving jobcenter help only as a loan does not shut you out of Wohngeld",
+   "summary": "Recipients of benefits such as Grundsicherungsgeld whose calculation includes housing costs are excluded from Wohngeld, but not if those benefits are granted only as a loan.",
+   "keywords": [
+    "wohngeld trotz darlehen jobcenter",
+    "jobcenter loan and housing benefit together",
+    "27 darlehen und wohngeld",
+    "loan only benefit wohngeld exclusion",
+    "7 abs 1 wogg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/wogg/__7.html"
+  },
+  "wohngeld_waive_grundsicherung_to_get_wohngeld": {
+   "area": "money",
+   "law": "§ 8 Abs. 2 WoGG",
+   "title": "You can give up Grundsicherung in order to get Wohngeld instead",
+   "summary": "If household members waive benefits that would exclude them under § 7 Abs. 1 WoGG, such as Grundsicherungsgeld, in order to apply for Wohngeld, the exclusion is treated as never having occurred from the date of the waiver.",
+   "keywords": [
+    "verzicht grundsicherungsgeld wohngeld beantragen",
+    "switch from jobcenter to wohngeld",
+    "wohngeld statt bürgergeld verzichten",
+    "waive benefits to claim housing benefit",
+    "8 abs 2 wogg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/wogg/__8.html"
+  },
+  "wohngeld_exclusion_voided_if_benefit_refused": {
+   "area": "money",
+   "law": "§ 8 Abs. 1 WoGG",
+   "title": "Refused or withdrawn jobcenter application: the Wohngeld exclusion is treated as never existing",
+   "summary": "A pending application for a benefit such as Grundsicherungsgeld generally already excludes you from Wohngeld (there is an exception in some cases where Wohngeld can prevent or end your need). If the application is withdrawn or refused, or the benefit is granted only as a loan or fully reimbursed, the exclusion is treated as never having happened.",
+   "keywords": [
+    "wohngeld nach ablehnung jobcenter",
+    "pending jobcenter application wohngeld",
+    "antrag abgelehnt wohngeld ausschluss entfällt",
+    "jobcenter rejected me housing benefit",
+    "8 abs 1 wogg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/wogg/__8.html"
+  },
+  "wohngeld_backdated_after_refused_benefit": {
+   "area": "money",
+   "law": "§ 25 Abs. 3 WoGG",
+   "title": "Apply for Wohngeld quickly after a benefit refusal and it can count back",
+   "summary": "If a benefit that would have excluded you from Wohngeld is refused and you apply for Wohngeld before the end of the calendar month after learning of the refusal, the approval period starts on the first of the month from which the refusal applies.",
+   "keywords": [
+    "wohngeld rückwirkend nach ablehnung",
+    "backdate housing benefit after refusal",
+    "frist wohngeldantrag nach ablehnungsbescheid",
+    "folgemonat wohngeld antrag",
+    "25 abs 3 wogg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/wogg/__25.html"
+  },
+  "wohngeld_approval_period_usually_twelve_months": {
+   "area": "money",
+   "law": "§ 25 Abs. 1 WoGG",
+   "title": "Wohngeld is normally approved for 12 months at a time, then you reapply",
+   "summary": "The approval period for Wohngeld is normally twelve months. It can be shortened or split, or extended to up to 24 months if circumstances are expected to stay stable.",
+   "keywords": [
+    "wohngeld bewilligungszeitraum 12 monate",
+    "how long is housing benefit approved",
+    "wohngeld verlängern 24 monate",
+    "duration of wohngeld approval",
+    "25 abs 1 wogg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/wogg/__25.html"
+  },
+  "wohngeld_increase_if_rent_up_or_income_down_ten_percent": {
+   "area": "money",
+   "law": "§ 27 Abs. 1 WoGG",
+   "title": "Rent up or income down by more than 10 percent: you can ask for more Wohngeld",
+   "summary": "During a running approval period you can apply for a new decision if the number of household members rises, the counted rent rises by more than 10 percent, or total income falls by more than 10 percent, and this leads to higher Wohngeld.",
+   "keywords": [
+    "wohngeld erhöhungsantrag",
+    "income dropped increase housing benefit",
+    "mieterhöhung mehr wohngeld",
+    "wohngeld änderung 10 prozent",
+    "27 abs 1 wogg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/wogg/__27.html"
+  },
+  "wohngeld_duty_to_report_income_up_15_percent": {
+   "area": "money",
+   "law": "§ 27 Abs. 3 WoGG",
+   "title": "Wohngeld: report at once if income rises or rent falls by more than 15 percent",
+   "summary": "Recipients must report without delay if, not only temporarily, total income rises by more than 15 percent, the counted rent falls by more than 15 percent, or the number of counted household members goes down or excluded members increase.",
+   "keywords": [
+    "wohngeld mitteilungspflicht einkommenserhöhung",
+    "report new job wohngeld",
+    "wohngeld 15 prozent melden",
+    "started working while on housing benefit",
+    "27 abs 3 wogg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/wogg/__27.html"
+  },
+  "wohngeld_ends_when_nobody_lives_in_flat": {
+   "area": "money",
+   "law": "§ 28 Abs. 1 WoGG",
+   "title": "Moving out ends your Wohngeld approval: report the move without delay",
+   "summary": "The Wohngeld decision becomes ineffective from the first of the month in which no counted household member uses the dwelling any more; if use ends on a day other than the first, from the first of the following month. The recipient must report this without delay. Changing rooms within the same care home does not count.",
+   "keywords": [
+    "wohngeld umzug abmelden",
+    "moving out housing benefit stops",
+    "auszug wohngeld bescheid unwirksam",
+    "wohngeld move to another flat",
+    "28 abs 1 wogg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/wogg/__28.html"
+  },
+  "wohngeld_provisional_payment_when_decision_delayed": {
+   "area": "money",
+   "law": "§ 26a Abs. 1 WoGG",
+   "title": "Long wait for Wohngeld: a provisional payment is possible if you are sufficiently likely to qualify",
+   "summary": "Wohngeld can be paid provisionally if a final decision will probably take considerable time and an entitlement is sufficiently likely. The payment is subject to the final decision and may have to be repaid to the extent it was too high.",
+   "keywords": [
+    "vorläufige zahlung wohngeld",
+    "wohngeld taking months to process",
+    "wohngeld bearbeitungszeit vorschuss",
+    "advance on housing benefit delay",
+    "26a wogg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/wogg/__26a.html"
+  },
+  "wohngeld_ten_percent_deduction_for_tax_and_insurance": {
+   "area": "money",
+   "law": "§ 16 WoGG",
+   "title": "Wohngeld income: a 10 percent deduction each for tax, health insurance and pension payments",
+   "summary": "When Wohngeld income is calculated, 10 percent is deducted for each of these if expected in the approval period: income tax, compulsory health and care insurance contributions, and compulsory pension contributions. Comparable voluntary contributions can count too.",
+   "keywords": [
+    "wohngeld abzug 10 prozent steuer krankenversicherung",
+    "how is income calculated for wohngeld deductions",
+    "wohngeld pauschaler abzug rentenversicherung",
+    "werkstudent wohngeld income deduction",
+    "16 wogg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/wogg/__16.html"
+  },
+  "wohngeld_child_earnings_allowance_1200": {
+   "area": "money",
+   "law": "§ 17 Nr. 4 WoGG",
+   "title": "Wohngeld: up to 1,200 euro a year of a child's job income is left out if under 25",
+   "summary": "For each child who is a household member, under 25 and earning from work, an annual allowance equal to that income, at most 1,200 euros, is deducted from the Wohngeld household income.",
+   "keywords": [
+    "wohngeld freibetrag kind erwerbseinkommen 1200",
+    "child job income housing benefit parents",
+    "wohngeld nebenjob kinder unter 25",
+    "parents get wohngeld my side job pay",
+    "17 nr 4 wogg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/wogg/__17.html"
+  },
+  "wohngeld_single_parent_allowance_1320": {
+   "area": "money",
+   "law": "§ 17 Nr. 3 WoGG",
+   "title": "Single parents get a 1,320 euro yearly allowance in the Wohngeld income calculation",
+   "summary": "If a household member lives only with children and at least one child under 18 receives Kindergeld or an equivalent benefit, an annual allowance of 1,320 euros is deducted from household income for Wohngeld.",
+   "keywords": [
+    "wohngeld alleinerziehende freibetrag",
+    "single parent housing benefit allowance",
+    "1320 euro wohngeld",
+    "wohngeld alleinerziehend kind unter 18",
+    "17 nr 3 wogg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/wogg/__17.html"
+  },
+  "wohngeld_maintenance_paid_deduction_for_child_in_training": {
+   "area": "money",
+   "law": "§ 18 WoGG",
+   "title": "Parents paying maintenance to a child studying away can deduct up to 3,000 euro for Wohngeld",
+   "summary": "Maintenance paid under a legal duty lowers Wohngeld income: up to 3,000 euros a year for a household member living away for training, up to 3,000 euros for other non-members, and up to 6,000 euros for a former or separated spouse. A title or notarised agreement sets the cap if one exists.",
+   "keywords": [
+    "wohngeld unterhalt abziehen studierendes kind",
+    "maintenance deduction housing benefit",
+    "unterhaltsabzug wohngeld 3000 euro",
+    "maintenance for child away in training wohngeld",
+    "18 wogg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/wogg/__18.html"
+  },
+  "wohngeld_heating_and_hot_water_not_counted_as_rent": {
+   "area": "money",
+   "law": "§ 9 Abs. 2 WoGG",
+   "title": "Wohngeld rent: heating, hot water, household power and parking fees do not count",
+   "summary": "The rent used for Wohngeld excludes heating and hot water costs, other household energy, fees for garages and parking spaces, and payments for services beyond housing. Where such items are not shown separately, flat amounts are deducted.",
+   "keywords": [
+    "wohngeld warmmiete kaltmiete anrechnung",
+    "is heating included in wohngeld rent",
+    "stellplatz miete wohngeld",
+    "which rent counts for housing benefit",
+    "9 abs 2 wogg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/wogg/__9.html"
+  },
+  "wohngeld_sublet_part_of_flat_deducted_from_rent": {
+   "area": "money",
+   "law": "§ 11 Abs. 2 Nr. 2 WoGG",
+   "title": "Subletting part of your flat lowers the rent counted for Wohngeld",
+   "summary": "The share of the rent for living space that you let to someone who is not a household member is not counted for Wohngeld. If the subtenant pays more than that share, the whole payment is deducted.",
+   "keywords": [
+    "wohngeld untervermietung abzug",
+    "subletting a room while on housing benefit",
+    "untermieter wohngeld miete",
+    "lodger payment deducted wohngeld",
+    "11 abs 2 nr 2 wogg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/wogg/__11.html"
+  },
+  "wohngeld_paid_to_landlord_in_some_cases": {
+   "area": "money",
+   "law": "§ 26 Abs. 1 WoGG",
+   "title": "Wohngeld can be paid straight to your landlord, and you must be told",
+   "summary": "Wohngeld is paid to the applicant. With written consent, or without it where necessary, it can instead be paid to another household member or to the landlord. The applicant must be informed if it goes to someone else.",
+   "keywords": [
+    "wohngeld direkt an vermieter",
+    "housing benefit paid to landlord",
+    "wohngeld auszahlung an dritte",
+    "can wohngeld go to my roommate account",
+    "26 abs 1 wogg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/wogg/__26.html"
+  },
+  "wohngeld_repayment_joint_liability_of_adult_members": {
+   "area": "money",
+   "law": "§ 29 Abs. 1 WoGG",
+   "title": "Wohngeld repayment: adult household members who were counted are jointly liable",
+   "summary": "If Wohngeld has to be repaid under § 50 SGB X, the recipient and the adult household members who were taken into account in the calculation are liable as joint debtors.",
+   "keywords": [
+    "wohngeld rückforderung gesamtschuldner",
+    "who has to repay housing benefit",
+    "wohngeld zurückzahlen mitbewohner haftung",
+    "adult household member liable wohngeld",
+    "29 abs 1 wogg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/wogg/__29.html"
+  },
+  "wohngeld_fine_for_false_or_missing_information": {
+   "area": "money",
+   "law": "§ 37 WoGG",
+   "title": "False or late information for Wohngeld can cost a fine of up to 2,000 euro",
+   "summary": "It is an administrative offence to intentionally or recklessly give wrong, incomplete or late information that must be provided for Wohngeld, or to fail to report required changes correctly and on time. The fine can be up to 2,000 euros.",
+   "keywords": [
+    "wohngeld bußgeld falsche angaben",
+    "fine for not reporting change housing benefit",
+    "wohngeld änderung nicht gemeldet strafe",
+    "2000 euro wohngeld fine",
+    "37 wogg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/wogg/__37.html"
+  },
+  "wohngeld_refusal_corrected_back_two_years": {
+   "area": "money",
+   "law": "§ 31 WoGG",
+   "title": "A wrongly refused or too low Wohngeld decision can be corrected up to two years back",
+   "summary": "If an unlawful Wohngeld decision that was unfavourable to you is withdrawn with effect for the past, Wohngeld is paid for no longer than two years before the withdrawal.",
+   "keywords": [
+    "wohngeld nachzahlung zwei jahre",
+    "wrong wohngeld decision back payment",
+    "wohngeld überprüfungsantrag rückwirkend",
+    "wohngeld was calculated too low last year",
+    "31 wogg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/wogg/__31.html"
+  },
+  "sgb2_living_cost_benefits_cannot_be_seized": {
+   "area": "money",
+   "law": "§ 42 Abs. 4 SGB II",
+   "title": "Grundsicherung living-cost benefits cannot be pledged, assigned or seized",
+   "summary": "Claims to SGB II benefits that secure your living costs cannot be assigned, transferred, pledged or attached by creditors. The separate rule in § 53 Abs. 2 SGB I remains unaffected.",
+   "keywords": [
+    "grundsicherungsgeld pfändbar",
+    "can creditors seize jobseeker benefit",
+    "jobcenter geld pfändung gläubiger",
+    "assign benefit claim to creditor",
+    "42 abs 4 sgb ii"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_2/__42.html"
+  },
+  "sgb2_work_not_reasonable_if_child_upbringing_endangered": {
+   "area": "money",
+   "law": "§ 10 Abs. 1 Nr. 3 SGB II",
+   "title": "Parents on Grundsicherung: work is not reasonable if it endangers your child's upbringing",
+   "summary": "Any work is generally reasonable for recipients, but not if it would endanger the upbringing of their child or a partner's child. Once the child has reached 14 months, upbringing is generally not considered endangered if care is ensured by a daycare centre, a childminder or in another way.",
+   "keywords": [
+    "zumutbare arbeit kleinkind jobcenter",
+    "do i have to work with a baby on benefits",
+    "kindererziehung 14 monate zumutbarkeit",
+    "jobcenter job offer single mum toddler",
+    "10 abs 1 nr 3 sgb ii"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_2/__10.html"
+  },
+  "sgb2_in_person_hearing_before_benefit_reduction_on_request": {
+   "area": "money",
+   "law": "§ 31a Abs. 2 SGB II",
+   "title": "Before a jobcenter cut you can ask to be heard in person",
+   "summary": "On the recipient's request, the hearing before a reduction for a breach of duty should as a rule take place in person. It should also be in person where a psychiatric illness is known or there are other signs that the person cannot respond adequately in writing, and an in-person opportunity should be given when a third consecutive missed appointment is being examined.",
+   "keywords": [
+    "persönliche anhörung vor sanktion",
+    "talk in person before benefit cut",
+    "anhörung leistungsminderung jobcenter termin",
+    "hearing before jobcenter sanction",
+    "31a abs 2 sgb ii"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_2/__31a.html"
+  },
+  "wohngeld_separated_parents_child_counts_in_both_households": {
+   "area": "money",
+   "law": "§ 5 Abs. 4 WoGG",
+   "title": "Separated parents sharing care: a child can count in both Wohngeld households",
+   "summary": "If separated parents care for children about equally, each child counts as a household member of both parents. This requires a split of at least one third to two thirds for each child.",
+   "keywords": [
+    "wohngeld wechselmodell kind",
+    "shared custody housing benefit child counts",
+    "getrennte eltern wohngeld haushaltsmitglied",
+    "child in both households wohngeld",
+    "5 abs 4 wogg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/wogg/__5.html"
+  },
+  "debt_collector_first_letter_must_name_creditor_and_contract": {
+   "area": "consumer",
+   "law": "§ 13a Abs. 1 Nr. 1, 2 RDG",
+   "title": "A debt collector's first letter must say who the creditor is and what the claim is based on",
+   "summary": "When a registered debt collector first asserts a claim against a private person, it must state in text form the creditor's name and address and the reason for the claim; for contracts that means the subject and the date of conclusion. The address may be left out if disclosing it would seriously harm the creditor's overriding interests.",
+   "keywords": [
+    "inkassoschreiben forderungsgrund angeben",
+    "debt collector letter which creditor",
+    "collection letter does not say what it is for",
+    "inkasso auftraggeber name anschrift",
+    "13a abs 1 rdg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/rdg/__13a.html"
+  },
+  "debt_collector_must_show_interest_calculation_and_higher_rate_reason": {
+   "area": "consumer",
+   "law": "§ 13a Abs. 1 Nr. 3, 4 RDG",
+   "title": "If a debt collector charges interest, the first letter must show how it was calculated",
+   "summary": "A debt collector claiming interest from a private person must give a calculation showing the principal, the interest rate and the period. If the rate is above the statutory default rate, it must point this out separately and explain what justifies it.",
+   "keywords": [
+    "inkasso zinsberechnung",
+    "collection agency interest calculation",
+    "verzugszinsen inkasso nachweis",
+    "interest added by debt collector",
+    "13a abs 1 nr 3 rdg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/rdg/__13a.html"
+  },
+  "debt_collector_must_break_down_collection_costs": {
+   "area": "consumer",
+   "law": "§ 13a Abs. 1 Nr. 5, 6 RDG",
+   "title": "A debt collector charging fees must state what kind of fee, how much and why",
+   "summary": "If collection costs are claimed from a private person, the first letter must state their type, amount and basis. If VAT is charged on these costs, the collector must also declare that the creditor cannot deduct it as input tax.",
+   "keywords": [
+    "inkassogebühren aufschlüsselung",
+    "itemised collection fees",
+    "inkasso mehrwertsteuer vorsteuerabzug",
+    "vat on debt collection fee",
+    "13a abs 1 nr 5 rdg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/rdg/__13a.html"
+  },
+  "debt_collector_must_tell_how_it_found_your_address": {
+   "area": "consumer",
+   "law": "§ 13a Abs. 1 Nr. 7 RDG",
+   "title": "If a debt collector traced your new address itself, it has to tell you and how to report mistakes",
+   "summary": "If the creditor did not give the collector your address and it was found another way, the first letter to a private person must say so and explain how you can point out possible errors, for example that you are not the right person.",
+   "keywords": [
+    "inkasso adressermittlung",
+    "debt collector found my new address",
+    "wrong person inkasso letter",
+    "inkasso falsche person anschrift",
+    "13a abs 1 nr 7 rdg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/rdg/__13a.html"
+  },
+  "debt_collector_letter_must_name_supervisory_authority": {
+   "area": "consumer",
+   "law": "§ 13a Abs. 1 Nr. 8 RDG",
+   "title": "A debt collection letter must name the authority that supervises the collector, so you can complain",
+   "summary": "On first asserting a claim against a private person, a registered debt collector must give the name, address and electronic contact details of its competent supervisory authority.",
+   "keywords": [
+    "inkasso aufsichtsbehörde beschwerde",
+    "complain about debt collection agency",
+    "who supervises debt collectors",
+    "inkassounternehmen melden",
+    "13a abs 1 nr 8 rdg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/rdg/__13a.html"
+  },
+  "ask_debt_collector_for_original_creditor_and_contract_circumstances": {
+   "area": "consumer",
+   "law": "§ 13a Abs. 2 RDG",
+   "title": "You can ask a debt collector who the claim originally belonged to and how the contract came about",
+   "summary": "On a private person's request, a debt collector must without delay state in text form the name of the person in whose favour the claim arose and, for contracts, the main circumstances of how the contract was concluded.",
+   "keywords": [
+    "demand to know the original creditor",
+    "debt was passed on to collector",
+    "ursprünglicher gläubiger erfragen",
+    "original creditor of sold debt",
+    "how was this contract concluded inkasso",
+    "inkasso auskunft vertragsschluss",
+    "13a abs 2 rdg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/rdg/__13a.html"
+  },
+  "debt_collector_must_warn_about_costs_before_instalment_plan": {
+   "area": "consumer",
+   "law": "§ 13a Abs. 3 RDG",
+   "title": "Before you agree to instalments with a debt collector, it must tell you what the plan costs",
+   "summary": "Before agreeing a deferral or instalment payment arrangement with a private person, a debt collector must first point out in text form the costs that this agreement creates.",
+   "keywords": [
+    "inkasso ratenzahlungsvereinbarung kosten",
+    "payment plan with debt collector fees",
+    "inkasso stundung gebühr",
+    "cost of instalment agreement collection agency",
+    "13a abs 3 rdg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/rdg/__13a.html"
+  },
+  "debt_collector_must_warn_before_you_sign_acknowledgment_of_debt": {
+   "area": "consumer",
+   "law": "§ 13a Abs. 4 RDG",
+   "title": "Asked to sign an acknowledgment of debt? The collector must warn you that you usually lose objections",
+   "summary": "A debt collector asking a private person for a Schuldanerkenntnis must warn in text form that you usually lose objections that already existed, such as that the debt never existed, was paid or is time-barred. It must also make clear which parts of the claim are covered.",
+   "keywords": [
+    "schuldanerkenntnis inkasso unterschreiben",
+    "sign acknowledgment of debt",
+    "schuldanerkenntnis einwendungen verlieren",
+    "debt collector wants me to sign that I owe",
+    "13a abs 4 rdg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/rdg/__13a.html"
+  },
+  "collection_costs_recoverable_only_up_to_lawyer_fee_level": {
+   "area": "consumer",
+   "law": "§ 13e Abs. 1 RDG",
+   "title": "A creditor can pass collection agency costs on to you only up to what a lawyer would charge",
+   "summary": "Costs of a debt collector can be claimed from the debtor as damages only up to the amount a lawyer would be entitled to under the Rechtsanwaltsvergütungsgesetz for the same work.",
+   "keywords": [
+    "upper limit on inkassokosten",
+    "inkassokosten i have to reimburse",
+    "inkassokosten höhe maximal",
+    "maximum debt collection fees germany",
+    "inkassokosten rvg obergrenze",
+    "collection fees too high",
+    "13e abs 1 rdg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/rdg/BJNR284010007.html"
+  },
+  "no_double_fees_for_collector_and_lawyer_unless_disputed_later": {
+   "area": "consumer",
+   "law": "§ 13f RDG",
+   "title": "Collector and lawyer for the same debt: you normally don't pay more than for a lawyer alone",
+   "summary": "If a creditor uses both a debt collector and a lawyer, costs are recoverable only up to what a lawyer alone would have caused. This does not apply if you first disputed the claim after the collector was engaged and your dispute was why the lawyer was brought in.",
+   "keywords": [
+    "inkasso und anwalt doppelte kosten",
+    "paying both lawyer and collection agency",
+    "doppelbeauftragung inkasso rechtsanwalt",
+    "charged twice by inkasso then lawyer",
+    "13f rdg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/rdg/BJNR284010007.html"
+  },
+  "collection_agency_must_forward_collected_money_without_delay": {
+   "area": "money",
+   "law": "§ 13g RDG",
+   "title": "A collection service that collects money for you must pass it on without delay or keep it separately",
+   "summary": "Debt collection providers must forward money received for others to the entitled person without undue delay or pay it into a separate account. This matters if you use a collection service to get back money owed to you.",
+   "keywords": [
+    "inkasso fremdgeld weiterleiten",
+    "collection service has my money",
+    "fremdgelder separates konto",
+    "inkasso auszahlung verzögert",
+    "13g rdg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/rdg/BJNR284010007.html"
+  },
+  "collection_service_must_explain_settlement_and_success_fee_before_you_sign": {
+   "area": "consumer",
+   "law": "§ 13b Abs. 1 RDG",
+   "title": "Before you hire a claims collection service, it must explain success fees, settlements and funding",
+   "summary": "Before a consumer places the order, a collection service must inform clearly: with a success fee, about other ways to enforce the claim; about any litigation funder; if it may settle, whether you must agree or can revoke and how this affects its fee; and which authority supervises it.",
+   "keywords": [
+    "legal tech inkasso erfolgshonorar information",
+    "claim service success fee settlement",
+    "vergleich ohne zustimmung inkassodienstleister",
+    "flight compensation portal terms before signing",
+    "13b abs 1 rdg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/rdg/BJNR284010007.html"
+  },
+  "collection_service_rejecting_your_claim_must_give_reasons": {
+   "area": "consumer",
+   "law": "§ 13b Abs. 2 RDG",
+   "title": "A claim service that turns down your case must give the main reasons in text form",
+   "summary": "If a debt collection service refuses to act for a consumer, it must give the main reasons in text form, say whether a legal check of the claim took place and whether that check was fully or partly automated, and state that the refusal does not affect other ways of enforcing the claim.",
+   "keywords": [
+    "inkassodienstleister ablehnung gründe",
+    "claim service rejected my case",
+    "automatisierte rechtsprüfung ablehnung",
+    "legal tech portal refused my claim",
+    "13b abs 2 rdg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/rdg/BJNR284010007.html"
+  },
+  "success_fee_agreement_with_collector_must_be_clear_text_form": {
+   "area": "consumer",
+   "law": "§ 13c Abs. 1, 3 RDG",
+   "title": "A fee agreement with a collection service must be in text form and spell out any success fee",
+   "summary": "A fee agreement for debt collection services needs text form, must be labelled as such and clearly separated from other terms. A success-fee agreement must say what fee is due under which conditions, how court, administrative and other parties' costs are affected, the main factors that determine the fee, and whether a fee is owed if the contract ends early.",
+   "keywords": [
+    "vergütungsvereinbarung inkasso textform",
+    "success fee agreement collection service",
+    "erfolgshonorar vorzeitige beendigung",
+    "contingency fee debt recovery contract",
+    "13c abs 3 rdg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/rdg/BJNR284010007.html"
+  },
+  "employer_low_interest_loan_is_not_a_consumer_loan": {
+   "area": "consumer",
+   "law": "§ 491 Abs. 2 Satz 2 Nr. 2 BGB",
+   "title": "A cheap loan from your employer is usually not covered by consumer loan rules",
+   "summary": "A loan that an employer gives staff as a side benefit of the job, at an effective annual interest rate below the market rate and not offered to others, is not a general consumer loan under the BGB. The special protections for consumer loans therefore do not apply to it.",
+   "keywords": [
+    "arbeitgeberdarlehen widerrufsrecht",
+    "employer loan consumer protection",
+    "mitarbeiterdarlehen verbraucherdarlehen",
+    "loan from my boss rules",
+    "491 abs 2 nr 2 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__491.html"
+  },
+  "pawn_loan_limited_to_item_is_not_a_consumer_loan": {
+   "area": "consumer",
+   "law": "§ 491 Abs. 2 Satz 2 Nr. 1 BGB",
+   "title": "Pawnshop loans where you only risk the pawned item are not covered by consumer loan rules",
+   "summary": "A loan where the borrower's liability is limited to an item handed to the lender as a pledge is not a general consumer loan under the BGB, so rules such as the statutory loan withdrawal right do not apply to it.",
+   "keywords": [
+    "pfandleihe widerrufsrecht",
+    "pawnshop loan rights",
+    "pfandkredit verbraucherdarlehen",
+    "pawned my laptop loan",
+    "491 abs 2 nr 1 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__491.html"
+  },
+  "lender_must_say_three_months_before_loan_ends_if_it_continues": {
+   "area": "consumer",
+   "law": "§ 493 Abs. 1, 2 BGB",
+   "title": "Your lender must tell you three months ahead whether it will renew a loan or fixed interest rate",
+   "summary": "At least three months before a consumer loan ends, the lender must say whether it will continue it. If a fixed-rate period ends before the loan is repaid, it must say at least three months ahead whether it offers a new fixed rate, and at what rate.",
+   "keywords": [
+    "fixed interest period on a loan runs out",
+    "bank tell me the new rate",
+    "anschlussfinanzierung drei monate information",
+    "fixed interest period ending lender notice",
+    "zinsbindung endet mitteilung",
+    "will my loan be renewed",
+    "493 abs 1 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__493.html"
+  },
+  "variable_loan_rate_change_only_after_you_are_informed": {
+   "area": "consumer",
+   "law": "§ 493 Abs. 3 BGB",
+   "title": "A change to your variable loan rate generally takes effect only after the lender has informed you",
+   "summary": "With a consumer loan at a variable interest rate, an adjustment becomes effective only once the lender has given the borrower the legally required information about it. Other arrangements are allowed only within narrow statutory limits.",
+   "keywords": [
+    "zinsanpassung mitteilung darlehen",
+    "interest on my variable loan went up",
+    "nobody informed me loan increase",
+    "zinsanpassung verbraucherdarlehen wirksam",
+    "493 abs 3 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__493.html"
+  },
+  "lender_must_explain_loan_term_changes_and_complaint_options_first": {
+   "area": "consumer",
+   "law": "§ 493 Abs. 7 BGB",
+   "title": "Before changing your loan terms, the lender must describe the change, its timing and how to complain",
+   "summary": "Before changing the terms of a loan contract, the lender must describe the planned changes clearly and say whether your consent is needed (or that the change follows from a change in law), when they take effect, and how, by when and to which authority you can complain.",
+   "keywords": [
+    "new conditions for my existing credit",
+    "lender announced new conditions",
+    "änderung darlehensbedingungen information",
+    "lender changing loan terms consent",
+    "darlehensvertrag änderung beschwerde",
+    "bank wants to alter my credit contract",
+    "493 abs 7 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__493.html"
+  },
+  "struggling_borrower_must_be_referred_to_debt_counselling": {
+   "area": "consumer",
+   "law": "§ 497a Abs. 1 BGB",
+   "title": "Struggling with loan payments? The lender must refer you to debt counselling",
+   "summary": "A lender of a general consumer loan has to refer a borrower who has difficulty meeting the payment obligations to debt counselling services, which must be easily accessible to the borrower.",
+   "keywords": [
+    "schuldnerberatung verweis darlehensgeber",
+    "cannot pay my loan instalments help",
+    "zahlungsschwierigkeiten kredit beratung",
+    "lender debt advice referral",
+    "497a abs 1 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__497a.html"
+  },
+  "lender_must_consider_forbearance_before_enforcing_consumer_loan": {
+   "area": "consumer",
+   "law": "§ 497a Abs. 2, 4 BGB",
+   "title": "Before enforcing a consumer loan debt, the lender must where appropriate offer some leniency",
+   "summary": "Before starting enforcement on a general consumer loan, the lender must where appropriate show reasonable forbearance that takes your situation into account, for example a longer term, deferred instalments, a payment break, a lower rate or partial debt relief. Offers need not be repeated except in justified cases.",
+   "keywords": [
+    "nachsichtmaßnahmen kredit",
+    "loan payment break before enforcement",
+    "stundung darlehen vollstreckung",
+    "forbearance consumer credit germany",
+    "497a abs 2 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__497a.html"
+  },
+  "lender_cannot_require_you_to_buy_other_products_with_loan": {
+   "area": "consumer",
+   "law": "§ 492a Abs. 1 BGB",
+   "title": "A lender generally may not make a loan depend on you buying other financial products",
+   "summary": "A lender may not make a consumer loan conditional on the borrower or a third party acquiring further financial products or services, apart from the statutory exceptions. It is not a forbidden tie if the loan would also be given without them, even on different terms.",
+   "keywords": [
+    "kopplungsgeschäft kredit verboten",
+    "loan only if I buy insurance",
+    "bank forces extra product with loan",
+    "kredit nur mit versicherung",
+    "492a abs 1 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__492a.html"
+  },
+  "forbidden_tied_products_void_but_loan_stays_valid": {
+   "area": "consumer",
+   "law": "§ 492a Abs. 2 BGB",
+   "title": "If a bank forced extra products on you unlawfully, those contracts are void but the loan stays",
+   "summary": "Where tying a loan to other financial products was not permitted, the tied contracts are void. The loan contract itself remains valid.",
+   "keywords": [
+    "illegally made to sign extra savings contract",
+    "are both contracts void credit",
+    "unzulässiges kopplungsgeschäft nichtig",
+    "tied insurance contract void loan valid",
+    "gekoppelter vertrag unwirksam kredit",
+    "cancel forced add-on keep loan",
+    "492a abs 2 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__492a.html"
+  },
+  "lender_may_require_repayment_account_for_ordinary_loan": {
+   "area": "consumer",
+   "law": "§ 492b Abs. 1a BGB",
+   "title": "A lender may require a savings or payment account used only to repay or secure your loan",
+   "summary": "For a general consumer loan, the lender may make it conditional on opening or keeping a payment or savings account whose only purpose is to build up money to repay or service the loan, to fund it, or to act as extra security if you default.",
+   "keywords": [
+    "open an account with that bank for repayments",
+    "to get the credit i have to open an account",
+    "kredit konto eröffnen pflicht",
+    "must open account to get loan",
+    "zahlungskonto bedingung darlehen",
+    "lender requires savings account",
+    "492b abs 1a bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__492b.html"
+  },
+  "early_repayment_fee_only_with_fixed_interest_rate": {
+   "area": "money",
+   "law": "§ 502 Abs. 1 BGB",
+   "title": "No early repayment fee is owed on a loan whose interest rate is not fixed",
+   "summary": "A lender may ask reasonable compensation for early repayment only if, at the time of repayment, you owe interest at a fixed rate. For general consumer loans the fixed rate must also have been agreed when the contract was concluded.",
+   "keywords": [
+    "vorfälligkeitsentschädigung variabler zinssatz",
+    "early repayment fee variable rate loan",
+    "gebundener sollzinssatz sondertilgung",
+    "penalty for paying off variable credit",
+    "502 abs 1 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__502.html"
+  },
+  "no_early_repayment_fee_if_insurance_repays_or_contract_info_insufficient": {
+   "area": "money",
+   "law": "§ 502 Abs. 2 BGB",
+   "title": "No early repayment fee if the contract explained it badly or repayment insurance pays off the loan",
+   "summary": "The claim to early repayment compensation is excluded if the repayment comes from an insurance taken out as agreed to secure repayment, or if the contract's information on the loan term, your termination right or the calculation of the compensation is insufficient.",
+   "keywords": [
+    "vorfälligkeitsentschädigung ausgeschlossen unzureichende angaben",
+    "loan contract does not explain prepayment fee",
+    "restschuldversicherung zahlt keine vorfälligkeitsentschädigung",
+    "prepayment compensation calculation missing",
+    "502 abs 2 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__502.html"
+  },
+  "credit_check_must_use_verified_information_on_income_and_expenses": {
+   "area": "consumer",
+   "law": "§ 505b Abs. 2, 3 BGB",
+   "title": "A lender's credit check must be based on your income and expenses, and the facts must be verified",
+   "summary": "The creditworthiness check must rest on relevant and accurate information about your income, expenses and finances that is necessary and proportionate. The lender gets it from internal or external sources including your own statements, and must verify it appropriately, where needed with independent documents.",
+   "keywords": [
+    "proof of my salary and spending",
+    "insist on proof before giving me credit",
+    "kreditwürdigkeitsprüfung einkommen ausgaben",
+    "why does lender want bank statements",
+    "einkommensnachweis kredit pflicht",
+    "lender verify income proof",
+    "505b abs 3 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__505b.html"
+  },
+  "bad_credit_check_lowers_your_loan_interest_rate": {
+   "area": "consumer",
+   "law": "§ 505d Abs. 1 Satz 1, 5, Abs. 3 BGB",
+   "title": "If the lender failed to check your creditworthiness properly, your loan interest rate can be reduced",
+   "summary": "Where the lender breached its duty to check creditworthiness, the agreed fixed or variable interest rate drops to a statutory market reference rate. This does not apply if a proper check would still have allowed the loan, or to the extent the defective check is due to you deliberately or grossly negligently giving wrong information or withholding it.",
+   "keywords": [
+    "lender never checked whether i could afford",
+    "change the interest i pay",
+    "fehlende kreditwürdigkeitsprüfung zinsermäßigung",
+    "lender did no credit check lower interest",
+    "verstoß prüfpflicht sollzins",
+    "irresponsible lending consequences",
+    "505d abs 1 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__505d.html"
+  },
+  "bad_credit_check_lets_you_terminate_loan_without_fee": {
+   "area": "consumer",
+   "law": "§ 505d Abs. 1 Satz 3 bis 5, Abs. 3 BGB",
+   "title": "After a defective credit check you can usually end the loan at any time without an early repayment fee",
+   "summary": "If the lender breached the duty to check creditworthiness, the borrower may terminate the loan at any time without notice and owes no early repayment compensation. The lender must provide a copy of the contract showing the changes. These rights do not apply if a proper check would have allowed the loan, or to the extent the defective check is due to the borrower deliberately or grossly negligently giving wrong information or withholding it.",
+   "keywords": [
+    "kündigung nach mangelhafter bonitätsprüfung",
+    "terminate loan bad creditworthiness assessment",
+    "keine vorfälligkeitsentschädigung prüfpflicht verletzt",
+    "exit loan given without affordability check",
+    "505d abs 1 satz 3 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__505d.html"
+  },
+  "lender_cannot_claim_damages_if_it_should_not_have_lent": {
+   "area": "consumer",
+   "law": "§ 505d Abs. 2, 3 BGB",
+   "title": "A lender that should never have granted the loan cannot claim damages for your failure to pay",
+   "summary": "If you cannot meet loan obligations because of a circumstance that a proper credit check would have revealed and that meant the loan should not have been granted, the lender cannot claim damages for that breach. This protection does not apply to the extent the check was defective because you deliberately or grossly negligently gave wrong information or withheld it.",
+   "keywords": [
+    "schadensersatz ausgeschlossen kreditprüfung",
+    "should not have been given credit damages",
+    "falsche angaben kreditantrag grob fahrlässig",
+    "lied on loan application protection",
+    "505d abs 3 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__505d.html"
+  },
+  "instalment_purchase_missing_apr_limits_interest_to_statutory_rate": {
+   "area": "consumer",
+   "law": "§ 507 Abs. 2 Satz 3 bis 5 BGB",
+   "title": "Goods bought on credit already delivered but key figures missing or wrong: you pay less",
+   "summary": "Once delivered, a Teilzahlungsgeschäft stays binding, but if the total amount or effective annual rate is missing, interest on the cash price is capped at the statutory rate. A missing cash price is presumed to be the market price. An understated effective rate reduces the total accordingly.",
+   "keywords": [
+    "apr missing goods already delivered",
+    "sofa delivered contract states no apr",
+    "effektiver jahreszins zu niedrig angegeben",
+    "understated effective interest rate after delivery",
+    "507 abs 2 satz 3 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__507.html"
+  },
+  "subscription_delivery_contract_needs_written_form_or_saveable_terms": {
+   "area": "consumer",
+   "law": "§ 510 Abs. 1 BGB",
+   "title": "Regular-delivery contracts need written form unless you can call up and save the terms",
+   "summary": "A consumer's contract with a business for a set of goods delivered in parts and paid in instalments, regular delivery of similar goods, or a duty to buy repeatedly needs written form. That is not required if you can access and save the terms when concluding it. The business must give you the content in text form.",
+   "keywords": [
+    "buy a new book volume every month",
+    "did that contract need to be in writing",
+    "ratenlieferungsvertrag schriftform",
+    "recurring delivery contract requirements",
+    "abo lieferung vertrag form",
+    "subscription box contract in writing",
+    "510 abs 1 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__510.html"
+  },
+  "recurring_delivery_contract_signed_in_shop_has_withdrawal_right": {
+   "area": "consumer",
+   "law": "§ 510 Abs. 2, 3 BGB",
+   "title": "A recurring-delivery contract signed in the shop can still be withdrawn from",
+   "summary": "Instalment delivery and recurring purchase contracts that are concluded neither at a distance nor outside business premises still give consumers a statutory right of withdrawal. Exceptions apply by reference to the consumer loan rules.",
+   "keywords": [
+    "recurring deliveries signed in a store",
+    "ratenlieferungsvertrag ladengeschäft",
+    "bezugsvertrag widerrufsrecht",
+    "510 abs 2 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__510.html"
+  },
+  "repay_loan_interest_for_time_you_had_the_money_after_withdrawal": {
+   "area": "consumer",
+   "law": "§ 357b Abs. 3 Satz 1 BGB",
+   "title": "After withdrawing from a loan you still pay the agreed interest for the time you had the money",
+   "summary": "If you withdraw from a consumer loan, you owe the agreed debit interest for the period between payout and repayment of the loan.",
+   "keywords": [
+    "zinsen nach widerruf darlehen",
+    "interest after withdrawing from loan",
+    "sollzins auszahlung bis rückzahlung",
+    "cancelled credit still charged interest",
+    "357b abs 3 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__357b.html"
+  },
+  "financial_contract_withdrawal_return_within_thirty_days": {
+   "area": "consumer",
+   "law": "§ 357b Abs. 1 BGB",
+   "title": "Withdrawn from a loan or other financial service? Return what you received within 30 days",
+   "summary": "After withdrawal from a financial services contract, the benefits received must be returned no later than 30 days afterwards. For a loan this means the money paid out.",
+   "keywords": [
+    "return benefits after withdrawing from financial service",
+    "finanzdienstleistung widerrufen leistungen zurückgeben",
+    "how many days to repay after cancelling my loan",
+    "widerruf rückgewähr innerhalb 30 tagen darlehen",
+    "357b abs 1 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__357b.html"
+  },
+  "pay_for_financial_service_before_withdrawal_only_if_informed_and_agreed": {
+   "area": "consumer",
+   "law": "§ 357b Abs. 2 Satz 1 BGB",
+   "title": "Online financial service withdrawn: you pay for work already done only if told and you agreed",
+   "summary": "For financial services contracts concluded at a distance or off-premises, you owe compensation for services performed before withdrawal only if you were told of this before making your declaration and expressly agreed that performance could start before the withdrawal period ended.",
+   "keywords": [
+    "wertersatz finanzdienstleistung widerruf",
+    "pay for financial service after withdrawal",
+    "ausdrücklich zugestimmt vor widerrufsfrist wertersatz",
+    "fernabsatz finanzdienstleistung bereits erbracht",
+    "357b abs 2 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__357b.html"
+  },
+  "withdrawal_also_ends_related_add_on_contract": {
+   "area": "consumer",
+   "law": "§ 360 Abs. 1, 2 BGB",
+   "title": "Withdrawing from a contract can also free you from a related add-on contract",
+   "summary": "If you validly withdraw from a contract and the rules on linked contracts do not apply, you are also no longer bound by a related contract: one connected to it for a service from the same trader, or from a third party under an agreement with that trader.",
+   "keywords": [
+    "extra service contract added on",
+    "withdrew from my main purchase",
+    "zusammenhängender vertrag widerruf",
+    "add on service after withdrawal",
+    "zusatzvertrag nach widerruf kündigen",
+    "related insurance after cancelling purchase",
+    "360 abs 1 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__360.html"
+  },
+  "loan_only_financing_withdrawn_contract_counts_as_related": {
+   "area": "consumer",
+   "law": "§ 360 Abs. 2 Satz 2 BGB",
+   "title": "A loan from the seller that names what it pays for falls away if you withdraw from that purchase",
+   "summary": "A loan contract also counts as a related contract if the trader's loan to the consumer serves only to finance the withdrawn contract and the trader's performance under that contract is specified exactly in the loan contract. It then does not bind you after a valid withdrawal.",
+   "keywords": [
+    "angegebene finanzierung widerruf darlehen",
+    "loan names the product withdraw purchase",
+    "zusammenhängender darlehensvertrag händler",
+    "seller financed loan after returning purchase",
+    "360 abs 2 satz 2 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__360.html"
+  },
+  "loan_broker_contract_needs_text_form_and_separate_from_application": {
+   "area": "money",
+   "law": "§ 655b BGB",
+   "title": "A loan broker contract must be in text form and separate from the loan application, or it is void",
+   "summary": "A consumer's contract with a loan intermediary must be in text form and may not be combined with the loan application; the broker must give you the content in text form. A contract breaching the form or combination rule is void, as is one without the required pre-contract information.",
+   "keywords": [
+    "agreed on the phone with a credit broker",
+    "brokerage contract valid",
+    "darlehensvermittlungsvertrag textform",
+    "credit broker contract void",
+    "kreditvermittler vertrag mit antrag verbunden",
+    "loan broker agreement only verbal",
+    "655b bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__655b.html"
+  },
+  "loan_broker_fee_only_if_loan_paid_out_and_no_longer_revocable": {
+   "area": "money",
+   "law": "§ 655c Satz 1 BGB",
+   "title": "A credit broker's commission is due only once the loan is paid out and can no longer be withdrawn",
+   "summary": "A consumer has to pay a loan intermediary's commission only if the loan is actually paid out as a result of the broker's work and the consumer can no longer withdraw from it.",
+   "keywords": [
+    "kreditvermittler provision wann fällig",
+    "loan broker fee no loan paid",
+    "vermittlungsgebühr kredit nicht ausgezahlt",
+    "credit agent wants money upfront",
+    "655c satz 1 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__655c.html"
+  },
+  "broker_refinancing_commission_only_if_apr_does_not_rise": {
+   "area": "money",
+   "law": "§ 655c Satz 2 BGB",
+   "title": "Brokered refinancing: the broker earns nothing if your effective interest rate goes up",
+   "summary": "If a brokered loan is used, with the intermediary's knowledge, to pay off another loan early, commission is owed only if the effective annual interest rate does not increase. Broker costs are ignored when calculating the rate of the old loan.",
+   "keywords": [
+    "broker consolidated my debts",
+    "more expensive loan commission",
+    "umschuldung vermittler provision",
+    "debt consolidation broker higher interest",
+    "effektiver jahreszins umschuldung erhöht",
+    "refinancing through credit broker fee",
+    "655c satz 2 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__655c.html"
+  },
+  "loan_broker_may_not_charge_extra_fees_only_disclosed_expenses": {
+   "area": "money",
+   "law": "§ 655d BGB",
+   "title": "A loan broker can't add side fees; expenses only if agreed and within the disclosed amount",
+   "summary": "Apart from the commission and any agreed advisory fee, a loan intermediary may not agree a charge for services connected with arranging a consumer loan. Reimbursement of necessary expenses can be agreed, but only up to the amounts it disclosed beforehand.",
+   "keywords": [
+    "kreditvermittler nebenkosten verboten",
+    "broker processing fee loan",
+    "auslagenerstattung darlehensvermittler",
+    "extra charges from credit intermediary",
+    "655d bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__655d.html"
+  },
+  "loan_broker_protections_cannot_be_waived_or_circumvented": {
+   "area": "money",
+   "law": "§ 655e Abs. 1 BGB",
+   "title": "Terms that weaken your legal protection against a loan broker don't count, even if you agreed",
+   "summary": "Agreements that depart from the statutory rules on loan brokerage to the consumer's disadvantage are not permitted, and the rules also apply when someone tries to get around them through other arrangements.",
+   "keywords": [
+    "darlehensvermittlung abweichende vereinbarung",
+    "credit broker clause overrides my rights",
+    "umgehungsverbot kreditvermittler",
+    "agreed to broker terms against law",
+    "655e bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__655e.html"
+  },
+  "loan_broker_must_explain_like_a_lender": {
+   "area": "money",
+   "law": "§ 655a Abs. 2 BGB",
+   "title": "A loan broker must give you pre-contract information and explanations much like a lender",
+   "summary": "An intermediary arranging a consumer loan must give the legally required information and has the same duties toward the consumer as a lender under § 491a. Shops or service providers that broker only as a minor side activity are exempt from part of these duties.",
+   "keywords": [
+    "darlehensvermittler informationspflichten",
+    "credit broker must explain loan",
+    "kreditvermittler erläuterung pflicht",
+    "shop arranging finance duties",
+    "655a abs 2 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__655a.html"
+  },
+  "lender_must_say_if_it_gives_advice_and_ask_about_your_situation": {
+   "area": "money",
+   "law": "§ 511 Abs. 1, 2 BGB",
+   "title": "If a lender advises you on a loan, it must first ask about your needs and finances",
+   "summary": "A lender must tell borrowers whether it offers individual recommendations on consumer loans. Before advising, it has to give certain information, ask about your needs, personal and financial situation and goals as far as needed, and check a sufficient number of loan contracts, at least from its own range.",
+   "keywords": [
+    "bank find out before it recommends a loan",
+    "before recommending a particular loan",
+    "beratungsleistungen darlehen pflichten",
+    "loan advice must ask my finances",
+    "kreditberatung bedarf erfragen",
+    "bank recommendation suitable credit",
+    "511 abs 2 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__511.html"
+  },
+  "lender_advice_must_warn_of_risks_or_recommend_nothing": {
+   "area": "money",
+   "law": "§ 511 Abs. 3, 4 BGB",
+   "title": "A lender advising you must recommend in your interest or say no product fits, and warn of risks",
+   "summary": "After checking, a lender giving advice must recommend one or more suitable products in the borrower's best interest, or say it cannot recommend any. It must warn the borrower if a loan could pose a specific risk given their financial situation.",
+   "keywords": [
+    "warnpflicht kredit risiko",
+    "bank should warn me loan too risky",
+    "beste interesse empfehlung darlehen",
+    "advisor no suitable loan product",
+    "511 abs 4 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__511.html"
+  },
+  "consumer_credit_rules_cannot_be_contracted_away": {
+   "area": "consumer",
+   "law": "§ 512 BGB",
+   "title": "A loan or instalment contract can't take away your consumer credit rights to your disadvantage",
+   "summary": "Unless the law provides otherwise, contract terms may not deviate from the consumer credit rules in §§ 491 to 511 BGB to the consumer's detriment. These rules also apply where someone tries to circumvent them through other arrangements.",
+   "keywords": [
+    "give up statutory borrower rights",
+    "credit agreement clause borrower rights",
+    "verbraucherkredit rechte abbedingen",
+    "contract waives my loan rights",
+    "umgehungsverbot verbraucherdarlehen",
+    "credit terms worse than law",
+    "512 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__512.html"
+  },
+  "founder_loans_up_to_75000_get_consumer_credit_protection": {
+   "area": "money",
+   "law": "§ 513 BGB",
+   "title": "Borrowing to start a business? Consumer credit rules apply up to 75,000 euros",
+   "summary": "Individuals who take a loan, payment deferral or instalment delivery contract to start a business or freelance activity are covered by the consumer credit rules in §§ 491 to 512 BGB, unless the net loan amount or cash price exceeds 75,000 euros or the EU crowdfunding regulation applies.",
+   "keywords": [
+    "existenzgründer darlehen verbraucherschutz",
+    "startup loan student founder protection",
+    "gründerkredit widerrufsrecht",
+    "loan to start freelancing rights",
+    "513 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__513.html"
+  },
+  "timeshare_or_holiday_club_withdrawal_in_text_form": {
+   "area": "consumer",
+   "law": "§ 356c Abs. 1, 2 BGB",
+   "title": "Signed up for a timeshare or holiday club? Withdraw in text form",
+   "summary": "Withdrawal from a timeshare, long-term holiday product, related brokerage or exchange contract must be in text form. The period starts when the contract or preliminary contract is concluded, or later when the consumer receives the contract document or a copy.",
+   "keywords": [
+    "teilzeit wohnrechtevertrag widerruf",
+    "holiday club membership withdrawal",
+    "timesharing kündigen textform",
+    "long term holiday product cancel",
+    "356c bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__356c.html"
+  },
+  "timeshare_withdrawal_longer_if_information_missing": {
+   "area": "consumer",
+   "law": "§ 356c Abs. 3, 4 BGB",
+   "title": "Timeshare information missing or in the wrong language: you may have longer to withdraw",
+   "summary": "If required pre-contract information or the form is missing, incomplete or in the wrong language, the timeshare withdrawal period starts only once it is properly supplied, and the right ends at the latest 3 months and 14 days after the normal start (contract conclusion, or later receipt of the contract document). If the withdrawal instruction itself was missing or deficient, that limit is 12 months and 14 days.",
+   "keywords": [
+    "timeshare papers no withdrawal instructions",
+    "timeshare papers wrong language",
+    "timesharing widerrufsbelehrung fehlt",
+    "timeshare information wrong language",
+    "ferienwohnrecht widerruf frist verlängert",
+    "holiday product no withdrawal notice",
+    "356c abs 4 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__356c.html"
   }
  },
  "free_help": {
