@@ -94238,6 +94238,1547 @@
     "717 zpo"
    ],
    "source": "https://www.gesetze-im-internet.de/zpo/__717.html"
+  },
+  "ticket_without_name_organiser_owes_the_holder": {
+   "area": "consumer",
+   "law": "§ 807, § 793 Abs. 1 Satz 1 BGB",
+   "title": "A ticket or token without a name: the issuer generally owes the service to whoever holds it",
+   "summary": "If a card, token or similar document names no creditor and was clearly issued so that the issuer owes whoever holds it, the holder can demand the promised service. This does not apply if the holder was not entitled to dispose of the document. Whether a particular ticket is of this kind depends on how it was issued.",
+   "keywords": [
+    "ticket without a name on it",
+    "whoever holds the ticket",
+    "eintrittskarte ohne namen inhaber",
+    "inhaberkarte",
+    "807 bgb",
+    "ticket has no name on it",
+    "person holding it demand entry"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__807.html"
+  },
+  "organiser_discharged_if_it_admits_wrong_ticket_holder": {
+   "area": "consumer",
+   "law": "§ 807, § 793 Abs. 1 Satz 2 BGB",
+   "title": "Nameless ticket already used by someone else: the organiser may be free even if that person had no right to it",
+   "summary": "For nameless bearer tickets and tokens, the issuer is released from its obligation if it performs to the person presenting the document, even if that person was not entitled to dispose of it. So a lost or stolen ticket can be used up by someone else.",
+   "keywords": [
+    "someone else used my lost ticket",
+    "stolen ticket already redeemed",
+    "gestohlene eintrittskarte eingelöst",
+    "organiser already let another person in",
+    "793 abs 1 satz 2 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__793.html"
+  },
+  "issuer_liable_on_nameless_ticket_that_was_stolen_from_it": {
+   "area": "consumer",
+   "law": "§ 807, § 794 Abs. 1 BGB",
+   "title": "Nameless vouchers stolen or lost by the issuer: the issuer can still be bound to honour them",
+   "summary": "The issuer of a nameless bearer card or token is also liable on it if it was stolen from the issuer, lost or otherwise got into circulation without the issuer's will. Other objections, for example that the holder is not entitled to the document, can still matter.",
+   "keywords": [
+    "voucher stolen from the shop before it was sold",
+    "token put into circulation without the issuer's will",
+    "gutschein beim aussteller gestohlen",
+    "abhandengekommene wertmarke",
+    "794 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__794.html"
+  },
+  "issuer_defences_against_ticket_holder_are_limited": {
+   "area": "consumer",
+   "law": "§ 807, § 796 BGB",
+   "title": "Nameless ticket or voucher: the issuer can only use certain objections against you as holder",
+   "summary": "Against the holder of a nameless bearer document, the issuer can only raise objections about the validity of the issue, objections visible from the document itself, and objections it has directly against that holder. Disputes it had with an earlier holder are generally not among them.",
+   "keywords": [
+    "issuer's dispute with previous holder",
+    "objections against the voucher holder",
+    "einwendungen gegen den inhaber des gutscheins",
+    "organiser had a problem with the first buyer",
+    "796 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__796.html"
+  },
+  "nameless_voucher_must_be_handed_over_for_performance": {
+   "area": "consumer",
+   "law": "§ 807, § 797 BGB",
+   "title": "Nameless voucher or ticket: the issuer only has to perform if you hand it over",
+   "summary": "The issuer of a nameless bearer card or token only has to perform in return for the document being handed over. Once the issuer receives it, the issuer becomes its owner, even if the person who handed it in was not entitled to dispose of it.",
+   "keywords": [
+    "do i have to hand over the voucher",
+    "shop keeps the voucher after redeeming",
+    "gutschein abgeben bei einlösung",
+    "performance only against surrender of the token",
+    "797 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__797.html"
+  },
+  "named_document_with_bearer_clause_holder_cannot_demand": {
+   "area": "consumer",
+   "law": "§ 808 Abs. 1 BGB",
+   "title": "Document in a name but payable to any bearer: paying the bearer is allowed, but the bearer cannot demand it",
+   "summary": "If a document names the creditor but says the performance may be made to whoever presents it, the debtor is released by performing to the person presenting it. That person cannot, however, demand performance merely because they hold the document.",
+   "keywords": [
+    "named document with bearer clause",
+    "namenspapier mit inhaberklausel",
+    "paid to whoever presents the passbook",
+    "holding a document with another name on it",
+    "808 abs 1 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__808.html"
+  },
+  "named_document_surrender_and_cancellation_if_lost": {
+   "area": "consumer",
+   "law": "§ 808 Abs. 2 BGB",
+   "title": "Lost a named document with a bearer clause: it can usually be declared void by public summons",
+   "summary": "For a document that names the creditor and has a bearer clause, the debtor only has to perform against surrender of the document. If it is lost or destroyed, it can be declared void in a public summons procedure (Aufgebotsverfahren), unless something else is specified.",
+   "keywords": [
+    "lost passbook declared void",
+    "aufgebotsverfahren urkunde verloren",
+    "sparbuch verloren kraftloserklärung",
+    "public summons procedure lost document",
+    "808 abs 2 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__808.html"
+  },
+  "performer_may_refuse_personal_performance_if_unreasonable": {
+   "area": "consumer",
+   "law": "§ 275 Abs. 3 BGB",
+   "title": "A performer who must appear personally may refuse if that cannot reasonably be expected",
+   "summary": "A person who has to perform personally can refuse if, weighing the obstacle against the other side's interest in the performance, it cannot reasonably be required of them. The other side's rights then follow the rules on impossibility, including losing the duty to pay under § 326.",
+   "keywords": [
+    "artist refuses to perform personal reasons",
+    "personal performance unreasonable",
+    "künstler sagt auftritt persönlich ab unzumutbar",
+    "dj will not play family emergency",
+    "275 abs 3 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__275.html"
+  },
+  "cancelled_part_of_event_price_reduced_proportionally": {
+   "area": "consumer",
+   "law": "§ 326 Abs. 1 Satz 1 BGB",
+   "title": "Only part of what you paid for became impossible: the price is reduced proportionately",
+   "summary": "If the other side is released from performing because performance is impossible, its claim to payment falls away. If only part of the performance is affected, the price is reduced following the rules on price reduction (§ 441 Abs. 3).",
+   "keywords": [
+    "one festival day cancelled partial refund",
+    "part of the event cancelled price reduction",
+    "festivaltag abgesagt anteilige erstattung",
+    "teilweise unmöglichkeit preis mindern",
+    "326 abs 1 bgb",
+    "festival days was cancelled",
+    "part of the ticket price back"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__326.html"
+  },
+  "you_still_pay_if_you_caused_the_impossibility": {
+   "area": "consumer",
+   "law": "§ 326 Abs. 2 BGB",
+   "title": "If you are solely or far predominantly responsible that the service could not happen, you generally still have to pay",
+   "summary": "If you are solely or far predominantly responsible for the reason the other side cannot perform, it keeps its claim to payment. It must deduct what it saves by not performing and what it earns, or deliberately fails to earn, by using its work elsewhere.",
+   "keywords": [
+    "my fault the booking could not happen",
+    "still have to pay although service impossible",
+    "selbst schuld trotzdem bezahlen",
+    "saved costs must be deducted",
+    "326 abs 2 bgb",
+    "it was my own fault that",
+    "do i still have to pay if my own fault"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__326.html"
+  },
+  "risk_shifts_to_you_while_you_fail_to_accept_performance": {
+   "area": "consumer",
+   "law": "§ 326 Abs. 2 Satz 1 Alt. 2 BGB",
+   "title": "If you delay accepting a service and it then becomes impossible without their fault, you may still have to pay",
+   "summary": "If the service becomes impossible through a circumstance the provider is not responsible for while you are in default of acceptance (Annahmeverzug), the provider keeps its claim to payment. Saved expenses and other earnings are deducted.",
+   "keywords": [
+    "failed to collect on the agreed day",
+    "annahmeverzug dann unmöglich",
+    "default of acceptance still pay",
+    "gläubigerverzug gegenleistung bleibt",
+    "326 annahmeverzug"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__326.html"
+  },
+  "withdraw_without_deadline_when_performance_impossible": {
+   "area": "consumer",
+   "law": "§ 326 Abs. 5 BGB",
+   "title": "Performance has become impossible: you can withdraw from the contract without setting a deadline",
+   "summary": "If the other side does not have to perform because of impossibility or a justified refusal under § 275, you can withdraw from the contract without first setting a deadline. This is generally excluded if you are solely or far predominantly responsible for the obstacle. Money already paid that was not owed can be reclaimed.",
+   "keywords": [
+    "withdraw without deadline impossible",
+    "rücktritt ohne fristsetzung unmöglichkeit",
+    "no deadline needed because it cannot happen",
+    "venue burned down withdraw from contract",
+    "326 abs 5 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__326.html"
+  },
+  "missed_essential_fixed_date_no_deadline_needed": {
+   "area": "consumer",
+   "law": "§ 323 Abs. 2 Nr. 2 BGB",
+   "title": "Missed an essential fixed date: you can withdraw without giving a second chance",
+   "summary": "No deadline is needed before withdrawing if the other side misses a date or period fixed in the contract and performing on time was essential to you, because you said so before the contract was concluded or the circumstances show it.",
+   "keywords": [
+    "cake delivered after the party",
+    "essential fixed date missed",
+    "fixgeschäft termin verpasst rücktritt",
+    "delivery date was essential to me",
+    "323 abs 2 nr 2 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__323.html"
+  },
+  "withdraw_before_due_date_if_breach_is_obvious": {
+   "area": "consumer",
+   "law": "§ 323 Abs. 4 BGB",
+   "title": "You can withdraw before the due date if it is already obvious the contract will not be met",
+   "summary": "A creditor may withdraw from a reciprocal contract before performance is due if it is obvious that the conditions for withdrawal will arise. A mere doubt is not the same as something being obvious.",
+   "keywords": [
+    "withdraw before due date",
+    "obvious they will not deliver on time",
+    "rücktritt vor fälligkeit",
+    "clear in advance that the service will fail",
+    "323 abs 4 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__323.html"
+  },
+  "partial_performance_whole_withdrawal_only_without_interest": {
+   "area": "consumer",
+   "law": "§ 323 Abs. 5 BGB",
+   "title": "Partly performed or slightly defective: full withdrawal has limits",
+   "summary": "If only part of the performance was provided, you can withdraw from the whole contract only if you have no interest in the part performance. If the performance was defective, withdrawal is ruled out when the breach is insignificant.",
+   "keywords": [
+    "got only part of the order cancel everything",
+    "minor breach no withdrawal",
+    "teilleistung rücktritt vom ganzen vertrag",
+    "unerhebliche pflichtverletzung",
+    "323 abs 5 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__323.html"
+  },
+  "no_withdrawal_if_you_are_largely_responsible": {
+   "area": "consumer",
+   "law": "§ 323 Abs. 6 BGB",
+   "title": "No withdrawal if you are solely or far predominantly responsible for the problem",
+   "summary": "Withdrawal is excluded if you are solely or far predominantly responsible for the circumstance that would otherwise justify it, or if a circumstance the other side is not responsible for arises while you are in default of acceptance.",
+   "keywords": [
+    "i caused the problem can i still withdraw",
+    "mostly my own fault rücktritt",
+    "rücktritt ausgeschlossen eigene verantwortung",
+    "withdrawal excluded own responsibility",
+    "323 abs 6 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__323.html"
+  },
+  "withdraw_if_other_side_disregards_your_interests": {
+   "area": "consumer",
+   "law": "§ 324 BGB",
+   "title": "Serious disregard of your rights or safety can justify withdrawing from a contract",
+   "summary": "In a reciprocal contract you may withdraw if the other side breaches its duty to consider your rights, legal interests and other interests (§ 241 Abs. 2) and you can no longer reasonably be expected to stick to the contract.",
+   "keywords": [
+    "rude or unsafe behaviour withdraw from contract",
+    "side duty breach rücktritt",
+    "rücksichtnahmepflicht verletzt",
+    "continuing the contract unreasonable",
+    "324 bgb",
+    "service provider keeps damaging my things",
+    "can i withdraw even though the service itself is fine"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__324.html"
+  },
+  "damages_remain_possible_after_withdrawal": {
+   "area": "consumer",
+   "law": "§ 325 BGB",
+   "title": "Withdrawing from a contract does not cancel your right to damages",
+   "summary": "Under a reciprocal contract, the right to claim damages is not excluded by withdrawing from the contract. The usual conditions for damages, such as the other side being responsible for the breach, still have to be met.",
+   "keywords": [
+    "damages after withdrawal",
+    "rücktritt und schadensersatz gleichzeitig",
+    "refund plus compensation",
+    "withdrew from contract can i still claim losses",
+    "325 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__325.html"
+  },
+  "after_withdrawal_both_sides_return_what_they_got": {
+   "area": "consumer",
+   "law": "§ 346 Abs. 1 BGB",
+   "title": "After a withdrawal both sides must give back what they received, including benefits",
+   "summary": "If you have a contractual or statutory right of withdrawal and use it, each side must return the performance it received and hand over any benefits drawn from it.",
+   "keywords": [
+    "give back what was received after rücktritt",
+    "rückgewähr nach rücktritt",
+    "rückabwicklung empfangener leistungen",
+    "benefits drawn must be handed over",
+    "346 abs 1 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__346.html"
+  },
+  "used_or_consumed_pay_value_compensation_after_withdrawal": {
+   "area": "consumer",
+   "law": "§ 346 Abs. 2 BGB",
+   "title": "Used up or damaged what you got: after withdrawal you may owe compensation for its value",
+   "summary": "Instead of returning what you received, you owe value compensation if return is impossible by its nature, if you consumed, sold, encumbered, processed or transformed it, or if it deteriorated or was destroyed. Deterioration caused by putting it into its intended use does not count. Exceptions in § 346 Abs. 3 can remove this duty.",
+   "keywords": [
+    "wertersatz nach rücktritt",
+    "already consumed cannot return",
+    "compensation for damaged item after withdrawal",
+    "normal wear does not count",
+    "346 abs 2 bgb",
+    "used up part of what i got",
+    "before withdrawing"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__346.html"
+  },
+  "refund_after_withdrawal_only_in_exchange": {
+   "area": "consumer",
+   "law": "§ 348 BGB",
+   "title": "After a withdrawal, refund and return happen at the same time (Zug um Zug)",
+   "summary": "The obligations arising from a withdrawal must be performed in exchange for one another. So each side can generally hold back its return until the other side offers to return what it received.",
+   "keywords": [
+    "zug um zug rückabwicklung",
+    "send back first or refund first after rücktritt",
+    "can they withhold refund until i return",
+    "exchange at the same time after withdrawal",
+    "348 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__348.html"
+  },
+  "withdrawal_is_declared_to_the_other_side": {
+   "area": "consumer",
+   "law": "§ 349 BGB",
+   "title": "A Rücktritt only takes effect when you declare it to the other side",
+   "summary": "Withdrawal from a contract is made by a declaration to the other party. To be safe, say clearly that you withdraw; do not rely on just not paying or not showing up.",
+   "keywords": [
+    "how to declare rücktritt",
+    "rücktrittserklärung",
+    "tell the other party i withdraw",
+    "is silence a withdrawal",
+    "349 bgb",
+    "how do i actually withdraw from a contract",
+    "enough to just stop paying"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__349.html"
+  },
+  "small_print_needs_notice_when_contract_is_made": {
+   "area": "consumer",
+   "law": "§ 305 Abs. 2 Nr. 1 BGB",
+   "title": "Small print only counts if the company points you to it when the contract is made",
+   "summary": "Standard terms become part of a contract only if the company refers you to them expressly at the time of contracting, or, where that is unreasonably difficult, by a clearly visible notice at the place of contracting. You also need a reasonable chance to read them and must agree.",
+   "keywords": [
+    "terms only printed on the back of the ticket",
+    "sign at the entrance with conditions",
+    "agb erst nach vertragsschluss",
+    "agb aushang einbeziehung",
+    "305 abs 2 nr 1 bgb",
+    "aushang mit den agb",
+    "agb am eingang"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__305.html"
+  },
+  "you_must_have_reasonable_chance_to_read_terms": {
+   "area": "consumer",
+   "law": "§ 305 Abs. 2 Nr. 2 BGB",
+   "title": "You must get a reasonable chance to read the terms, taking a visible disability into account",
+   "summary": "For standard terms to apply, the company must give you a reasonable opportunity to read their content when the contract is concluded. A disability that the company can recognise, such as a visual impairment, must be taken into account.",
+   "keywords": [
+    "could not read the terms before booking",
+    "visually impaired terms and conditions",
+    "agb nicht lesbar zumutbare kenntnisnahme",
+    "no access to the terms when signing",
+    "305 abs 2 nr 2 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__305.html"
+  },
+  "clause_against_basic_legal_idea_presumed_unfair": {
+   "area": "consumer",
+   "law": "§ 307 Abs. 2 BGB",
+   "title": "Small print that goes against the basic idea of the law or guts the contract is presumed unfair",
+   "summary": "In case of doubt, a standard term is unreasonable if it cannot be reconciled with essential principles of the statutory rule it departs from, or if it limits essential rights or duties of the contract so much that its purpose is endangered.",
+   "keywords": [
+    "clause contradicts the basic idea of the law",
+    "wesentliche grundgedanken der gesetzlichen regelung",
+    "vertragszweck gefährdet klausel",
+    "unangemessene benachteiligung im zweifel",
+    "307 abs 2 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__307.html"
+  },
+  "price_and_main_service_mostly_not_fairness_checked": {
+   "area": "consumer",
+   "law": "§ 307 Abs. 3 BGB",
+   "title": "The fairness check of small print does not generally test whether the price is too high",
+   "summary": "The content check under §§ 307 to 309 applies only to terms that depart from or add to statutory rules. Other terms, typically the bare description of the price or main service, can still be invalid if they are not clear and comprehensible.",
+   "keywords": [
+    "is the price itself checked under agb law",
+    "preisabrede inhaltskontrolle",
+    "main price unfair terms review",
+    "transparency requirement for price clause",
+    "307 abs 3 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__307.html"
+  },
+  "terms_cannot_give_company_endless_time_to_perform": {
+   "area": "consumer",
+   "law": "§ 308 Nr. 1 BGB",
+   "title": "Small print cannot give a company an unreasonably long or vague time to accept or deliver",
+   "summary": "A standard term is invalid if the company reserves an unreasonably long or insufficiently definite period to accept or reject your offer or to perform. Reserving performance until after your withdrawal period has ended is allowed.",
+   "keywords": [
+    "vague delivery time in terms",
+    "we deliver whenever possible clause",
+    "unbestimmte lieferfrist agb",
+    "unreasonably long time to accept my offer",
+    "308 nr 1 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__308.html"
+  },
+  "terms_cannot_give_company_unreasonable_grace_period": {
+   "area": "consumer",
+   "law": "§ 308 Nr. 2 BGB",
+   "title": "Small print cannot give the company an overly long extra deadline to perform",
+   "summary": "A standard term is invalid if, departing from the law, the company reserves an unreasonably long or insufficiently definite additional period (Nachfrist) for its own performance.",
+   "keywords": [
+    "long grace period for the company",
+    "nachfrist in agb zu lang",
+    "company gives itself months of extra time",
+    "additional deadline clause invalid",
+    "308 nr 2 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__308.html"
+  },
+  "terms_cannot_let_company_back_out_without_reason": {
+   "area": "consumer",
+   "law": "§ 308 Nr. 3 BGB",
+   "title": "An organiser or shop cannot reserve a right in small print to back out without a good reason",
+   "summary": "A standard term is invalid if it lets the company free itself from its duty to perform without a factually justified reason stated in the contract. This does not apply to ongoing obligations such as subscriptions.",
+   "keywords": [
+    "organiser may cancel at any time clause",
+    "rücktrittsvorbehalt ohne grund",
+    "company can back out for no reason",
+    "veranstalter darf jederzeit absagen klausel",
+    "308 nr 3 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__308.html"
+  },
+  "unavailability_clause_needs_prompt_notice_and_refund": {
+   "area": "consumer",
+   "law": "§ 308 Nr. 8 BGB",
+   "title": "A 'subject to availability' clause needs a promise to tell you at once and refund promptly",
+   "summary": "Where a standard term lets the company cancel because the performance is unavailable, it is invalid unless the company undertakes to inform you without delay that it is unavailable and to refund what you paid without delay.",
+   "keywords": [
+    "subject to availability clause refund",
+    "selbstbelieferungsvorbehalt sofort informieren",
+    "cancel because not available clause",
+    "nichtverfügbarkeit der leistung klausel",
+    "308 nr 8 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__308.html"
+  },
+  "terms_cannot_charge_excessive_amounts_after_cancellation": {
+   "area": "consumer",
+   "law": "§ 308 Nr. 7 BGB",
+   "title": "Small print cannot demand unreasonably high payments when a contract is cancelled",
+   "summary": "If a party withdraws from or terminates a contract, a standard term is invalid if it lets the company demand unreasonably high payment for use or services already provided, or unreasonably high reimbursement of expenses.",
+   "keywords": [
+    "excessive cancellation charges in terms",
+    "overpriced expenses after cancelling",
+    "unangemessen hohe vergütung nach kündigung agb",
+    "cancellation fee too high small print",
+    "308 nr 7 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__308.html"
+  },
+  "terms_cannot_remove_right_to_withhold_payment": {
+   "area": "consumer",
+   "law": "§ 309 Nr. 2 BGB",
+   "title": "Small print cannot take away your right to hold back payment until the other side delivers",
+   "summary": "A standard term is void if it excludes or limits your right to refuse performance under § 320 or a right of retention from the same contract, for example by making it depend on the company acknowledging the defects.",
+   "keywords": [
+    "must pay even if they do not deliver clause",
+    "zurückbehaltungsrecht ausgeschlossen agb",
+    "right to withhold payment excluded",
+    "leistungsverweigerungsrecht klausel",
+    "309 nr 2 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__309.html"
+  },
+  "terms_cannot_remove_withdrawal_right_for_company_fault": {
+   "area": "consumer",
+   "law": "§ 309 Nr. 8 a BGB",
+   "title": "Small print cannot take away your right to withdraw when the company is at fault",
+   "summary": "For a breach of duty that the company is responsible for and that is not a defect in goods or work, a standard term may not exclude or limit your right to withdraw from the contract. An exception applies to certain transport conditions.",
+   "keywords": [
+    "no rücktritt clause company fault",
+    "terms say you cannot withdraw even if we breach",
+    "rücktrittsrecht ausschließen verschulden",
+    "agb verbieten rücktritt",
+    "309 nr 8a bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__309.html"
+  },
+  "terms_cannot_swap_contract_partner_without_exit": {
+   "area": "consumer",
+   "law": "§ 309 Nr. 10 BGB",
+   "title": "Small print cannot just hand your contract to another company",
+   "summary": "In purchase, loan, service or work contracts, a standard term letting a third party take over the company's rights and duties is void unless it names that third party or gives you a right to withdraw from the contract.",
+   "keywords": [
+    "company transfers my contract to another firm",
+    "vertragspartner wechseln agb",
+    "another organiser takes over my booking",
+    "vertragsübernahme klausel",
+    "309 nr 10 bgb",
+    "pass my whole contract",
+    "to some other company"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__309.html"
+  },
+  "terms_cannot_shift_burden_of_proof_onto_you": {
+   "area": "consumer",
+   "law": "§ 309 Nr. 12 BGB",
+   "title": "Small print cannot shift the burden of proof onto you",
+   "summary": "A standard term is void if it changes the burden of proof to your disadvantage, especially by making you prove things within the company's own sphere or making you confirm certain facts. Separately signed receipts are an exception.",
+   "keywords": [
+    "burden of proof clause",
+    "beweislast agb umkehr",
+    "i had to confirm everything was fine clause",
+    "sign that i received and checked everything",
+    "309 nr 12 bgb",
+    "makes me confirm facts",
+    "prove the opposite later"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__309.html"
+  },
+  "terms_cannot_force_mediation_before_you_may_sue": {
+   "area": "consumer",
+   "law": "§ 309 Nr. 14 BGB",
+   "title": "Small print cannot force you to try out-of-court dispute resolution before you may sue",
+   "summary": "A standard term is void if it says you may only take court action after first attempting an amicable settlement in an out-of-court dispute resolution procedure.",
+   "keywords": [
+    "terms make dispute resolution a condition for suing",
+    "klageverzicht schlichtungsstelle agb",
+    "cannot sue until dispute resolution",
+    "small print blocks my lawsuit",
+    "309 nr 14 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__309.html"
+  },
+  "gift_recipient_can_claim_directly_under_contract_for_third_party": {
+   "area": "consumer",
+   "law": "§ 328 BGB",
+   "title": "Booked something for a friend: they can get their own right to claim it",
+   "summary": "A contract can provide that the performance goes to a third person who then has a direct right to demand it. If nothing is expressly agreed, the circumstances, especially the purpose of the contract, decide whether the third person gets that right.",
+   "keywords": [
+    "bought a ticket or voucher for a friend can they claim it",
+    "vertrag zugunsten dritter",
+    "third party direct right to performance",
+    "i booked a course for someone else",
+    "328 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__328.html"
+  },
+  "new_holder_of_a_claim_takes_existing_objections": {
+   "area": "consumer",
+   "law": "§ 404 BGB",
+   "title": "Took over someone's claim: the debtor keeps the objections they already had",
+   "summary": "If a claim is assigned to you, the debtor can raise against you the same objections that existed against the previous creditor at the time of the assignment. For nameless bearer documents, special rules limit this.",
+   "keywords": [
+    "assigned claim old defences",
+    "einwendungen gegen den neuen gläubiger",
+    "bought a claim can debtor object",
+    "friend assigned me their refund claim",
+    "404 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__404.html"
+  },
+  "prize_notification_company_must_pay_the_prize": {
+   "area": "consumer",
+   "law": "§ 661a BGB",
+   "title": "A company tells you that you won a prize: it must give you that prize",
+   "summary": "A business that sends a consumer a prize notification or similar message, designed so that it looks as if the consumer has won a prize, must provide that prize to the consumer.",
+   "keywords": [
+    "letter says i won a prize",
+    "gewinnzusage",
+    "company must pay promised prize",
+    "gewinnmitteilung einklagen",
+    "661a bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__661a.html"
+  },
+  "prize_competition_needs_a_deadline_to_be_valid": {
+   "area": "consumer",
+   "law": "§ 661 Abs. 1 BGB",
+   "title": "A prize competition for submitted entries is only valid with an entry deadline",
+   "summary": "A public promise of a reward for a competitive entry (Preisausschreiben) is only valid if the announcement sets a deadline for applying.",
+   "keywords": [
+    "preisausschreiben frist",
+    "competition without closing date",
+    "design contest no deadline valid",
+    "wettbewerb einsendeschluss",
+    "661 abs 1 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__661.html"
+  },
+  "jury_decision_in_prize_competition_is_binding": {
+   "area": "consumer",
+   "law": "§ 661 Abs. 2 BGB",
+   "title": "Contest jury decisions about entries are binding",
+   "summary": "In a prize competition, the person named in the announcement, otherwise the organiser, decides whether a timely entry meets the terms or which entry is best. That decision is binding on those involved.",
+   "keywords": [
+    "jury decision binding contest",
+    "preisgericht entscheidung verbindlich",
+    "contest judges chose someone else",
+    "jury picked another entry",
+    "661 abs 2 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__661.html"
+  },
+  "contest_organiser_gets_your_work_only_if_announced": {
+   "area": "consumer",
+   "law": "§ 661 Abs. 4 BGB",
+   "title": "Entering a contest: the organiser only gets ownership of your work if the announcement said so",
+   "summary": "The organiser of a prize competition can require transfer of ownership of the submitted work only if the announcement stated that ownership is to be transferred. Copyright and usage rights are a separate question.",
+   "keywords": [
+    "contest keeps my artwork",
+    "organiser owns my contest entry",
+    "eigentum am eingereichten werk preisausschreiben",
+    "hand over my submission after competition",
+    "661 abs 4 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__661.html"
+  },
+  "private_bets_cannot_be_enforced_and_paid_money_stays": {
+   "area": "consumer",
+   "law": "§ 762 Abs. 1 BGB",
+   "title": "A private bet cannot be enforced, and money already paid cannot be claimed back on that ground",
+   "summary": "A game or bet does not create a legal obligation, so the winner cannot enforce payment. What has already been paid cannot be reclaimed merely because there was no obligation. State-authorised lotteries are treated differently.",
+   "keywords": [
+    "bet with a friend can i force them to pay",
+    "wettschulden einklagen",
+    "paid a lost bet want money back",
+    "spielschulden verbindlichkeit",
+    "762 abs 1 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__762.html"
+  },
+  "iou_for_gambling_debt_is_not_binding": {
+   "area": "consumer",
+   "law": "§ 762 Abs. 2 BGB",
+   "title": "Signing an IOU for a lost bet does not make the betting debt enforceable",
+   "summary": "The rule that bets create no obligation also covers an agreement in which the loser takes on a debt towards the winner to settle it, for example an acknowledgment of debt (Schuldanerkenntnis).",
+   "keywords": [
+    "iou for betting debt",
+    "schuldanerkenntnis wettschuld",
+    "signed a note after losing poker",
+    "acknowledged gambling debt in writing",
+    "762 abs 2 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__762.html"
+  },
+  "state_approved_lottery_contract_is_binding": {
+   "area": "consumer",
+   "law": "§ 763 BGB",
+   "title": "Lottery or raffle: binding if state-authorised, otherwise treated like a bet",
+   "summary": "A lottery or raffle contract is binding if the lottery or draw is authorised by the state. If it is not authorised, the rules on games and bets apply, so it creates no enforceable obligation.",
+   "keywords": [
+    "raffle without permit prize claim",
+    "tombola gewinn einklagen",
+    "authorised lottery binding",
+    "lotterievertrag genehmigung",
+    "763 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__763.html"
+  },
+  "cloakroom_custody_means_keeper_must_keep_item_safe": {
+   "area": "consumer",
+   "law": "§ 688 BGB",
+   "title": "Handing over items for safekeeping: the keeper must look after them",
+   "summary": "Under a custody contract (Verwahrung), the keeper takes on the duty to keep safe a movable item handed over to them. Whether handing in a coat or bag creates such a contract depends on the circumstances.",
+   "keywords": [
+    "cloakroom coat safekeeping duty",
+    "garderobe verwahrungsvertrag",
+    "left my bag at the event cloakroom",
+    "verwahrer muss sache aufbewahren",
+    "688 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__688.html"
+  },
+  "payment_for_safekeeping_implied_when_expected": {
+   "area": "consumer",
+   "law": "§ 689 BGB",
+   "title": "Safekeeping can cost money even without an express price",
+   "summary": "Payment for safekeeping counts as tacitly agreed if, under the circumstances, the safekeeping can only be expected in return for payment.",
+   "keywords": [
+    "charged for storing my luggage without agreeing a price",
+    "vergütung für aufbewahrung",
+    "storage fee never mentioned",
+    "stillschweigend vereinbarte aufbewahrungsgebühr",
+    "689 bgb",
+    "stored my suitcase",
+    "fee we never discussed"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__689.html"
+  },
+  "reselling_tickets_bought_with_bots_is_banned": {
+   "area": "consumer",
+   "law": "§ 3 Abs. 3 UWG i. V. m. Anhang Nr. 23a",
+   "title": "Traders may not resell event tickets they bought with bots that bypass purchase limits",
+   "summary": "It is always an unfair and prohibited practice to resell event tickets to consumers if the trader acquired them using automated methods designed to get around purchase limits or other sales rules. The ban targets this use of software, not every resale.",
+   "keywords": [
+    "ticket bots resale",
+    "scalper used bot to buy tickets",
+    "ticketweiterverkauf automatisierte verfahren",
+    "schwarzmarkt tickets bot",
+    "anhang nr 23a uwg",
+    "legal for a company"
+   ],
+   "source": "https://www.gesetze-im-internet.de/uwg_2004/anhang.html"
+  },
+  "advertising_free_while_costs_apply_is_banned": {
+   "area": "consumer",
+   "law": "§ 3 Abs. 3 UWG i. V. m. Anhang Nr. 20",
+   "title": "Calling an offer 'free' when you have to pay more than unavoidable costs is banned",
+   "summary": "A business may not describe an offer as free, gratis or the like if you nevertheless have to pay costs. Costs that are unavoidable for accepting the offer, or for collecting, delivery or using the service, are excepted.",
+   "keywords": [
+    "advertised as free but costs money",
+    "gratis werbung versteckte kosten",
+    "kostenlos beworben trotzdem zahlen",
+    "free offer with hidden fee",
+    "anhang nr 20 uwg",
+    "app advertised a gratis"
+   ],
+   "source": "https://www.gesetze-im-internet.de/uwg_2004/anhang.html"
+  },
+  "bait_and_switch_is_banned": {
+   "area": "consumer",
+   "law": "§ 3 Abs. 3 UWG i. V. m. Anhang Nr. 6",
+   "title": "Luring you with one offer to sell you something else is banned",
+   "summary": "A trader may not advertise at a certain price and then, intending to sell something else instead, demonstrate a defective sample, refuse to show the advertised item, or refuse to take orders for it or deliver it within a reasonable time.",
+   "keywords": [
+    "bait and switch",
+    "shop refuses to sell the advertised item",
+    "lockvogel anderes produkt verkaufen",
+    "beworbene ware nicht zeigen wollen",
+    "anhang nr 6 uwg",
+    "salesperson refused to show"
+   ],
+   "source": "https://www.gesetze-im-internet.de/uwg_2004/anhang.html"
+  },
+  "ads_may_not_urge_children_to_buy": {
+   "area": "consumer",
+   "law": "§ 3 Abs. 3 UWG i. V. m. Anhang Nr. 28",
+   "title": "Ads may not directly tell children to buy or to get their parents to buy",
+   "summary": "Advertising that directly urges children to buy a product or service, or to persuade their parents or other adults to buy it for them, is always prohibited.",
+   "keywords": [
+    "advertising aimed at children buy now",
+    "werbung kinder kaufaufforderung",
+    "ad tells kids to ask parents",
+    "direct appeal to children",
+    "anhang nr 28 uwg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/uwg_2004/anhang.html"
+  },
+  "cinema_only_for_films_approved_for_your_age": {
+   "area": "consumer",
+   "law": "§ 11 Abs. 1, 2 JuSchG",
+   "title": "Cinema age ratings: under-age visitors only get in for approved films (12+ films from 6 with a parent)",
+   "summary": "Children and young people may only attend public film screenings approved for their age (information and teaching programmes are an exception). Films rated 12 and over may also be seen by children aged 6 or older if a parent, guardian or authorised companion is with them.",
+   "keywords": [
+    "cinema age rating under 18",
+    "fsk 12 film mit 10 jahren mit eltern",
+    "parental guidance rating germany",
+    "kinobesuch altersfreigabe",
+    "11 juschg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/juschg/__11.html"
+  },
+  "cinema_evening_time_limits_for_minors": {
+   "area": "consumer",
+   "law": "§ 11 Abs. 3 JuSchG",
+   "title": "Late cinema screenings: minors need an adult after 8 pm, 10 pm or midnight depending on age",
+   "summary": "Without a parent, guardian or authorised companion: children under 6 may not attend at all; children from 6 only if the screening ends by 8 pm; under-16s only if it ends by 10 pm; 16 and 17 year olds only if it ends by midnight.",
+   "keywords": [
+    "late night cinema 17 year old alone",
+    "kino bis wie viel uhr jugendliche",
+    "curfew for minors at the movies",
+    "film ends after midnight 16 year old",
+    "11 abs 3 juschg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/juschg/__11.html"
+  },
+  "uwg_quality_seal_without_permission_banned": {
+   "area": "consumer",
+   "law": "Anhang Nr. 2 UWG",
+   "title": "A shop may not use a quality seal or trust mark it has no permission to use",
+   "summary": "Using a seal, quality mark or similar label without the required authorisation is on the list of commercial practices that are always prohibited towards consumers. No further proof that you were actually misled is needed for it to be unlawful.",
+   "keywords": [
+    "fake trust seal online shop",
+    "quality mark without authorisation",
+    "gütesiegel ohne genehmigung",
+    "falsches prüfzeichen shop",
+    "anhang nr 2 uwg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/uwg_2004/anhang.html"
+  },
+  "uwg_sustainability_seal_needs_certification": {
+   "area": "consumer",
+   "law": "Anhang Nr. 2a UWG",
+   "title": "Home-made eco or fair labels are banned unless backed by certification or set by a public body",
+   "summary": "A business may not put a sustainability seal on a product if the seal is neither based on a certification system nor established by a state body. A sustainability seal is a voluntary mark promoting ecological or social features.",
+   "keywords": [
+    "self-made eco label banned",
+    "sustainability seal certification",
+    "nachhaltigkeitssiegel ohne zertifizierung",
+    "selbst erfundenes öko siegel",
+    "anhang nr 2a uwg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/uwg_2004/anhang.html"
+  },
+  "uwg_vague_green_claims_need_proof": {
+   "area": "consumer",
+   "law": "Anhang Nr. 4a UWG",
+   "title": "Vague claims like \"eco-friendly\" are banned without proven outstanding environmental performance",
+   "summary": "A general environmental claim is prohibited if the business cannot prove a recognised, outstanding environmental performance behind it, for example under the EU Ecolabel. A claim is general when its meaning is not clearly and prominently specified on the same medium.",
+   "keywords": [
+    "eco-friendly claim without proof",
+    "greenwashing general environmental claim",
+    "umweltfreundlich werbung verboten",
+    "allgemeine umweltaussage",
+    "anhang nr 4a uwg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/uwg_2004/anhang.html"
+  },
+  "uwg_green_claim_for_whole_product_when_only_part": {
+   "area": "consumer",
+   "law": "Anhang Nr. 4b UWG",
+   "title": "A company may not call a whole product green when only one part or aspect of it is",
+   "summary": "Making an environmental claim about the entire product or the whole business is prohibited when the claim really only applies to one particular aspect or one particular activity.",
+   "keywords": [
+    "only packaging is recycled but product called green",
+    "environmental claim whole product one aspect",
+    "umweltaussage gesamtes produkt teilaspekt",
+    "greenwashing nur ein teil nachhaltig",
+    "anhang nr 4b uwg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/uwg_2004/anhang.html"
+  },
+  "uwg_climate_neutral_via_offsetting_banned": {
+   "area": "consumer",
+   "law": "Anhang Nr. 4c UWG",
+   "title": "\"Climate neutral\" product claims based on CO2 offsetting are banned",
+   "summary": "A business may not claim that a product has a neutral, reduced or positive climate impact in terms of greenhouse gas emissions when the claim rests on offsetting those emissions. This practice is always prohibited towards consumers.",
+   "keywords": [
+    "climate neutral claim offsetting",
+    "co2 compensation advertising banned",
+    "klimaneutral werbung kompensation",
+    "co2 neutral produkt verboten",
+    "anhang nr 4c uwg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/uwg_2004/anhang.html"
+  },
+  "uwg_future_environmental_promise_needs_plan": {
+   "area": "consumer",
+   "law": "§ 5 Abs. 3 Nr. 4 UWG",
+   "title": "Promises like \"climate neutral by 2030\" need a verifiable plan checked by independent experts",
+   "summary": "Advertising to consumers with future environmental performance is misleading without clear, objective, publicly accessible and verifiable commitments. They must be set out in a detailed, realistic implementation plan with measurable, time-bound goals, which an independent external expert reviews regularly, with the findings made available to consumers.",
+   "keywords": [
+    "climate neutral by 2030 promise",
+    "future environmental performance claim",
+    "künftige umweltleistung werbung",
+    "zukunftsversprechen klimaziel unternehmen",
+    "5 abs 3 nr 4 uwg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/uwg_2004/__5.html"
+  },
+  "uwg_dual_quality_products_misleading": {
+   "area": "consumer",
+   "law": "§ 5 Abs. 3 Nr. 2 UWG",
+   "title": "Selling a product as identical to the one in other EU states when it differs a lot can be misleading",
+   "summary": "Marketing goods as identical to goods sold in other EU member states is misleading if they differ materially in composition or characteristics, unless legitimate and objective factors justify the difference.",
+   "keywords": [
+    "same brand different recipe in another eu country",
+    "dual quality food products",
+    "gleiches produkt andere zusammensetzung eu",
+    "zweierlei qualität marke",
+    "5 abs 3 nr 2 uwg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/uwg_2004/__5.html"
+  },
+  "uwg_hidden_commercial_purpose_unfair": {
+   "area": "consumer",
+   "law": "§ 5a Abs. 4 UWG",
+   "title": "Influencer posts and other ads must not hide that they are commercial",
+   "summary": "Not disclosing the commercial purpose of an act is unfair if it is not obvious from the circumstances and can change a consumer's decision. When someone promotes another company, there is no commercial purpose if they neither receive nor were promised payment or similar consideration from it; such payment is presumed unless they credibly show otherwise.",
+   "keywords": [
+    "influencer undisclosed advertising",
+    "schleichwerbung kennzeichnung influencer",
+    "werbung nicht gekennzeichnet instagram",
+    "hidden commercial purpose post",
+    "5a abs 4 uwg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/uwg_2004/__5a.html"
+  },
+  "uwg_paid_editorial_content_must_be_marked": {
+   "area": "consumer",
+   "law": "Anhang Nr. 11 UWG",
+   "title": "Paid articles that look like normal editorial content are banned if the payment is not clear",
+   "summary": "It is always prohibited to use editorial content that a business has paid for to promote sales without making that commercial connection clear.",
+   "keywords": [
+    "advertorial disguised as article",
+    "paid article not labelled",
+    "getarnte werbung redaktioneller beitrag",
+    "bezahlter artikel ohne anzeige kennzeichnung",
+    "anhang nr 11 uwg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/uwg_2004/anhang.html"
+  },
+  "uwg_paid_search_ranking_must_be_disclosed": {
+   "area": "consumer",
+   "law": "Anhang Nr. 11a UWG",
+   "title": "Search results must clearly show when a seller paid to appear or to rank higher",
+   "summary": "Showing results for a consumer's search query without clearly disclosing paid advertising or special payments made to get a higher ranking is always prohibited.",
+   "keywords": [
+    "sponsored search results not labelled",
+    "paid ranking comparison portal",
+    "bezahltes ranking suchergebnisse",
+    "anzeige in suchergebnissen kennzeichnen",
+    "anhang nr 11a uwg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/uwg_2004/anhang.html"
+  },
+  "uwg_bait_advertising_insufficient_stock": {
+   "area": "consumer",
+   "law": "Anhang Nr. 5 UWG",
+   "title": "Bait offers: shops may not advertise a bargain they expect to run out of almost at once without saying so",
+   "summary": "Advertising goods at a certain price is prohibited if the business has good reason to think it cannot supply them in reasonable quantity for a reasonable period and does not say so. If stock lasts less than two days, the business must prove the quantity was adequate.",
+   "keywords": [
+    "bait offer sold out immediately",
+    "advertised bargain out of stock first day",
+    "lockangebot ausverkauft",
+    "angebot im prospekt nicht vorrätig",
+    "anhang nr 5 uwg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/uwg_2004/anhang.html"
+  },
+  "uwg_bait_and_switch_banned": {
+   "area": "consumer",
+   "law": "Anhang Nr. 6 UWG",
+   "title": "Bait and switch is banned: luring you with one product to sell you another",
+   "summary": "A business may not advertise a product at a price and then, intending to sell something else, show a defective sample, refuse to show the item, or refuse to take orders or deliver it within a reasonable time.",
+   "keywords": [
+    "bait and switch sales tactic",
+    "shop refuses to sell advertised item",
+    "lockvogel angebot anderes produkt verkaufen",
+    "beworbene ware nicht zeigen",
+    "anhang nr 6 uwg",
+    "salesman refuses to show"
+   ],
+   "source": "https://www.gesetze-im-internet.de/uwg_2004/anhang.html"
+  },
+  "uwg_fake_limited_time_pressure_banned": {
+   "area": "consumer",
+   "law": "Anhang Nr. 7 UWG",
+   "title": "Fake countdowns and false \"only today\" claims are banned",
+   "summary": "It is always prohibited to claim falsely that a product is available only for a very limited time in order to push consumers into an immediate decision.",
+   "keywords": [
+    "fake countdown timer online shop",
+    "false only today offer",
+    "falscher countdown rabatt",
+    "nur noch heute angebot gelogen",
+    "anhang nr 7 uwg",
+    "website shows a countdown"
+   ],
+   "source": "https://www.gesetze-im-internet.de/uwg_2004/anhang.html"
+  },
+  "uwg_statutory_rights_not_a_special_perk": {
+   "area": "consumer",
+   "law": "Anhang Nr. 10 UWG",
+   "title": "Businesses may not sell your legal rights as if they were their own special perk",
+   "summary": "Presenting rights that consumers have by law anyway as a special feature of an offer is prohibited.",
+   "keywords": [
+    "legal right advertised as special benefit",
+    "werbung mit selbstverständlichkeiten",
+    "gesetzliche rechte als besonderheit",
+    "statutory rights presented as exclusive perk",
+    "anhang nr 10 uwg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/uwg_2004/anhang.html"
+  },
+  "uwg_legal_requirement_not_a_unique_feature": {
+   "area": "consumer",
+   "law": "Anhang Nr. 10a UWG",
+   "title": "Advertising that a product meets a rule every such product must meet is banned",
+   "summary": "A business may not present requirements that EU-market law imposes on all products in that category as a distinguishing feature of its own offer.",
+   "keywords": [
+    "free of banned substance advertised as special",
+    "legal requirement shown as product advantage",
+    "werbung mit gesetzlicher pflicht produkt",
+    "frei von verbotenem stoff werbung",
+    "anhang nr 10a uwg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/uwg_2004/anhang.html"
+  },
+  "uwg_scare_sales_about_personal_safety": {
+   "area": "consumer",
+   "law": "Anhang Nr. 12 UWG",
+   "title": "Sellers may not scare you with false claims about your or your family's safety",
+   "summary": "Making false statements about the nature or extent of a danger to your personal safety or that of your family if you do not buy is prohibited.",
+   "keywords": [
+    "scared into buying with burglary risk",
+    "fear based sales pitch safety",
+    "angstwerbung gefahr für familie",
+    "vertreter macht angst vor einbruch",
+    "anhang nr 12 uwg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/uwg_2004/anhang.html"
+  },
+  "uwg_pyramid_scheme_banned": {
+   "area": "consumer",
+   "law": "Anhang Nr. 14 UWG",
+   "title": "Pyramid and snowball schemes are banned",
+   "summary": "Starting, running or promoting a sales system in which participants pay in and can earn rewards mainly by recruiting new participants is prohibited.",
+   "keywords": [
+    "pyramid scheme illegal germany",
+    "recruit friends to earn money scheme",
+    "schneeballsystem verboten",
+    "mlm freunde anwerben geld zahlen",
+    "anhang nr 14 uwg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/uwg_2004/anhang.html"
+  },
+  "uwg_fake_closing_down_sale": {
+   "area": "consumer",
+   "law": "Anhang Nr. 15 UWG",
+   "title": "A fake closing-down sale is banned",
+   "summary": "A business may not falsely claim that it is about to close down or move premises.",
+   "keywords": [
+    "fake closing down sale",
+    "shop claims going out of business",
+    "falscher räumungsverkauf",
+    "geschäftsaufgabe ausverkauf gelogen",
+    "anhang nr 15 uwg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/uwg_2004/anhang.html"
+  },
+  "uwg_false_cure_claims_banned": {
+   "area": "consumer",
+   "law": "Anhang Nr. 17 UWG",
+   "title": "False claims that a product cures illness are banned",
+   "summary": "It is always prohibited to claim falsely that a product or service can cure diseases, functional disorders or deformities.",
+   "keywords": [
+    "product claims to cure disease",
+    "miracle cure advertising",
+    "wunderheilmittel werbung",
+    "falsches heilversprechen produkt",
+    "anhang nr 17 uwg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/uwg_2004/anhang.html"
+  },
+  "uwg_contest_prizes_must_be_awarded": {
+   "area": "consumer",
+   "law": "Anhang Nr. 19 UWG",
+   "title": "A company running a contest must really award the promised prizes",
+   "summary": "Offering a competition or prize draw and then neither awarding the promised prizes nor an adequate equivalent is prohibited.",
+   "keywords": [
+    "contest prize never awarded",
+    "giveaway winner gets nothing",
+    "gewinnspiel preis nicht vergeben",
+    "preisausschreiben gewinn ausgeblieben",
+    "anhang nr 19 uwg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/uwg_2004/anhang.html"
+  },
+  "uwg_free_offer_must_not_cost": {
+   "area": "consumer",
+   "law": "Anhang Nr. 20 UWG",
+   "title": "\"Free\" must be free: no hidden charges beyond unavoidable ones like delivery",
+   "summary": "Advertising something as free is prohibited if you still have to pay for it. Only unavoidable costs, such as the cost of responding to the offer or of delivery or collection, may arise.",
+   "keywords": [
+    "advertised free but charged",
+    "free sample hidden fee",
+    "gratis werbung versteckte kosten",
+    "kostenlos angebot trotzdem bezahlen",
+    "anhang nr 20 uwg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/uwg_2004/anhang.html"
+  },
+  "uwg_ad_disguised_as_invoice": {
+   "area": "consumer",
+   "law": "Anhang Nr. 21 UWG",
+   "title": "Advertising made to look like an invoice for something you never ordered is banned",
+   "summary": "Sending advertising material with a payment request that gives the impression you have already ordered the advertised product is prohibited.",
+   "keywords": [
+    "fake invoice advertising letter",
+    "offer looks like bill never ordered",
+    "werbung sieht aus wie rechnung",
+    "rechnungsähnliches angebotsschreiben",
+    "anhang nr 21 uwg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/uwg_2004/anhang.html"
+  },
+  "uwg_seller_posing_as_private_person": {
+   "area": "consumer",
+   "law": "Anhang Nr. 22 UWG",
+   "title": "A trader may not pretend to be a private seller",
+   "summary": "Claiming falsely, or creating the impression, that a business is a consumer or is not acting for business purposes is prohibited.",
+   "keywords": [
+    "dealer pretends to be private seller",
+    "fake private sale online marketplace",
+    "händler tarnt sich als privatverkäufer",
+    "gewerblich als privat verkaufen",
+    "anhang nr 22 uwg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/uwg_2004/anhang.html"
+  },
+  "uwg_ticket_bot_resale_banned": {
+   "area": "consumer",
+   "law": "Anhang Nr. 23a UWG",
+   "title": "Reselling event tickets bought with bots that bypass purchase limits is banned",
+   "summary": "A business may not resell event tickets to consumers if it acquired them using automated methods to get around limits on the number of tickets per person or other sales rules.",
+   "keywords": [
+    "ticket bots scalping concert",
+    "resold tickets bought with bots",
+    "ticket weiterverkauf mit bots",
+    "automatisiert tickets aufkaufen limit umgehen",
+    "anhang nr 23a uwg",
+    "use bots to grab"
+   ],
+   "source": "https://www.gesetze-im-internet.de/uwg_2004/anhang.html"
+  },
+  "uwg_reviews_claimed_genuine_need_checks": {
+   "area": "consumer",
+   "law": "Anhang Nr. 23b UWG",
+   "title": "Shops may not call reviews genuine if they never reasonably check them",
+   "summary": "Claiming that reviews come from consumers who actually bought or used the product is prohibited if the business has not taken reasonable and proportionate steps to check this.",
+   "keywords": [
+    "verified buyer reviews not checked",
+    "shop claims genuine reviews without verification",
+    "verifizierte bewertungen ohne prüfung",
+    "echte kundenbewertungen behauptet",
+    "anhang nr 23b uwg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/uwg_2004/anhang.html"
+  },
+  "uwg_fake_reviews_banned": {
+   "area": "consumer",
+   "law": "Anhang Nr. 23c UWG",
+   "title": "Posting or buying fake customer reviews is banned",
+   "summary": "Submitting or commissioning fake consumer reviews or recommendations, or falsely presenting reviews or social media endorsements to promote sales, is always prohibited.",
+   "keywords": [
+    "fake reviews bought by company",
+    "paid five star ratings illegal",
+    "gefälschte bewertungen gekauft",
+    "fake rezensionen verboten",
+    "anhang nr 23c uwg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/uwg_2004/anhang.html"
+  },
+  "uwg_harmful_or_needless_software_update": {
+   "area": "consumer",
+   "law": "Anhang Nr. 23d UWG",
+   "title": "Hiding that an update will harm your device, or calling an optional update necessary, is banned",
+   "summary": "Businesses may not withhold that a software update will negatively affect how goods, digital content or digital services work, and may not present an update as necessary when it only improves functional features.",
+   "keywords": [
+    "software update slows phone not told",
+    "unnecessary update presented as required",
+    "update verschlechtert gerät verschwiegen",
+    "softwareupdate als notwendig dargestellt",
+    "anhang nr 23d uwg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/uwg_2004/anhang.html"
+  },
+  "uwg_replace_consumables_too_early": {
+   "area": "consumer",
+   "law": "Anhang Nr. 23d UWG",
+   "title": "Devices may not push you to replace ink or other consumables earlier than technically needed",
+   "summary": "Getting consumers to replace or refill consumables sooner than is technically necessary is prohibited. So is hiding that using non-original consumables or parts impairs the product, or falsely claiming that it does.",
+   "keywords": [
+    "printer says ink empty too early",
+    "replace cartridge before necessary",
+    "drucker patrone zu früh wechseln",
+    "fremdtinte angeblich schadet",
+    "anhang nr 23d uwg verbrauchsmaterial"
+   ],
+   "source": "https://www.gesetze-im-internet.de/uwg_2004/anhang.html"
+  },
+  "uwg_credit_ads_need_warning": {
+   "area": "money",
+   "law": "Anhang Nr. 23e UWG",
+   "title": "Loan ads need a clear cost warning and may not suggest borrowing improves your finances",
+   "summary": "Credit advertising is banned if it lacks a clear, prominent warning such as \"Achtung! Kreditaufnahme kostet Geld\", suggests that a loan will improve your financial situation, says that existing loans or credit database entries have little or no effect on the credit assessment, or falsely suggests that a loan increases your funds, replaces savings or raises your standard of living.",
+   "keywords": [
+    "loan advertising warning required",
+    "kreditaufnahme kostet geld warnhinweis",
+    "loan ad says schufa does not matter",
+    "kreditwerbung ohne warnung",
+    "anhang nr 23e uwg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/uwg_2004/anhang.html"
+  },
+  "uwg_cannot_leave_without_contract": {
+   "area": "consumer",
+   "law": "Anhang Nr. 24 UWG",
+   "title": "Making you feel you cannot leave until you sign is banned",
+   "summary": "Creating the impression that a consumer cannot leave certain premises without first entering into a contract is an aggressive practice that is always prohibited.",
+   "keywords": [
+    "not allowed to leave until signing",
+    "pressured in shop cannot leave",
+    "ohne vertrag nicht gehen dürfen",
+    "verkaufsveranstaltung raum nicht verlassen",
+    "anhang nr 24 uwg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/uwg_2004/anhang.html"
+  },
+  "uwg_doorstep_seller_must_leave_when_asked": {
+   "area": "consumer",
+   "law": "Anhang Nr. 25 UWG",
+   "title": "A seller visiting your home must leave when you ask and may not come back against your wish",
+   "summary": "Ignoring a consumer's request to leave their home or not to return during a visit is prohibited, unless the visit is justified to lawfully enforce a contractual obligation.",
+   "keywords": [
+    "seller will not leave my flat",
+    "seller keeps returning to my flat",
+    "vertreter geht nicht weg",
+    "haustür verkäufer kommt wieder",
+    "anhang nr 25 uwg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/uwg_2004/anhang.html"
+  },
+  "uwg_persistent_unwanted_contact_banned": {
+   "area": "consumer",
+   "law": "Anhang Nr. 26 UWG",
+   "title": "Repeatedly contacting you for sales after you clearly do not want it is banned",
+   "summary": "Persistently soliciting a consumer who does not want it by phone, fax, email or other distance communication is prohibited, unless it is justified to enforce a contractual obligation.",
+   "keywords": [
+    "company keeps calling me repeatedly to sell",
+    "persistent unwanted sales contact",
+    "ständige werbeanrufe trotz ablehnung",
+    "hartnäckiges ansprechen fernabsatz",
+    "anhang nr 26 uwg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/uwg_2004/anhang.html"
+  },
+  "uwg_ads_urging_children_to_buy": {
+   "area": "consumer",
+   "law": "Anhang Nr. 28 UWG",
+   "title": "Ads may not directly tell children to buy something or to make their parents buy it",
+   "summary": "Advertising that directly urges children to purchase a product, or to persuade their parents or other adults to buy it for them, is prohibited.",
+   "keywords": [
+    "advertising telling kids to buy",
+    "ad asks children to nag parents",
+    "werbung direkte kaufaufforderung an kinder",
+    "kinder sollen eltern überreden werbung",
+    "anhang nr 28 uwg",
+    "game advert tells children"
+   ],
+   "source": "https://www.gesetze-im-internet.de/uwg_2004/anhang.html"
+  },
+  "uwg_guilt_trip_seller_job_at_risk": {
+   "area": "consumer",
+   "law": "Anhang Nr. 30 UWG",
+   "title": "A seller may not pressure you by saying their job depends on your purchase",
+   "summary": "Expressly telling a consumer that the trader's job or livelihood is at risk if the consumer does not buy is prohibited.",
+   "keywords": [
+    "seller says they lose job if i dont buy",
+    "emotional pressure sales job",
+    "verkäufer arbeitsplatz gefährdet druck",
+    "mitleidsmasche verkauf",
+    "anhang nr 30 uwg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/uwg_2004/anhang.html"
+  },
+  "uwg_fake_you_have_won_messages": {
+   "area": "consumer",
+   "law": "Anhang Nr. 31 UWG",
+   "title": "\"You have won\" messages are banned if there is no prize or you must pay to get it",
+   "summary": "Creating the false impression that you have already won or will win a prize is prohibited if there is no such prize, or if getting it depends on you paying money or bearing costs.",
+   "keywords": [
+    "you have won a prize scam fee",
+    "pay to claim prize",
+    "gewinnbenachrichtigung gebühr zahlen",
+    "sie haben gewonnen masche",
+    "anhang nr 31 uwg",
+    "message that i won"
+   ],
+   "source": "https://www.gesetze-im-internet.de/uwg_2004/anhang.html"
+  },
+  "uwg_doorstep_same_day_payment_demand_banned": {
+   "area": "consumer",
+   "law": "Anhang Nr. 32 UWG",
+   "title": "After an unsolicited home visit, a seller may not demand payment the same day (from 50 euros)",
+   "summary": "For a contract made during a home visit you did not request, asking you to pay on the day of the contract is prohibited. This does not apply to amounts under 50 euros.",
+   "keywords": [
+    "doorstep seller demands cash today",
+    "same day payment home visit",
+    "haustürgeschäft sofort bezahlen",
+    "zahlung am tag des vertragsschlusses vertreter",
+    "anhang nr 32 uwg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/uwg_2004/anhang.html"
+  },
+  "uwg_consumer_damages_claim": {
+   "area": "consumer",
+   "law": "§ 9 Abs. 2 UWG",
+   "title": "Misled into a purchase by an unfair practice? You can claim damages from the business",
+   "summary": "A business that intentionally or negligently commits a prohibited unfair practice and thereby causes consumers to take a decision they would not otherwise have taken must compensate their loss. Some cases are excluded, such as §§ 3a, 4 and 6 UWG and Annex Nos. 23e and 32.",
+   "keywords": [
+    "consumer compensation for misleading advertising",
+    "sue business for unfair commercial practice",
+    "schadensersatz verbraucher irreführende werbung",
+    "9 abs 2 uwg",
+    "verbraucher schadensersatzanspruch uwg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/uwg_2004/__9.html"
+  },
+  "uwg_consumer_damages_limitation_one_year": {
+   "area": "consumer",
+   "law": "§ 11 Abs. 1-3 UWG",
+   "title": "Consumer damages claims for unfair advertising expire after one year",
+   "summary": "The consumer's damages claim under § 9 Abs. 2 UWG is time-barred after one year. The period starts when the claim has arisen and you know, or would know without gross negligence, the facts and who owes you. Regardless of your knowledge, it expires at the latest 10 years after it arose and 30 years after the harmful act.",
+   "keywords": [
+    "time limit consumer damages misleading ads",
+    "verjährung schadensersatz uwg verbraucher",
+    "one year deadline unfair practice claim",
+    "11 uwg verjährung",
+    "frist klage irreführende werbung"
+   ],
+   "source": "https://www.gesetze-im-internet.de/uwg_2004/__11.html"
+  },
+  "phone_consent_proof_kept_five_years": {
+   "area": "consumer",
+   "law": "§ 7a Abs. 2 UWG",
+   "title": "Companies must keep proof of your phone advertising consent for five years",
+   "summary": "A business that advertises by phone must keep the record of your consent for five years from when you gave it, and again for five years after each time it uses the consent. It must show it to the competent authority on request.",
+   "keywords": [
+    "how long company keeps call consent proof",
+    "telefonwerbung aufbewahrung fünf jahre",
+    "consent record retention telemarketing",
+    "7a abs 2 uwg",
+    "nachweis werbeanruf erlaubnis speichern"
+   ],
+   "source": "https://www.gesetze-im-internet.de/uwg_2004/__7a.html"
+  },
+  "online_price_must_say_vat_and_shipping": {
+   "area": "consumer",
+   "law": "§ 6 Abs. 1-2 PAngV",
+   "title": "Online shops must say that prices include VAT and whether shipping or other costs are added",
+   "summary": "When selling at a distance, for example online, a business must state that the price includes VAT and other price components, and whether delivery, shipping or other costs are added. Extra costs that can be calculated in advance must be stated in their amount. Some contract types are exempt.",
+   "keywords": [
+    "shipping costs not stated online shop",
+    "price includes vat notice online",
+    "versandkosten angabe online shop pflicht",
+    "inkl mwst zzgl versand",
+    "6 pangv"
+   ],
+   "source": "https://www.gesetze-im-internet.de/pangv_2022/__6.html"
+  },
+  "unit_price_exceptions_small_and_vending": {
+   "area": "consumer",
+   "law": "§ 4 Abs. 3 PAngV",
+   "title": "No unit price is needed for tiny packs under 10 g or ml, vending machines and some other cases",
+   "summary": "The duty to show a price per kilo or litre does not apply to, among others, goods under 10 grams or 10 millilitres, packs of different unmixed products, goods in vending machines, goods sold as part of a service, certain small shops and direct sellers, and purely decorative cosmetics.",
+   "keywords": [
+    "no unit price vending machine",
+    "unit price missing tiny package",
+    "grundpreis ausnahme automat",
+    "grundpreis unter 10 gramm",
+    "4 abs 3 pangv"
+   ],
+   "source": "https://www.gesetze-im-internet.de/pangv_2022/__4.html"
+  },
+  "unit_price_reference_quantity_kilo_litre": {
+   "area": "consumer",
+   "law": "§ 5 Abs. 1-2 PAngV",
+   "title": "Unit prices are given per 1 kg or 1 litre; loose goods may also be priced per 100 g or 100 ml",
+   "summary": "The unit price refers to 1 kilogram, litre, cubic metre, metre or square metre. For loose goods sold by weight or volume, 100 grams or 100 millilitres may be used instead where that is customary.",
+   "keywords": [
+    "price per 100g or per kilo rule",
+    "reference quantity unit price",
+    "mengeneinheit grundpreis 1 kg 100 g",
+    "grundpreis bezugsgröße",
+    "5 pangv"
+   ],
+   "source": "https://www.gesetze-im-internet.de/pangv_2022/__5.html"
+  },
+  "unit_price_uses_drained_weight": {
+   "area": "consumer",
+   "law": "§ 5 Abs. 4 PAngV",
+   "title": "For food in liquid, such as jars or cans, the unit price is based on the drained weight",
+   "summary": "Where a drained weight has to be stated on a product, the unit price must be calculated on that drained weight and not on the total contents including liquid.",
+   "keywords": [
+    "unit price drained weight jar",
+    "price per kilo pickles without liquid",
+    "grundpreis abtropfgewicht",
+    "konserve grundpreis abtropfgewicht",
+    "5 abs 4 pangv"
+   ],
+   "source": "https://www.gesetze-im-internet.de/pangv_2022/__5.html"
+  },
+  "price_cut_lowest_price_rule_exceptions": {
+   "area": "consumer",
+   "law": "§ 11 Abs. 4 PAngV",
+   "title": "The 30-day lowest price rule does not cover individual discounts or near-expiry food",
+   "summary": "Shops do not have to show the lowest price of the last 30 days for individual price reductions, or for quickly perishable or short-dated goods that are reduced because they are about to spoil or expire and are clearly marked as such.",
+   "keywords": [
+    "30 day lowest price exception",
+    "reduced expiring food no old price",
+    "ausnahme niedrigster preis 30 tage",
+    "personal discount no reference price",
+    "11 abs 4 pangv"
+   ],
+   "source": "https://www.gesetze-im-internet.de/pangv_2022/__11.html"
+  },
+  "stepwise_price_cuts_reference_price": {
+   "area": "consumer",
+   "law": "§ 11 Abs. 2 PAngV",
+   "title": "With discounts that increase step by step, the shop may keep showing the price from before the first cut",
+   "summary": "If a price reduction is increased step by step without interruption, the business may state during that period the lowest price charged before the stepwise reduction began.",
+   "keywords": [
+    "discount increases every week original price",
+    "progressive sale reduction reference price",
+    "schrittweise ansteigende preisermäßigung",
+    "reduzierung von 20 auf 40 prozent streichpreis",
+    "11 abs 2 pangv"
+   ],
+   "source": "https://www.gesetze-im-internet.de/pangv_2022/__11.html"
+  },
+  "harmful_food_must_not_be_sold": {
+   "area": "consumer",
+   "law": "§ 5 Abs. 1-2 LFGB",
+   "title": "It is banned to make food harmful to health or to sell harmful non-food items as food",
+   "summary": "German food law prohibits producing or treating food for others so that it harms health, and placing substances that are not food on the market as food if eating them would harm health. The EU ban on selling unsafe food applies alongside.",
+   "keywords": [
+    "food that makes you ill is banned",
+    "harmful substance sold as food",
+    "gesundheitsschädliche lebensmittel verbot",
+    "als lebensmittel verkauft gesundheitsschädlich",
+    "5 lfgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/lfgb/__5.html"
+  },
+  "unfit_food_must_not_be_sold": {
+   "area": "consumer",
+   "law": "§ 12 LFGB",
+   "title": "Food that is unfit to eat may not be sold, even if the general EU ban does not cover it",
+   "summary": "German law also forbids placing on the market food that is unfit for human consumption where the EU rule on unsafe food (Art. 14(1) of Regulation 178/2002) does not already cover it.",
+   "keywords": [
+    "shop sells food unfit for consumption",
+    "disgusting spoiled food sold",
+    "zum verzehr ungeeignete lebensmittel verkauft",
+    "ekelerregendes essen verkauft",
+    "12 lfgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/lfgb/__12.html"
+  },
+  "gpsr_recall_choice_of_two_remedies": {
+   "area": "consumer",
+   "law": "Art. 37 Abs. 2 VO (EU) 2023/988",
+   "title": "Product recall: you generally get to choose between at least two of repair, replacement or refund",
+   "summary": "In a product safety recall the business must offer an effective, free and timely remedy, with a choice of at least two of repair, replacement or refund (at least the price paid). Only one may be offered exceptionally. A refund is due if repair or replacement is not completed in reasonable time. Food and medicines are not covered.",
+   "keywords": [
+    "product recall refund or replacement",
+    "has been recalled money back",
+    "produktrückruf erstattung oder ersatz",
+    "gerät zurückgerufen geld oder ersatz",
+    "zurückgerufen bekomme ich geld",
+    "art 37 gpsr"
+   ],
+   "source": "https://eur-lex.europa.eu/eli/reg/2023/988/oj"
+  },
+  "gpsr_recall_remedy_free_of_shipping_costs": {
+   "area": "consumer",
+   "law": "Art. 37 Abs. 4-5 VO (EU) 2023/988",
+   "title": "Recall remedies cost you nothing, including return shipping",
+   "summary": "A recall remedy must not cause significant inconvenience: you pay no shipping or return costs, and for products that cannot be carried the business arranges collection. Asking you to dispose of the product yourself is only allowed if that is easy and safe, and does not remove your refund or replacement.",
+   "keywords": [
+    "who pays return shipping recall",
+    "recalled furniture pickup",
+    "rücksendekosten produktrückruf",
+    "rückruf abholung sperriges produkt",
+    "art 37 gpsr rücksendung"
+   ],
+   "source": "https://eur-lex.europa.eu/eli/reg/2023/988/oj"
+  },
+  "gpsr_recall_direct_notification_of_customers": {
+   "area": "consumer",
+   "law": "Art. 35 Abs. 1, 4 VO (EU) 2023/988",
+   "title": "Businesses that have your data must notify you directly about a recall of what you bought",
+   "summary": "For a product safety recall or warning, businesses must directly and promptly inform all affected consumers they can identify, using customer data they hold. If not everyone can be reached, they must publish a clear recall notice through appropriate channels.",
+   "keywords": [
+    "must shop tell me about recall",
+    "recall notification customer data",
+    "händler muss über rückruf informieren",
+    "gets recalled will shop email me",
+    "art 35 gpsr"
+   ],
+   "source": "https://eur-lex.europa.eu/eli/reg/2023/988/oj"
+  },
+  "gpsr_recall_data_only_for_safety": {
+   "area": "data",
+   "law": "Art. 35 Abs. 2 VO (EU) 2023/988",
+   "title": "Loyalty or product registration schemes must let you give contact details just for safety alerts",
+   "summary": "Businesses with product registration or loyalty programmes must offer customers the option of providing separate contact details only for safety purposes, limited to what is necessary.",
+   "keywords": [
+    "loyalty card safety recall contact only",
+    "register product for recall alerts without marketing",
+    "produktregistrierung nur für sicherheitshinweise",
+    "kundenprogramm kontaktdaten rückruf",
+    "art 35 abs 2 gpsr"
+   ],
+   "source": "https://eur-lex.europa.eu/eli/reg/2023/988/oj"
+  },
+  "gpsr_recall_notice_must_contain": {
+   "area": "consumer",
+   "law": "Art. 36 Abs. 2 VO (EU) 2023/988",
+   "title": "A written recall notice must describe the hazard, tell you to stop using it and name your remedies",
+   "summary": "A written recall must be a recall notice headed \"Product safety recall\" with a picture and identifiers of the product, a clear description of the hazard without playing it down, an instruction to stop using it, the available remedies, and a free phone number or online service for questions.",
+   "keywords": [
+    "what must a recall notice include",
+    "product safety recall headline",
+    "inhalt rückrufanzeige produktsicherheit",
+    "rückrufhinweis pflichtangaben",
+    "art 36 gpsr"
+   ],
+   "source": "https://eur-lex.europa.eu/eli/reg/2023/988/oj"
+  },
+  "gpsr_online_product_listing_safety_information": {
+   "area": "consumer",
+   "law": "Art. 19 VO (EU) 2023/988",
+   "title": "Online offers must show the manufacturer, product identification and safety warnings",
+   "summary": "An online or other distance offer of a consumer product must clearly show the manufacturer's name and contact details, an EU responsible person if the manufacturer is outside the EU, information identifying the product including a picture, and any required warnings or safety information.",
+   "keywords": [
+    "online listing no manufacturer address",
+    "product safety info webshop listing",
+    "herstellerangaben im online angebot",
+    "warnhinweise onlineshop produktsicherheit",
+    "art 19 gpsr"
+   ],
+   "source": "https://eur-lex.europa.eu/eli/reg/2023/988/oj"
+  },
+  "gpsr_manufacturer_contact_on_product": {
+   "area": "consumer",
+   "law": "Art. 9 Abs. 6 VO (EU) 2023/988",
+   "title": "A consumer product must show who made it, with postal and electronic address",
+   "summary": "Manufacturers must indicate their name or trade mark, postal address and electronic address on the product, or if that is not possible on the packaging or an accompanying document.",
+   "keywords": [
+    "product without manufacturer address",
+    "no contact details on gadget",
+    "herstelleranschrift auf produkt pflicht",
+    "produkt ohne herstellerangabe",
+    "art 9 gpsr"
+   ],
+   "source": "https://eur-lex.europa.eu/eli/reg/2023/988/oj"
+  },
+  "gpsr_dangerous_listing_removal_marketplaces": {
+   "area": "consumer",
+   "law": "Art. 22 VO (EU) 2023/988",
+   "title": "Online marketplaces must have a product safety contact for consumers and act on dangerous listings",
+   "summary": "Online marketplaces must name a single contact point for consumers on product safety. When authorities order them to remove or block a dangerous product offer, they must act within two working days, and they must process product safety notices within three working days.",
+   "keywords": [
+    "report unsafe product on marketplace",
+    "marketplace contact point product safety",
+    "gefährliches produkt marktplatz melden",
+    "onlinemarktplatz produktsicherheit kontaktstelle",
+    "art 22 gpsr"
+   ],
+   "source": "https://eur-lex.europa.eu/eli/reg/2023/988/oj"
   }
  },
  "free_help": {
