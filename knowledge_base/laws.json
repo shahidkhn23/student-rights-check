@@ -76137,6 +76137,2141 @@
     "20 abs 3 ddg"
    ],
    "source": "https://www.gesetze-im-internet.de/ddg/BJNR0950B0024.html"
+  },
+  "children_under_14_not_criminally_liable": {
+   "area": "discrimination",
+   "law": "§ 19 StGB",
+   "title": "A child under 14 cannot be criminally guilty",
+   "summary": "Someone who was not yet 14 years old when the act was committed is not criminally responsible. What counts is the age at the time of the act.",
+   "keywords": [
+    "child under 14 commits crime",
+    "strafunmündig unter 14",
+    "criminal responsibility age Germany",
+    "schuldunfähigkeit des kindes",
+    "19 stgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stgb/__19.html"
+  },
+  "not_knowing_law_excuses_only_if_unavoidable": {
+   "area": "discrimination",
+   "law": "§ 17 StGB",
+   "title": "Not knowing something was illegal only excuses you if the mistake was unavoidable",
+   "summary": "If you did not realise you were doing something wrong, you act without guilt only if you could not have avoided that mistake. If you could have avoided it, you can still be punished, although the court may reduce the sentence.",
+   "keywords": [
+    "did not know it was illegal",
+    "ignorance of the law excuse",
+    "verbotsirrtum",
+    "unwissenheit schützt vor strafe nicht",
+    "17 stgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stgb/__17.html"
+  },
+  "mental_disorder_excludes_criminal_guilt": {
+   "area": "discrimination",
+   "law": "§ 20 StGB",
+   "title": "A severe mental disorder or profound loss of consciousness at the time of the act can exclude guilt",
+   "summary": "A person acts without guilt if, when committing the act, a pathological mental disorder, a profound disturbance of consciousness, an intellectual disability or another severe mental disorder left them unable to see that it was wrong or to act on that insight.",
+   "keywords": [
+    "mental illness criminal responsibility",
+    "schuldunfähigkeit wegen seelischer störung",
+    "not guilty because of psychosis",
+    "insanity defence Germany",
+    "20 stgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stgb/BJNR001270871.html"
+  },
+  "committing_offence_while_fully_intoxicated_vollrausch": {
+   "area": "discrimination",
+   "law": "§ 323a StGB",
+   "title": "Being too drunk or high to be guilty can still be punishable (Vollrausch)",
+   "summary": "Whoever intentionally or negligently gets intoxicated with alcohol or other substances and then commits an unlawful act for which they cannot be punished because of that intoxication (or because this cannot be ruled out) faces up to five years in prison or a fine. The penalty cannot exceed the one for the act itself.",
+   "keywords": [
+    "blackout drunk",
+    "was blackout drunk and damaged",
+    "still be punished drunk",
+    "too drunk to remember crime",
+    "vollrausch",
+    "blackout drunk offence punishment",
+    "im rausch straftat begangen",
+    "323a stgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stgb/BJNR001270871.html"
+  },
+  "attempt_of_minor_offence_only_if_law_says": {
+   "area": "discrimination",
+   "law": "§ 23 Abs. 1 StGB",
+   "title": "Attempting a less serious offence is punishable only where the law expressly says so",
+   "summary": "An attempted serious crime (Verbrechen) is always punishable. An attempted less serious offence (Vergehen) is punishable only if the law for that offence expressly provides for it. An attempt may be punished more leniently than the completed act.",
+   "keywords": [
+    "is attempted offence punishable",
+    "versuch strafbar",
+    "attempt of a misdemeanour",
+    "verbrechen vergehen versuch",
+    "23 abs 1 stgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stgb/BJNR001270871.html"
+  },
+  "voluntary_withdrawal_from_attempt_no_punishment": {
+   "area": "discrimination",
+   "law": "§ 24 Abs. 1 StGB",
+   "title": "If you voluntarily stop before completing an offence, you are not punished for the attempt",
+   "summary": "Someone who voluntarily gives up carrying out the act or prevents its completion is not punished for the attempt. If it is not completed for other reasons, a voluntary and serious effort to prevent completion is enough.",
+   "keywords": [
+    "stopped before finishing the crime",
+    "rücktritt vom versuch",
+    "changed my mind during attempt",
+    "freiwillig aufgegeben straftat",
+    "24 abs 1 stgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stgb/BJNR001270871.html"
+  },
+  "helping_someone_commit_offence_beihilfe": {
+   "area": "discrimination",
+   "law": "§ 27 StGB",
+   "title": "Helping a friend commit an offence is punishable as aiding (Beihilfe)",
+   "summary": "Whoever intentionally helps another person commit an intentional unlawful act is punished as an accessory. The sentence follows the range for the main offender but must be reduced.",
+   "keywords": [
+    "helping a friend commit a crime",
+    "beihilfe strafbar",
+    "accessory to an offence",
+    "acting as lookout for friend",
+    "27 stgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stgb/BJNR001270871.html"
+  },
+  "persuading_someone_to_commit_offence_anstiftung": {
+   "area": "discrimination",
+   "law": "§ 26 StGB",
+   "title": "Persuading someone to commit an offence is punished like committing it",
+   "summary": "Whoever intentionally induces another person to commit an intentional unlawful act (instigation, Anstiftung) faces the same penalty as the perpetrator.",
+   "keywords": [
+    "talked someone into committing a crime",
+    "anstiftung strafbar",
+    "instigator punished same as perpetrator",
+    "zu einer straftat überredet",
+    "26 stgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stgb/BJNR001270871.html"
+  },
+  "excusing_necessity_danger_to_life_35": {
+   "area": "discrimination",
+   "law": "§ 35 Abs. 1 StGB",
+   "title": "Breaking the law to escape a present danger to life, limb or freedom can be excused",
+   "summary": "Someone who commits an unlawful act to avert a present, otherwise unavoidable danger to the life, body or freedom of themselves, a relative or a close person acts without guilt. This does not apply if they could be expected to accept the danger, for example because they caused it themselves.",
+   "keywords": [
+    "entschuldigender notstand",
+    "broke the law to save a close person",
+    "duress defence Germany",
+    "committed offence under deadly threat",
+    "35 stgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stgb/BJNR001270871.html"
+  },
+  "criminal_fine_daily_rates_tagessatz_calculation": {
+   "area": "discrimination",
+   "law": "§ 40 StGB",
+   "title": "Criminal fines are set in daily rates based on your net income",
+   "summary": "A criminal fine consists of 5 to 360 daily rates unless the law says otherwise. The amount of one rate depends on your personal and financial circumstances, usually your average daily net income, must leave you the bare minimum to live on, and lies between 1 and 30,000 euros.",
+   "keywords": [
+    "how is a criminal fine calculated",
+    "tagessatz höhe student",
+    "daily rate fine net income",
+    "geldstrafe tagessätze berechnung",
+    "40 stgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stgb/BJNR001270871.html"
+  },
+  "court_instalments_criminal_fine_42": {
+   "area": "money",
+   "law": "§ 42 StGB",
+   "title": "Cannot pay a criminal fine at once? The court must allow time or instalments",
+   "summary": "If your personal or financial situation means you cannot reasonably be expected to pay a criminal fine immediately, the court grants a payment deadline or allows instalments. It can order that the instalment privilege lapses if you miss a payment.",
+   "keywords": [
+    "pay criminal fine in instalments",
+    "geldstrafe ratenzahlung gericht",
+    "cannot afford court fine",
+    "zahlungsfrist geldstrafe",
+    "42 stgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stgb/BJNR001270871.html"
+  },
+  "instalments_after_final_judgment_459a": {
+   "area": "money",
+   "law": "§ 459a Abs. 1, 4 StPO",
+   "title": "After the judgment is final, ask the enforcement authority for instalments on a criminal fine",
+   "summary": "Once the decision is final, the enforcement authority (Vollstreckungsbehörde) decides on payment deadlines or instalments for a criminal fine. Its decision can also cover the costs of the proceedings.",
+   "keywords": [
+    "penalty order already final",
+    "fine and costs monthly",
+    "pay the fine and costs",
+    "strafbefehl final ratenzahlung beantragen",
+    "vollstreckungsbehörde zahlungserleichterung",
+    "instalments after judgment became final",
+    "verfahrenskosten in raten",
+    "459a stpo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stpo/BJNR006290950.html"
+  },
+  "unpaid_criminal_fine_substitute_imprisonment": {
+   "area": "money",
+   "law": "§ 43 StGB",
+   "title": "An uncollectable criminal fine turns into prison time: two daily rates count as one day",
+   "summary": "If a criminal fine cannot be collected, substitute imprisonment takes its place. Two daily rates correspond to one day in prison; the minimum is one day.",
+   "keywords": [
+    "ersatzfreiheitsstrafe",
+    "what happens if I do not pay criminal fine",
+    "jail for unpaid fine",
+    "geldstrafe nicht bezahlt gefängnis",
+    "43 stgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stgb/BJNR001270871.html"
+  },
+  "driving_ban_for_non_traffic_crime_44": {
+   "area": "consumer",
+   "law": "§ 44 Abs. 1 StGB",
+   "title": "A criminal court can ban you from driving for 1 to 6 months, even for a non-driving offence",
+   "summary": "When sentencing someone to prison or a fine, the court may also impose a driving ban of one to six months, even if the offence had nothing to do with driving, if this is needed to influence the offender, defend the legal order or avoid a prison sentence.",
+   "keywords": [
+    "fahrverbot als nebenstrafe",
+    "driving ban for non traffic offence",
+    "criminal court driving ban months",
+    "fahrverbot nach straftat",
+    "44 stgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stgb/BJNR001270871.html"
+  },
+  "licence_revoked_by_court_drunk_driving_69": {
+   "area": "consumer",
+   "law": "§ 69 Abs. 1, 2 StGB",
+   "title": "After drunk driving a criminal court will generally take away your licence altogether",
+   "summary": "A court revokes the driving licence if an offence connected with driving shows you are unfit to drive. Unfitness is normally assumed for drunk or drugged driving (§ 316), endangering road traffic, illegal racing and, in serious cases, hit-and-run.",
+   "keywords": [
+    "convicted of drunk driving revoke licence",
+    "führerschein weg strafgericht",
+    "69 stgb",
+    "criminal court removes licence",
+    "entziehung fahrerlaubnis strafurteil"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stgb/BJNR001270871.html"
+  },
+  "victim_offender_settlement_reduces_sentence_46a": {
+   "area": "discrimination",
+   "law": "§ 46a StGB",
+   "title": "Making amends to the victim can lower your sentence or even lead to no punishment",
+   "summary": "If you try to reconcile with the victim and make good all or most of the harm (or seriously try to), or compensate the victim through considerable personal effort, the court may reduce the sentence. Where no more than one year in prison or 360 daily rates would be due, it may waive punishment.",
+   "keywords": [
+    "täter opfer ausgleich",
+    "compensating the victim reduces sentence",
+    "schadenswiedergutmachung strafmilderung",
+    "apologise and pay damages criminal case",
+    "46a stgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stgb/BJNR001270871.html"
+  },
+  "short_prison_sentence_suspended_on_probation_56": {
+   "area": "discrimination",
+   "law": "§ 56 Abs. 1-3 StGB",
+   "title": "A prison sentence of up to one year is usually suspended if no new offences are expected",
+   "summary": "A prison sentence of up to one year is suspended on probation if the offender can be expected to take the conviction as a warning and stay crime-free. From six months upwards it is nevertheless not suspended if defending the legal order requires it to be served. Sentences of up to two years can also be suspended if there are special circumstances.",
+   "keywords": [
+    "bewährungsstrafe",
+    "suspended prison sentence probation",
+    "freiheitsstrafe zur bewährung",
+    "do I go to jail for one year sentence",
+    "56 stgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stgb/BJNR001270871.html"
+  },
+  "warning_with_reserved_fine_59": {
+   "area": "discrimination",
+   "law": "§ 59 Abs. 1 StGB",
+   "title": "For smaller cases a court may only warn you and hold the fine in reserve",
+   "summary": "Where a fine of up to 180 daily rates would be due, the court may issue a warning and merely reserve the fine if no further offences are expected, special circumstances make punishment unnecessary and the legal order does not require it.",
+   "keywords": [
+    "verwarnung mit strafvorbehalt",
+    "warning instead of fine in court",
+    "reserved criminal fine",
+    "geldstrafe auf bewährung",
+    "59 stgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stgb/BJNR001270871.html"
+  },
+  "limitation_period_criminal_prosecution_78": {
+   "area": "discrimination",
+   "law": "§ 78 Abs. 2, 3 StGB",
+   "title": "Criminal offences become time-barred after 3 to 30 years depending on the maximum penalty",
+   "summary": "Prosecution is time-barred after 30 years for offences punishable by life, 20 years if the maximum is above 10 years, 10 years if above 5, 5 years if above 1 year, and 3 years for all others. Murder never becomes time-barred. These are basic periods: certain official steps, such as first questioning the suspect, restart them (§ 78c), and they can also be suspended, so prosecution may remain possible for longer.",
+   "keywords": [
+    "verfolgungsverjährung",
+    "statute of limitations crime Germany",
+    "wann verjährt eine straftat",
+    "how long can I be prosecuted",
+    "78 stgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stgb/BJNR001270871.html"
+  },
+  "duty_to_give_first_aid_unterlassene_hilfeleistung": {
+   "area": "discrimination",
+   "law": "§ 323c Abs. 1 StGB",
+   "title": "Not helping in an accident or emergency can be a crime",
+   "summary": "Whoever does not help in an accident, common danger or distress although help is needed and can reasonably be expected of them, especially without serious danger to themselves or breaching other important duties, faces up to one year in prison or a fine.",
+   "keywords": [
+    "legally obliged to help",
+    "see an injured person",
+    "obliged to help injured",
+    "unterlassene hilfeleistung",
+    "duty to help at accident",
+    "do I have to give first aid",
+    "not helping injured person crime",
+    "323c abs 1 stgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stgb/BJNR001270871.html"
+  },
+  "obstructing_first_aiders_crime_gaffers": {
+   "area": "discrimination",
+   "law": "§ 323c Abs. 2 StGB",
+   "title": "Getting in the way of people giving first aid is punishable",
+   "summary": "Anyone who obstructs a person who is helping, or wants to help, someone else in an accident or emergency faces up to one year in prison or a fine.",
+   "keywords": [
+    "gaffer behindern rettung",
+    "blocking someone giving first aid",
+    "behinderung von helfern",
+    "obstructing helpers at accident",
+    "323c abs 2 stgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stgb/BJNR001270871.html"
+  },
+  "prank_emergency_call_misuse": {
+   "area": "discrimination",
+   "law": "§ 145 Abs. 1 StGB",
+   "title": "Prank calls to 110 or 112 are a crime",
+   "summary": "Intentionally or knowingly misusing emergency calls or distress signals, or pretending that others' help is needed because of an accident or danger, carries up to one year in prison or a fine.",
+   "keywords": [
+    "missbrauch von notrufen",
+    "prank call emergency number",
+    "fake fire alarm punishment",
+    "notruf spaßanruf strafbar",
+    "145 abs 1 stgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stgb/BJNR001270871.html"
+  },
+  "removing_fire_extinguisher_or_warning_signs": {
+   "area": "discrimination",
+   "law": "§ 145 Abs. 2 StGB",
+   "title": "Removing or disabling fire extinguishers, rescue equipment or warning signs is punishable",
+   "summary": "Intentionally removing, covering, altering or damaging warning signs, safety devices or rescue equipment meant for accidents and emergencies can bring up to two years in prison or a fine, unless the property damage provisions already apply.",
+   "keywords": [
+    "took the fire extinguisher",
+    "fire extinguisher joke",
+    "fire extinguisher crime",
+    "fire extinguisher removed from dorm",
+    "feuerlöscher entwendet strafbar",
+    "tampering with rescue equipment",
+    "warnschild entfernt",
+    "145 abs 2 stgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stgb/BJNR001270871.html"
+  },
+  "false_police_report_vortaeuschen_einer_straftat": {
+   "area": "discrimination",
+   "law": "§ 145d StGB",
+   "title": "Reporting an offence that never happened is a crime",
+   "summary": "Knowingly deceiving a competent authority into believing an unlawful act was committed, or about who took part in one, carries up to three years in prison or a fine, unless a more specific offence such as false accusation applies.",
+   "keywords": [
+    "tell police stolen but never happened",
+    "although it never happened",
+    "report theft that never happened",
+    "fake police report",
+    "vortäuschen einer straftat",
+    "invented a theft for insurance",
+    "falsche anzeige erstattet ohne täter",
+    "145d stgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stgb/BJNR001270871.html"
+  },
+  "false_accusation_of_another_person_164": {
+   "area": "discrimination",
+   "law": "§ 164 Abs. 1 StGB",
+   "title": "Knowingly accusing an innocent person to the police is punishable with up to five years",
+   "summary": "Knowingly casting false suspicion of an unlawful act or a breach of official duty on another person, before an authority or publicly, in order to trigger or prolong official proceedings against them, carries up to five years in prison or a fine.",
+   "keywords": [
+    "falsche verdächtigung",
+    "falsely accused someone to police",
+    "knowingly false accusation punishment",
+    "wissentlich falsch angezeigt",
+    "164 stgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stgb/BJNR001270871.html"
+  },
+  "false_affidavit_eidesstattliche_versicherung": {
+   "area": "exams",
+   "law": "§ 156 StGB",
+   "title": "A false eidesstattliche Versicherung to a competent authority is a crime",
+   "summary": "Giving a false affirmation in lieu of oath to an authority that is competent to receive it, or testifying falsely while referring to one, carries up to three years in prison or a fine.",
+   "keywords": [
+    "falsche eidesstattliche versicherung",
+    "false affidavit thesis declaration",
+    "lying in sworn declaration university",
+    "eidesstattliche erklärung falsch strafbar",
+    "156 stgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stgb/BJNR001270871.html"
+  },
+  "misusing_academic_title_132a": {
+   "area": "discrimination",
+   "law": "§ 132a Abs. 1 StGB",
+   "title": "Using a degree or doctor title you do not hold is a crime",
+   "summary": "Unauthorised use of academic degrees, official titles or protected professional titles such as doctor or lawyer, or wearing official uniforms or insignia without permission, can bring up to one year in prison or a fine.",
+   "keywords": [
+    "call myself dr",
+    "use a master title",
+    "before i have the degree",
+    "fake doctor title",
+    "missbrauch von titeln",
+    "using degree I have not earned",
+    "falscher akademischer grad",
+    "132a stgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stgb/BJNR001270871.html"
+  },
+  "forging_certificates_or_documents_267": {
+   "area": "exams",
+   "law": "§ 267 Abs. 1, 2 StGB",
+   "title": "Forging a certificate, transcript or signature, or using the fake, can mean up to five years",
+   "summary": "Creating a false document, altering a genuine one, or using a false or altered document, in order to deceive in legal dealings, carries up to five years in prison or a fine; particularly serious cases carry more. The attempt is also punishable.",
+   "keywords": [
+    "urkundenfälschung zeugnis",
+    "fake transcript job application",
+    "forged signature punishment",
+    "gefälschtes zertifikat bewerbung",
+    "267 stgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stgb/BJNR001270871.html"
+  },
+  "using_fake_sick_note_279": {
+   "area": "exams",
+   "law": "§ 279 StGB",
+   "title": "Handing in a false medical certificate to deceive is punishable",
+   "summary": "Using an incorrect health certificate of the kind covered by §§ 277 and 278 to deceive in legal dealings carries up to one year in prison or a fine, unless a harsher provision applies.",
+   "keywords": [
+    "gefälschtes attest",
+    "fake sick note exam",
+    "unrichtiges gesundheitszeugnis gebrauchen",
+    "bought medical certificate online",
+    "279 stgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stgb/BJNR001270871.html"
+  },
+  "using_someone_elses_id_card_281": {
+   "area": "discrimination",
+   "law": "§ 281 Abs. 1 StGB",
+   "title": "Using another person's ID, or lending yours for that, is a crime",
+   "summary": "Using an identity document issued to someone else to deceive in legal dealings, or giving someone an ID that was not issued to them for that purpose, carries up to one year in prison or a fine. Certificates used as ID count too.",
+   "keywords": [
+    "friend's id card",
+    "older friends id to get into club",
+    "use my friend's id",
+    "missbrauch von ausweispapieren",
+    "using friends ID card",
+    "lending my passport to someone",
+    "fremden ausweis benutzt",
+    "281 stgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stgb/BJNR001270871.html"
+  },
+  "tapping_electricity_248c": {
+   "area": "consumer",
+   "law": "§ 248c Abs. 1 StGB",
+   "title": "Tapping someone else's electricity through an improper line is punishable",
+   "summary": "Taking another person's electrical energy from an installation through a conductor not meant for proper withdrawal, intending to appropriate it unlawfully, carries up to five years in prison or a fine; the attempt is punishable too.",
+   "keywords": [
+    "stromdiebstahl",
+    "tapping electricity from hallway",
+    "entziehung elektrischer energie",
+    "illegal power line neighbour",
+    "248c stgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stgb/BJNR001270871.html"
+  },
+  "theft_within_household_needs_complaint_247": {
+   "area": "discrimination",
+   "law": "§ 247 StGB",
+   "title": "Theft by someone in your household is prosecuted only if you file a complaint",
+   "summary": "Theft or embezzlement is prosecuted only on the victim's complaint (Strafantrag) if the victim is a relative, guardian or court-appointed carer (Betreuer) of the offender or lives in the same household with them.",
+   "keywords": [
+    "flatmate took money",
+    "took money from my room",
+    "flatmate theft without complaint",
+    "flatmate stole from me",
+    "haus und familiendiebstahl",
+    "diebstahl in der wg strafantrag",
+    "theft by family member complaint",
+    "247 stgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stgb/BJNR001270871.html"
+  },
+  "buying_stolen_goods_hehlerei_259": {
+   "area": "consumer",
+   "law": "§ 259 Abs. 1 StGB",
+   "title": "Buying goods you know are stolen, such as a cheap bike, is handling stolen property",
+   "summary": "Buying, acquiring, selling or helping to sell an item that someone else stole or obtained through another property offence, to enrich yourself or a third party, carries up to five years in prison or a fine. The attempt is punishable.",
+   "keywords": [
+    "hehlerei",
+    "buying a stolen bike",
+    "gestohlenes fahrrad gekauft",
+    "receiving stolen goods Germany",
+    "259 stgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stgb/BJNR001270871.html"
+  },
+  "money_mule_reckless_money_laundering_261": {
+   "area": "money",
+   "law": "§ 261 Abs. 1, 6 StGB",
+   "title": "Passing on dubious money through your account can be money laundering, even if you were reckless",
+   "summary": "Intentionally hiding, transferring, acquiring or using property that comes from an unlawful act, under the conditions of § 261, carries up to five years in prison or a fine. Even someone who recklessly fails to realise its criminal origin faces up to two years in prison or a fine, which matters for 'receive and forward money' job offers.",
+   "keywords": [
+    "money mule job offer",
+    "finanzagent geldwäsche",
+    "forwarding money through my account",
+    "leichtfertige geldwäsche",
+    "261 stgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stgb/BJNR001270871.html"
+  },
+  "playing_at_unlicensed_gambling_285": {
+   "area": "consumer",
+   "law": "§ 285 StGB",
+   "title": "Taking part in unlicensed public gambling is itself punishable",
+   "summary": "Not only organisers: whoever takes part in an unauthorised public game of chance faces up to six months in prison or a fine of up to 180 daily rates.",
+   "keywords": [
+    "illegales online casino strafbar player",
+    "playing at unlicensed casino",
+    "beteiligung am unerlaubten glücksspiel",
+    "illegal poker night participant",
+    "285 stgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stgb/BJNR001270871.html"
+  },
+  "ddos_computer_sabotage_303b": {
+   "area": "data",
+   "law": "§ 303b Abs. 1 StGB",
+   "title": "Significantly disrupting essential computer systems, for example by DDoS, can be computer sabotage",
+   "summary": "Significantly disrupting data processing that is of essential importance to someone else, by unlawfully deleting or altering data, by entering or transmitting data with intent to harm, or by damaging or removing hardware or data carriers, carries up to three years in prison or a fine, more if a business or public authority is hit. Attempts are punishable.",
+   "keywords": [
+    "ddos attack illegal",
+    "computersabotage",
+    "crashing a server as a prank",
+    "server lahmlegen strafbar",
+    "303b stgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stgb/BJNR001270871.html"
+  },
+  "illegal_street_racing_315d": {
+   "area": "consumer",
+   "law": "§ 315d Abs. 1 StGB",
+   "title": "Illegal street racing is a crime, and a reckless 'race' with only one car can count",
+   "summary": "Organising or driving in an unauthorised motor vehicle race, or driving recklessly and grossly against traffic rules at inappropriate speed to reach the highest possible speed, carries up to two years in prison or a fine, more if people or valuable property are endangered.",
+   "keywords": [
+    "illegales autorennen",
+    "street racing crime Germany",
+    "verbotene kraftfahrzeugrennen",
+    "alleinrennen raser",
+    "315d stgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stgb/BJNR001270871.html"
+  },
+  "sexual_harassment_touching_crime_184i": {
+   "area": "discrimination",
+   "law": "§ 184i StGB",
+   "title": "Groping or other sexual touching that harasses you is a crime",
+   "summary": "Touching another person in a sexually motivated way and thereby harassing them carries up to two years in prison or a fine, unless a more serious provision applies. It is normally prosecuted on complaint, unless prosecutors see a special public interest.",
+   "keywords": [
+    "groped me",
+    "someone groped me at a club",
+    "groping criminal offence",
+    "sexuelle belästigung strafbar",
+    "groped at a party",
+    "unwanted sexual touching crime",
+    "begrapscht anzeigen",
+    "184i stgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stgb/BJNR001270871.html"
+  },
+  "doxxing_dangerous_spreading_personal_data_126a": {
+   "area": "data",
+   "law": "§ 126a StGB",
+   "title": "Doxxing: publishing someone's data in a way that exposes them to crimes is punishable",
+   "summary": "Publicly spreading another person's personal data in a way that is suitable, and under the circumstances intended, to expose them or someone close to them to a serious crime, or to another unlawful act against sexual self-determination, bodily integrity, personal liberty or property of significant value, carries up to two years in prison or a fine, up to three years if the data is not generally accessible.",
+   "keywords": [
+    "doxxing strafbar",
+    "someone posted my home address online",
+    "gefährdendes verbreiten personenbezogener daten",
+    "feindesliste veröffentlicht",
+    "126a stgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stgb/BJNR001270871.html"
+  },
+  "hate_message_targeting_group_192a": {
+   "area": "discrimination",
+   "law": "§ 192a StGB",
+   "title": "Sending unrequested group-based hate content to a member of a targeted kind of group is punishable",
+   "summary": "Making content reach a person who belongs to a group defined by national, racial, religious or ethnic origin, worldview, disability or sexual orientation, without being asked, carries up to two years in prison or a fine if the content can attack human dignity by insulting, maliciously maligning or defaming one of these groups, or an individual because they belong to one.",
+   "keywords": [
+    "verhetzende beleidigung",
+    "racist message sent to me",
+    "hate mail because of religion",
+    "antisemitic letter received",
+    "192a stgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stgb/BJNR001270871.html"
+  },
+  "insult_prosecuted_only_on_complaint_194": {
+   "area": "discrimination",
+   "law": "§ 194 Abs. 1 StGB",
+   "title": "An insult is normally prosecuted only if you file a criminal complaint (Strafantrag)",
+   "summary": "Insult is prosecuted only on the victim's complaint. There are narrow exceptions, for example for public insults against members of groups persecuted under Nazi or other tyranny, and for some group-directed or political-figure offences where prosecutors may act on their own.",
+   "keywords": [
+    "strafantrag wegen beleidigung",
+    "police ignore insult without complaint",
+    "beleidigung antragsdelikt",
+    "do I need to file complaint for insult",
+    "194 stgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stgb/BJNR001270871.html"
+  },
+  "mutual_insults_court_may_waive_punishment_199": {
+   "area": "discrimination",
+   "law": "§ 199 StGB",
+   "title": "Insults returned on the spot: the court may waive punishment",
+   "summary": "When an insult is returned on the spot, the judge may declare one or both people exempt from punishment.",
+   "keywords": [
+    "insulted each other",
+    "wechselseitige beleidigung",
+    "insulted back immediately",
+    "retorsion beleidigung",
+    "199 stgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stgb/BJNR001270871.html"
+  },
+  "negligent_bodily_harm_229": {
+   "area": "health",
+   "law": "§ 229 StGB",
+   "title": "Injuring someone by carelessness, for example in a bike crash, can be a crime",
+   "summary": "Causing bodily injury to another person through negligence carries up to three years in prison or a fine.",
+   "keywords": [
+    "fahrlässige körperverletzung",
+    "accidentally injured someone on my bike",
+    "negligent injury crime",
+    "unfall person verletzt strafbar",
+    "229 stgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stgb/BJNR001270871.html"
+  },
+  "bodily_harm_complaint_requirement_230": {
+   "area": "discrimination",
+   "law": "§ 230 Abs. 1 StGB",
+   "title": "Simple or negligent bodily harm usually needs your criminal complaint to be prosecuted",
+   "summary": "Intentional (§ 223) and negligent (§ 229) bodily harm are prosecuted only on complaint, unless the prosecuting authority considers action necessary because of a special public interest.",
+   "keywords": [
+    "i was punched",
+    "punched strafantrag",
+    "will the prosecutor act anyway",
+    "strafantrag körperverletzung",
+    "was slapped must I file a complaint",
+    "körperverletzung antragsdelikt",
+    "injury prosecution without complaint",
+    "230 stgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stgb/BJNR001270871.html"
+  },
+  "taking_part_in_brawl_231": {
+   "area": "discrimination",
+   "law": "§ 231 StGB",
+   "title": "Joining a brawl that ends in serious injury is punishable, even if you did not cause it",
+   "summary": "Whoever takes part in a brawl or a group attack faces up to three years in prison or a fine if it causes a death or a serious bodily injury within the meaning of § 226. Someone drawn in without any fault of their own is not punishable.",
+   "keywords": [
+    "beteiligung an einer schlägerei",
+    "joined a bar fight",
+    "group fight someone badly hurt",
+    "massenschlägerei strafbar",
+    "231 stgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stgb/BJNR001270871.html"
+  },
+  "locking_someone_in_freiheitsberaubung_239": {
+   "area": "discrimination",
+   "law": "§ 239 Abs. 1 StGB",
+   "title": "Locking someone in a room is unlawful detention",
+   "summary": "Confining a person or otherwise depriving them of their liberty carries up to five years in prison or a fine, and the attempt is punishable. It is much more serious if it lasts over a week or causes serious harm to health.",
+   "keywords": [
+    "freiheitsberaubung",
+    "locked in a room against my will",
+    "flatmate locked me in",
+    "eingesperrt worden",
+    "239 stgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stgb/BJNR001270871.html"
+  },
+  "resisting_enforcement_officers_113": {
+   "area": "discrimination",
+   "law": "§ 113 Abs. 1, 3, 4 StGB",
+   "title": "Resisting police by force during an enforcement act is punishable",
+   "summary": "Resisting an official carrying out an enforcement act by force or threat of force carries up to three years in prison or a fine. It is not punishable under this provision if the official act was unlawful. Merely believing that it was unlawful does not by itself remove liability; strict rules on mistakes apply.",
+   "keywords": [
+    "widerstand gegen vollstreckungsbeamte",
+    "resisting arrest Germany",
+    "pushing police during arrest",
+    "unlawful police action resist",
+    "113 stgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stgb/BJNR001270871.html"
+  },
+  "attacking_rescue_workers_115": {
+   "area": "health",
+   "law": "§ 115 Abs. 3 StGB",
+   "title": "In an emergency, forcibly obstructing or attacking rescuers is punished like acting against police",
+   "summary": "In accidents, common danger or distress, using force or threats to obstruct helpers from the fire service, disaster relief, rescue services, emergency medical services or an emergency department is punished like resisting officers, and physically attacking them like an attack on officers.",
+   "keywords": [
+    "angriff auf rettungskräfte",
+    "attacking paramedics",
+    "blocking ambulance crew by force",
+    "gewalt gegen sanitäter",
+    "115 abs 3 stgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stgb/BJNR001270871.html"
+  },
+  "duty_to_report_planned_serious_crimes_138": {
+   "area": "discrimination",
+   "law": "§ 138 Abs. 1 StGB",
+   "title": "If you credibly learn of a planned serious crime such as murder or robbery, you must report it",
+   "summary": "Whoever credibly learns of the plan or execution of certain listed serious crimes, including murder and robbery, while it can still be prevented, and fails to report it in time, faces up to five years in prison or a fine.",
+   "keywords": [
+    "nichtanzeige geplanter straftaten",
+    "duty to report planned crime",
+    "friend told me he plans to rob",
+    "anzeigepflicht straftat",
+    "138 stgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stgb/BJNR001270871.html"
+  },
+  "handling_leaked_data_datenhehlerei_202d": {
+   "area": "data",
+   "law": "§ 202d Abs. 1 StGB",
+   "title": "Buying or spreading data that was obtained illegally can be a crime",
+   "summary": "Obtaining, passing on, distributing or making available non-public data that someone else got through an unlawful act, in order to enrich yourself or another or to harm someone, carries up to three years in prison or a fine.",
+   "keywords": [
+    "datenhehlerei",
+    "buying leaked account data",
+    "sharing hacked database",
+    "gestohlene zugangsdaten gekauft",
+    "202d stgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stgb/BJNR001270871.html"
+  },
+  "report_crime_and_get_written_confirmation_158": {
+   "area": "discrimination",
+   "law": "§ 158 Abs. 1 StPO",
+   "title": "You can report a crime to police, prosecutor or local court and ask for written confirmation",
+   "summary": "A criminal report or complaint can be filed with the public prosecutor's office, the police or the local courts. As the injured person you can request written confirmation of your report, which may only be refused if it would endanger the investigation.",
+   "keywords": [
+    "strafanzeige erstatten wo",
+    "how to report a crime in Germany",
+    "bestätigung der anzeige",
+    "written confirmation police report",
+    "158 abs 1 stpo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stpo/BJNR006290950.html"
+  },
+  "report_crime_with_interpreter_158_abs_4": {
+   "area": "international",
+   "law": "§ 158 Abs. 4 StPO",
+   "title": "Victims who do not speak German get language help when reporting a crime",
+   "summary": "If an injured person does not speak German, they are to receive the necessary help to communicate when filing a criminal report, and on request the written confirmation is translated.",
+   "keywords": [
+    "report crime in english Germany",
+    "interpreter at police report",
+    "anzeige ohne deutschkenntnisse",
+    "victim does not speak German",
+    "158 abs 4 stpo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stpo/BJNR006290950.html"
+  },
+  "case_closed_reasoned_notice_171": {
+   "area": "discrimination",
+   "law": "§ 171 StPO",
+   "title": "If prosecutors close the case you reported, they must tell you why",
+   "summary": "When the public prosecutor rejects your request to bring charges or discontinues the investigation, you as complainant must receive a notice with reasons and, where an appeal is possible, information on it and its deadline.",
+   "keywords": [
+    "einstellungsbescheid",
+    "prosecutor closed my case reasons",
+    "ermittlungsverfahren eingestellt anzeigeerstatter",
+    "why was my complaint dropped",
+    "171 stpo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stpo/BJNR006290950.html"
+  },
+  "appeal_against_case_closure_two_weeks_172": {
+   "area": "discrimination",
+   "law": "§ 172 Abs. 1-3 StPO",
+   "title": "You have two weeks to appeal if prosecutors close a case where you are the victim",
+   "summary": "An injured person who reported the offence can complain to the senior prosecutor within two weeks of the notice, and after rejection apply to the court within one month; that court application must be signed by a lawyer. Court review is excluded for several types of closure, including minor cases under § 153 and private-prosecution offences.",
+   "keywords": [
+    "beschwerde gegen einstellung des verfahrens",
+    "klageerzwingungsverfahren",
+    "appeal prosecutor dropping case",
+    "two weeks complaint generalstaatsanwalt",
+    "172 stpo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/stpo/BJNR006290950.html"
+  },
+  "escooter_foreign_vehicle_use_in_germany": {
+   "area": "consumer",
+   "law": "§ 2a eKFV",
+   "title": "Bringing an e-scooter from abroad: it needs an EU/EEA approval and insurance to be used in Germany",
+   "summary": "An e-scooter normally located outside Germany may be used here if it has an EU or EEA permit with requirements equivalent to a German one, has insurance under the compulsory insurance law for vehicles from abroad and meets the conditions of that permit. The permit must be carried and shown on request.",
+   "keywords": [
+    "imported e-scooter germany",
+    "e-scooter from abroad",
+    "ausländischer e-scooter deutschland",
+    "bring my scooter from home country",
+    "2a ekfv"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ekfv/__2a.html"
+  },
+  "escooter_permit_proof_carry_and_show": {
+   "area": "consumer",
+   "law": "§ 2 Abs. 1 eKFV",
+   "title": "Keep your e-scooter operating-permit paper and hand it over for checking if asked",
+   "summary": "The data confirmation of the general operating permit, or the certificate of the individual permit, must be kept for as long as the e-scooter is used and handed to competent officials on request for checking. The wording of § 2 does not expressly require carrying it on every ride.",
+   "keywords": [
+    "e-scooter documents police check",
+    "e-scooter abe papiere mitführen",
+    "betriebserlaubnis e-scooter mitführen",
+    "what papers to carry on e-scooter",
+    "2 abs 1 ekfv"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ekfv/__2.html"
+  },
+  "escooter_two_independent_brakes_required": {
+   "area": "consumer",
+   "law": "§ 4 Abs. 1 eKFV",
+   "title": "An e-scooter used on public roads needs two independent brakes",
+   "summary": "E-scooters must have two brakes that work independently of each other. Each must be able to stop the vehicle, work up to its top speed and reach at least 3.5 m/s². Older vehicles can fall under transition rules in § 15 eKFV.",
+   "keywords": [
+    "e-scooter two brakes",
+    "e-scooter bremsen vorschrift",
+    "one brake e-scooter legal",
+    "elektrokleinstfahrzeug bremsen",
+    "4 ekfv"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ekfv/__4.html"
+  },
+  "escooter_side_reflectors_required": {
+   "area": "consumer",
+   "law": "§ 5 Abs. 3 eKFV",
+   "title": "E-scooters need side marking: yellow reflectors or white reflective rings on the wheels",
+   "summary": "An e-scooter must be marked on the sides with yellow reflectors visible from both sides or with continuous ring-shaped white reflective stripes on the front and rear wheels or rims.",
+   "keywords": [
+    "e-scooter side reflectors",
+    "seitenreflektoren e-scooter",
+    "reflective stripes on scooter wheels",
+    "e-scooter rückstrahler seitlich",
+    "5 abs 3 ekfv"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ekfv/__5.html"
+  },
+  "escooter_bell_required_no_siren": {
+   "area": "consumer",
+   "law": "§ 6 eKFV",
+   "title": "Your e-scooter needs a bright-sounding bell; sirens are not allowed",
+   "summary": "Every e-scooter must have at least one bright-sounding bell. Certain approved horn devices are also allowed, but other acoustic signals such as sirens are not.",
+   "keywords": [
+    "e-scooter bell mandatory",
+    "e-scooter klingel pflicht",
+    "glocke am e-scooter",
+    "siren on e-scooter",
+    "6 ekfv"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ekfv/__6.html"
+  },
+  "escooter_older_models_old_construction_rules": {
+   "area": "consumer",
+   "law": "§ 15 Abs. 3 eKFV",
+   "title": "Older e-scooter: vehicles first put on the road by 31 March 2026 may follow the old construction rules",
+   "summary": "E-scooters first put into circulation by 31 March 2026 may still use the construction requirements of the eKFV as in force up to that day.",
+   "keywords": [
+    "old e-scooter new rules retrofit",
+    "alter e-scooter nachrüsten",
+    "bestandsschutz e-scooter",
+    "ekfv übergangsregel",
+    "15 abs 3 ekfv"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ekfv/__15.html"
+  },
+  "escooter_extra_sign_allows_other_areas": {
+   "area": "consumer",
+   "law": "§ 10 Abs. 3 eKFV",
+   "title": "The sign \"Elektrokleinstfahrzeuge frei\" opens areas that are otherwise closed to e-scooters",
+   "summary": "Traffic authorities can allow e-scooters on other traffic areas, either by exception in individual cases or generally by the additional sign \"Elektrokleinstfahrzeuge frei\".",
+   "keywords": [
+    "elektrokleinstfahrzeuge frei schild",
+    "e-scooter allowed sign",
+    "zusatzzeichen e-scooter frei",
+    "ride scooter where sign permits",
+    "10 abs 3 ekfv"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ekfv/__10.html"
+  },
+  "escooter_hand_signal_when_no_indicators": {
+   "area": "consumer",
+   "law": "§ 11 Abs. 3 eKFV",
+   "title": "No indicators on your e-scooter? Announce every turn by hand signal",
+   "summary": "If an e-scooter has no direction indicators, you must announce a change of direction by hand signal, early and clearly enough that other road users can adjust to it.",
+   "keywords": [
+    "e-scooter hand signal turning",
+    "handzeichen e-scooter abbiegen",
+    "e-scooter without indicators turn",
+    "blinker e-scooter fehlt handzeichen",
+    "11 abs 3 ekfv"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ekfv/__11.html"
+  },
+  "escooter_cycle_lane_consider_cyclists": {
+   "area": "consumer",
+   "law": "§ 11 Abs. 4 eKFV",
+   "title": "On cycle paths, e-scooter riders must be considerate and let faster cyclists overtake",
+   "summary": "On areas for cycling, e-scooter riders must look out for cyclists, adjust their speed where needed and allow faster cyclists to pass without obstructing them.",
+   "keywords": [
+    "e-scooter faster cyclists overtake",
+    "e-scooter radweg rücksicht radfahrer",
+    "cyclist wants to pass my scooter",
+    "schnellerer radverkehr e-scooter",
+    "11 abs 4 ekfv"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ekfv/__11.html"
+  },
+  "limitation_runs_from_later_result_of_offence": {
+   "area": "consumer",
+   "law": "§ 31 Abs. 3 Satz 2 OWiG",
+   "title": "If the harmful result happens later, the limitation period for the offence starts only then",
+   "summary": "The limitation period for a regulatory offence normally starts when the act ends. If a result that belongs to the offence only occurs later, the period starts when that result occurs.",
+   "keywords": [
+    "limitation starts when result occurs",
+    "verjährungsbeginn erfolg später",
+    "when does verjährung start later damage",
+    "ordnungswidrigkeit erfolgseintritt",
+    "31 abs 3 owig"
+   ],
+   "source": "https://www.gesetze-im-internet.de/owig_1968/__31.html"
+  },
+  "limitation_cannot_end_after_first_instance_judgment": {
+   "area": "consumer",
+   "law": "§ 32 Abs. 2 OWiG",
+   "title": "Once a first-instance judgment is given in time, the fine case cannot become time-barred during the appeal",
+   "summary": "If a first-instance judgment or a court order under § 72 OWiG is issued before the limitation period ends, the period cannot expire before the proceedings are finally concluded.",
+   "keywords": [
+    "limitation after court judgment",
+    "verjährung nach urteil erster instanz",
+    "can appeal run out the limitation",
+    "ablaufhemmung bußgeldverfahren",
+    "32 abs 2 owig"
+   ],
+   "source": "https://www.gesetze-im-internet.de/owig_1968/__32.html"
+  },
+  "limitation_interrupted_by_first_hearing_letter": {
+   "area": "consumer",
+   "law": "§ 33 Abs. 1 Nr. 1, Abs. 3 Satz 1 OWiG",
+   "title": "A first questioning or notice that you are under investigation restarts the limitation period",
+   "summary": "The first questioning of the accused, telling them that proceedings have been opened, or an order to do either interrupts the limitation period. After an interruption the period starts again from the beginning.",
+   "keywords": [
+    "anhörungsbogen verjährung unterbrochen",
+    "hearing questionnaire restarts limitation",
+    "verjährungsunterbrechung anhörung",
+    "letter from bußgeldstelle limitation restart",
+    "33 abs 1 nr 1 owig"
+   ],
+   "source": "https://www.gesetze-im-internet.de/owig_1968/__33.html"
+  },
+  "limitation_interrupted_by_notice_served_in_two_weeks": {
+   "area": "consumer",
+   "law": "§ 33 Abs. 1 Nr. 9 OWiG",
+   "title": "A fine notice interrupts limitation on its issue date only if it is served within two weeks",
+   "summary": "Issuing the Bußgeldbescheid interrupts the limitation period if it is served within two weeks. If service takes longer, the date of service is what counts.",
+   "keywords": [
+    "bußgeldbescheid issued served two weeks limitation",
+    "erlass bußgeldbescheid unterbricht verjährung",
+    "fine notice arrived late limitation",
+    "zustellung später als zwei wochen",
+    "33 abs 1 nr 9 owig"
+   ],
+   "source": "https://www.gesetze-im-internet.de/owig_1968/__33.html"
+  },
+  "limitation_absolute_cap_double_period": {
+   "area": "consumer",
+   "law": "§ 33 Abs. 3 Satz 2 OWiG",
+   "title": "Restarts cannot go on forever: the offence is time-barred after double the period, at least two years",
+   "summary": "However often limitation is interrupted, prosecution is time-barred at the latest after twice the statutory limitation period and at least two years, counted from the start of the period. Suspension under § 32 OWiG remains unaffected.",
+   "keywords": [
+    "absolute limitation fine offence",
+    "absolute verjährung ordnungswidrigkeit",
+    "maximum time to prosecute a fine",
+    "doppelte verjährungsfrist mindestens zwei jahre",
+    "33 abs 3 owig"
+   ],
+   "source": "https://www.gesetze-im-internet.de/owig_1968/__33.html"
+  },
+  "limitation_interruption_only_for_person_concerned": {
+   "area": "consumer",
+   "law": "§ 33 Abs. 4 OWiG",
+   "title": "An interruption of limitation only counts against the person the step was aimed at",
+   "summary": "Interruption of the limitation period takes effect only for the person to whom the act relates, not automatically for other people involved.",
+   "keywords": [
+    "interruption limitation only that person",
+    "verjährungsunterbrechung nur gegenüber betroffenen",
+    "flatmate interruption counts against me",
+    "hearing sent to car owner not driver",
+    "33 abs 4 owig"
+   ],
+   "source": "https://www.gesetze-im-internet.de/owig_1968/__33.html"
+  },
+  "fine_enforcement_limitation_three_or_five_years": {
+   "area": "consumer",
+   "law": "§ 34 Abs. 2, 3 OWiG",
+   "title": "An unpaid final fine can be enforced for 3 years (up to 1,000 euros) or 5 years (above)",
+   "summary": "A legally final fine may no longer be enforced once enforcement limitation expires: after three years for fines up to 1,000 euros and after five years for higher fines. The period starts when the decision becomes final.",
+   "keywords": [
+    "old unpaid fine still collected",
+    "vollstreckungsverjährung bußgeld",
+    "how long can a fine be enforced",
+    "altes bußgeld nicht bezahlt verjährt",
+    "34 owig"
+   ],
+   "source": "https://www.gesetze-im-internet.de/owig_1968/__34.html"
+  },
+  "fine_enforcement_limitation_paused_during_instalments": {
+   "area": "consumer",
+   "law": "§ 34 Abs. 4 OWiG",
+   "title": "Paying a fine in instalments pauses the enforcement limitation period",
+   "summary": "The enforcement limitation period is suspended while enforcement cannot begin or continue by law, while it has been stayed, or while payment relief such as instalments or deferral has been granted.",
+   "keywords": [
+    "instalments pause enforcement limitation",
+    "ratenzahlung vollstreckungsverjährung ruht",
+    "stundung bußgeld verjährung",
+    "payment plan stops limitation of fine",
+    "34 abs 4 owig"
+   ],
+   "source": "https://www.gesetze-im-internet.de/owig_1968/__34.html"
+  },
+  "fine_court_can_drop_case_with_consent": {
+   "area": "consumer",
+   "law": "§ 47 Abs. 2 OWiG",
+   "title": "Even in court, a fine case can be dropped if the judge finds a penalty unnecessary",
+   "summary": "Once the case is with the court, the judge can discontinue it at any stage if a penalty is not warranted, normally with the public prosecutor's consent. No consent is needed if the fine was up to 100 euros and the prosecutor has said they will not attend the hearing. The order cannot be appealed.",
+   "keywords": [
+    "judge drops fine case",
+    "einstellung bußgeldverfahren gericht",
+    "can court discontinue my fine",
+    "verfahren einstellen amtsgericht bußgeld",
+    "47 abs 2 owig"
+   ],
+   "source": "https://www.gesetze-im-internet.de/owig_1968/__47.html"
+  },
+  "fine_case_no_dropping_for_charity_payment": {
+   "area": "consumer",
+   "law": "§ 47 Abs. 3 OWiG",
+   "title": "A fine case may not be dropped in exchange for a donation or payment to a charity",
+   "summary": "Ending regulatory-offence proceedings must not be made dependent on, or linked to, a payment to a charitable institution or another body.",
+   "keywords": [
+    "donation to drop fine",
+    "einstellung gegen geldauflage bußgeld",
+    "pay charity instead of fine",
+    "spende statt bußgeld",
+    "47 abs 3 owig"
+   ],
+   "source": "https://www.gesetze-im-internet.de/owig_1968/__47.html"
+  },
+  "fine_file_access_for_accused_on_request": {
+   "area": "consumer",
+   "law": "§ 49 Abs. 1 OWiG",
+   "title": "You can ask to see the authority's file on your fine case, even without a lawyer",
+   "summary": "On request, the authority must let the person accused of a regulatory offence inspect the files, unless this could endanger the investigation or overriding interests of others stand against it. If the file is not electronic, copies may be sent instead.",
+   "keywords": [
+    "akteneinsicht bußgeldverfahren ohne anwalt",
+    "see evidence file for my fine",
+    "request file inspection bußgeldstelle",
+    "blitzerfoto akte einsehen",
+    "49 abs 1 owig"
+   ],
+   "source": "https://www.gesetze-im-internet.de/owig_1968/__49.html"
+  },
+  "fine_authority_decision_must_be_served_with_appeal_info": {
+   "area": "consumer",
+   "law": "§ 50 OWiG",
+   "title": "Decisions you can challenge within a deadline must be formally served and explain how to challenge them",
+   "summary": "Measures of the fine authority are normally told to you informally. If a measure can be challenged with a deadline, it must be a formally served written decision, and you must be informed of the remedy, its deadline and its form.",
+   "keywords": [
+    "rechtsbehelfsbelehrung bußgeldstelle",
+    "decision must explain how to appeal",
+    "bescheid zustellung belehrung frist form",
+    "no appeal instructions on authority letter",
+    "50 owig"
+   ],
+   "source": "https://www.gesetze-im-internet.de/owig_1968/__50.html"
+  },
+  "fine_notice_legal_representative_also_informed": {
+   "area": "consumer",
+   "law": "§ 51 Abs. 2 OWiG",
+   "title": "If you have a legal representative, they are told about your fine notice too",
+   "summary": "A decision of the fine authority is served on the person concerned. If that person has a legal representative, the representative is informed as well.",
+   "keywords": [
+    "parents informed about fine notice",
+    "gesetzlicher vertreter bußgeldbescheid",
+    "guardian gets copy of fine",
+    "betreuer mitteilung bußgeld",
+    "51 abs 2 owig"
+   ],
+   "source": "https://www.gesetze-im-internet.de/owig_1968/__51.html"
+  },
+  "fine_notice_served_on_defence_lawyer": {
+   "area": "consumer",
+   "law": "§ 51 Abs. 3 OWiG",
+   "title": "The authority can serve your fine notice on your lawyer, and you then get a copy",
+   "summary": "A chosen defence lawyer whose authority is proven, and an appointed one, count as authorised to receive service for you. If a decision is served on the lawyer, you are told at the same time and informally receive a copy.",
+   "keywords": [
+    "fine notice sent to my lawyer",
+    "zustellung an verteidiger bußgeldbescheid",
+    "vollmacht anwalt zustellung",
+    "fine notice delivered to my lawyer",
+    "51 abs 3 owig"
+   ],
+   "source": "https://www.gesetze-im-internet.de/owig_1968/__51.html"
+  },
+  "fine_missed_deadline_reinstatement_one_week": {
+   "area": "consumer",
+   "law": "§ 52 Abs. 1 OWiG; § 45 StPO",
+   "title": "Missed a fine Einspruch deadline through no fault? Ask for reinstatement within one week",
+   "summary": "If you could not meet the deadline against a fine-authority decision, reinstatement rules of criminal procedure apply. The request must be filed within one week after the obstacle ends, with the reasons made plausible and the missed step (e.g. the Einspruch) done in that week.",
+   "keywords": [
+    "missed einspruch deadline was on holiday",
+    "wiedereinsetzung bußgeldbescheid eine woche",
+    "too late for my bußgeld einspruch",
+    "einspruchsfrist verpasst bußgeld krank",
+    "52 owig"
+   ],
+   "source": "https://www.gesetze-im-internet.de/owig_1968/__52.html"
+  },
+  "fine_reinstatement_refusal_court_review_two_weeks": {
+   "area": "consumer",
+   "law": "§ 52 Abs. 2 Satz 3 OWiG",
+   "title": "Reinstatement refused by the fine authority? You have two weeks to ask a court to review it",
+   "summary": "If the administrative authority refuses your application for reinstatement after a missed deadline, you can apply for a court decision under § 62 OWiG within two weeks of service.",
+   "keywords": [
+    "reinstatement refused fine authority",
+    "wiedereinsetzung abgelehnt bußgeldstelle",
+    "challenge refusal of reinstatement",
+    "antrag auf gerichtliche entscheidung wiedereinsetzung",
+    "52 abs 2 owig"
+   ],
+   "source": "https://www.gesetze-im-internet.de/owig_1968/__52.html"
+  },
+  "fine_police_officer_warning_must_identify": {
+   "area": "consumer",
+   "law": "§ 57 Abs. 2 OWiG",
+   "title": "A police officer can issue a warning fee on the spot but must be recognisable or show ID",
+   "summary": "Authorised police officers may give a warning with Verwarnungsgeld for offences they discover or first deal with. They must identify themselves by their uniform or in another way.",
+   "keywords": [
+    "police on the spot fine identification",
+    "polizei verwarnungsgeld vor ort ausweis",
+    "plain clothes officer asks for fine",
+    "verwarnung durch polizeibeamte",
+    "57 owig"
+   ],
+   "source": "https://www.gesetze-im-internet.de/owig_1968/__57.html"
+  },
+  "warning_without_fee_possible": {
+   "area": "consumer",
+   "law": "§ 56 Abs. 1 Satz 2 OWiG",
+   "title": "For a minor offence you can also get a warning with no money to pay",
+   "summary": "For minor regulatory offences the authority can warn without charging any warning fee.",
+   "keywords": [
+    "warning without fine",
+    "verwarnung ohne verwarnungsgeld",
+    "mündliche verwarnung kostenlos",
+    "just a warning no money",
+    "56 abs 1 satz 2 owig"
+   ],
+   "source": "https://www.gesetze-im-internet.de/owig_1968/__56.html"
+  },
+  "warning_fee_payment_period_if_over_ten_euro": {
+   "area": "consumer",
+   "law": "§ 56 Abs. 2 Satz 2 OWiG",
+   "title": "Warning fee over 10 euros or no cash on you? You should get a payment period",
+   "summary": "A payment period should be granted if you cannot pay the Verwarnungsgeld immediately or if it is higher than 10 euros.",
+   "keywords": [
+    "no cash for verwarnungsgeld",
+    "zahlungsfrist verwarnung über zehn euro",
+    "no money on me for warning fee",
+    "verwarnungsgeld kein bargeld dabei",
+    "56 abs 2 satz 2 owig"
+   ],
+   "source": "https://www.gesetze-im-internet.de/owig_1968/__56.html"
+  },
+  "warning_fee_receipt_and_no_extra_costs": {
+   "area": "consumer",
+   "law": "§ 56 Abs. 3 OWiG",
+   "title": "For a warning fee you get a receipt and may not be charged any extra costs",
+   "summary": "A certificate must be issued showing the warning, the amount and the payment or payment deadline. No fees or expenses are charged for a warning.",
+   "keywords": [
+    "receipt for verwarnungsgeld",
+    "quittung verwarnung bescheinigung",
+    "extra processing fee on warning",
+    "verwarnung gebühren auslagen keine",
+    "56 abs 3 owig"
+   ],
+   "source": "https://www.gesetze-im-internet.de/owig_1968/__56.html"
+  },
+  "fine_notice_required_contents": {
+   "area": "consumer",
+   "law": "§ 66 Abs. 1 OWiG",
+   "title": "A fine notice must state the act, time, place, legal provisions, evidence and the fine",
+   "summary": "A Bußgeldbescheid must contain your personal details, any defence lawyer, the act with time and place, the legal elements and provisions applied, the evidence, and the fine and any side consequences.",
+   "keywords": [
+    "what must a bußgeldbescheid contain",
+    "inhalt bußgeldbescheid tatzeit tatort beweismittel",
+    "fine notice missing place or date",
+    "pflichtangaben bußgeldbescheid",
+    "66 abs 1 owig"
+   ],
+   "source": "https://www.gesetze-im-internet.de/owig_1968/__66.html"
+  },
+  "fine_notice_no_further_reasons_needed": {
+   "area": "consumer",
+   "law": "§ 66 Abs. 3 OWiG",
+   "title": "A fine notice does not need to give detailed reasons",
+   "summary": "Apart from describing the act with its legal basis and listing the evidence, the authority does not have to justify a Bußgeldbescheid.",
+   "keywords": [
+    "fine notice without reasons",
+    "bußgeldbescheid ohne begründung",
+    "authority did not justify the fine",
+    "begründungspflicht bußgeldbescheid",
+    "66 abs 3 owig"
+   ],
+   "source": "https://www.gesetze-im-internet.de/owig_1968/__66.html"
+  },
+  "fine_payment_two_weeks_after_final_or_explain": {
+   "area": "consumer",
+   "law": "§ 66 Abs. 2 Nr. 2, 3 OWiG",
+   "title": "Pay a fine within two weeks of it becoming final, or explain in writing why you cannot",
+   "summary": "A fine notice orders payment at the latest two weeks after it becomes final (or after a later due date granted). If you cannot afford it, you must explain why to the enforcement authority in writing or on record; otherwise coercive detention can be ordered.",
+   "keywords": [
+    "when to pay bußgeld after final",
+    "zahlungsfrist bußgeldbescheid rechtskraft",
+    "cannot afford fine tell authority",
+    "bußgeld nicht bezahlen können mitteilen",
+    "66 abs 2 owig"
+   ],
+   "source": "https://www.gesetze-im-internet.de/owig_1968/__66.html"
+  },
+  "fine_objection_orally_on_record_in_person": {
+   "area": "consumer",
+   "law": "§ 67 Abs. 1 Satz 1 OWiG",
+   "title": "You can also object to a fine notice in person, by having it recorded at the authority",
+   "summary": "Besides writing, an Einspruch can be declared orally for the record (zur Niederschrift) at the authority that issued the fine notice, within the two-week period.",
+   "keywords": [
+    "object to fine in person",
+    "bußgeld einspruch persönlich erklären",
+    "mündlich einspruch bußgeldstelle",
+    "fine appeal in person at office",
+    "67 abs 1 niederschrift owig"
+   ],
+   "source": "https://www.gesetze-im-internet.de/owig_1968/__67.html"
+  },
+  "fine_court_competent_at_authority_seat": {
+   "area": "consumer",
+   "law": "§ 68 Abs. 1 OWiG",
+   "title": "After an objection, the local court where the fine authority sits normally decides",
+   "summary": "For an Einspruch against a fine notice, the Amtsgericht in whose district the administrative authority has its seat is competent, with a single judge. State ordinances can assign jurisdiction differently, for example by place of the offence or your residence.",
+   "keywords": [
+    "which court hears my fine objection",
+    "zuständiges amtsgericht einspruch bußgeld",
+    "fine from another city where is hearing",
+    "gerichtsstand bußgeldverfahren",
+    "68 owig"
+   ],
+   "source": "https://www.gesetze-im-internet.de/owig_1968/__68.html"
+  },
+  "fine_youth_judge_for_juveniles_and_young_adults": {
+   "area": "consumer",
+   "law": "§ 68 Abs. 2 OWiG",
+   "title": "Under 21 at the time: your objection to a fine goes to the Jugendrichter",
+   "summary": "In fine proceedings against juveniles and young adults (Heranwachsende), the Jugendrichter at the local court is competent.",
+   "keywords": [
+    "jugendrichter einspruch bußgeld",
+    "heranwachsende einspruch zuständig",
+    "which judge for a 20 year old",
+    "under 21 traffic fine court",
+    "68 abs 2 owig"
+   ],
+   "source": "https://www.gesetze-im-internet.de/owig_1968/__68.html"
+  },
+  "fine_inadmissible_objection_court_immediate_complaint": {
+   "area": "consumer",
+   "law": "§ 70 OWiG",
+   "title": "Court dismisses your objection as inadmissible? An immediate complaint is possible",
+   "summary": "If the rules for filing an Einspruch were not followed, the court dismisses it as inadmissible. An immediate complaint (sofortige Beschwerde), which has a short deadline, is available against that order.",
+   "keywords": [
+    "court dismissed my einspruch inadmissible",
+    "einspruch als unzulässig verworfen beschwerde",
+    "sofortige beschwerde bußgeldverfahren",
+    "objection thrown out by judge formal",
+    "70 owig"
+   ],
+   "source": "https://www.gesetze-im-internet.de/owig_1968/__70.html"
+  },
+  "fine_hearing_absent_without_excuse_objection_dismissed": {
+   "area": "consumer",
+   "law": "§ 74 Abs. 2 OWiG",
+   "title": "Skip your fine hearing without excuse and the court dismisses your objection",
+   "summary": "If you stay away from the main hearing without sufficient excuse although you were not released from attending, the court dismisses your Einspruch by judgment without examining the case.",
+   "keywords": [
+    "missed court hearing fine objection",
+    "einspruch verworfen nicht erschienen",
+    "bußgeld gerichtstermin versäumt",
+    "did not show up for bußgeld trial",
+    "74 abs 2 owig"
+   ],
+   "source": "https://www.gesetze-im-internet.de/owig_1968/__74.html"
+  },
+  "fine_hearing_absence_reinstatement_one_week": {
+   "area": "consumer",
+   "law": "§ 74 Abs. 4 OWiG",
+   "title": "Fine hearing held without you: restoration can be requested within one week of the judgment being served",
+   "summary": "If the fine hearing took place in your absence, you may apply for reinstatement within one week after the judgment is served, on the conditions that apply to reinstatement. You must be told about this when it is served.",
+   "keywords": [
+    "restoration after missed fine hearing",
+    "wiedereinsetzung abwesenheitsurteil bußgeld",
+    "fine judgment while i was absent",
+    "hauptverhandlung verpasst krank wiedereinsetzung",
+    "74 abs 4 owig"
+   ],
+   "source": "https://www.gesetze-im-internet.de/owig_1968/__74.html"
+  },
+  "fine_appeal_only_above_250_euro": {
+   "area": "consumer",
+   "law": "§ 79 Abs. 1 OWiG",
+   "title": "Appealing the court's fine decision is generally possible only above 250 euros or in special cases",
+   "summary": "A Rechtsbeschwerde is admissible without leave, for example, if the fine is more than 250 euros, a side consequence such as a driving ban was ordered, the objection was dismissed as inadmissible by judgment, or the court decided on paper despite your objection. Otherwise the appeal court must first grant leave.",
+   "keywords": [
+    "appeal court decision on fine 250 euro",
+    "rechtsbeschwerde bußgeld 250 euro",
+    "appeal after amtsgericht fine judgment",
+    "urteil amtsgericht bußgeld anfechten",
+    "79 owig"
+   ],
+   "source": "https://www.gesetze-im-internet.de/owig_1968/__79.html"
+  },
+  "fine_small_appeal_leave_limited_to_100_euro": {
+   "area": "consumer",
+   "law": "§ 80 Abs. 1, 2 OWiG",
+   "title": "Very small fines: leave to appeal is granted only in narrow cases",
+   "summary": "Leave for an appeal is given only to develop the law or secure uniform case law, or to set aside the judgment because you were denied a hearing. For fines up to 100 euros, leave is not given for errors in applying procedural law, and errors in other law count only if the law needs developing; a denial of your right to be heard remains a ground.",
+   "keywords": [
+    "leave to appeal a fine under 100 euros",
+    "zulassung rechtsbeschwerde 100 euro",
+    "denied right to be heard fine appeal",
+    "zulassungsbeschwerde bußgeld",
+    "80 owig"
+   ],
+   "source": "https://www.gesetze-im-internet.de/owig_1968/__80.html"
+  },
+  "fine_reopening_excluded_small_fine_or_three_years": {
+   "area": "consumer",
+   "law": "§ 85 Abs. 2 OWiG",
+   "title": "New evidence after a final fine: no reopening if only a fine up to 250 euros, or after three years",
+   "summary": "A final fine decision cannot be reopened in your favour on the basis of new facts or evidence if only a fine of up to 250 euros was imposed (a property-related side consequence worth up to 250 euros does not change this), or if three years have passed since it became final. The 250-euro bar does not apply if, for example, a driving ban was also ordered.",
+   "keywords": [
+    "reopen final fine new evidence",
+    "wiederaufnahme bußgeldverfahren 250 euro",
+    "found proof after fine became final",
+    "rechtskräftiges bußgeld neue beweise",
+    "85 owig"
+   ],
+   "source": "https://www.gesetze-im-internet.de/owig_1968/__85.html"
+  },
+  "fine_notice_fee_five_percent_minimum_25": {
+   "area": "consumer",
+   "law": "§ 107 Abs. 1 OWiG",
+   "title": "A fine notice adds a fee: 5 % of the fine, at least 25 euros",
+   "summary": "The authority charges a fee for a fine notice of 5 percent of the fine, but at least 25 euros and at most 7,500 euros, in addition to expenses (status December 2026).",
+   "keywords": [
+    "extra fee on bußgeldbescheid",
+    "gebühr bußgeldbescheid 25 euro",
+    "why is my fine higher with fees",
+    "verwaltungsgebühr bußgeld 5 prozent",
+    "107 abs 1 owig"
+   ],
+   "source": "https://www.gesetze-im-internet.de/owig_1968/__107.html"
+  },
+  "fine_notice_delivery_cost_three_fifty": {
+   "area": "consumer",
+   "law": "§ 107 Abs. 3 Nr. 2 OWiG",
+   "title": "Delivery of a fine notice by formal service is charged at a flat 3.50 euros",
+   "summary": "As expenses of the proceedings, each formal delivery with a delivery certificate, by registered mail with acknowledgement or by authority staff is charged at a flat 3.50 euros (status December 2026).",
+   "keywords": [
+    "delivery charge on fine notice",
+    "zustellkosten bußgeldbescheid",
+    "auslagen 3,50 euro zustellung",
+    "postage cost added to fine",
+    "107 abs 3 owig"
+   ],
+   "source": "https://www.gesetze-im-internet.de/owig_1968/__107.html"
+  },
+  "fine_file_dispatch_flat_fee_12_euro": {
+   "area": "consumer",
+   "law": "§ 107 Abs. 5 OWiG",
+   "title": "Having the fine file sent out costs 12 euros; electronic files carry no flat fee",
+   "summary": "Whoever asks for a file to be sent pays a flat 12 euros per shipment, return included. No flat fee applies if the file is kept and transmitted electronically.",
+   "keywords": [
+    "akteneinsicht kosten 12 euro",
+    "fee for sending the fine file",
+    "aktenversendungspauschale bußgeld",
+    "cost to get my file from bußgeldstelle",
+    "107 abs 5 owig"
+   ],
+   "source": "https://www.gesetze-im-internet.de/owig_1968/__107.html"
+  },
+  "no_fine_without_prior_law": {
+   "area": "consumer",
+   "law": "§ 3 OWiG",
+   "title": "You can only be fined if the fine was already provided by law when you acted",
+   "summary": "An act can be sanctioned as a regulatory offence only if the possibility of a sanction was set by law before the act was committed.",
+   "keywords": [
+    "new rule fine for past behaviour",
+    "rückwirkung bußgeld verboten",
+    "keine ahndung ohne gesetz",
+    "fined for something that was legal at the time",
+    "3 owig"
+   ],
+   "source": "https://www.gesetze-im-internet.de/owig_1968/__3.html"
+  },
+  "milder_law_applies_if_changed_before_decision": {
+   "area": "consumer",
+   "law": "§ 4 Abs. 3 OWiG",
+   "title": "If the fine rule becomes milder before your case is decided, the milder law applies",
+   "summary": "If the law in force when the act was completed is changed before the decision, the most lenient law is applied. Time-limited laws are an exception under § 4 Abs. 4.",
+   "keywords": [
+    "rule changed before fine decided",
+    "milderes gesetz bußgeld",
+    "fine amount lowered after my offence",
+    "gesetzesänderung vor entscheidung ordnungswidrigkeit",
+    "4 abs 3 owig"
+   ],
+   "source": "https://www.gesetze-im-internet.de/owig_1968/__4.html"
+  },
+  "negligence_fined_only_if_law_says_so": {
+   "area": "consumer",
+   "law": "§ 10 OWiG",
+   "title": "A careless mistake is finable only if the law expressly covers negligence",
+   "summary": "Only intentional conduct can be sanctioned as a regulatory offence, unless the law expressly provides a fine for negligent conduct.",
+   "keywords": [
+    "fined for an accident not on purpose",
+    "vorsatz fahrlässigkeit bußgeld",
+    "did it by mistake can i be fined",
+    "nur vorsätzliches handeln ahndbar",
+    "10 owig"
+   ],
+   "source": "https://www.gesetze-im-internet.de/owig_1968/__10.html"
+  },
+  "unavoidable_ignorance_of_rule_no_fine": {
+   "area": "consumer",
+   "law": "§ 11 Abs. 2 OWiG",
+   "title": "Not knowing a rule excuses you only if the mistake could not be avoided",
+   "summary": "If you did not realise your act was forbidden, for example because you did not know a rule, you are not blameworthy only if you could not have avoided that mistake.",
+   "keywords": [
+    "did not know it was forbidden",
+    "verbotsirrtum bußgeld",
+    "unkenntnis schützt vor strafe nicht",
+    "did not know the rule",
+    "11 abs 2 owig"
+   ],
+   "source": "https://www.gesetze-im-internet.de/owig_1968/__11.html"
+  },
+  "refusing_personal_details_to_authority_fine": {
+   "area": "consumer",
+   "law": "§ 111 OWiG",
+   "title": "Refusing to give a competent authority your personal details can cost up to 1,000 euros",
+   "summary": "Giving false information or refusing information about your identity, such as name, date or place of birth, marital status, occupation, residence or nationality to a competent authority or official is a regulatory offence with a fine of up to 1,000 euros.",
+   "keywords": [
+    "refuse to give name to police",
+    "falsche personalien angeben bußgeld",
+    "do i have to tell police my address",
+    "angaben zur person verweigern",
+    "111 owig"
+   ],
+   "source": "https://www.gesetze-im-internet.de/owig_1968/__111.html"
+  },
+  "unreasonable_noise_fine_up_to_5000": {
+   "area": "consumer",
+   "law": "§ 117 OWiG",
+   "title": "Making needless, disturbing noise can be fined up to 5,000 euros",
+   "summary": "It is a regulatory offence to make noise without legitimate reason, or to an impermissible or avoidably high degree, that can considerably disturb the public or the neighbourhood or harm health. The fine can reach 5,000 euros unless another provision applies.",
+   "keywords": [
+    "loud party fine",
+    "unzulässiger lärm bußgeld",
+    "ruhestörung geldbuße 5000",
+    "police called for noisy party",
+    "117 owig"
+   ],
+   "source": "https://www.gesetze-im-internet.de/owig_1968/__117.html"
+  },
+  "sb_special_dismissal_protection_not_in_first_six_months": {
+   "area": "work",
+   "law": "§ 173 Abs. 1 Nr. 1 SGB IX",
+   "title": "Severely disabled: the special dismissal protection only starts after six months in the job",
+   "summary": "The requirement of prior Integration Office consent does not apply if your employment has lasted no more than six months without interruption when the dismissal notice reaches you. The same section lists a few further exceptions, for example certain dismissals with social plan benefits from age 58.",
+   "keywords": [
+    "schwerbehinderung kündigung probezeit",
+    "disability protection first six months",
+    "integrationsamt wartezeit sechs monate",
+    "173 abs 1 sgb ix",
+    "still in probation severe disability",
+    "approve my firing in probation"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_9_2018/__173.html"
+  },
+  "sb_dismissal_protection_needs_proven_status": {
+   "area": "work",
+   "law": "§ 173 Abs. 3 SGB IX",
+   "title": "Disability dismissal protection needs a proven status when the notice is given",
+   "summary": "The special protection against dismissal does not apply if, at the time of the dismissal, your severe disability is not proven, or the Versorgungsamt could not decide on it in time because you failed to cooperate. A pending application does not automatically mean you are unprotected: the timing of the application and your cooperation matter, so get advice quickly.",
+   "keywords": [
+    "disability not yet recognised dismissal",
+    "schwerbehinderung noch nicht festgestellt kündigung",
+    "gdb application pending fired",
+    "nachweis schwerbehinderteneigenschaft kündigung",
+    "173 abs 3 sgb ix"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_9_2018/__173.html"
+  },
+  "sb_notice_period_at_least_four_weeks": {
+   "area": "work",
+   "law": "§ 169 SGB IX",
+   "title": "Severely disabled employees: the notice period for a dismissal is at least four weeks",
+   "summary": "Where the special protection for severely disabled employees applies, the notice period for a dismissal by the employer is at least four weeks. It does not apply in the cases excluded by § 173, such as the first six months of the job.",
+   "keywords": [
+    "severely disabled notice period",
+    "schwerbehinderte kündigungsfrist vier wochen",
+    "minimum notice disabled employee",
+    "mindestkündigungsfrist schwerbehinderung",
+    "169 sgb ix"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_9_2018/__169.html"
+  },
+  "sb_integration_office_hears_you_before_consent": {
+   "area": "work",
+   "law": "§ 170 Abs. 2 und 3 SGB IX",
+   "title": "Before approving your dismissal, the Integration Office must hear you",
+   "summary": "When an employer asks to dismiss a severely disabled employee, the Integration Office must get statements from the works or staff council and the disability representative and must hear you. At every stage it works towards an amicable solution.",
+   "keywords": [
+    "integrationsamt hearing employee",
+    "anhörung integrationsamt kündigung",
+    "can i give my side to the integration office",
+    "gütliche einigung integrationsamt",
+    "170 abs 2 sgb ix"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_9_2018/__170.html"
+  },
+  "sb_integration_office_should_consent_if_other_job_secured": {
+   "area": "work",
+   "law": "§ 172 Abs. 2 SGB IX",
+   "title": "Integration Office should approve a dismissal if another suitable job is secured for you",
+   "summary": "The Integration Office should consent to dismissing a severely disabled employee if another appropriate and reasonable workplace has been secured for that person.",
+   "keywords": [
+    "another job secured disabled dismissal",
+    "anderer zumutbarer arbeitsplatz gesichert",
+    "integrationsamt consent alternative position",
+    "zustimmung bei ersatzarbeitsplatz",
+    "172 abs 2 sgb ix"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_9_2018/__172.html"
+  },
+  "sb_dismissal_consent_when_business_closes": {
+   "area": "work",
+   "law": "§ 172 Abs. 1 SGB IX",
+   "title": "Permanent shutdown: the Integration Office must usually approve disability dismissals",
+   "summary": "If a business is closed for more than a temporary period, the Integration Office must consent, provided at least three months lie between the dismissal notice and the date up to which pay is owed. This does not apply if you can keep working, with your agreement, in another job with the same employer and that is reasonable for the employer.",
+   "keywords": [
+    "business closure disabled employee dismissal",
+    "betriebsschließung schwerbehinderte kündigung",
+    "integrationsamt stilllegung zustimmung",
+    "company shutting down severely disabled",
+    "172 abs 1 sgb ix"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_9_2018/__172.html"
+  },
+  "pregnancy_dismissal_late_notice_excused": {
+   "area": "work",
+   "law": "§ 17 Abs. 1 Satz 2 MuSchG",
+   "title": "Told your boss about the pregnancy late? It can still count if not your fault and you then told them at once",
+   "summary": "Exceeding the two-week period for informing your employer of a pregnancy after a dismissal does no harm if the delay was due to a reason you were not responsible for and you then inform the employer without delay.",
+   "keywords": [
+    "missed two week deadline pregnancy notice",
+    "zwei wochen frist schwangerschaft versäumt kündigung",
+    "late pregnancy notification after dismissal",
+    "schwangerschaft unverschuldet zu spät mitgeteilt",
+    "17 abs 1 satz 2 muschg",
+    "only found out i was pregnant",
+    "too late to tell my employer"
+   ],
+   "source": "https://www.gesetze-im-internet.de/muschg_2018/__17.html"
+  },
+  "pregnancy_employer_may_not_prepare_dismissal": {
+   "area": "work",
+   "law": "§ 17 Abs. 1 Satz 3 MuSchG",
+   "title": "During the pregnancy dismissal ban your employer may not even prepare to dismiss you",
+   "summary": "The ban on dismissal during pregnancy and the protected time after birth or a late miscarriage also covers steps the employer takes to prepare a dismissal.",
+   "keywords": [
+    "employer preparing to fire pregnant employee",
+    "kündigungsvorbereitung mutterschutz verboten",
+    "vorbereitungsmaßnahmen zur kündigung mutterschutz",
+    "boss planning my replacement dismissal while pregnant",
+    "17 abs 1 satz 3 muschg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/muschg_2018/__17.html"
+  },
+  "parental_leave_part_time_worker_also_protected": {
+   "area": "work",
+   "law": "§ 18 Abs. 2 BEEG",
+   "title": "Working part-time during parental leave: the dismissal protection still covers you",
+   "summary": "The parental leave dismissal protection also applies if you work part-time for the same employer during parental leave, and to part-time employees who take no parental leave but are entitled to Elterngeld during the reference period named in the law.",
+   "keywords": [
+    "part time during elternzeit dismissal protection",
+    "teilzeit in der elternzeit kündigungsschutz",
+    "elterngeld part time without parental leave protected",
+    "kündigungsschutz teilzeit elterngeld",
+    "18 abs 2 beeg",
+    "dismiss me from part-time job during parental leave",
+    "part-time job dismissal parental leave"
+   ],
+   "source": "https://www.gesetze-im-internet.de/beeg/__18.html"
+  },
+  "trainee_in_works_council_or_jav_takeover_notice_three_months": {
+   "area": "work",
+   "law": "§ 78a Abs. 1 BetrVG",
+   "title": "Apprentice on the works council or JAV: employer must warn you 3 months early if no takeover",
+   "summary": "If an employer does not intend to keep on an apprentice who is a member of the youth and trainee representation (JAV) or works council in a permanent job after training, it must tell them in writing at least three months before the training ends.",
+   "keywords": [
+    "apprentice jav takeover notice",
+    "auszubildende jav nicht übernehmen mitteilung",
+    "78a übernahme ausbildung betriebsrat",
+    "trainee representative not being kept on",
+    "78a abs 1 betrvg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/betrvg/__78a.html"
+  },
+  "trainee_representative_can_demand_permanent_job": {
+   "area": "work",
+   "law": "§ 78a Abs. 2 und 3 BetrVG",
+   "title": "JAV or works council apprentice: a timely written request can secure a permanent job after training",
+   "summary": "An apprentice in the JAV or works council who asks in writing for continued employment within the last three months of training is deemed to have an open-ended employment relationship afterwards. This also applies if training ends within a year after the term of office. The employer can ask the labour court to stop this if keeping you is unreasonable.",
+   "keywords": [
+    "jav übernahmeanspruch schriftlich verlangen",
+    "weiterbeschäftigung nach ausbildung jugendvertretung",
+    "right to permanent job after apprenticeship representative",
+    "unbefristete übernahme jav mitglied",
+    "78a abs 2 betrvg",
+    "youth representative permanent contract",
+    "force my employer permanent contract after training"
+   ],
+   "source": "https://www.gesetze-im-internet.de/betrvg/__78a.html"
+  },
+  "works_council_hearing_objection_deadlines": {
+   "area": "work",
+   "law": "§ 102 Abs. 2 Satz 1-3 BetrVG",
+   "title": "Works council has one week to object to a dismissal, three days for instant dismissal",
+   "summary": "Concerns about an ordinary dismissal must be given to the employer in writing with reasons within one week; silence counts as consent. For an extraordinary dismissal the works council must respond without delay, at the latest within three days.",
+   "keywords": [
+    "works council objection deadline dismissal",
+    "betriebsrat frist widerspruch kündigung eine woche",
+    "betriebsrat drei tage fristlose kündigung",
+    "works council silent dismissal consent",
+    "102 abs 2 betrvg",
+    "works council have to respond",
+    "how long works council respond dismissal"
+   ],
+   "source": "https://www.gesetze-im-internet.de/betrvg/__102.html"
+  },
+  "works_council_should_hear_employee_before_statement": {
+   "area": "work",
+   "law": "§ 102 Abs. 2 Satz 4 BetrVG",
+   "title": "Facing dismissal: the works council should hear you before giving its statement",
+   "summary": "Before the works council takes a position on a planned dismissal, it should, where this appears necessary, hear the employee concerned.",
+   "keywords": [
+    "works council should talk to me before dismissal",
+    "betriebsrat soll arbeitnehmer anhören",
+    "employee hearing by works council",
+    "betriebsrat anhörung betroffener kündigung",
+    "102 abs 2 satz 4 betrvg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/betrvg/__102.html"
+  },
+  "works_council_grounds_to_object_ordinary_dismissal": {
+   "area": "work",
+   "law": "§ 102 Abs. 3 BetrVG",
+   "title": "The works council can formally object to your dismissal only on five listed grounds",
+   "summary": "Within the one-week period the works council may object to an ordinary dismissal if social criteria were not properly considered, a selection guideline is breached, you could be employed elsewhere in the company, you could stay after reasonable retraining, or you could stay on changed terms that you agree to.",
+   "keywords": [
+    "grounds for works council objection dismissal",
+    "widerspruchsgründe betriebsrat kündigung",
+    "betriebsrat widerspruch sozialauswahl weiterbeschäftigung",
+    "when can works council oppose firing",
+    "102 abs 3 betrvg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/betrvg/__102.html"
+  },
+  "employer_must_give_copy_of_works_council_objection": {
+   "area": "work",
+   "law": "§ 102 Abs. 4 BetrVG",
+   "title": "Fired despite a works council objection: you must get a copy of the objection",
+   "summary": "If the employer gives notice although the works council objected under the statutory grounds, it must send you a copy of the works council's statement together with the dismissal.",
+   "keywords": [
+    "copy of works council objection with dismissal",
+    "abschrift stellungnahme betriebsrat kündigung",
+    "betriebsrat widersprochen kopie arbeitnehmer",
+    "dismissed although works council objected",
+    "102 abs 4 betrvg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/betrvg/__102.html"
+  },
+  "continued_employment_during_suit_after_works_council_objection": {
+   "area": "work",
+   "law": "§ 102 Abs. 5 Satz 1 BetrVG",
+   "title": "Works council objected and you sued: you can demand to keep working until the case ends",
+   "summary": "If the works council objected properly and in time to an ordinary dismissal and you filed a dismissal protection suit, the employer must on your request keep employing you on unchanged terms after the notice period until the case is finally decided.",
+   "keywords": [
+    "keep working during dismissal lawsuit",
+    "weiterbeschäftigungsanspruch betriebsrat widerspruch",
+    "weiterarbeiten nach kündigungsfrist bis urteil",
+    "continued employment while suing employer",
+    "102 abs 5 betrvg",
+    "insist on keeping my job",
+    "keeping my job while case in court"
+   ],
+   "source": "https://www.gesetze-im-internet.de/betrvg/__102.html"
+  },
+  "employer_can_be_released_from_continued_employment": {
+   "area": "work",
+   "law": "§ 102 Abs. 5 Satz 2 BetrVG",
+   "title": "Employer can ask the court to end your right to keep working during a dismissal suit",
+   "summary": "By interim order the labour court can release the employer from continued employment if your suit has no sufficient prospect of success or appears wilful, continuing would be an unreasonable economic burden, or the works council's objection was obviously unfounded.",
+   "keywords": [
+    "employer release from weiterbeschäftigung",
+    "entbindung weiterbeschäftigungspflicht einstweilige verfügung",
+    "court releases employer from keeping me on",
+    "offensichtlich unbegründeter widerspruch betriebsrat",
+    "102 abs 5 satz 2 betrvg",
+    "get out of the duty to keep me employed",
+    "duty to keep me employed"
+   ],
+   "source": "https://www.gesetze-im-internet.de/betrvg/__102.html"
+  },
+  "dismissal_consent_requirement_by_works_agreement": {
+   "area": "work",
+   "law": "§ 102 Abs. 6 BetrVG",
+   "title": "Some companies require works council consent before anyone can be dismissed",
+   "summary": "Employer and works council can agree that dismissals need the works council's consent. In case of dispute over a refused consent, the conciliation board then decides.",
+   "keywords": [
+    "zustimmung betriebsrat kündigung betriebsvereinbarung",
+    "einigungsstelle zustimmung kündigung",
+    "102 abs 6 betrvg",
+    "dismissals depend on works council approval"
+   ],
+   "source": "https://www.gesetze-im-internet.de/betrvg/__102.html"
+  },
+  "social_selection_reasons_on_request": {
+   "area": "work",
+   "law": "§ 1 Abs. 3 Satz 1 KSchG",
+   "title": "Laid off for business reasons: you can ask why you were chosen over colleagues",
+   "summary": "For a dismissal due to urgent operational needs, the employer must on request tell the employee the reasons that led to the social selection that was made.",
+   "keywords": [
+    "why was i selected for redundancy",
+    "gründe der sozialauswahl mitteilen",
+    "auskunft sozialauswahl verlangen",
+    "redundancy selection explanation employer",
+    "1 abs 3 kschg",
+    "right to know why i was picked",
+    "picked for redundancy not my colleague"
+   ],
+   "source": "https://www.gesetze-im-internet.de/kschg/__1.html"
+  },
+  "social_selection_points_scheme_only_gross_error_review": {
+   "area": "work",
+   "law": "§ 1 Abs. 4 KSchG",
+   "title": "Agreed points scheme for layoffs: courts check the weighting only for gross errors",
+   "summary": "If a collective agreement, a works agreement on selection guidelines or a comparable public service guideline sets how the social criteria are weighed, a court can review that weighting only for gross error.",
+   "keywords": [
+    "redundancy points system court review",
+    "punkteschema sozialauswahl grob fehlerhaft",
+    "auswahlrichtlinie gewichtung sozialkriterien",
+    "works agreement selection criteria weighting",
+    "1 abs 4 kschg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/kschg/__1.html"
+  },
+  "names_list_in_interest_reconciliation_presumes_redundancy": {
+   "area": "work",
+   "law": "§ 1 Abs. 5 KSchG",
+   "title": "Named on a layoff list agreed with the works council: operational need is presumed",
+   "summary": "If, in a major operational change, employer and works council name the employees to be dismissed in a reconciliation of interests, urgent operational needs are presumed and the social selection is only checked for gross error. This does not apply if circumstances have changed substantially since.",
+   "keywords": [
+    "name on redundancy list works council",
+    "namensliste interessenausgleich kündigung",
+    "vermutung betriebsbedingt namensliste",
+    "agreed list of employees to be laid off",
+    "1 abs 5 kschg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/kschg/__1.html"
+  },
+  "immoral_dismissal_severance_route": {
+   "area": "work",
+   "law": "§ 13 Abs. 2 KSchG",
+   "title": "Immoral (sittenwidrig) dismissal: the court may end the job with severance if staying is unreasonable",
+   "summary": "If a dismissal offends good morals, the rules on ending the employment apply accordingly: on your application, if you cannot reasonably be expected to continue working there, the labour court ends the employment relationship and orders the employer to pay an appropriate severance.",
+   "keywords": [
+    "dismissal against good morals",
+    "13 abs 2 kschg",
+    "sittenwidrigkeit der kündigung",
+    "immoral termination payout"
+   ],
+   "source": "https://www.gesetze-im-internet.de/kschg/BJNR004990951.html"
+  },
+  "other_invalidity_reasons_still_three_week_deadline": {
+   "area": "work",
+   "law": "§ 13 Abs. 3 KSchG",
+   "title": "Dismissal void for other reasons? The three-week court deadline still applies",
+   "summary": "For dismissals that are invalid for reasons other than social unjustification, the rules of the Dismissal Protection Act's general protection section do not apply, except §§ 4 to 7: you still have to sue within three weeks of receiving the written notice, with the same rules on late suits.",
+   "keywords": [
+    "void dismissal other reason deadline",
+    "unwirksame kündigung aus anderen gründen klagefrist",
+    "formfehler pregnancy discrimination dismissal three weeks",
+    "klagefrist auch bei nichtigkeit der kündigung",
+    "13 abs 3 kschg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/kschg/BJNR004990951.html"
+  },
+  "late_suit_application_content_and_proof": {
+   "area": "work",
+   "law": "§ 5 Abs. 2 KSchG",
+   "title": "Late dismissal suit: your application must explain the delay and name the evidence",
+   "summary": "An application to admit a late dismissal protection suit must be combined with the suit, or refer to one already filed, and must state the facts that justify admitting it late together with the means of substantiating them.",
+   "keywords": [
+    "how to apply for late dismissal suit",
+    "antrag nachträgliche klagezulassung inhalt",
+    "glaubhaftmachung verspätete kündigungsschutzklage",
+    "reasons and evidence for late claim",
+    "5 abs 2 kschg",
+    "what to put into the application",
+    "put into late lawsuit application"
+   ],
+   "source": "https://www.gesetze-im-internet.de/kschg/BJNR004990951.html"
+  },
+  "mass_dismissal_one_month_block": {
+   "area": "work",
+   "law": "§ 18 Abs. 1 und 2 KSchG",
+   "title": "Mass layoffs: notifiable dismissals cannot take effect for one month without agency consent",
+   "summary": "Dismissals that must be notified under the mass dismissal rules take effect within one month after the Agentur für Arbeit receives the notice only with its consent. In individual cases the agency can set a period of up to two months.",
+   "keywords": [
+    "mass layoff waiting period",
+    "entlassungssperre ein monat agentur für arbeit",
+    "massenentlassung sperrfrist",
+    "when do collective redundancies take effect",
+    "18 abs 1 kschg",
+    "how soon can my job end mass layoffs",
+    "company reports mass layoffs how soon"
+   ],
+   "source": "https://www.gesetze-im-internet.de/kschg/BJNR004990951.html"
+  },
+  "mass_dismissal_notice_lapses_after_90_days": {
+   "area": "work",
+   "law": "§ 18 Abs. 4 KSchG",
+   "title": "Mass layoffs not carried out within 90 days need a new notification",
+   "summary": "If notifiable dismissals are not carried out within 90 days after the point from which they are allowed, the employer has to file a new mass dismissal notification.",
+   "keywords": [
+    "freifrist 90 tage massenentlassung",
+    "18 abs 4 kschg",
+    "layoffs reported months ago",
+    "still use old notification",
+    "old notification older than 90 days",
+    "freifrist abgelaufen neue anzeige"
+   ],
+   "source": "https://www.gesetze-im-internet.de/kschg/BJNR004990951.html"
+  },
+  "preparatory_works_council_founders_dismissal_protection": {
+   "area": "work",
+   "law": "§ 15 Abs. 3b KSchG",
+   "title": "Preparing to set up a works council? A certified declaration can protect against some dismissals",
+   "summary": "If you take preparatory steps to found a works council and have made a publicly certified declaration (for example, certified by a notary) that you intend to do so, dismissal for reasons of your person or conduct is barred unless there is good cause for instant dismissal. This lasts from the declaration until the invitation to the election meeting, at most three months.",
+   "keywords": [
+    "founding a works council protection",
+    "vorfeld betriebsratsgründung kündigungsschutz",
+    "notarised declaration works council",
+    "öffentlich beglaubigte erklärung betriebsrat gründen",
+    "15 abs 3b kschg",
+    "want to start a works council",
+    "before we send out the invitation"
+   ],
+   "source": "https://www.gesetze-im-internet.de/kschg/__15.html"
+  },
+  "protected_representatives_dismissal_when_business_closes": {
+   "area": "work",
+   "law": "§ 15 Abs. 4 KSchG",
+   "title": "Business shutting down: even works council members can then be dismissed",
+   "summary": "If the business is shut down, persons with special protection under § 15 can be dismissed at the earliest at the time of the shutdown, unless compelling operational requirements make an earlier date necessary.",
+   "keywords": [
+    "works council member business closure dismissal",
+    "betriebsratsmitglied kündigung bei betriebsstilllegung",
+    "jav member company shuts down",
+    "sonderkündigungsschutz stilllegung des betriebs",
+    "15 abs 4 kschg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/kschg/__15.html"
+  },
+  "protected_representatives_transfer_when_department_closes": {
+   "area": "work",
+   "law": "§ 15 Abs. 5 KSchG",
+   "title": "Department closing: a works council member must be moved to another department if possible",
+   "summary": "If a specially protected representative works in a department that is shut down, the employer must take them into another department. Only if that is impossible for operational reasons do the rules for a full business shutdown apply.",
+   "keywords": [
+    "department closure works council member",
+    "stilllegung betriebsabteilung betriebsrat übernahme",
+    "representative must be transferred",
+    "betriebsratsmitglied abteilung geschlossen versetzen",
+    "15 abs 5 kschg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/kschg/__15.html"
+  },
+  "late_suit_decision_joined_with_main_case": {
+   "area": "work",
+   "law": "§ 5 Abs. 4 KSchG",
+   "title": "Late dismissal suit: the court handles the admission request together with your case",
+   "summary": "The procedure on admitting a late dismissal protection suit is combined with the lawsuit itself. The labour court may first decide only on the application by an interim judgment, which can be appealed like a final judgment.",
+   "keywords": [
+    "who decides late dismissal suit application",
+    "zwischenurteil nachträgliche klagezulassung",
+    "appeal refusal of late claim admission",
+    "zulassungsverfahren mit klageverfahren verbunden",
+    "5 abs 4 kschg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/kschg/BJNR004990951.html"
+  },
+  "seasonal_business_layoffs_outside_mass_dismissal_rules": {
+   "area": "work",
+   "law": "§ 22 Abs. 1 KSchG",
+   "title": "Seasonal businesses: mass layoff rules don't cover season-related dismissals",
+   "summary": "The mass dismissal notification rules do not apply to seasonal and campaign businesses for dismissals caused by that seasonal nature.",
+   "keywords": [
+    "seasonal job mass layoff rules",
+    "saisonbetrieb massenentlassung anzeige",
+    "kampagnebetrieb kündigungen",
+    "end of season collective dismissal",
+    "22 abs 1 kschg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/kschg/BJNR004990951.html"
+  },
+  "dismissals_as_industrial_action_outside_protection_act": {
+   "area": "work",
+   "law": "§ 25 KSchG",
+   "title": "Dismissals used purely as industrial action fall outside the Dismissal Protection Act",
+   "summary": "The Dismissal Protection Act does not apply to dismissals that are made only as measures in an industrial dispute between employers and employees.",
+   "keywords": [
+    "lockout dismissal protection act",
+    "kündigung als arbeitskampfmaßnahme",
+    "strike related dismissal kschg",
+    "wirtschaftliche kämpfe arbeitgeber arbeitnehmer kündigung",
+    "25 kschg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/kschg/BJNR004990951.html"
+  },
+  "mass_dismissal_works_council_must_be_informed_in_writing": {
+   "area": "work",
+   "law": "§ 17 Abs. 2 Satz 1 KSchG",
+   "title": "Before mass layoffs the works council must be told the reasons and criteria in writing",
+   "summary": "Before notifiable mass dismissals the employer must inform the works council in good time, including in writing about the reasons, the number and job groups affected and employed, the period, the selection criteria and how severance is calculated.",
+   "keywords": [
+    "mass layoff information to works council",
+    "massenentlassung unterrichtung betriebsrat schriftlich",
+    "collective redundancy reasons selection criteria",
+    "konsultationsverfahren angaben abfindung",
+    "17 abs 2 kschg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/kschg/__17.html"
+  },
+  "mass_dismissal_works_council_consultation_to_avoid_layoffs": {
+   "area": "work",
+   "law": "§ 17 Abs. 2 Satz 2 KSchG",
+   "title": "Mass layoffs: the employer must discuss with the works council how to avoid them",
+   "summary": "Employer and works council must in particular discuss the possibilities of avoiding or limiting mass dismissals and of softening their consequences.",
+   "keywords": [
+    "avoid collective redundancies consultation",
+    "massenentlassungen vermeiden beratung betriebsrat",
+    "mitigate consequences of mass layoffs",
+    "entlassungen einschränken folgen mildern",
+    "17 abs 2 satz 2 kschg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/kschg/__17.html"
+  },
+  "mass_dismissal_group_company_decision_no_excuse": {
+   "area": "work",
+   "law": "§ 17 Abs. 3a KSchG",
+   "title": "Parent company ordered the layoffs? Your employer still has to follow the mass dismissal rules",
+   "summary": "The information, consultation and notification duties also apply when a controlling company decided on the dismissals. The employer cannot defend itself by saying that the parent did not provide the necessary information.",
+   "keywords": [
+    "parent company decided redundancies",
+    "konzernmutter massenentlassung pflichten",
+    "foreign headquarters ordered layoffs",
+    "herrschendes unternehmen entlassungen auskünfte",
+    "17 abs 3a kschg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/kschg/__17.html"
+  },
+  "instant_dismissals_not_counted_for_mass_dismissal": {
+   "area": "work",
+   "law": "§ 17 Abs. 4 KSchG",
+   "title": "Instant dismissals do not count towards the mass layoff thresholds",
+   "summary": "The right to dismiss without notice for good cause is not affected by the mass dismissal rules, and such instant dismissals are not counted when checking whether the thresholds are reached.",
+   "keywords": [
+    "do fristlose kündigungen count mass layoff",
+    "extraordinary dismissals threshold collective redundancy",
+    "fristlose entlassungen nicht mitgerechnet",
+    "massenentlassung schwellenwert außerordentliche kündigung",
+    "17 abs 4 kschg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/kschg/__17.html"
+  },
+  "integration_office_decision_served_on_you": {
+   "area": "work",
+   "law": "§ 171 Abs. 2 SGB IX",
+   "title": "The Integration Office must formally serve its dismissal decision on you too",
+   "summary": "The decision on an employer's request to dismiss a severely disabled employee is formally served on both the employer and the employee. The Federal Employment Agency receives a copy.",
+   "keywords": [
+    "will i get the integration office decision",
+    "zustellung entscheidung integrationsamt arbeitnehmer",
+    "bescheid integrationsamt an schwerbehinderte person",
+    "notification of consent to dismissal",
+    "171 abs 2 sgb ix"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_9_2018/__171.html"
+  },
+  "integration_office_consent_deemed_in_closure_and_insolvency": {
+   "area": "work",
+   "law": "§ 171 Abs. 5 SGB IX",
+   "title": "Closure or insolvency cases: consent counts as given if the office stays silent for a month",
+   "summary": "In the cases of permanent business closure and of certain insolvency dismissals under § 172, the Integration Office must decide within one month of receiving the request. If it does not, its consent is deemed granted.",
+   "keywords": [
+    "integration office silent consent deemed",
+    "zustimmungsfiktion integrationsamt",
+    "zustimmung gilt als erteilt insolvenz stilllegung",
+    "no decision from integrationsamt after a month",
+    "171 abs 5 sgb ix"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_9_2018/__171.html"
+  },
+  "sb_insolvency_dismissal_consent_with_names_list": {
+   "area": "work",
+   "law": "§ 172 Abs. 3 SGB IX",
+   "title": "Employer insolvent: when the Integration Office should approve a disability dismissal",
+   "summary": "In insolvency the Integration Office should consent if you are named in a reconciliation of interests as to be dismissed, the disability representative was involved, severely disabled staff are not dismissed in a higher proportion than others, and enough remain to meet the employment quota.",
+   "keywords": [
+    "insolvenzverfahren schwerbehinderte interessenausgleich",
+    "zustimmung integrationsamt insolvenz",
+    "172 abs 3 sgb ix",
+    "insolvent employer layoff list"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_9_2018/__172.html"
+  },
+  "sb_social_plan_age_58_no_special_protection": {
+   "area": "work",
+   "law": "§ 173 Abs. 1 Nr. 3 SGB IX",
+   "title": "Severely disabled, 58 or older, with social plan severance: special dismissal protection can drop",
+   "summary": "The special protection does not apply on dismissal of severely disabled people who are at least 58 and entitled to severance or similar under a social plan, if the employer told them of the intention in time and they did not object before the dismissal.",
+   "keywords": [
+    "age 58 social plan disability protection",
+    "schwerbehinderte 58 sozialplan abfindung kündigungsschutz",
+    "object to dismissal before notice disabled",
+    "widerspruch 58. lebensjahr sozialplan",
+    "173 abs 1 nr 3 sgb ix"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_9_2018/__173.html"
+  },
+  "sb_employer_reports_probation_dismissal_within_four_days": {
+   "area": "work",
+   "law": "§ 173 Abs. 4 SGB IX",
+   "title": "Severely disabled: your employer must report probation hiring and early job endings within four days",
+   "summary": "The employer must notify the Integration Office within four days of hiring a severely disabled person on probation and of ending the employment within the first six months, even though no consent is needed then.",
+   "keywords": [
+    "employer report disabled probation integration office",
+    "anzeige integrationsamt vier tagen probezeit",
+    "meldepflicht arbeitgeber schwerbehinderte einstellung auf probe",
+    "four day notification disabled employee",
+    "173 abs 4 sgb ix",
+    "report within four days"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_9_2018/__173.html"
+  },
+  "sb_dismissal_consent_application_written_or_electronic": {
+   "area": "work",
+   "law": "§ 170 Abs. 1 SGB IX",
+   "title": "Severely disabled: where special protection applies, your employer needs consent to dismiss you",
+   "summary": "Where the special dismissal protection applies, the employer must request consent to the dismissal from the Integration Office responsible for the location of the business, in writing or electronically. There are exceptions, for example during the first six months of the job.",
+   "keywords": [
+    "which integration office is responsible dismissal",
+    "antrag auf zustimmung zur kündigung integrationsamt",
+    "employer application for consent to dismiss",
+    "zuständiges integrationsamt sitz des betriebes",
+    "170 abs 1 sgb ix"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_9_2018/__170.html"
+  },
+  "employer_may_fight_takeover_of_trainee_representative": {
+   "area": "work",
+   "law": "§ 78a Abs. 4 BetrVG",
+   "title": "Employer can ask the court to block a JAV apprentice's takeover within two weeks",
+   "summary": "At the latest two weeks after training ends, the employer may ask the labour court to declare that no employment relationship arises, or to dissolve it, if facts show that continued employment cannot reasonably be expected of the employer.",
+   "keywords": [
+    "employer court application against jav takeover",
+    "unzumutbarkeit weiterbeschäftigung auszubildendenvertretung",
+    "arbeitsgericht auflösung übernahme jav",
+    "two weeks after apprenticeship ends employer lawsuit",
+    "78a abs 4 betrvg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/betrvg/__78a.html"
+  },
+  "works_council_member_apprentice_takeover_without_notice_still_applies": {
+   "area": "work",
+   "law": "§ 78a Abs. 5 BetrVG",
+   "title": "JAV apprentice: you keep the takeover right even if the employer never warned you",
+   "summary": "The right of apprentice representatives to demand continued employment applies whether or not the employer met its duty to announce three months in advance that it would not take them on.",
+   "keywords": [
+    "employer forgot takeover notice jav",
+    "mitteilungspflicht verletzt übernahme auszubildende",
+    "no three month notice apprentice representative",
+    "unabhängig von der mitteilung weiterbeschäftigung",
+    "78a abs 5 betrvg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/betrvg/__78a.html"
+  },
+  "mass_dismissal_copy_of_notification_to_works_council": {
+   "area": "work",
+   "law": "§ 17 Abs. 3 Satz 6 und 7 KSchG",
+   "title": "Mass layoffs: the works council gets a copy of the report and can comment to the agency",
+   "summary": "The employer must give the works council a copy of the mass dismissal notification sent to the Agentur für Arbeit. The works council may submit further statements to the agency.",
+   "keywords": [
+    "works council statement to employment agency",
+    "17 abs 3 kschg",
+    "send own comments to employment agency",
+    "abschrift für den betriebsrat"
+   ],
+   "source": "https://www.gesetze-im-internet.de/kschg/__17.html"
   }
  },
  "free_help": {
