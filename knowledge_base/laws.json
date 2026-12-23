@@ -1,7 +1,7 @@
 {
  "_meta": {
   "description": "Verified general legal information for students in Germany, used by Student Rights Check. Every statement the tool makes must come from this file. Nothing here is advice for an individual case.",
-  "last_verified": "2026-12-23",
+  "last_verified": "2026-12-24",
   "verified_by": "Checked against the official law text (gesetze-im-internet.de, gesetze-bayern.de, eur-lex) or the official source listed in each entry",
   "region_note": "Federal law applies everywhere. University (exam) rules are verified for Bavaria (RaPO / BayHIG / AGVwGO); housing values marked 'München' are Munich-specific."
  },
@@ -28632,7 +28632,8 @@
     "10 tzbfg",
     "werkstudent weiterbildung teilzeit",
     "teilzeitbeschäftigte von fortbildungen",
-    "fortbildung teilzeit"
+    "fortbildung teilzeit",
+    "part-time can my employer"
    ],
    "source": "https://www.gesetze-im-internet.de/tzbfg/__10.html"
   },
@@ -35085,7 +35086,8 @@
     "große händler zahlungsziel 14 tage",
     "third party acquires deferral claim",
     "506 abs 1 satz 3 bgb",
-    "pay in 14 days online shop credit rules"
+    "pay in 14 days online shop credit rules",
+    "gilt das verbraucherkreditrecht beim"
    ],
    "source": "https://www.gesetze-im-internet.de/bgb/__506.html"
   },
@@ -35100,7 +35102,8 @@
     "mietkauf finanzierungshilfe",
     "rent to own consumer credit law",
     "506 abs 2 bgb",
-    "restwertgarantie leasing verbraucher"
+    "restwertgarantie leasing verbraucher",
+    "gilt verbraucherkreditrecht für mietkauf"
    ],
    "source": "https://www.gesetze-im-internet.de/bgb/__506.html"
   },
@@ -101540,6 +101543,1416 @@
     "1 abs 1 satz 5 wisszeitvg"
    ],
    "source": "https://www.gesetze-im-internet.de/wisszeitvg/__1.html"
+  },
+  "tax_return_deadline_with_adviser_end_of_february_second_year": {
+   "area": "money",
+   "law": "§ 149 Abs. 3 AO",
+   "title": "With a Steuerberater or Lohnsteuerhilfeverein, a compulsory return has until end of February, year two",
+   "summary": "If a tax adviser or a wage tax help association (Lohnsteuerhilfeverein) prepares your income tax return, it is generally due by the last day of February of the second year after the tax year. This extended deadline does not cover voluntary returns (§ 46 Abs. 2 Nr. 8 EStG). In certain cases, or after automated random selection, the tax office can order earlier filing, with a period of four months.",
+   "keywords": [
+    "steuerberater abgabefrist februar",
+    "lohnsteuerhilfeverein abgabefrist",
+    "steuerberater does my tax return",
+    "extended tax return deadline february",
+    "149 abs 3 ao"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ao_1977/__149.html"
+  },
+  "tax_return_duty_continues_after_estimate": {
+   "area": "money",
+   "law": "§ 149 Abs. 1 AO",
+   "title": "The Finanzamt estimated your tax? You still have to file the return",
+   "summary": "Anyone the tax office asks to file a tax return has to file it, even if the tax laws would not otherwise require it. The duty continues when the tax office has already estimated the tax bases because no return was filed.",
+   "keywords": [
+    "schätzungsbescheid trotzdem abgeben",
+    "finanzamt estimated my tax still file",
+    "aufforderung zur abgabe steuererklärung",
+    "tax office asked me to file a return",
+    "149 abs 1 ao"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ao_1977/__149.html"
+  },
+  "short_casual_work_class_six_annualised_method": {
+   "area": "money",
+   "law": "§ 39b Abs. 2 Satz 13 bis 16 EStG",
+   "title": "Short class VI jobs of up to 24 working days can, with approval, be taxed on an annualised basis",
+   "summary": "The employer's tax office may allow wages for casual, not regularly recurring work of up to 24 consecutive working days in tax class VI to be taxed using an annualised method, for employees with unlimited German income tax liability and without a wage tax allowance. You must consent in writing before starting, give your tax ID, declare earlier class VI wages and tax that have to be included, and confirm that you know this can make a tax return compulsory.",
+   "keywords": [
+    "kurzfristige aushilfe steuerklasse 6 glättung",
+    "24 arbeitstage lohnsteuer jahresarbeitslohn",
+    "short holiday job class 6 annualised",
+    "temporary job less tax class 6",
+    "39b abs 2 satz 13 estg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/estg/__39b.html"
+  },
+  "late_filing_surcharge_waived_excusable_delay": {
+   "area": "money",
+   "law": "§ 152 Abs. 1 AO",
+   "title": "Good excuse for filing late: the discretionary late surcharge is not charged",
+   "summary": "Where the late-filing surcharge is at the tax office's discretion, it must not be charged if you can credibly show that the delay was excusable. The fault of a representative or helper counts as your own. This excuse rule belongs to the discretionary surcharge; very late returns can fall under the mandatory surcharge.",
+   "keywords": [
+    "verspätungszuschlag entschuldbar",
+    "excuse for late tax return surcharge",
+    "was ill missed tax return deadline",
+    "verspätungszuschlag erlass begründung",
+    "152 abs 1 ao"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ao_1977/__152.html"
+  },
+  "late_filing_surcharge_first_time_request_counts_later": {
+   "area": "money",
+   "law": "§ 152 Abs. 5 Satz 3 AO",
+   "title": "First asked to file after the deadline had passed? The surcharge only counts from the new deadline",
+   "summary": "If the tax office first asked you to file only after the legal deadline had already ended, and you could reasonably assume until then that you did not have to file, the surcharge is calculated only for months starting after the deadline set in that request.",
+   "keywords": [
+    "erstmalige aufforderung steuererklärung verspätungszuschlag",
+    "first time letter to file tax return late fee",
+    "did not know I had to file surcharge",
+    "zuschlag erst nach fristablauf der aufforderung",
+    "152 abs 5 satz 3 ao"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ao_1977/__152.html"
+  },
+  "late_filing_surcharge_capped_25000": {
+   "area": "money",
+   "law": "§ 152 Abs. 10 AO",
+   "title": "The late-filing surcharge is rounded down to full euros and capped at 25,000 euros",
+   "summary": "A late-filing surcharge is rounded down to whole euros and may not be more than 25,000 euros.",
+   "keywords": [
+    "upper limit on the late filing surcharge",
+    "verspätungszuschlag höchstbetrag",
+    "maximum late filing surcharge germany",
+    "25000 euro cap tax penalty",
+    "verspätungszuschlag obergrenze",
+    "152 abs 10 ao"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ao_1977/__152.html"
+  },
+  "tax_return_deadline_extension_possible_even_retroactively": {
+   "area": "money",
+   "law": "§ 109 Abs. 1 AO",
+   "title": "You can ask the Finanzamt to extend a tax return deadline, even after it has passed",
+   "summary": "Deadlines for filing tax returns and deadlines set by the tax office can be extended. An expired deadline can also be extended retroactively, especially if it would be unfair to let the consequences stand. The extension is at the office's discretion, and stricter rules apply where a tax adviser's extended deadline is concerned.",
+   "keywords": [
+    "fristverlängerung steuererklärung beantragen",
+    "ask for extension of tax return deadline",
+    "rückwirkende fristverlängerung finanzamt",
+    "more time for my tax return",
+    "109 abs 1 ao"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ao_1977/__109.html"
+  },
+  "adviser_extended_deadline_extension_only_without_fault": {
+   "area": "money",
+   "law": "§ 109 Abs. 2 AO",
+   "title": "Extending a tax adviser's late February date needs a delay that was not your fault",
+   "summary": "Where a tax adviser prepares the return, an extension past the last day of February of the second year is only possible if you are or were prevented from filing on time without fault. The fault of a representative or helper counts as yours.",
+   "keywords": [
+    "advisor can't make the february deadline",
+    "still get an extension beyond the february deadline",
+    "ohne verschulden verhindert abgabe",
+    "steuerberater fristverlängerung februar",
+    "109 abs 2 ao"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ao_1977/__109.html"
+  },
+  "tax_authority_may_attach_conditions_to_extension": {
+   "area": "money",
+   "law": "§ 109 Abs. 3 AO",
+   "title": "The Finanzamt can attach conditions to a deadline extension, such as security",
+   "summary": "The tax office may attach conditions to a deadline extension, for example by making it depend on you providing security.",
+   "keywords": [
+    "fristverlängerung sicherheitsleistung",
+    "extension with conditions tax office",
+    "nebenbestimmung fristverlängerung finanzamt",
+    "security deposit for tax deadline extension",
+    "109 abs 3 ao"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ao_1977/__109.html"
+  },
+  "tax_return_must_be_truthful": {
+   "area": "money",
+   "law": "§ 150 Abs. 2 AO",
+   "title": "Everything in your tax return must be true to the best of your knowledge",
+   "summary": "The information you give in a tax return must be truthful and made to the best of your knowledge and conscience.",
+   "keywords": [
+    "wahrheitsgemäße angaben steuererklärung",
+    "truthful information in tax return",
+    "nach bestem wissen und gewissen steuer",
+    "estimate expenses in tax return honestly",
+    "150 abs 2 ao"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ao_1977/__150.html"
+  },
+  "third_parties_must_issue_certificates_for_tax_return": {
+   "area": "money",
+   "law": "§ 150 Abs. 4 AO",
+   "title": "Others must give you the certificates you need for your tax return",
+   "summary": "Documents that have to go with a tax return must be attached, and third parties are obliged to issue the certificates required for it.",
+   "keywords": [
+    "bescheinigung für steuererklärung anspruch",
+    "entitled to certificate for tax return",
+    "third party must issue certificate taxes",
+    "unterlagen zur steuererklärung beifügen",
+    "150 abs 4 ao"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ao_1977/__150.html"
+  },
+  "flag_points_for_human_review_in_tax_return": {
+   "area": "money",
+   "law": "§ 150 Abs. 7 Satz 1 AO; § 155 Abs. 4 AO",
+   "title": "You can flag points in your tax return that a real official should check",
+   "summary": "Where an electronically filed tax return can lead to a fully automated assessment, you must be able to mark, in a dedicated section or field, the points you believe need to be looked at by an official. If you make such an entry, the case needs human handling.",
+   "keywords": [
+    "make sure a person looks at my tax case",
+    "processed by computer",
+    "qualifiziertes freitextfeld steuererklärung",
+    "ask a human to check my tax return",
+    "ergänzende angaben zur steuererklärung",
+    "automated tax assessment human review",
+    "150 abs 7 ao"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ao_1977/__150.html"
+  },
+  "paper_tax_return_hardship_if_electronic_unreasonable": {
+   "area": "money",
+   "law": "§ 150 Abs. 8 AO",
+   "title": "Electronic filing is unreasonable for you? The office must allow an exemption where the law provides for one",
+   "summary": "Where a law lets the tax office waive electronic filing to avoid undue hardship, it must grant your application if filing electronically is economically or personally unreasonable, for example because the equipment would cost a lot or your abilities do not allow you to use data transfer.",
+   "keywords": [
+    "härtefallantrag elektronische steuererklärung",
+    "file tax return on paper instead of elster",
+    "unbillige härte elster befreiung",
+    "no computer must I use elster",
+    "150 abs 8 ao"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ao_1977/__150.html"
+  },
+  "must_correct_wrong_tax_return_that_lowered_tax": {
+   "area": "money",
+   "law": "§ 153 Abs. 1 AO",
+   "title": "Noticed a mistake in a filed return that lowers your tax? You must report and correct it immediately",
+   "summary": "If you later realise, before the assessment period has expired, that a return filed by or for you was wrong or incomplete and this can lead or has led to too little tax, you must tell the tax office immediately and make the correction. The duty also binds heirs.",
+   "keywords": [
+    "berichtigungspflicht steuererklärung",
+    "forgot income in tax return must correct",
+    "nacherklärung einkünfte anzeigepflicht",
+    "mistake in filed return too little tax",
+    "153 abs 1 ao"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ao_1977/__153.html"
+  },
+  "report_when_tax_benefit_conditions_lapse": {
+   "area": "money",
+   "law": "§ 153 Abs. 2 AO",
+   "title": "If the conditions for a tax benefit later fall away, you must tell the tax office",
+   "summary": "The duty to notify also applies if the conditions for a tax exemption, reduction or other tax benefit later cease to be met, wholly or partly.",
+   "keywords": [
+    "wegfall steuerbefreiung anzeigen",
+    "tax benefit conditions no longer met report",
+    "steuervergünstigung entfallen mitteilen",
+    "duty to notify lost tax relief",
+    "153 abs 2 ao"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ao_1977/__153.html"
+  },
+  "electronic_tax_notice_retrieval_counts_fourth_day": {
+   "area": "money",
+   "law": "§ 122a Abs. 4 AO",
+   "title": "A tax notice made available for download counts as delivered on the fourth day, even if unread",
+   "summary": "A tax notice provided for electronic retrieval counts as announced on the fourth day after it was made available. You must be notified electronically on that day. In case of doubt the authority has to prove when it was made available. The objection period runs from the announcement.",
+   "keywords": [
+    "steuerbescheid online abrufen bekanntgabe",
+    "digital tax notice in elster not opened",
+    "bescheidabruf frist viertag",
+    "tax notice available for download when does it count",
+    "122a abs 4 ao"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ao_1977/__122a.html"
+  },
+  "request_tax_notices_by_post_instead_of_online": {
+   "area": "money",
+   "law": "§ 122a Abs. 2 AO",
+   "title": "You can ask to get your tax notices by post instead of online retrieval",
+   "summary": "Electronic provision of tax notices is not used if you ask, once or permanently, for delivery by post. The request and its withdrawal only work for the future and take effect when the authority receives them. A rule making online retrieval the normal case for notices based on your own electronic returns applies to notices issued after 2026.",
+   "keywords": [
+    "steuerbescheid per post beantragen",
+    "opt out of digital tax notice",
+    "widerspruch gegen elektronische bekanntgabe finanzamt",
+    "paper tax assessment by mail request",
+    "122a abs 2 ao"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ao_1977/__122a.html"
+  },
+  "electronic_tax_letter_transmitted_counts_fourth_day": {
+   "area": "money",
+   "law": "§ 122 Abs. 2a AO",
+   "title": "A tax letter sent electronically counts as delivered on the fourth day after sending",
+   "summary": "A tax authority's decision transmitted electronically counts as announced on the fourth day after it was sent, unless it did not arrive or arrived later. In doubt the authority must prove that and when it arrived.",
+   "keywords": [
+    "elektronisch übermittelter bescheid bekanntgabe",
+    "tax decision sent electronically when received",
+    "vierter tag nach absendung",
+    "finanzamt says it sent but nothing arrived",
+    "122 abs 2a ao"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ao_1977/__122.html"
+  },
+  "tax_notice_sent_to_authorised_representative": {
+   "area": "money",
+   "law": "§ 122 Abs. 1 Satz 3 und 4 AO",
+   "title": "If the Finanzamt has your tax adviser's written power of attorney, your notice should go to them",
+   "summary": "A tax decision may be announced to your authorised representative. It should be announced to them if the authority has a written power of attorney, or one transmitted electronically in the official format, as long as the representative has not been rejected.",
+   "keywords": [
+    "steuerbescheid an steuerberater bekanntgabe",
+    "empfangsvollmacht finanzamt",
+    "tax notice sent to my advisor not me",
+    "power of attorney tax notices",
+    "122 abs 1 ao"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ao_1977/__122.html"
+  },
+  "separate_tax_notice_for_estranged_spouses_on_request": {
+   "area": "money",
+   "law": "§ 122 Abs. 7 AO",
+   "title": "Separating spouses can ask to each get their own copy of a tax notice",
+   "summary": "For spouses or registered civil partners, one copy of a tax decision sent to their common address is normally enough for both. Each must receive their own announcement if they ask for it, or if the authority knows of serious disagreements between them.",
+   "keywords": [
+    "zusammenveranlagung getrennte bekanntgabe",
+    "own copy of joint tax notice",
+    "ehegatten eine ausfertigung steuerbescheid",
+    "separating spouse wants separate tax letter",
+    "122 abs 7 ao"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ao_1977/__122.html"
+  },
+  "provisional_tax_assessment_pending_court_case": {
+   "area": "money",
+   "law": "§ 165 Abs. 1 AO",
+   "title": "Your tax notice is marked provisional: certain open legal questions stay changeable",
+   "summary": "The tax office may set a tax provisionally where it is uncertain whether its conditions are met, for example while a case on the law is pending before the EU Court of Justice, the Federal Constitutional Court or the Federal Fiscal Court. The notice must state how far and why it is provisional; only that part stays open.",
+   "keywords": [
+    "vorläufigkeitsvermerk steuerbescheid",
+    "provisional tax assessment meaning",
+    "vorläufig nach 165 ao musterverfahren",
+    "court case pending tax notice stays open",
+    "165 abs 1 ao"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ao_1977/__165.html"
+  },
+  "provisional_assessment_final_only_on_request": {
+   "area": "money",
+   "law": "§ 165 Abs. 2 AO",
+   "title": "Provisional tax point resolved: it must be changed, or is declared final, sometimes only on request",
+   "summary": "The tax office may change or cancel a provisional assessment. Once the uncertainty is resolved, it must cancel or change it, or declare it final. In the cases of open legal questions, a provisional notice that does not need changing is declared final only if you apply.",
+   "keywords": [
+    "vorläufige festsetzung endgültig erklären",
+    "provisional assessment becomes final",
+    "vorläufigkeit aufheben antrag",
+    "what happens after the court decides my provisional tax",
+    "165 abs 2 ao"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ao_1977/__165.html"
+  },
+  "hearing_before_tax_office_deviates_from_return": {
+   "area": "money",
+   "law": "§ 91 Abs. 1 AO",
+   "title": "The Finanzamt should let you comment before departing significantly from your return to your disadvantage",
+   "summary": "Before the tax office issues a decision that interferes with your rights, you should get the chance to comment on the relevant facts. This applies especially if it wants to deviate significantly, to your disadvantage, from the facts you declared in your tax return. There are exceptions, for example urgency or endangering a deadline.",
+   "keywords": [
+    "asked me before refusing deductions",
+    "deductions i declared in my return",
+    "anhörung vor abweichung von der steuererklärung",
+    "tax office changed my figures without asking",
+    "right to be heard finanzamt",
+    "rechtliches gehör steuerbescheid",
+    "91 abs 1 ao"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ao_1977/__91.html"
+  },
+  "tax_office_uses_transmitted_data_without_hearing": {
+   "area": "money",
+   "law": "§ 91 Abs. 2a AO",
+   "title": "If the office uses electronically reported data instead of yours, it must point out the difference",
+   "summary": "No prior hearing should take place when the tax office uses data that a reporting body transmitted electronically instead of the figures in your return. The tax decision must, however, point out that it deviates from what you declared.",
+   "keywords": [
+    "abweichung elektronisch übermittelte daten",
+    "tax notice differs from my figures third party data",
+    "edaten abweichung hinweis bescheid",
+    "employer reported different amount than my return",
+    "91 abs 2a ao"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ao_1977/__91.html"
+  },
+  "tax_office_estimates_if_it_cannot_determine_income": {
+   "area": "money",
+   "law": "§ 162 Abs. 1 und 2 AO",
+   "title": "If you give too little information, the Finanzamt may estimate your tax base",
+   "summary": "Where the tax office cannot determine or calculate the tax base, it has to estimate it, taking all relevant circumstances into account. This applies in particular if you cannot sufficiently explain your figures, refuse further information, breach your duty to cooperate on foreign matters (§ 90 Abs. 2) or cannot present records you are required to keep.",
+   "keywords": [
+    "schätzung der besteuerungsgrundlagen",
+    "finanzamt estimated my income",
+    "schätzungsbescheid warum",
+    "tax estimate because of missing documents",
+    "162 abs 1 ao"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ao_1977/__162.html"
+  },
+  "duty_to_cooperate_and_disclose_facts_to_tax_office": {
+   "area": "money",
+   "law": "§ 90 Abs. 1 AO",
+   "title": "You must cooperate with the tax office and disclose relevant facts fully and truthfully",
+   "summary": "Taxpayers have to help establish the facts. They do this by disclosing the facts relevant for taxation completely and truthfully and by naming the evidence known to them. How far this goes depends on the individual case.",
+   "keywords": [
+    "am i obliged to cooperate",
+    "finanzamt sent me questions",
+    "mitwirkungspflicht finanzamt",
+    "duty to cooperate with tax office",
+    "tax office asks for more documents must i answer",
+    "unterlagen nachfordern mitwirkung",
+    "90 abs 1 ao"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ao_1977/__90.html"
+  },
+  "foreign_matters_you_must_clarify_and_prove": {
+   "area": "money",
+   "law": "§ 90 Abs. 2 AO",
+   "title": "Facts from abroad: it is on you to clarify them and obtain the evidence",
+   "summary": "If a tax matter concerns events outside Germany, you must clarify them and obtain the necessary evidence, using all legal and factual possibilities. You cannot argue that you are unable to get proof if you could have arranged your affairs to secure it.",
+   "keywords": [
+    "tax office wants proof from my home country",
+    "get the documents from abroad myself",
+    "erhöhte mitwirkungspflicht ausland",
+    "proof for foreign expenses tax return",
+    "support payments to family abroad evidence",
+    "auslandssachverhalt nachweise beschaffen",
+    "90 abs 2 ao"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ao_1977/__90.html"
+  },
+  "tax_office_information_request_answer_form": {
+   "area": "money",
+   "law": "§ 93 Abs. 4 AO",
+   "title": "You can answer a Finanzamt information request in writing, electronically, by phone or in person",
+   "summary": "Information requested by the tax office can be given in writing, electronically, orally or by telephone. The office may require a written answer if that is useful for the matter.",
+   "keywords": [
+    "auskunft finanzamt telefonisch",
+    "answer tax office by phone",
+    "finanzamt nachfrage beantworten form",
+    "reply to tax office question by email or call",
+    "93 abs 4 ao"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ao_1977/__93.html"
+  },
+  "tax_refund_claim_for_payment_without_legal_ground": {
+   "area": "money",
+   "law": "§ 37 Abs. 2 AO",
+   "title": "Paid tax without a legal basis? The person it was paid for can claim it back",
+   "summary": "If a tax or ancillary tax charge was paid without a legal ground, the person on whose account it was paid has a right to a refund from the recipient. This also applies if the legal ground falls away later.",
+   "keywords": [
+    "erstattungsanspruch steuer ohne rechtlichen grund",
+    "paid tax twice refund claim",
+    "steuer überzahlt zurückfordern",
+    "refund of wrongly paid tax",
+    "37 abs 2 ao"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ao_1977/__37.html"
+  },
+  "tax_refund_assignment_needs_official_form": {
+   "area": "money",
+   "law": "§ 46 Abs. 2 und 3 AO",
+   "title": "Signing over your tax refund only works with the official form sent to the tax office",
+   "summary": "A tax refund claim can be assigned to someone else, but the assignment only takes effect once you notify the tax office on the official form, after the claim has arisen. The form states who assigns, who receives, the type and amount and the reason, and both must sign it.",
+   "keywords": [
+    "abtretung steuererstattung formular",
+    "assign my tax refund to someone",
+    "steuerrückerstattung an dritte abtreten",
+    "let a friend receive my tax refund",
+    "46 abs 3 ao"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ao_1977/__46.html"
+  },
+  "businesses_may_not_buy_tax_refund_claims": {
+   "area": "money",
+   "law": "§ 46 Abs. 4 AO",
+   "title": "A company may not buy up your tax refund as a business",
+   "summary": "Commercial acquisition of tax refund claims for collection or other use on one's own account is not allowed. Assignments by way of security are an exception, and only licensed banking businesses may acquire or collect such security-assigned claims commercially.",
+   "keywords": [
+    "steuererstattung sofort verkaufen",
+    "company offers to buy my tax refund",
+    "geschäftsmäßiger erwerb erstattungsansprüche",
+    "sell tax refund for instant cash",
+    "46 abs 4 ao"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ao_1977/__46.html"
+  },
+  "tax_refund_cannot_be_garnished_before_it_arises": {
+   "area": "money",
+   "law": "§ 46 Abs. 6 AO",
+   "title": "Creditors cannot garnish a tax refund before the claim has arisen",
+   "summary": "A garnishment order covering a tax refund claim may not be issued before the claim has arisen. An order obtained in breach of this rule is void.",
+   "keywords": [
+    "pfändung steuererstattung vor entstehung",
+    "can creditors seize my tax refund",
+    "steuerrückzahlung gepfändet",
+    "garnishment of future tax refund",
+    "46 abs 6 ao"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ao_1977/__46.html"
+  },
+  "tax_refund_authority_not_covered_by_general_proxy": {
+   "area": "money",
+   "law": "§ 80 Abs. 1 Satz 2 AO",
+   "title": "A power of attorney for your tax matters does not let your representative receive your refund",
+   "summary": "A tax power of attorney covers all steps of the procedure unless it says otherwise, but it does not authorise the representative to receive tax refunds or rebates.",
+   "keywords": [
+    "vollmacht steuerberater erstattung empfangen",
+    "proxy to receive tax refund",
+    "does power of attorney include refund payment",
+    "finanzamt vollmacht umfang",
+    "80 abs 1 ao"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ao_1977/__80.html"
+  },
+  "tax_proxy_revocation_effective_when_office_learns": {
+   "area": "money",
+   "law": "§ 80 Abs. 1 Satz 3 AO",
+   "title": "Revoking your tax power of attorney only counts once the Finanzamt receives the notice",
+   "summary": "A revocation or change of a power of attorney takes effect towards the tax authority only when the authority receives it.",
+   "keywords": [
+    "vollmacht widerrufen finanzamt",
+    "revoke tax advisor power of attorney",
+    "steuerberater gekündigt vollmacht gilt noch",
+    "change representative tax office",
+    "80 abs 1 satz 3 ao"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ao_1977/__80.html"
+  },
+  "bring_a_helper_to_tax_office_meeting": {
+   "area": "money",
+   "law": "§ 80 Abs. 6 AO",
+   "title": "You may bring a helper (Beistand) to talks with the tax office",
+   "summary": "You may appear at negotiations and discussions with the tax office together with an assistant. What that person says counts as said by you, unless you object immediately.",
+   "keywords": [
+    "beistand finanzamt gespräch",
+    "bring a friend to tax office appointment",
+    "someone to translate at finanzamt",
+    "begleitperson beim finanzamt",
+    "80 abs 6 ao"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ao_1977/__80.html"
+  },
+  "tax_notice_must_be_written_and_contain_appeal_info": {
+   "area": "money",
+   "law": "§ 157 Abs. 1 AO",
+   "title": "A tax notice must state the tax, who owes it and how to appeal",
+   "summary": "A tax assessment notice must normally be issued in writing or electronically, state the tax assessed by type and amount and who owes it, and include instructions on the legal remedy, its deadline and the authority where it is filed.",
+   "keywords": [
+    "form steuerbescheid pflichtangaben",
+    "what must a tax notice contain",
+    "rechtsbehelfsbelehrung steuerbescheid",
+    "tax assessment without amount or addressee",
+    "157 abs 1 ao"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ao_1977/__157.html"
+  },
+  "tax_bases_cannot_be_challenged_separately": {
+   "area": "money",
+   "law": "§ 157 Abs. 2 AO",
+   "title": "You challenge the tax notice as a whole, not the calculation bases on their own",
+   "summary": "The determination of the tax bases, such as income figures, is part of the tax assessment and cannot be contested separately, unless those bases are determined in a separate notice.",
+   "keywords": [
+    "besteuerungsgrundlagen nicht selbständig anfechtbar",
+    "object to the income figure only",
+    "einzelne position im steuerbescheid anfechten",
+    "appeal one line of tax assessment",
+    "157 abs 2 ao"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ao_1977/__157.html"
+  },
+  "time_limit_for_compulsory_return_starts_late": {
+   "area": "money",
+   "law": "§ 170 Abs. 1 und 2 AO",
+   "title": "Compulsory return: the four-year limitation clock can start up to three years late",
+   "summary": "The assessment period normally starts at the end of the year in which the tax arose. Where a return is compulsory, it starts only at the end of the year in which you hand it in, at the latest at the end of the third calendar year after the tax year.",
+   "keywords": [
+    "anlaufhemmung",
+    "limitation period for unfiled tax return",
+    "required to file a tax return but never did",
+    "festsetzungsfrist beginn pflichtveranlagung",
+    "170 abs 2 ao"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ao_1977/__170.html"
+  },
+  "objection_can_be_withdrawn_until_decision": {
+   "area": "money",
+   "law": "§ 362 Abs. 1 und 2 AO",
+   "title": "You can withdraw a tax objection until it is decided, but withdrawing means you lose it",
+   "summary": "An objection (Einspruch) may be withdrawn until the decision on it is announced. Withdrawal means you lose the objection you filed.",
+   "keywords": [
+    "withdraw my einspruch",
+    "changed my mind about my einspruch",
+    "einspruch zurücknehmen finanzamt",
+    "withdraw my tax objection",
+    "rücknahme des einspruchs frist",
+    "cancel appeal against tax notice",
+    "362 abs 1 ao"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ao_1977/__362.html"
+  },
+  "right_to_see_tax_files_in_objection": {
+   "area": "money",
+   "law": "§ 364 AO",
+   "title": "In a tax objection you can ask to be shown the tax documents behind the assessment",
+   "summary": "In objection proceedings, the documents on which the taxation is based must be disclosed to the parties, if that has not happened yet, on request or on the office's own initiative where the reasons given for the objection call for it.",
+   "keywords": [
+    "mitteilung der besteuerungsunterlagen",
+    "see the documents behind my tax assessment",
+    "einspruch unterlagen einsehen finanzamt",
+    "ask which data the tax office used",
+    "364 ao"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ao_1977/__364.html"
+  },
+  "request_oral_discussion_of_tax_objection": {
+   "area": "money",
+   "law": "§ 364a Abs. 1 und 2 AO",
+   "title": "In a tax objection you can ask for a meeting to discuss the case before the decision",
+   "summary": "On your application, the tax office should discuss the factual and legal situation with you before deciding on your objection. There are exceptions; for example, it may refrain from a discussion with more than ten parties.",
+   "keywords": [
+    "erörterung sach- und rechtsstand einspruch",
+    "ask for a meeting about my tax appeal",
+    "mündliche erörterung finanzamt beantragen",
+    "talk to the official before objection decision",
+    "364a ao"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ao_1977/__364a.html"
+  },
+  "tax_objection_can_rest_pending_court_case": {
+   "area": "money",
+   "law": "§ 363 Abs. 2 Satz 2 AO",
+   "title": "Objecting on a question pending at a top court? Your objection proceedings rest",
+   "summary": "If a case about the constitutionality of a law or a legal question is pending before the EU Court of Justice, the Federal Constitutional Court or a supreme federal court, and your objection relies on it, your objection proceeding rests to that extent. This does not apply where the tax was already set provisionally on that point. It resumes if you ask.",
+   "keywords": [
+    "ruhen des verfahrens musterverfahren einspruch",
+    "objection relies on pending court case",
+    "zwangsruhe 363 abs 2",
+    "keep my tax appeal open until court decides",
+    "363 abs 2 ao"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ao_1977/__363.html"
+  },
+  "objection_review_can_make_tax_higher_with_warning": {
+   "area": "money",
+   "law": "§ 367 Abs. 2 AO",
+   "title": "An objection can end with higher tax, but only after you were warned and could respond",
+   "summary": "In an objection the tax office reviews the whole case again. The decision may be changed to your disadvantage only if you were first told of this possibility, with reasons, and given the chance to comment.",
+   "keywords": [
+    "einspruch results in me paying even more tax",
+    "paying more tax after einspruch",
+    "verböserung einspruch",
+    "can my tax appeal make it worse",
+    "higher tax after objection",
+    "verböserungshinweis finanzamt",
+    "367 abs 2 ao"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ao_1977/__367.html"
+  },
+  "amendment_request_pauses_tax_limitation": {
+   "area": "money",
+   "law": "§ 171 Abs. 3 AO",
+   "title": "A change request made before the tax limitation period ends keeps that point open",
+   "summary": "If you apply outside objection proceedings, before the assessment period ends, for a tax to be set, cancelled, changed or corrected, the period does not expire to that extent until your application has been finally decided.",
+   "keywords": [
+    "ablaufhemmung antrag auf änderung",
+    "ask for a change to my tax notice shortly before the four years",
+    "change request before the four years are up",
+    "festsetzungsfrist antrag vor jahresende",
+    "171 abs 3 ao"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ao_1977/__171.html"
+  },
+  "tax_objection_keeps_limitation_open": {
+   "area": "money",
+   "law": "§ 171 Abs. 3a AO",
+   "title": "While your tax objection is pending, the assessment period does not run out",
+   "summary": "If a tax notice is challenged by objection or lawsuit, the assessment period does not end before the remedy has been finally decided. This covers the whole tax claim, but not where the remedy is inadmissible.",
+   "keywords": [
+    "tax objection pending for years",
+    "tax claim become time-barred during objection",
+    "festsetzungsverjährung während einspruch",
+    "limitation while appeal is pending",
+    "einspruch hemmt verjährung",
+    "objection still undecided after years",
+    "171 abs 3a ao"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ao_1977/__171.html"
+  },
+  "fully_automated_tax_assessment_allowed": {
+   "area": "money",
+   "law": "§ 155 Abs. 4 AO",
+   "title": "Your tax notice may be produced fully automatically unless your case needs an official",
+   "summary": "Tax authorities may carry out assessments fully automatically where there is no reason for an official to handle the individual case. Human handling is required in particular if you entered information in the designated field of the return asking for review.",
+   "keywords": [
+    "tax assessment made entirely by software",
+    "no human looking at my tax assessment",
+    "vollautomatischer steuerbescheid",
+    "tax assessment decided by computer",
+    "automated tax decision germany allowed",
+    "kein sachbearbeiter hat geprüft",
+    "155 abs 4 ao"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ao_1977/__155.html"
+  },
+  "electronic_message_to_tax_office_counts_on_recording": {
+   "area": "money",
+   "law": "§ 87a Abs. 1 Satz 1 und 3 AO",
+   "title": "A document sent electronically to the tax office counts as received once its system records it processably",
+   "summary": "An electronic document is received as soon as the receiving equipment has recorded it in a form the recipient can process. Sending electronic documents is only allowed where the recipient has opened a channel for them.",
+   "keywords": [
+    "elektronisches dokument zugegangen finanzamt",
+    "when is my electronic submission received",
+    "elster übermittlung zugang zeitpunkt",
+    "sent to finanzamt just before midnight",
+    "87a abs 1 ao"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ao_1977/__87a.html"
+  },
+  "withdrawal_button_required_for_online_contracts": {
+   "area": "consumer",
+   "law": "§ 356a Abs. 1 BGB",
+   "title": "Online contract with a right of withdrawal: there must be a 'Vertrag widerrufen' function",
+   "summary": "For distance contracts concluded through a website or app interface where you have a right of withdrawal, the trader must provide a withdrawal function there. It must be clearly legible, labelled 'Vertrag widerrufen' or with equally clear wording, available throughout the withdrawal period, prominently placed and easy to reach.",
+   "keywords": [
+    "Widerrufsbutton website or app",
+    "Widerrufsbutton",
+    "Vertrag widerrufen button",
+    "electronic withdrawal function",
+    "Widerrufsfunktion Pflicht",
+    "356a abs 1 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__356a.html"
+  },
+  "withdrawal_button_asks_only_name_contract_and_reply_channel": {
+   "area": "consumer",
+   "law": "§ 356a Abs. 2 und 3 BGB",
+   "title": "Withdrawal button: you give your name, the contract and where to send the receipt, then confirm",
+   "summary": "The online withdrawal function must let you give or confirm your name, details identifying the contract (also for a partial withdrawal) and the electronic means for the confirmation of receipt. You then send it with a second button labelled 'Widerruf bestätigen' or equally clear wording.",
+   "keywords": [
+    "what does the withdrawal function ask for",
+    "Widerruf bestätigen",
+    "which details for online withdrawal",
+    "confirm withdrawal button",
+    "Angaben Widerrufsfunktion",
+    "356a abs 3 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__356a.html"
+  },
+  "withdrawal_button_receipt_with_date_and_time": {
+   "area": "consumer",
+   "law": "§ 356a Abs. 4 BGB",
+   "title": "Used the withdrawal button? The trader must send you a receipt with date and time",
+   "summary": "After you confirm a withdrawal through the withdrawal function, the trader must send you without undue delay a confirmation of receipt on a durable medium (for example email). It must contain at least the content of your withdrawal and the date and time it was received.",
+   "keywords": [
+    "receipt for withdrawal button",
+    "Eingangsbestätigung Widerruf",
+    "proof that I withdrew online",
+    "confirmation after clicking withdraw",
+    "Empfangsbestätigung Widerrufsbutton",
+    "356a abs 4 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__356a.html"
+  },
+  "withdrawal_button_sent_in_time_counts_as_received": {
+   "area": "consumer",
+   "law": "§ 356a Abs. 5 BGB",
+   "title": "Clicked the withdrawal button before the deadline? It counts as received in time",
+   "summary": "A withdrawal sent through the trader's withdrawal function before the withdrawal period expires is deemed to have reached the trader within that period.",
+   "keywords": [
+    "withdrawal button last day",
+    "sent withdrawal just before deadline",
+    "Widerruf rechtzeitig Button",
+    "withdrawal function used before period expired",
+    "Zugang Widerruf Widerrufsfrist letzter Tag",
+    "356a abs 5 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__356a.html"
+  },
+  "withdrawal_loss_of_value_only_beyond_testing": {
+   "area": "consumer",
+   "law": "§ 357a Abs. 1 BGB",
+   "title": "Returning a distance order you used: you pay for lost value only if you did more than test it",
+   "summary": "After withdrawal you owe compensation for a loss in value of goods only if it results from handling beyond what was needed to check their condition, properties and functioning, and the trader properly informed you of your withdrawal right.",
+   "keywords": [
+    "return used item after withdrawal pay for damage",
+    "Wertersatz Widerruf benutzte Ware",
+    "tried out product then returned it",
+    "loss of value returned goods",
+    "Ware ausprobiert zurückschicken",
+    "357a abs 1 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__357a.html"
+  },
+  "withdrawal_service_already_started_pay_share_only_if_requested": {
+   "area": "consumer",
+   "law": "§ 357a Abs. 2 Satz 1 BGB",
+   "title": "Withdrawing from a service contract: you pay for days used only if you asked for an early start",
+   "summary": "After withdrawing from a distance or off-premises service contract with a price, you owe compensation for what was provided before only if you expressly asked the trader to begin before the period ended (off-premises: on a durable medium) and were properly informed. Banking and insurance-type contracts have separate rules.",
+   "keywords": [
+    "pay for days used before withdrawal",
+    "Wertersatz Dienstleistung Widerruf",
+    "early start of service then withdrew",
+    "charged for days before I withdrew",
+    "vorzeitiger Beginn Widerrufsfrist",
+    "357a abs 2 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__357a.html"
+  },
+  "withdrawal_service_compensation_based_on_total_price": {
+   "area": "consumer",
+   "law": "§ 357a Abs. 2 Satz 2 und 3 BGB",
+   "title": "Paying for a partly used service after withdrawal: the agreed total price is the basis",
+   "summary": "Compensation for a service already provided before withdrawal is calculated from the agreed total price. If that total price is disproportionately high, the market value of what was actually provided is used instead.",
+   "keywords": [
+    "how is compensation calculated after withdrawal",
+    "pro rata price after cancelling service",
+    "overpriced service withdrawal market value",
+    "Wertersatz Berechnung Gesamtpreis",
+    "Marktwert Leistung Widerruf",
+    "357a abs 2 satz 3 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__357a.html"
+  },
+  "withdrawal_digital_content_no_compensation": {
+   "area": "consumer",
+   "law": "§ 357a Abs. 3 BGB",
+   "title": "Withdrawing from a digital content purchase: you owe no compensation for what you used",
+   "summary": "If you withdraw from a contract for digital content that is not supplied on a physical data carrier, you do not have to pay compensation. Note that the withdrawal right itself can already have ended if you agreed to an early download or stream.",
+   "keywords": [
+    "pay for downloaded content after withdrawal",
+    "Wertersatz digitale Inhalte",
+    "refund digital purchase without paying for use",
+    "Widerruf digitale Inhalte kein Wertersatz",
+    "compensation digital content withdrawal",
+    "357a abs 3 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__357a.html"
+  },
+  "small_print_cannot_bind_more_than_two_years": {
+   "area": "consumer",
+   "law": "§ 309 Nr. 9 lit. a BGB",
+   "title": "Subscription small print cannot tie you in for more than two years",
+   "summary": "In standard terms, a clause in a contract for regular delivery of goods or regular services that binds you for more than two years is void. This does not apply to goods sold as a set or to insurance contracts.",
+   "keywords": [
+    "subscription minimum term three years",
+    "Vertragslaufzeit länger als zwei Jahre AGB",
+    "locked into contract for 36 months",
+    "Mindestlaufzeit Abo unwirksam",
+    "maximum contract length terms and conditions",
+    "309 nr 9 a bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__309.html"
+  },
+  "premium_calls_cut_off_after_60_minutes": {
+   "area": "consumer",
+   "law": "§ 113 Abs. 1 und 2 TKG",
+   "title": "Premium-rate or information calls billed by time must be cut off after 60 minutes",
+   "summary": "The hosting telecom provider must disconnect time-billed calls to premium service, short-code voice and information service numbers after 60 minutes. This may be waived if you identify yourself through a suitable procedure before using the service.",
+   "keywords": [
+    "0900 call disconnected after 60 minutes",
+    "Verbindungstrennung Premium-Dienst",
+    "maximum length premium rate call",
+    "Zwangstrennung 60 Minuten",
+    "forgot to hang up 0900 number",
+    "113 tkg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/tkg_2021/__113.html"
+  },
+  "phone_hold_loop_must_announce_waiting_time": {
+   "area": "consumer",
+   "law": "§ 115 Abs. 2 TKG",
+   "title": "Fixed-price or free hold queue: you must be told the expected waiting time at the start",
+   "summary": "For the first hold loop of a call that is not to a free, landline or mobile number, the called company must ensure you are told at the start how long the wait is expected to be and whether a fixed price applies or the waiting time is free.",
+   "keywords": [
+    "expected waiting time announcement hotline",
+    "Warteschleife Wartezeit Ansage",
+    "told how long I will be on hold",
+    "Dauer der Warteschleife ankündigen",
+    "expected waiting time announced hold queue",
+    "115 abs 2 tkg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/tkg_2021/__115.html"
+  },
+  "premium_call_no_payment_if_price_not_announced": {
+   "area": "consumer",
+   "law": "§ 116 Nr. 1 und 2 TKG",
+   "title": "Premium or service call without the required price announcement: you do not have to pay",
+   "summary": "You do not owe the charge if the required spoken price announcement (before the call, or during it on tariff changes) or the required price display was missing. The duty to pay then lapses for the whole call.",
+   "keywords": [
+    "no price announcement do I have to pay",
+    "Preisansage fehlt kein Entgelt",
+    "0900 without price information refund",
+    "Wegfall des Entgeltanspruchs",
+    "hidden cost phone service call",
+    "116 tkg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/tkg_2021/__116.html"
+  },
+  "premium_call_no_payment_if_price_cap_or_cutoff_ignored": {
+   "area": "consumer",
+   "law": "§ 116 Nr. 3 bis 5 TKG",
+   "title": "Premium charges above the legal cap, without the 60-minute cut-off or via banned dialers need not be paid",
+   "summary": "You do not have to pay for a call where the legal price caps were exceeded, the required time limit (disconnection) was not observed, or a prohibited dialer program was used. The payment duty lapses for the entire call.",
+   "keywords": [
+    "overcharged premium call above price cap",
+    "Preishöchstgrenze überschritten nicht zahlen",
+    "dialer charges on phone bill",
+    "0900 bill too high legal limit",
+    "Anwählprogramm Kosten",
+    "116 nr 3 tkg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/tkg_2021/__116.html"
+  },
+  "paid_hold_loop_no_payment_for_call": {
+   "area": "consumer",
+   "law": "§ 116 Nr. 6 TKG",
+   "title": "Illegal hold queue on a hotline: you owe nothing for that call",
+   "summary": "If the company you called used a hold loop that was not permitted, or did not give the required waiting-time information fully and in time, your duty to pay lapses for the whole call.",
+   "keywords": [
+    "illegal hold loop refund",
+    "unzulässige Warteschleife Geld zurück",
+    "do not pay call with paid waiting queue",
+    "Warteschleife Entgelt entfällt",
+    "hotline charged me for queue",
+    "116 nr 6 tkg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/tkg_2021/__116.html"
+  },
+  "reverse_charge_call_despite_block_list_no_payment": {
+   "area": "consumer",
+   "law": "§ 116 Nr. 7 und 8 TKG",
+   "title": "Reverse-charge call despite your block entry, or one that pays the caller: no charge",
+   "summary": "You do not have to pay for a reverse-charge (R) call made to your line after it was put on the Bundesnetzagentur block list, or for an R-call service that pays money to the caller.",
+   "keywords": [
+    "charged for R-call despite block",
+    "R-Gespräch trotz Sperrliste",
+    "collect call bill after blocking",
+    "R-Gespräch Zahlung an Anrufer",
+    "refuse to pay reverse charge call",
+    "116 nr 8 tkg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/tkg_2021/__116.html"
+  },
+  "mobile_third_party_billing_block_free": {
+   "area": "consumer",
+   "law": "§ 61 Abs. 2 TKG",
+   "title": "Drittanbietersperre: you can have third-party billing via your mobile number blocked for free",
+   "summary": "As a mobile user you can require your provider to block, free of charge and on the network side, the identification of your mobile connection that is used to bill services offered alongside the connection. This stops such third-party charges from being collected via your mobile bill.",
+   "keywords": [
+    "Drittanbietersperre Handy",
+    "block third party charges on mobile bill",
+    "Abofalle Handyrechnung sperren",
+    "WAP billing block free",
+    "mobile payment via phone bill disable",
+    "61 abs 2 tkg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/tkg_2021/__61.html"
+  },
+  "phone_line_block_on_suspected_misuse": {
+   "area": "consumer",
+   "law": "§ 61 Abs. 5, 6 und 7 TKG",
+   "title": "Your provider may block services if your line seems to be misused or manipulated",
+   "summary": "A provider may block a service where there is a well-founded suspicion that your connection is being misused or manipulated by third parties. The block must be limited to the affected services and last only as long as the reason exists.",
+   "keywords": [
+    "provider blocked my sim suspected fraud",
+    "line blocked because of misuse",
+    "Sperre Missbrauchsverdacht Telefonanschluss",
+    "hacked connection block by provider",
+    "Manipulation durch Dritte Sperre",
+    "61 abs 5 tkg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/tkg_2021/__61.html"
+  },
+  "dialer_programs_with_content_billing_banned": {
+   "area": "consumer",
+   "law": "§ 114 Abs. 1 TKG",
+   "title": "Dialer programs that bill content through your phone connection are banned",
+   "summary": "Dialers that set up a connection to a number where content is charged on top of the telecom service are prohibited.",
+   "keywords": [
+    "dialer program illegal",
+    "Anwählprogramm verboten",
+    "software dialled a paid number",
+    "Dialer Abzocke",
+    "auto dialer premium charges ban",
+    "114 abs 1 tkg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/tkg_2021/__114.html"
+  },
+  "lookup_who_is_behind_a_0900_number": {
+   "area": "consumer",
+   "law": "§ 118 TKG",
+   "title": "Who is behind a 0900 number? The Bundesnetzagentur publishes the provider's name and address",
+   "summary": "Every assigned 0900 number is listed in a Bundesnetzagentur database, published on the internet with the service provider's name and an address for legal service (for foreign providers, an authorised recipient in Germany). Anyone can also ask the agency for the stored data in writing or electronically.",
+   "keywords": [
+    "who owns a 0900 number",
+    "0900 Datenbank Bundesnetzagentur",
+    "find company behind premium number",
+    "Anbieter 0900 Nummer herausfinden",
+    "address of premium rate service provider",
+    "118 tkg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/tkg_2021/__118.html"
+  },
+  "bundesnetzagentur_can_stop_billing_for_misused_numbers": {
+   "area": "consumer",
+   "law": "§ 123 Abs. 5 TKG",
+   "title": "Phone number scam: the Bundesnetzagentur can stop billing and order refunds",
+   "summary": "When it has confirmed knowledge that a number is used unlawfully, the Bundesnetzagentur may ask the bill issuer to stop billing and collecting, ban paying out or offsetting money already collected, and order that collected charges be refunded.",
+   "keywords": [
+    "phone number scam report refund",
+    "Inkassierungsverbot Bundesnetzagentur",
+    "Rufnummernmissbrauch melden Geld zurück",
+    "stop collection of scam call charges",
+    "agency ban on billing fraudulent number",
+    "123 abs 5 tkg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/tkg_2021/__123.html"
+  },
+  "caller_id_must_not_show_premium_or_emergency_numbers": {
+   "area": "consumer",
+   "law": "§ 120 Abs. 1 und 3 TKG",
+   "title": "Scam calls: 0900 numbers, short codes, 110 and 112 may never appear as the caller ID",
+   "summary": "Numbers for information, mass-traffic or premium services, short-code numbers and the emergency numbers 110 and 112 may not be transmitted or displayed as the caller's number. Connections showing them must be terminated.",
+   "keywords": [
+    "call shows 110 as caller",
+    "caller ID spoofing police number",
+    "Call-ID-Spoofing 112",
+    "fake caller number premium",
+    "Rufnummernübermittlung verboten Notruf",
+    "120 abs 3 tkg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/tkg_2021/__120.html"
+  },
+  "foreign_calls_with_german_number_display_suppressed": {
+   "area": "consumer",
+   "law": "§ 120 Abs. 4 TKG",
+   "title": "Call from abroad faking a German number: the number display must be suppressed",
+   "summary": "If a call showing a German number comes in from a foreign network, the providers must suppress the number display (international mobile roaming is excepted). You must be able to reject calls with suppressed numbers easily and free of charge.",
+   "keywords": [
+    "foreign call fake German number",
+    "spoofed German number from abroad",
+    "Rufnummernanzeige unterdrückt Auslandsanruf",
+    "reject anonymous calls free",
+    "Spoofing aus dem Ausland deutsche Nummer",
+    "120 abs 4 tkg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/tkg_2021/__120.html"
+  },
+  "scoring_must_not_use_name_age_gender_address_or_bank_data": {
+   "area": "data",
+   "law": "§ 37a Abs. 2 Nr. 1 BDSG",
+   "title": "Credit scores may not use your name, age, gender, address, social network data or account transactions",
+   "summary": "Probability values (scores) about you may not be created or used with special categories of data, age, gender, name, personal data from social networks, information on money going into and out of bank accounts, or address data.",
+   "keywords": [
+    "what data can a credit score use",
+    "Scoring Adressdaten verboten",
+    "score based on social media",
+    "Schufa score age gender address",
+    "Kontoauszüge Scoring",
+    "37a abs 2 bdsg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bdsg_2018/__37a.html"
+  },
+  "no_credit_scoring_of_minors": {
+   "area": "data",
+   "law": "§ 37a Abs. 2 Nr. 2 BDSG",
+   "title": "Scoring based on data about a minor is not allowed",
+   "summary": "Probability values about a person's future behaviour or creditworthiness may only be created or used if the data do not concern a minor.",
+   "keywords": [
+    "credit score for under 18",
+    "Scoring Minderjährige",
+    "score my 17 year old",
+    "Bonitätsscore Kind",
+    "data of minors in scoring",
+    "37a abs 2 nr 2 bdsg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bdsg_2018/__37a.html"
+  },
+  "unpaid_bill_in_credit_score_needs_two_reminders": {
+   "area": "data",
+   "law": "§ 37a Abs. 3 Nr. 4 BDSG",
+   "title": "Unpaid bill in your credit score: usually only after two written reminders and a warning",
+   "summary": "A credit agency may score with an overdue, unpaid claim on the basis of reminders only if you were reminded in writing at least twice after the due date, the first reminder is at least four weeks old, you were told beforehand (not before the first reminder) of possible reporting, and you did not dispute the claim. Other grounds exist without these reminders, for example a court title, your express acknowledgment, or a contract that can be terminated without notice for the arrears after you were warned.",
+   "keywords": [
+    "can a debt collector report me to Schufa",
+    "Schufa Eintrag zwei Mahnungen",
+    "unpaid bill credit agency report conditions",
+    "Meldung an Auskunftei Mahnung",
+    "negative entry after reminders",
+    "37a abs 3 bdsg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bdsg_2018/__37a.html"
+  },
+  "see_what_data_and_weighting_made_your_score": {
+   "area": "data",
+   "law": "§ 37a Abs. 4 BDSG",
+   "title": "You can ask which data and weightings produced your score and who received it",
+   "summary": "On request the company creating your score must explain in plain language the personal data and criteria used, the most important weightings, what the specific value means, and the score values and their recipients. It must answer within the GDPR deadline of Art. 12(3) and keep this information for one year.",
+   "keywords": [
+    "how was my credit score calculated",
+    "Score Gewichtung Auskunft",
+    "who received my score",
+    "Auskunft Scorewert Empfänger",
+    "explain my Schufa score factors",
+    "37a abs 4 bdsg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bdsg_2018/__37a.html"
+  },
+  "automated_score_decision_human_review": {
+   "area": "data",
+   "law": "§ 37a Abs. 5 BDSG",
+   "title": "Rejected because of your score? You can contest it and demand a decision by a human",
+   "summary": "For decisions based on score values under § 37a, you have the right against the controller to contest the decision, state your own position and obtain a decision by a natural person.",
+   "keywords": [
+    "rejected because of credit score",
+    "Scoring Widerspruch menschliche Prüfung",
+    "Vertrag abgelehnt Schufa anfechten",
+    "contest score based rejection",
+    "menschliche Überprüfung Scoring-Entscheidung",
+    "37a abs 5 bdsg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bdsg_2018/__37a.html"
+  },
+  "online_shop_must_give_phone_and_email": {
+   "area": "consumer",
+   "law": "Art. 246a § 1 Abs. 1 Satz 1 Nr. 3 EGBGB",
+   "title": "Web sellers must give you a phone number and an email address before you buy",
+   "summary": "Before a distance or off-premises contract, the trader must state its phone number and email address, and any other online contact it offers that lets you keep the correspondence with date and time on a durable medium.",
+   "keywords": [
+    "webshop has no phone number",
+    "Webhändler Telefonnummer Pflicht",
+    "contact details before buying online",
+    "E-Mail Adresse Händler Informationspflicht",
+    "how to reach a seller before ordering",
+    "246a egbgb telefonnummer"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgbeg/art_246a__1.html"
+  },
+  "personalised_price_must_be_disclosed": {
+   "area": "consumer",
+   "law": "Art. 246a § 1 Abs. 1 Satz 1 Nr. 6 EGBGB",
+   "title": "Price tailored to you by an algorithm? The web seller must say so",
+   "summary": "If the price was personalised through automated decision-making, the trader must tell you this before you enter a distance or off-premises contract.",
+   "keywords": [
+    "personalised price",
+    "personalisierter Preis Hinweis",
+    "algorithm shows me a different price",
+    "automated individual pricing disclosure",
+    "dynamic price based on my profile",
+    "246a egbgb personalisierter preis"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgbeg/art_246a__1.html"
+  },
+  "shop_must_state_software_update_period": {
+   "area": "consumer",
+   "law": "Art. 246a § 1 Abs. 1 Satz 1 Nr. 11c EGBGB",
+   "title": "Before buying a smart device or app at a distance: the minimum software update period, if known",
+   "summary": "For goods with digital elements, digital content and digital services, the trader must state the minimum period for which the manufacturer or provider supplies software updates, if the manufacturer or provider has given the trader that information.",
+   "keywords": [
+    "how long will a phone get software updates",
+    "Softwareupdates Zeitraum Angabe",
+    "update support period before buying",
+    "Mindestzeitraum Aktualisierungen Händler",
+    "smartwatch update guarantee information",
+    "246a egbgb softwareaktualisierungen"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgbeg/art_246a__1.html"
+  },
+  "shop_must_inform_about_two_year_warranty_notice": {
+   "area": "consumer",
+   "law": "Art. 246a § 1 Abs. 1 Satz 1 Nr. 11 EGBGB",
+   "title": "Before you buy goods at a distance, your statutory rights for defects must be shown prominently",
+   "summary": "Before a distance or off-premises purchase of goods, the trader must prominently inform you of the statutory liability for defects (Gewährleistung), its main elements and that it lasts at least two years, using the EU harmonised notice.",
+   "keywords": [
+    "Mitteilung über Mängelhaftung vor Vertragsschluss",
+    "Hinweis gesetzliches Gewährleistungsrecht",
+    "harmonised notice on legal guarantee",
+    "information about two year guarantee by law before purchase",
+    "Gewährleistung Mitteilung Webhändler",
+    "246a egbgb gewährleistung"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgbeg/art_246a__1.html"
+  },
+  "shop_must_disclose_deposit_or_security": {
+   "area": "consumer",
+   "law": "Art. 246a § 1 Abs. 1 Satz 1 Nr. 16 EGBGB",
+   "title": "A trader may require a deposit or security: you must be told before you sign",
+   "summary": "Where applicable, before a distance or off-premises contract the trader must tell you that you may have to provide a deposit or other financial security, and on what terms.",
+   "keywords": [
+    "deposit not mentioned before web booking",
+    "Kaution Vorabinformation Onlinevertrag",
+    "trader asks for security after contract",
+    "finanzielle Sicherheit Informationspflicht",
+    "told about deposit before ordering",
+    "246a egbgb kaution"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgbeg/art_246a__1.html"
+  },
+  "digital_content_early_start_consent_must_be_confirmed": {
+   "area": "consumer",
+   "law": "§ 312f Abs. 3 BGB",
+   "title": "Bought digital content and waived withdrawal? Your confirmation email must record it",
+   "summary": "For digital content not supplied on a physical carrier, the contract confirmation must also record, where applicable, that you expressly agreed to performance starting before the withdrawal period ends and confirmed knowing that you then lose your withdrawal right.",
+   "keywords": [
+    "digital purchase confirmation waiver",
+    "Bestätigung Verlust Widerrufsrecht E-Mail",
+    "did I agree to lose withdrawal for download",
+    "Vertragsbestätigung digitale Inhalte Zustimmung",
+    "proof that I waived withdrawal for ebook",
+    "312f abs 3 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__312f.html"
+  },
+  "invalid_extra_fee_rest_of_contract_stays": {
+   "area": "consumer",
+   "law": "§ 312a Abs. 6 BGB",
+   "title": "An invalid extra fee or hidden add-on does not cancel the rest of your contract",
+   "summary": "If an agreement on an extra payment, payment-method fee or hotline charge was not validly included in the contract or is void under § 312a(3) to (5), the rest of the contract remains valid.",
+   "keywords": [
+    "void extra fee does contract stay valid",
+    "unwirksame Zusatzgebühr Vertrag bleibt",
+    "hidden add-on invalid rest of booking",
+    "pre-ticked option void contract",
+    "Gesamtvertrag wirksam Zusatzentgelt",
+    "312a abs 6 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__312a.html"
+  },
+  "collection_fee_simple_undisputed_claim_low_rate": {
+   "area": "consumer",
+   "law": "Nr. 2300 Anm. Abs. 2 VV RVG; § 13e RDG",
+   "title": "Inkasso fee for an undisputed claim paid within two weeks of the first demand: usually only the 0.5 rate",
+   "summary": "For collecting an undisputed claim, a business fee above 0.9 is allowed only if the activity was especially extensive or difficult; in simple cases only 0.5 may be charged, usually when you pay within two weeks of the first demand. The rate cannot exceed 1.3. Collection agencies can pass on at most a lawyer's fee.",
+   "keywords": [
+    "Inkasso Gebühr zu hoch schnell bezahlt",
+    "collection fee paid within two weeks",
+    "0,5 Gebühr einfacher Fall Inkasso",
+    "how high can debt collection fees be",
+    "Geschäftsgebühr unbestrittene Forderung",
+    "2300 vv rvg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/rvg/anlage_1.html"
+  },
+  "collection_instalment_agreement_extra_fee": {
+   "area": "consumer",
+   "law": "Nr. 1000 Nr. 2 VV RVG",
+   "title": "Ratenzahlung agreed with a debt collector or lawyer: a 0.7 settlement fee can be added",
+   "summary": "A Zahlungsvereinbarung that settles how a claim will be paid while court action is temporarily waived triggers a settlement fee (Einigungsgebühr) at a rate of 0.7. If an enforceable title already exists, it also covers temporarily holding off enforcement.",
+   "keywords": [
+    "Ratenzahlungsvereinbarung Einigungsgebühr",
+    "settlement fee instalments Inkasso",
+    "Zahlungsvereinbarung Kosten Inkasso",
+    "0,7 Gebühr Ratenzahlung",
+    "1000 vv rvg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/rvg/anlage_1.html"
+  },
+  "net_neutrality_no_blocking_or_throttling_of_services": {
+   "area": "consumer",
+   "law": "Art. 3 Abs. 3 VO (EU) 2015/2120",
+   "title": "Net neutrality: your provider may not block or slow down particular apps or websites",
+   "summary": "Internet providers must treat all traffic equally. Blocking or throttling specific content, apps or services is banned except to comply with legal obligations, protect network and device security, or prevent or ease temporary or exceptional congestion. Reasonable, transparent traffic management is allowed.",
+   "keywords": [
+    "provider throttles Netflix or gaming",
+    "Netzneutralität Drosselung einzelner Dienste",
+    "ISP blocks an app",
+    "slowing down specific websites",
+    "net neutrality Germany",
+    "art 3 abs 3 vo 2015 2120"
+   ],
+   "source": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:02015R2120-20181220"
+  },
+  "internet_contract_must_state_minimum_and_normal_speeds": {
+   "area": "consumer",
+   "law": "Art. 4 Abs. 1 lit. d und e VO (EU) 2015/2120",
+   "title": "Internet contracts must state speeds: fixed lines need minimum, normal, maximum and advertised",
+   "summary": "Contracts for internet access must state, for fixed networks, the minimum, normally available, maximum and advertised download and upload speeds, and for mobile networks the estimated maximum and advertised speeds, plus the remedies for significant deviations.",
+   "keywords": [
+    "contract must show minimum internet speed",
+    "normalerweise zur Verfügung stehende Geschwindigkeit",
+    "DSL contract speed information",
+    "advertised vs guaranteed download speed",
+    "Mindestgeschwindigkeit Vertragsangabe",
+    "art 4 abs 1 vo 2015 2120"
+   ],
+   "source": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:02015R2120-20181220"
+  },
+  "internet_provider_must_have_complaint_procedure": {
+   "area": "consumer",
+   "law": "Art. 4 Abs. 2 VO (EU) 2015/2120",
+   "title": "Internet providers must have a simple, transparent complaints procedure for net neutrality and speed",
+   "summary": "Providers of internet access must set up transparent, simple and efficient procedures for handling end users' complaints about open-internet rights and the contract information on traffic management and speeds.",
+   "keywords": [
+    "complaint procedure internet provider",
+    "Beschwerdeverfahren Internetanbieter Netzneutralität",
+    "how to complain about traffic management",
+    "provider must handle speed complaint",
+    "art 4 abs 2 open internet",
+    "art 4 abs 2 vo 2015 2120"
+   ],
+   "source": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:02015R2120-20181220"
+  },
+  "subscription_total_price_per_billing_period": {
+   "area": "consumer",
+   "law": "Art. 246a § 1 Abs. 1 Satz 1 Nr. 8 EGBGB",
+   "title": "Subscription: you must be told the total price per billing period before you sign up",
+   "summary": "For open-ended or subscription contracts concluded at a distance or off-premises, the trader must state the total price per billing period, and for flat-rate charges the monthly total. If the total cannot be fixed in advance, the method of calculation must be given.",
+   "keywords": [
+    "subscription price per billing period disclosure",
+    "Gesamtpreis pro Abrechnungszeitraum Abo",
+    "monthly total before subscribing",
+    "Abofalle Preisangabe vor Abschluss",
+    "flat rate subscription total cost info",
+    "246a egbgb abonnement"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgbeg/art_246a__1.html"
+  },
+  "shop_must_say_when_there_is_no_withdrawal_right": {
+   "area": "consumer",
+   "law": "Art. 246a § 1 Abs. 3 EGBGB",
+   "title": "If something cannot be withdrawn from, the distance trader must tell you beforehand",
+   "summary": "Where an exception means there is no right of withdrawal, the trader must inform you that you cannot withdraw. Where the right can end early, you must be told under which circumstances you lose it.",
+   "keywords": [
+    "shop did not say no withdrawal possible",
+    "Hinweis kein Widerrufsrecht vor Bestellung",
+    "informed that I lose withdrawal right",
+    "Erlöschen Widerrufsrecht Information",
+    "non-returnable item warning before purchase",
+    "246a egbgb abs 3"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgbeg/art_246a__1.html"
+  },
+  "shop_must_inform_about_return_costs": {
+   "area": "consumer",
+   "law": "Art. 246a § 1 Abs. 2 EGBGB",
+   "title": "Distance purchase: you must be told beforehand if you have to pay the return costs",
+   "summary": "Where a withdrawal right exists, the trader must inform you about its conditions, deadline and procedure with the model withdrawal form, and where applicable that you bear the return costs (with the amount-related information for goods that cannot go by normal post).",
+   "keywords": [
+    "return shipping cost not announced",
+    "Rücksendekosten Belehrung",
+    "model withdrawal form must be provided",
+    "Muster-Widerrufsformular Pflicht",
+    "told I pay returns before buying",
+    "246a egbgb abs 2"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgbeg/art_246a__1.html"
+  },
+  "shop_must_state_delivery_date_and_payment_terms": {
+   "area": "consumer",
+   "law": "Art. 246a § 1 Abs. 1 Satz 1 Nr. 10 EGBGB",
+   "title": "Distance order: the seller must state payment terms and by when it will deliver",
+   "summary": "Before a distance or off-premises contract the trader must give the payment, delivery and performance terms, the date by which it must deliver or perform, and where applicable its complaint handling procedure.",
+   "keywords": [
+    "web seller gives no delivery date",
+    "Liefertermin Angabe Pflicht",
+    "delivery deadline before ordering",
+    "Zahlungs- und Lieferbedingungen Information",
+    "shop complaint handling procedure information",
+    "246a egbgb liefertermin"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgbeg/art_246a__1.html"
+  },
+  "shop_must_disclose_minimum_commitment_and_termination_terms": {
+   "area": "consumer",
+   "law": "Art. 246a § 1 Abs. 1 Satz 1 Nr. 14 und 15 EGBGB",
+   "title": "Before you sign up on the web: contract length, cancellation terms and minimum commitment must be shown",
+   "summary": "Where applicable, the trader must state the contract term, or the termination conditions for open-ended or automatically renewing contracts, and the minimum duration of your obligations.",
+   "keywords": [
+    "contract term not shown before signup",
+    "Vertragslaufzeit Kündigungsbedingungen Information",
+    "minimum commitment disclosure",
+    "automatic renewal terms before ordering",
+    "Mindestdauer der Verpflichtungen",
+    "246a egbgb laufzeit"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgbeg/art_246a__1.html"
+  },
+  "shop_must_name_binding_dispute_settlement": {
+   "area": "consumer",
+   "law": "Art. 246a § 1 Abs. 1 Satz 1 Nr. 19 EGBGB",
+   "title": "A trader bound to an out-of-court complaint body must tell you how to access it",
+   "summary": "Where applicable, before a distance or off-premises contract the trader must state that you can use an out-of-court complaint and redress procedure to which it is subject, and the conditions for access.",
+   "keywords": [
+    "out-of-court complaint procedure trader",
+    "Schlichtung Hinweis Onlinehändler",
+    "alternative dispute resolution information before buying",
+    "Rechtsbehelfsverfahren Unternehmer unterworfen",
+    "ombudsman for web seller",
+    "246a egbgb beschwerdeverfahren"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgbeg/art_246a__1.html"
+  },
+  "shop_must_inform_about_spare_parts_and_repair": {
+   "area": "consumer",
+   "law": "Art. 246a § 1 Abs. 1 Satz 1 Nr. 20 und 21 EGBGB",
+   "title": "Distance purchase: repairability score or spares and repair information must be given",
+   "summary": "Where applicable, the trader must state the EU repairability score. If there is none and the manufacturer provides the information, it must state availability, estimated cost and ordering of spares, availability of repair instructions and any repair restrictions.",
+   "keywords": [
+    "repairability score web seller",
+    "Reparierbarkeitswert Angabe",
+    "spares availability before buying",
+    "Ersatzteile Information Händler",
+    "repair restrictions disclosure",
+    "246a egbgb reparatur",
+    "spare parts availability before buying"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgbeg/art_246a__1.html"
+  },
+  "sms_sender_name_only_if_identifiable_and_no_reply": {
+   "area": "consumer",
+   "law": "§ 120 Abs. 5 TKG",
+   "title": "SMS with a sender name instead of a number: only if the sender is identifiable and you cannot reply",
+   "summary": "For text messages sent over the public network, short codes and alphanumeric sender IDs are allowed only if the recipient can clearly identify the sender and no two-way communication is made possible. Otherwise the caller-ID rules apply accordingly.",
+   "keywords": [
+    "SMS sender name instead of number",
+    "alphanumerische Absenderkennung",
+    "fake parcel SMS sender ID",
+    "text message shows company name",
+    "Absenderkennung SMS Regeln",
+    "120 abs 5 tkg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/tkg_2021/__120.html"
+  },
+  "score_unpaid_claim_with_termination_for_arrears": {
+   "area": "data",
+   "law": "§ 37a Abs. 3 Nr. 5 BDSG",
+   "title": "Contract cancellable for non-payment: the arrears can affect your score if you were warned before",
+   "summary": "A credit agency may also take an overdue, unpaid claim into account for scoring if the underlying contract can be terminated without notice because of payment arrears and you were informed beforehand that it might be reported.",
+   "keywords": [
+    "arrears termination without notice credit report",
+    "fristlose Kündigung Zahlungsrückstand Auskunftei",
+    "rent arrears affect credit score",
+    "phone arrears reported to credit agency",
+    "Zahlungsrückstände Scoring Unterrichtung",
+    "37a abs 3 nr 5 bdsg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bdsg_2018/__37a.html"
+  },
+  "shop_must_give_complaints_address": {
+   "area": "consumer",
+   "law": "Art. 246a § 1 Abs. 1 Satz 1 Nr. 4 EGBGB",
+   "title": "Web seller: you must be told the business address where you can send complaints",
+   "summary": "Before a distance or off-premises contract the trader must give its business address for complaints, in addition to its identity and contact details, and the address of a principal it acts for if different.",
+   "keywords": [
+    "address for complaints web seller",
+    "Geschäftsanschrift für Beschwerden",
+    "where to send a complaint to a trader",
+    "Beschwerdeanschrift Unternehmer Information",
+    "complaints address before ordering",
+    "246a egbgb beschwerden"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgbeg/art_246a__1.html"
   }
  },
  "free_help": {
