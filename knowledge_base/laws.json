@@ -1,7 +1,7 @@
 {
  "_meta": {
   "description": "Verified general legal information for students in Germany, used by Student Rights Check. Every statement the tool makes must come from this file. Nothing here is advice for an individual case.",
-  "last_verified": "2026-12-22",
+  "last_verified": "2026-12-23",
   "verified_by": "Checked against the official law text (gesetze-im-internet.de, gesetze-bayern.de, eur-lex) or the official source listed in each entry",
   "region_note": "Federal law applies everywhere. University (exam) rules are verified for Bavaria (RaPO / BayHIG / AGVwGO); housing values marked 'München' are Munich-specific."
  },
@@ -14054,7 +14054,8 @@
     "void",
     "from the beginning",
     "retroactive",
-    "contract"
+    "contract",
+    "happens to a contract"
    ],
    "source": "https://www.gesetze-im-internet.de/bgb/__142.html"
   },
@@ -20323,7 +20324,8 @@
     "tenant died spouse takes over lease",
     "tod des mieters eintrittsrecht ehegatte",
     "partner of deceased tenant flat",
-    "563 abs 1 bgb"
+    "563 abs 1 bgb",
+    "husband was the tenant"
    ],
    "source": "https://www.gesetze-im-internet.de/bgb/__563.html"
   },
@@ -26332,7 +26334,8 @@
     "naturalisation spouse and children together",
     "familie einbürgerung gemeinsam",
     "kinder miteinbürgern",
-    "10 abs 2 stag"
+    "10 abs 2 stag",
+    "werden ehepartner und kinder"
    ],
    "source": "https://www.gesetze-im-internet.de/stag/__10.html"
   },
@@ -54603,7 +54606,8 @@
     "paid tutoring myself reimbursement",
     "nachträglich erstatten BuT",
     "klassenfahrt selbst bezahlt",
-    "30 sgb ii"
+    "30 sgb ii",
+    "already paid the club"
    ],
    "source": "https://www.gesetze-im-internet.de/sgb_2/__30.html"
   },
@@ -60105,6 +60109,2343 @@
     "24b abs 3 estg"
    ],
    "source": "https://www.gesetze-im-internet.de/estg/__24b.html"
+  },
+  "estate_passes_as_a_whole_at_death": {
+   "area": "consumer",
+   "law": "§ 1922 BGB",
+   "title": "Inheriting: the whole estate, debts included, passes to the heirs at the moment of death",
+   "summary": "When a person dies, their assets pass as one whole (Gesamtrechtsnachfolge) to one or more heirs. The rules on inheritances also apply to the share of each co-heir. Heirs are also liable for the estate's debts (§ 1967 BGB), although an inheritance can be refused in time and liability can be limited under certain rules.",
+   "keywords": [
+    "universal succession germany",
+    "what happens to property when someone dies",
+    "gesamtrechtsnachfolge erbschaft",
+    "erbfall vermögen geht auf erben über",
+    "1922 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__1922.html"
+  },
+  "unborn_child_can_inherit_if_already_conceived": {
+   "area": "consumer",
+   "law": "§ 1923 BGB",
+   "title": "A baby not yet born can inherit if already conceived when the person died",
+   "summary": "Only someone who is alive at the time of the death can be an heir. A child who was already conceived but not yet born at that time counts as born before the death.",
+   "keywords": [
+    "unborn child inheritance",
+    "pregnant when partner died inherit",
+    "erbfähigkeit ungeborenes kind",
+    "nasciturus erbe",
+    "1923 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__1923.html"
+  },
+  "parents_inherit_if_you_die_without_children": {
+   "area": "consumer",
+   "law": "§ 1925 Abs. 1 und 2 BGB",
+   "title": "No children: your parents are the next group of legal heirs and share equally if both are alive",
+   "summary": "If there is no will and no descendant, the second order of heirs applies: the parents and their descendants. If both parents are alive they inherit alone in equal shares, so siblings get nothing then. A surviving spouse has a separate share.",
+   "keywords": [
+    "second order heirs germany",
+    "no children who inherits parents",
+    "gesetzliche erben zweiter ordnung",
+    "erben eltern ohne testament",
+    "without children and without a will",
+    "do my parents inherit",
+    "1925 abs 2 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__1925.html"
+  },
+  "siblings_step_into_a_dead_parents_inheritance_share": {
+   "area": "consumer",
+   "law": "§ 1925 Abs. 3 BGB",
+   "title": "Brothers and sisters inherit in place of a parent who has already died",
+   "summary": "Among second-order heirs, if a parent has died before the deceased, that parent's descendants (for example siblings, nieces and nephews) take the parent's place. If that parent left no descendants, the surviving parent inherits alone.",
+   "keywords": [
+    "when my brother dies",
+    "do siblings inherit in germany",
+    "brother died inheritance share",
+    "erben geschwister gesetzliche erbfolge",
+    "halbgeschwister erbe elternteil verstorben",
+    "1925 abs 3 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__1925.html"
+  },
+  "grandparents_are_third_order_heirs": {
+   "area": "consumer",
+   "law": "§ 1926 BGB",
+   "title": "Grandparents, aunts, uncles and cousins only inherit as the third group of legal heirs",
+   "summary": "The third order of heirs is the grandparents and their descendants. If all grandparents are alive they inherit alone in equal shares; where a grandparent has died, their descendants (such as your aunts, uncles or cousins) take that place.",
+   "keywords": [
+    "third order heirs germany",
+    "do cousins inherit",
+    "aunt uncle inheritance without will",
+    "dritte ordnung erben großeltern",
+    "1926 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__1926.html"
+  },
+  "closer_order_of_heirs_excludes_all_others": {
+   "area": "consumer",
+   "law": "§ 1930 BGB",
+   "title": "One relative in a closer group of heirs shuts out all relatives in more distant groups",
+   "summary": "A relative is not a legal heir as long as there is a relative of an earlier order. For example, a single child or grandchild (first order) excludes parents and siblings (second order).",
+   "keywords": [
+    "order of succession germany",
+    "gesetzliche erbfolge reihenfolge",
+    "who inherits first child or parents",
+    "nähere ordnung schließt aus",
+    "shut out their brothers",
+    "child of the dead person",
+    "1930 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__1930.html"
+  },
+  "spouse_gets_household_items_in_advance": {
+   "area": "consumer",
+   "law": "§ 1932 BGB",
+   "title": "Widowed spouse may take household items on top of their inheritance share",
+   "summary": "As a legal heir next to second-order relatives or grandparents, the surviving spouse also receives the marital household items and wedding presents (the Voraus). Next to descendants, the spouse gets these only as far as needed to run a reasonable household.",
+   "keywords": [
+    "voraus ehegatte hausrat",
+    "widow keeps furniture inheritance",
+    "spouse household goods after death",
+    "wedding presents inheritance",
+    "1932 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__1932.html"
+  },
+  "separated_spouse_loses_inheritance_once_divorce_filed": {
+   "area": "consumer",
+   "law": "§ 1933 BGB",
+   "title": "A spouse loses the legal inheritance if the deceased had filed for or agreed to a valid divorce",
+   "summary": "The surviving spouse's legal inheritance right and Voraus are excluded if, at the time of death, the conditions for divorce were met and the deceased had applied for the divorce or consented to it. Separation alone is not enough.",
+   "keywords": [
+    "inheritance during divorce proceedings",
+    "separated but not divorced who inherits",
+    "scheidungsantrag erbrecht ehegatte",
+    "trennungsjahr erbe",
+    "1933 bgb",
+    "separated husband died while"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__1933.html"
+  },
+  "state_inherits_if_no_relatives_or_partner": {
+   "area": "consumer",
+   "law": "§ 1936 BGB",
+   "title": "If there is no relative, spouse or registered life partner, the state inherits",
+   "summary": "If at the time of death there is no relative, spouse or registered life partner of the deceased, the federal state where the deceased last lived (or, if no residence can be determined, had their habitual abode) inherits. In all other cases the Federal Republic inherits.",
+   "keywords": [
+    "no heirs who gets money germany",
+    "state inherits estate",
+    "fiskus als erbe",
+    "erbrecht des staates",
+    "no family at all",
+    "who gets the money when a person dies",
+    "1936 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__1936.html"
+  },
+  "refusing_inheritance_needs_court_or_notary": {
+   "area": "consumer",
+   "law": "§ 1945 Abs. 1 BGB",
+   "title": "Rejecting an inheritance: declare it at the probate court or with a notarised signature, not by letter",
+   "summary": "An inheritance is refused by a declaration to the probate court (Nachlassgericht). It must be recorded by the court or be in publicly certified form (usually via a notary). A simple letter, e-mail or phone call is not enough.",
+   "keywords": [
+    "how to reject an inheritance",
+    "erbe ausschlagen nachlassgericht",
+    "erbausschlagung notar form",
+    "refuse inheritance by letter",
+    "1945 abs 1 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__1945.html"
+  },
+  "refusing_for_someone_needs_notarised_power_of_attorney": {
+   "area": "consumer",
+   "law": "§ 1945 Abs. 3 BGB",
+   "title": "Rejecting an inheritance through a representative needs a publicly certified power of attorney or notarial proof",
+   "summary": "A representative who refuses an inheritance for you needs a power of attorney in publicly certified form. It must be attached to the declaration or handed in within the refusal deadline. Instead, the authority can be proven by a notarial certificate, which may also be submitted later.",
+   "keywords": [
+    "vollmacht zur erbausschlagung",
+    "relative reject inheritance on my behalf",
+    "beglaubigte vollmacht erbe ausschlagen",
+    "power of attorney to disclaim estate",
+    "reject the inheritance for me",
+    "written authorisation",
+    "1945 abs 3 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__1945.html"
+  },
+  "inheritance_can_be_refused_right_after_death": {
+   "area": "consumer",
+   "law": "§ 1946 BGB",
+   "title": "You can accept or refuse an inheritance as soon as the death has happened",
+   "summary": "An heir can accept or reject the inheritance as soon as the succession has opened, meaning from the death on. There is no need to wait for the probate court to contact you.",
+   "keywords": [
+    "reject inheritance before court letter",
+    "erbe sofort ausschlagen",
+    "earliest time to disclaim inheritance",
+    "annahme ab erbfall möglich",
+    "1946 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__1946.html"
+  },
+  "inheritance_refusal_cannot_have_conditions": {
+   "area": "consumer",
+   "law": "§ 1947 BGB",
+   "title": "No 'only if' when accepting or rejecting an inheritance",
+   "summary": "Accepting or refusing an inheritance cannot be made subject to a condition or a time limit. A refusal such as 'only if there are debts' is not possible.",
+   "keywords": [
+    "conditional disclaimer inheritance",
+    "erbausschlagung unter bedingung",
+    "reject only if there are debts",
+    "ausschlagung befristet unwirksam",
+    "on the condition that",
+    "refuse the inheritance on the condition",
+    "1947 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__1947.html"
+  },
+  "cannot_reject_only_part_of_inheritance": {
+   "area": "consumer",
+   "law": "§ 1950 BGB",
+   "title": "You cannot keep the good parts of an inheritance and refuse the debts",
+   "summary": "Acceptance and refusal cannot be limited to a part of the inheritance. A partial refusal is invalid.",
+   "keywords": [
+    "reject only the debts",
+    "partial disclaimer of inheritance",
+    "teilausschlagung erbschaft unwirksam",
+    "keep car refuse debts",
+    "1950 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__1950.html"
+  },
+  "right_to_refuse_passes_to_your_heirs": {
+   "area": "consumer",
+   "law": "§ 1952 BGB",
+   "title": "If an heir dies before deciding, the right to refuse passes on to that heir's own heirs",
+   "summary": "The right to reject an inheritance can itself be inherited. If the heir dies before the deadline ends, it does not run out before the deadline for that heir's own estate has ended, and each of several heirs can refuse the part matching their share.",
+   "keywords": [
+    "ausschlagungsrecht vererblich",
+    "heir died before deciding",
+    "inherited right to disclaim",
+    "erbeserbe ausschlagung",
+    "1952 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__1952.html"
+  },
+  "after_refusal_share_goes_to_next_heir": {
+   "area": "consumer",
+   "law": "§ 1953 BGB",
+   "title": "If you reject an inheritance it moves to the next in line, which may be your own children",
+   "summary": "A rejected inheritance counts as never having passed to you. It goes to whoever would have inherited if you had already been dead at the time of the death, often your own children, who then have to decide for themselves.",
+   "keywords": [
+    "who inherits after i refuse",
+    "erbausschlagung kinder rücken nach",
+    "next in line after disclaimer",
+    "ausgeschlagene erbschaft geht an",
+    "go to my child",
+    "inheritance then go to",
+    "1953 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__1953.html"
+  },
+  "six_months_to_refuse_inheritance_if_abroad": {
+   "area": "consumer",
+   "law": "§ 1944 Abs. 3 BGB",
+   "title": "Six months instead of six weeks to reject if the deceased lived abroad or you were abroad",
+   "summary": "The deadline for rejecting an inheritance is six months if the deceased's last residence was only abroad, or if the heir was abroad when the deadline started.",
+   "keywords": [
+    "erbe ausschlagen aus dem ausland",
+    "six months to disclaim inheritance abroad",
+    "international student inheritance deadline",
+    "ausschlagungsfrist sechs monate ausland",
+    "outside germany when i learned",
+    "on exchange outside germany",
+    "1944 abs 3 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__1944.html"
+  },
+  "contesting_acceptance_deadline_starts_when_you_learn_reason": {
+   "area": "consumer",
+   "law": "§ 1954 BGB",
+   "title": "Undoing an acceptance or refusal: usually six weeks from discovering the ground, with a 30-year cap",
+   "summary": "The period for contesting an acceptance or refusal of an inheritance is six weeks, or six months if the deceased's last residence was only abroad or the heir was abroad when the period began. In a case of threat it starts when the pressure ends, otherwise when you learn of the ground for contesting. Contesting is excluded once 30 years have passed since the acceptance or refusal.",
+   "keywords": [
+    "found debts after accepting inheritance when does deadline start",
+    "anfechtungsfrist erbschaft beginn",
+    "kenntnis vom anfechtungsgrund erbe",
+    "threatened into accepting inheritance",
+    "discovered a mistake",
+    "when do the six weeks count",
+    "1954 abs 2 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__1954.html"
+  },
+  "contesting_inheritance_declaration_goes_to_probate_court": {
+   "area": "consumer",
+   "law": "§ 1955 BGB",
+   "title": "Contesting an acceptance or refusal must be declared to the probate court in the same strict form",
+   "summary": "An acceptance or refusal of an inheritance is contested by declaration to the probate court, and the same form rules as for refusal apply: recorded by the court or publicly certified.",
+   "keywords": [
+    "erbschaftsannahme anfechten nachlassgericht",
+    "how to undo accepting an inheritance",
+    "anfechtung erbausschlagung form",
+    "challenge disclaimer court",
+    "1955 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__1955.html"
+  },
+  "missed_refusal_deadline_can_sometimes_be_contested": {
+   "area": "consumer",
+   "law": "§ 1956 BGB",
+   "title": "Missed the deadline to reject? Missing it can be contested on legal grounds",
+   "summary": "Letting the refusal deadline pass can be contested in the same way as an express acceptance. This needs a recognised ground for contesting, such as a relevant mistake, and has its own deadline: six weeks, or six months if the deceased's last residence was only abroad or the heir was abroad when that period began.",
+   "keywords": [
+    "missed inheritance rejection deadline",
+    "ausschlagungsfrist versäumt anfechten",
+    "i did not know the six week rule",
+    "frist verpasst erbe schulden",
+    "1956 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__1956.html"
+  },
+  "contesting_acceptance_counts_as_refusal": {
+   "area": "consumer",
+   "law": "§ 1957 BGB",
+   "title": "Successfully contesting your acceptance automatically counts as rejecting the inheritance",
+   "summary": "Contesting an acceptance counts as a refusal of the inheritance, and contesting a refusal counts as acceptance. If a refusal is contested, the probate court should tell the person who had received the inheritance because of that refusal.",
+   "keywords": [
+    "anfechtung der annahme gilt als ausschlagung",
+    "anfechtung wirkung erbe",
+    "treated as having rejected",
+    "contest my acceptance of the estate",
+    "1957 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__1957.html"
+  },
+  "creditors_cannot_sue_heir_before_acceptance": {
+   "area": "consumer",
+   "law": "§ 1958 BGB",
+   "title": "Creditors of the deceased cannot take you to court before you have accepted the inheritance",
+   "summary": "A claim directed against the estate cannot be enforced in court against the heir before the heir has accepted the inheritance.",
+   "keywords": [
+    "creditor sues me for dead relative debt",
+    "klage gegen erben vor annahme",
+    "debt collector after death before accepting",
+    "nachlassverbindlichkeit vor erbschaftsannahme",
+    "sue me while i am still deciding",
+    "still deciding whether to accept",
+    "1958 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__1958.html"
+  },
+  "acting_on_estate_before_refusing_it": {
+   "area": "consumer",
+   "law": "§ 1959 BGB",
+   "title": "Urgent things you did for the estate before rejecting it are partly protected",
+   "summary": "An heir who handles estate matters before refusing is treated towards the next heir like someone managing another's affairs without a mandate. A disposal of estate property stays valid if it could not be postponed without harming the estate.",
+   "keywords": [
+    "handled things before disclaiming",
+    "nachlass angelegenheiten vor ausschlagung",
+    "urgent estate tasks before rejecting",
+    "geschäftsführung ohne auftrag erbe",
+    "1959 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__1959.html"
+  },
+  "heir_pays_funeral_costs": {
+   "area": "consumer",
+   "law": "§ 1968 BGB",
+   "title": "The heir has to bear the cost of the funeral",
+   "summary": "The costs of the deceased person's funeral are borne by the heir, under inheritance law.",
+   "keywords": [
+    "who pays for the funeral germany",
+    "bestattungskosten erbe",
+    "beerdigungskosten wer zahlt",
+    "heir funeral expenses",
+    "1968 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__1968.html"
+  },
+  "household_members_thirty_days_after_death": {
+   "area": "consumer",
+   "law": "§ 1969 BGB",
+   "title": "Family in the deceased's household can stay and be supported for 30 days after the death",
+   "summary": "Family members who belonged to the deceased's household and were maintained by them can require the heir, for the first 30 days after the death, to provide support as before and to let them use the home and household items. A will can provide otherwise.",
+   "keywords": [
+    "dreißigster erbrecht",
+    "stay in flat after parent dies 30 days",
+    "heir must support household members",
+    "weiterwohnen nach todesfall familienangehörige",
+    "1969 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__1969.html"
+  },
+  "heir_can_delay_paying_estate_debts_three_months": {
+   "area": "consumer",
+   "law": "§ 2014 BGB",
+   "title": "After accepting, an heir may hold back payment of the deceased's debts for up to three months",
+   "summary": "An heir may refuse to settle an estate debt until three months have passed since accepting the inheritance, but not beyond the drawing up of an inventory.",
+   "keywords": [
+    "dreimonatseinrede erbe",
+    "delay paying inherited debts",
+    "aufschiebende einrede nachlass",
+    "time to check estate debts",
+    "dead person's bills",
+    "bills immediately",
+    "2014 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__2014.html"
+  },
+  "small_estate_heir_can_limit_liability_to_estate": {
+   "area": "consumer",
+   "law": "§ 1990 BGB",
+   "title": "Estate too small even for proceedings: the heir can refuse to pay debts from own money",
+   "summary": "If estate administration or estate insolvency is not worthwhile because the estate does not cover the costs, the heir may refuse to pay creditors beyond what the estate contains, and must then hand the estate over for enforcement.",
+   "keywords": [
+    "dürftigkeitseinrede",
+    "inherited debts but nothing in estate",
+    "nachlass reicht nicht für kosten",
+    "erbe schulden eigenes vermögen schützen",
+    "1990 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__1990.html"
+  },
+  "co_heir_can_sell_share_only_with_notary": {
+   "area": "consumer",
+   "law": "§ 2033 BGB",
+   "title": "A co-heir can sell their whole share with a notary, but not their slice of a single item",
+   "summary": "Each co-heir can dispose of their share in the estate as a whole; the contract needs notarisation. A co-heir cannot dispose of their share in individual objects of the estate.",
+   "keywords": [
+    "sell my inheritance share",
+    "erbteil verkaufen notar",
+    "anteil am einzelnen nachlassgegenstand",
+    "transfer share of estate",
+    "sell my part of the inherited",
+    "inherited house share",
+    "2033 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__2033.html"
+  },
+  "co_heirs_first_refusal_two_months": {
+   "area": "consumer",
+   "law": "§ 2034 BGB",
+   "title": "If a co-heir sells their share to an outsider, the other heirs can buy it first within two months",
+   "summary": "When a co-heir sells their share to a third party, the other co-heirs have a statutory right of first refusal. The period to exercise it is two months, and the right is inheritable.",
+   "keywords": [
+    "vorkaufsrecht miterben",
+    "co heir sells share to stranger",
+    "sold his inheritance share",
+    "can i step in",
+    "right of first refusal inheritance",
+    "2034 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__2034.html"
+  },
+  "co_heirs_manage_estate_together_urgent_steps_alone": {
+   "area": "consumer",
+   "law": "§ 2038 Abs. 1 BGB",
+   "title": "Heirs manage the estate together, but any one may take urgent steps to protect it",
+   "summary": "Co-heirs administer the estate jointly and each must cooperate in measures needed for proper management. Measures necessary to preserve the estate can be taken by one heir without the others.",
+   "keywords": [
+    "erbengemeinschaft verwaltung mitwirken",
+    "co heir refuses to cooperate",
+    "urgent repair inherited house alone",
+    "notverwaltungsrecht miterbe",
+    "2038 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__2038.html"
+  },
+  "single_heir_can_collect_claim_for_all": {
+   "area": "consumer",
+   "law": "§ 2039 BGB",
+   "title": "One co-heir can demand money owed to the estate, but only for payment to all heirs",
+   "summary": "If the estate has a claim against someone, that debtor can only pay or deliver to all heirs together. Each co-heir may demand this on their own, but only for all heirs, and can instead require the money or item to be deposited for all of them or, if it cannot be deposited, handed to a custodian appointed by a court.",
+   "keywords": [
+    "miterbe forderung einziehen",
+    "someone owes money to the estate",
+    "leistung an alle erben",
+    "can one heir claim debt",
+    "2039 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__2039.html"
+  },
+  "heirs_dispose_of_estate_items_only_jointly": {
+   "area": "consumer",
+   "law": "§ 2040 BGB",
+   "title": "Selling or giving away something from the estate needs all co-heirs",
+   "summary": "Heirs can dispose of an object belonging to the estate only jointly. A debtor of the estate also cannot set off a claim they have against just one co-heir.",
+   "keywords": [
+    "gemeinschaftliche verfügung erben",
+    "can one heir sell the car",
+    "sell inherited item without siblings",
+    "nachlassgegenstand verkaufen alle zustimmen",
+    "2040 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__2040.html"
+  },
+  "caring_child_can_claim_extra_share_among_siblings": {
+   "area": "consumer",
+   "law": "§ 2057a BGB",
+   "title": "A child or grandchild who cared for the deceased for a long time may get a larger share",
+   "summary": "A descendant who inherits under the statutory rules together with other descendants (or in matching shares under a will, § 2052 BGB) can claim a balancing amount when they divide the estate, if over a longer period they contributed particularly, for example by caring for the deceased or working in their household or business. It is excluded where adequate pay was given or agreed, or there is another legal claim for the work; the amount is set by fairness.",
+   "keywords": [
+    "ausgleich für pflege erbe",
+    "i cared for my parent extra inheritance",
+    "pflegeleistungen unter geschwistern",
+    "compensation for care inheritance",
+    "looked after my sick",
+    "more of the inheritance",
+    "2057a bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__2057a.html"
+  },
+  "tearing_up_a_will_revokes_it": {
+   "area": "consumer",
+   "law": "§ 2255 BGB",
+   "title": "Destroying your will or crossing it out with intent to cancel it revokes it",
+   "summary": "A will can be revoked by destroying the document or by changing it in a way that shows you intend to cancel it. If the testator did this, the intention to revoke is presumed.",
+   "keywords": [
+    "testament zerreißen",
+    "destroy old will",
+    "durchstreichen testament widerruf",
+    "crossed out will still valid",
+    "rip up the paper",
+    "will cancelled if i rip",
+    "2255 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__2255.html"
+  },
+  "old_will_revives_when_later_will_revoked": {
+   "area": "consumer",
+   "law": "§ 2258 Abs. 2 BGB",
+   "title": "Cancelling a newer will usually brings the older one back into force",
+   "summary": "If a later will that had replaced an earlier one is itself revoked, the earlier will is, in case of doubt, effective again as if it had never been revoked.",
+   "keywords": [
+    "old will revives",
+    "früheres testament wieder wirksam",
+    "revoke second will first will valid again",
+    "widerruf des späteren testaments",
+    "2258 abs 2 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__2258.html"
+  },
+  "parents_and_spouse_can_claim_compulsory_share": {
+   "area": "consumer",
+   "law": "§ 2303 Abs. 2 BGB",
+   "title": "Parents and a spouse left out of a will have a Pflichtteil right too",
+   "summary": "The deceased's parents and spouse have the same right to a Pflichtteil as descendants if a will excludes them from succession. Parents have no claim to the extent that a closer descendant claims their own Pflichtteil or accepts what was left to them (§ 2309 BGB).",
+   "keywords": [
+    "pflichtteil eltern",
+    "everything to his girlfriend",
+    "as his parents",
+    "can we as his parents claim",
+    "son left everything",
+    "son left everything to his girlfriend",
+    "2303 abs 2 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__2303.html"
+  },
+  "restricted_heir_can_refuse_and_claim_compulsory_share": {
+   "area": "consumer",
+   "law": "§ 2306 BGB",
+   "title": "An heir burdened with conditions or legacies can reject and still claim the compulsory share",
+   "summary": "A person entitled to a Pflichtteil who is made heir but restricted (for example by an executor, a later heir or a division order) or burdened with a legacy or obligation can refuse the inheritance and demand the Pflichtteil. The refusal period starts only once they know of the restriction.",
+   "keywords": [
+    "beschwerter erbe pflichtteil",
+    "inheritance with strings attached",
+    "testamentsvollstreckung ausschlagen pflichtteil",
+    "reject burdened inheritance keep share",
+    "2306 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__2306.html"
+  },
+  "legacy_instead_of_compulsory_share_choice": {
+   "area": "consumer",
+   "law": "§ 2307 BGB",
+   "title": "Left only a specific gift in a will? You may reject it and claim the full compulsory share",
+   "summary": "A person entitled to a Pflichtteil who receives a legacy can refuse it and demand the Pflichtteil. If they keep the legacy, its value is deducted. The burdened heir may set a reasonable deadline for them to declare whether they accept it; if they do not declare acceptance in time, the legacy counts as refused.",
+   "keywords": [
+    "vermächtnis ausschlagen pflichtteil",
+    "only left a small gift in will",
+    "legacy versus compulsory share",
+    "frist zur annahme vermächtnis",
+    "only left me",
+    "left me his watch",
+    "2307 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__2307.html"
+  },
+  "compulsory_share_claim_arises_at_death_and_transferable": {
+   "area": "consumer",
+   "law": "§ 2317 BGB",
+   "title": "The compulsory share claim arises at the moment of death and can be inherited or assigned",
+   "summary": "The claim to the Pflichtteil arises with the death. It can be inherited and transferred to someone else.",
+   "keywords": [
+    "when does pflichtteil arise",
+    "pflichtteilsanspruch vererblich",
+    "assign compulsory share claim",
+    "pflichtteil abtreten",
+    "2317 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__2317.html"
+  },
+  "gift_recipient_may_have_to_pay_compulsory_share_top_up": {
+   "area": "consumer",
+   "law": "§ 2329 BGB",
+   "title": "If the heir need not top up your compulsory share, you may claim from the person given the gift",
+   "summary": "Where the heir is not obliged to pay the supplement for lifetime gifts, the entitled person can require the recipient to surrender the gift, only as far as needed to cover the missing amount, under unjust enrichment rules. The recipient can avoid this by paying the missing amount.",
+   "keywords": [
+    "beschenkter pflichtteilsergänzung",
+    "claim against person who got the gift",
+    "herausgabe geschenk pflichtteil",
+    "heir cannot pay supplement",
+    "from the person who got it",
+    "house was given away",
+    "2329 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__2329.html"
+  },
+  "disinheriting_compulsory_share_only_for_serious_reasons": {
+   "area": "consumer",
+   "law": "§ 2333 BGB",
+   "title": "Parents can take away a child's compulsory share only for very serious reasons",
+   "summary": "A will can withdraw a descendant's Pflichtteil only on listed grounds: attempting to kill the testator, their spouse, another descendant or a similarly close person; a serious crime against one of them; malicious breach of a maintenance duty owed to the testator; or a final sentence of at least one year without probation for an intentional offence (or a final committal to psychiatric or addiction treatment for a similarly serious intentional act) that makes sharing in the estate unreasonable. A quarrel or lack of contact is not on the list.",
+   "keywords": [
+    "pflichtteil entziehen gründe",
+    "pflichtteilsentziehung straftat",
+    "even my compulsory share",
+    "stopped talking",
+    "2333 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__2333.html"
+  },
+  "removing_compulsory_share_must_state_reason_in_will": {
+   "area": "consumer",
+   "law": "§ 2336 BGB",
+   "title": "Removing a compulsory share only works if the reason is written in the will",
+   "summary": "Withdrawal of the Pflichtteil is made in a will. The ground must exist when the will is made and must be stated in it. Whoever relies on the withdrawal has to prove the ground.",
+   "keywords": [
+    "pflichtteilsentzug im testament begründen",
+    "disinheritance reason must be stated",
+    "beweislast pflichtteilsentziehung",
+    "will removes compulsory share without reason",
+    "2336 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__2336.html"
+  },
+  "power_of_attorney_usually_needs_no_form": {
+   "area": "consumer",
+   "law": "§ 167 BGB",
+   "title": "A power of attorney can usually be given informally, even where the contract needs a form",
+   "summary": "Authority is granted by telling the agent or the other party. As a rule it does not need the form required for the transaction itself. Exceptions exist, for example some declarations need a certified power of attorney.",
+   "keywords": [
+    "is verbal power of attorney valid",
+    "mündliche vollmacht gültig",
+    "vollmacht formfrei",
+    "authorise someone orally",
+    "167 abs 2 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__167.html"
+  },
+  "you_can_revoke_a_power_of_attorney": {
+   "area": "consumer",
+   "law": "§ 168 BGB",
+   "title": "You can normally revoke a power of attorney, even while the underlying arrangement continues",
+   "summary": "A power of attorney ends with the legal relationship it is based on. It can also be revoked while that relationship continues, unless the relationship provides otherwise. Revocation is declared to the agent or to the third party.",
+   "keywords": [
+    "vollmacht widerrufen",
+    "cancel power of attorney",
+    "take back authorisation from friend",
+    "erlöschen der vollmacht",
+    "168 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__168.html"
+  },
+  "written_authority_stays_effective_until_returned": {
+   "area": "consumer",
+   "law": "§§ 172, 173 BGB",
+   "title": "A written power of attorney that is still out there can keep binding you until you get it back",
+   "summary": "If an agent shows a third party a power of attorney document you gave them, the authority stays effective towards that party until the document is returned or declared void. This does not apply if the third party knew or should have known that it had ended.",
+   "keywords": [
+    "vollmachtsurkunde zurückfordern",
+    "revoked but they still have the paper",
+    "rechtsschein vollmacht urkunde",
+    "old power of attorney document still used",
+    "172 abs 2 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__172.html"
+  },
+  "agent_must_return_authority_document": {
+   "area": "consumer",
+   "law": "§ 175 BGB",
+   "title": "Once the authority has ended, the agent must give the written power of attorney back",
+   "summary": "After the power of attorney expires, the representative has to return the document to the person who granted it and has no right to keep it back.",
+   "keywords": [
+    "return power of attorney document",
+    "vollmachtsurkunde herausgeben",
+    "agent refuses to give back vollmacht",
+    "zurückbehaltungsrecht vollmacht",
+    "keep the power of attorney paper",
+    "former representative keep",
+    "175 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__175.html"
+  },
+  "one_sided_notice_without_original_authority_can_be_rejected": {
+   "area": "consumer",
+   "law": "§ 174 BGB",
+   "title": "A notice sent by a representative without the authority document can be rejected promptly",
+   "summary": "A one-sided act such as a termination made by a representative is invalid if no authority document is presented and you reject it for that reason without undue delay. Rejection is not possible if the principal had told you about the authorisation.",
+   "keywords": [
+    "kündigung ohne vollmacht zurückweisen",
+    "termination signed by property manager no proof of authority",
+    "unverzüglich zurückweisen originalvollmacht",
+    "reject notice lacking power of attorney",
+    "174 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__174.html"
+  },
+  "contract_without_authority_two_week_ratification": {
+   "area": "consumer",
+   "law": "§ 177 BGB",
+   "title": "Contract made in your name without permission: not binding unless you approve; 2 weeks if asked",
+   "summary": "A contract concluded in your name without authority depends on your ratification. If the other side asks you to declare it, you can answer only to them within two weeks of the request; otherwise it counts as refused.",
+   "keywords": [
+    "someone signed a contract in my name without permission",
+    "vertreter ohne vertretungsmacht genehmigung",
+    "schwebend unwirksam vertrag fremder name",
+    "ratify contract two weeks",
+    "in my name without asking",
+    "without asking me am i bound",
+    "177 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__177.html"
+  },
+  "adult_guardianship_only_if_needed": {
+   "area": "consumer",
+   "law": "§ 1814 BGB",
+   "title": "A legal guardian for an adult is appointed only if needed and never against their free will",
+   "summary": "A court appoints a Betreuer for an adult who cannot manage some or all of their legal affairs because of illness or disability. No one may be appointed against the adult's free will, and it is not necessary to the extent an authorised agent or other help can manage the matters just as well.",
+   "keywords": [
+    "rechtliche betreuung erwachsene voraussetzungen",
+    "guardian for an adult germany",
+    "betreuung gegen den willen",
+    "parent needs legal guardian after accident",
+    "put me under legal guardianship",
+    "even if i clearly refuse",
+    "1814 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__1814.html"
+  },
+  "your_choice_of_guardian_must_be_followed": {
+   "area": "consumer",
+   "law": "§ 1816 Abs. 2 BGB",
+   "title": "The court must follow your wish about who becomes your guardian, unless that person is unsuitable",
+   "summary": "If the adult wishes a particular person as Betreuer, the court follows this unless the person is unsuitable. A wish not to have a certain person is also to be respected, and wishes stated earlier count unless clearly given up.",
+   "keywords": [
+    "choose my own guardian",
+    "betreuungsverfügung wunsch",
+    "who becomes my betreuer",
+    "reject a specific guardian",
+    "who should be my guardian",
+    "decide in advance who",
+    "1816 abs 2 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__1816.html"
+  },
+  "precautionary_power_of_attorney_must_name_serious_decisions": {
+   "area": "consumer",
+   "law": "§ 1820 Abs. 2 BGB",
+   "title": "A Vorsorgevollmacht must expressly mention serious medical and confinement decisions",
+   "summary": "For an authorised person to consent to or refuse risky medical measures, to decide on confinement or restraints, or on compulsory treatment, the power of attorney must be in writing and expressly cover these matters.",
+   "keywords": [
+    "vorsorgevollmacht schriftlich gesundheit",
+    "precautionary power of attorney medical decisions",
+    "general vollmacht enough for surgery",
+    "unterbringung vollmacht ausdrücklich",
+    "1820 abs 2 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__1820.html"
+  },
+  "guardian_must_follow_the_persons_wishes": {
+   "area": "consumer",
+   "law": "§ 1821 BGB",
+   "title": "A guardian must support you and follow your wishes, not simply decide for you",
+   "summary": "The Betreuer assists the person in handling their own affairs and represents them only as far as needed. Their wishes are to be followed unless this would seriously endanger them or their assets and, because of illness or disability, they cannot recognise the danger or act on that insight, or unless it is unreasonable to expect of the guardian.",
+   "keywords": [
+    "pflichten des betreuers wünsche",
+    "guardian ignores what i want",
+    "betreuer unterstützte entscheidung",
+    "wishes of person under guardianship",
+    "over my head",
+    "respect what i want",
+    "1821 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__1821.html"
+  },
+  "consent_requirement_under_guardianship_everyday_purchases": {
+   "area": "consumer",
+   "law": "§ 1825 BGB",
+   "title": "Even with a consent requirement, minor everyday purchases usually stay possible",
+   "summary": "A court may order that the person needs the guardian's consent for declarations within the guardian's area of responsibility, to avert serious danger to them or their assets, never against free will. It cannot cover marriage or wills, among other things. Purely beneficial acts need no consent, and neither do minor everyday matters unless the court orders otherwise.",
+   "keywords": [
+    "einwilligungsvorbehalt",
+    "can a person under guardianship still shop",
+    "contracts need guardian consent",
+    "geschäfte des täglichen lebens betreuung",
+    "1825 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__1825.html"
+  },
+  "no_one_can_force_you_to_make_a_living_will": {
+   "area": "consumer",
+   "law": "§ 1827 Abs. 5 BGB",
+   "title": "Nobody can force you to make a living will or make it a condition of a contract",
+   "summary": "No one can be obliged to draw up a Patientenverfügung, and making or presenting one may not be made a condition for concluding a contract.",
+   "keywords": [
+    "patientenverfügung pflicht",
+    "care home demands living will",
+    "must i have an advance directive",
+    "patientenverfügung bedingung für vertrag",
+    "1827 abs 5 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__1827.html"
+  },
+  "living_will_binds_representatives_and_can_be_revoked": {
+   "area": "consumer",
+   "law": "§ 1827 Abs. 1 und 6 BGB",
+   "title": "A living will that fits the situation must be carried out, and you can revoke it informally",
+   "summary": "If an advance directive (Patientenverfügung) matches the current medical situation, the guardian or authorised representative must give effect to it. It can be revoked at any time without any particular form.",
+   "keywords": [
+    "is a living will binding germany",
+    "patientenverfügung widerrufen",
+    "advance directive must be followed",
+    "behandlungswille vorsorgebevollmächtigte",
+    "1827 abs 1 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__1827.html"
+  },
+  "guardian_needs_court_approval_to_give_up_your_home": {
+   "area": "consumer",
+   "law": "§ 1833 BGB",
+   "title": "A guardian needs court approval to end the lease of the home of the person they look after",
+   "summary": "A guardian may give up the home that the person under Betreuung lives in only within the limits of § 1821 Abs. 2 to 4 BGB, which protect the person's wishes. If the guardian intends to give it up, they must tell the court without delay, giving the reasons and the person's view. Ending the tenancy, by notice or otherwise, needs the court's approval.",
+   "keywords": [
+    "betreuer wohnung kündigen genehmigung",
+    "guardian cancels my flat",
+    "wohnungsauflösung betreuungsgericht",
+    "court approval to end lease under guardianship",
+    "1833 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__1833.html"
+  },
+  "guardian_only_acts_in_court_assigned_areas": {
+   "area": "consumer",
+   "law": "§ 1815 BGB",
+   "title": "A guardian may only act in the areas the court has assigned",
+   "summary": "A Betreuung covers only the task areas the court orders, and only where legal representation is required. Certain matters, such as confinement, deciding contact, telecommunications or opening post, need an express court order.",
+   "keywords": [
+    "aufgabenbereiche des betreuers",
+    "can guardian read my post",
+    "betreuer umfang gericht",
+    "what may a legal guardian decide",
+    "1815 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__1815.html"
+  },
+  "student_dorm_room_no_rent_brake": {
+   "area": "housing",
+   "law": "§ 549 Abs. 3 BGB",
+   "title": "Student dorm room: the statutory rent brake (Mietpreisbremse) does not apply",
+   "summary": "For rooms in a student or youth dormitory the BGB rent brake rules (§§ 556d to 556g), which cap the starting rent in tight housing markets, do not apply. A building is not a student dormitory just because students live there: the Federal Court of Justice requires an allocation concept with limited tenancy periods and rotation under general criteria (VIII ZR 92/11).",
+   "keywords": [
+    "mietpreisbremse studentenwohnheim",
+    "rent brake student dorm",
+    "dorm room starting rent too high",
+    "rent cap halls of residence",
+    "wohnheimzimmer miete zu hoch",
+    "549 abs 3 bgb mietpreisbremse"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__549.html"
+  },
+  "student_dorm_rent_increase_rules_not_applicable": {
+   "area": "housing",
+   "law": "§ 549 Abs. 3 BGB",
+   "title": "Student dorm rent increase: the usual BGB limits on rent increases do not apply",
+   "summary": "The BGB rules on rent increases (§§ 557 to 561, including the local comparative rent and modernisation increases) do not apply to rooms in student or youth dormitories. Check what your dorm contract itself says about price changes. A building is not a student dormitory just because students live there: the Federal Court of Justice requires an allocation concept with limited tenancy periods and rotation under general criteria (VIII ZR 92/11).",
+   "keywords": [
+    "dorm rent increase",
+    "mieterhöhung studentenwohnheim",
+    "studierendenwerk raises rent",
+    "halls rent goes up",
+    "wohnheim miete erhöht",
+    "549 abs 3 bgb mieterhöhung"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__549.html"
+  },
+  "student_dorm_hardship_objection_not_excluded": {
+   "area": "housing",
+   "law": "§ 549 Abs. 3, § 574 BGB",
+   "title": "Dorm notice causes real hardship: the hardship objection is not among the excluded rules",
+   "summary": "§ 549 Abs. 3 removes several protections for student dorms, but not the hardship objection of § 574. A tenant can object to a notice and ask for the tenancy to continue if ending it would be a hardship that is not justified even considering the landlord's legitimate interests. This does not apply where there are grounds to terminate without notice; strict form and deadline rules apply.",
+   "keywords": [
+    "härtefallwiderspruch studentenwohnheim",
+    "hardship objection dorm",
+    "dorm notice during exams hardship",
+    "widerspruch kündigung wohnheim",
+    "contest dorm termination hardship",
+    "549 abs 3 574 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__549.html"
+  },
+  "furnished_room_in_landlord_flat_no_hardship_objection": {
+   "area": "housing",
+   "law": "§ 549 Abs. 2 Nr. 2 BGB",
+   "title": "Furnished room in your landlord's own flat: no hardship objection against notice",
+   "summary": "For a room that is part of the flat the landlord lives in and is mainly furnished by the landlord, the hardship rules (§§ 574 to 574c) do not apply, unless the room is let to you for lasting use with your family or a long-term shared household.",
+   "keywords": [
+    "härtefall möbliertes zimmer beim vermieter",
+    "hardship objection lodger",
+    "untermieter vermieter wohnt in wohnung widerspruch",
+    "lodger cannot contest notice",
+    "furnished room with live-in landlord hardship",
+    "549 abs 2 nr 2 574"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__549.html"
+  },
+  "temporary_use_flat_no_reason_and_no_hardship_protection": {
+   "area": "housing",
+   "law": "§ 549 Abs. 2 Nr. 1 BGB",
+   "title": "Flat let only for temporary use: no legitimate-interest rule and no hardship objection",
+   "summary": "If housing is let only for temporary use, the landlord does not need a legitimate interest under § 573 to give notice, and the hardship objection (§§ 574 to 574c) does not apply. 'Temporary use' is narrow: it needs a short-term need for a particular reason, and renting a room or flat for your studies usually does not count. A reform passed by the Bundestag on 17 December 2026, not yet in force, will cap this exception at six months (up to ten months if extended) for new contracts.",
+   "keywords": [
+    "vorübergehender gebrauch kündigungsschutz",
+    "short stay rental tenant protection",
+    "temporary accommodation notice without reason",
+    "zwischenmiete kurzzeit kündigungsschutz",
+    "interim let hardship objection",
+    "549 abs 2 nr 1 kündigung"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__549.html"
+  },
+  "temporary_use_flat_fixed_term_without_575_reason": {
+   "area": "housing",
+   "law": "§ 549 Abs. 2 Nr. 1, § 575 BGB",
+   "title": "Temporary-use rental: a fixed end date needs none of the § 575 fixed-term reasons",
+   "summary": "The strict rules for fixed-term residential leases in § 575 do not apply to housing let only for temporary use. 'Temporary use' is narrow: it needs a short-term need for a particular reason, and renting a room or flat for your studies usually does not count. A reform passed by the Bundestag on 17 December 2026, not yet in force, will cap this exception at six months (up to ten months if extended) for new contracts.",
+   "keywords": [
+    "befristung wohnraum vorübergehender gebrauch",
+    "semester abroad sublet fixed end date",
+    "temporary let time limit without reason",
+    "zwischenmiete befristen",
+    "kurzzeitmiete zeitvertrag",
+    "549 abs 2 nr 1 575 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__549.html"
+  },
+  "welfare_body_housing_no_hardship_objection": {
+   "area": "housing",
+   "law": "§ 549 Abs. 2 Nr. 3 BGB",
+   "title": "Housing a charity or public body rents to pass on for urgent need: no hardship objection",
+   "summary": "If a public-law body or recognised welfare organisation has itself rented the housing in order to let people with urgent housing need use it, and told you at signing about this purpose and the exception, the hardship rules (§§ 574 to 574c) do not apply.",
+   "keywords": [
+    "wohlfahrtspflege wohnung widerspruch kündigung",
+    "emergency housing from charity hardship",
+    "social organisation room notice contest",
+    "träger wohnraum dringender bedarf härtefall",
+    "welfare organisation flat no hardship",
+    "549 abs 2 nr 3 574"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__549.html"
+  },
+  "fixed_term_lease_only_three_permitted_reasons": {
+   "area": "housing",
+   "law": "§ 575 Abs. 1 Satz 1 BGB",
+   "title": "Fixed-term flat lease: the law permits only three kinds of reason",
+   "summary": "A fixed term is allowed only if at the end the landlord wants to use the rooms as a home for themself, family or household members; lawfully demolish or substantially alter or repair them so that continuing the lease would considerably hinder this; or let them to someone obliged to provide services to the landlord. The reason must be given in writing at signing; otherwise the lease counts as open-ended.",
+   "keywords": [
+    "allowed reasons for time limited lease",
+    "welche befristungsgründe mietvertrag",
+    "zeitmietvertrag zulässige gründe",
+    "landlord wants limited lease which reasons count",
+    "qualifizierter zeitmietvertrag",
+    "575 abs 1 bgb gründe"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__575.html"
+  },
+  "fixed_term_lease_reason_relet_to_employee": {
+   "area": "housing",
+   "law": "§ 575 Abs. 1 Satz 1 Nr. 3 BGB",
+   "title": "Time limit because the room is later needed for the landlord's staff is a valid reason",
+   "summary": "A landlord may fix the term if, at its end, they want to let the rooms to someone who is obliged to provide services to them, such as an employee. The reason has to be stated in writing when the lease is signed.",
+   "keywords": [
+    "befristung werkwohnung angestellte",
+    "time limit for future employee housing",
+    "zeitmietvertrag für mitarbeiter des vermieters",
+    "room reserved for future staff",
+    "dienstleistung verpflichteter mietvertrag",
+    "575 abs 1 nr 3 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__575.html"
+  },
+  "fixed_term_lease_ask_landlord_four_months_before_end": {
+   "area": "housing",
+   "law": "§ 575 Abs. 2 Satz 1 BGB",
+   "title": "Fixed-term lease ending: you can ask whether the landlord's reason still exists",
+   "summary": "At the earliest four months before the fixed term ends, you can demand that the landlord tell you within one month whether the reason for the time limit still exists.",
+   "keywords": [
+    "befristungsgrund auskunft verlangen",
+    "ask landlord if reason still exists",
+    "four months before fixed lease ends",
+    "zeitmietvertrag auskunft vermieter",
+    "zeitmietvertrag befristungsgrund prüfen",
+    "landlord confirm reason still applies",
+    "mietvertrag runs out soon",
+    "575 abs 2 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__575.html"
+  },
+  "fixed_term_lease_late_answer_extends_lease": {
+   "area": "housing",
+   "law": "§ 575 Abs. 2 Satz 2 BGB",
+   "title": "Landlord answers late about the fixed-term reason: you can demand a matching extension",
+   "summary": "If the landlord's answer on whether the reason for the fixed term still exists comes later than one month after your request, you can demand that the lease be extended by the length of the delay.",
+   "keywords": [
+    "vermieter antwortet nicht befristungsgrund",
+    "landlord late reply fixed term reason",
+    "lease extension because of delayed answer",
+    "verspätete mitteilung zeitmietvertrag",
+    "extend lease by delay",
+    "575 abs 2 satz 2 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__575.html"
+  },
+  "fixed_term_lease_reason_delayed_extension": {
+   "area": "housing",
+   "law": "§ 575 Abs. 3 Satz 1 BGB",
+   "title": "Planned use or renovation is postponed: you can demand that your lease is extended",
+   "summary": "If the reason for the fixed term will only arise later than planned, you can demand that the lease be extended by a corresponding period.",
+   "keywords": [
+    "eigenbedarf verschiebt sich zeitmietvertrag",
+    "renovation postponed fixed term lease",
+    "landlord moves in later than planned",
+    "befristungsgrund tritt später ein",
+    "stay longer works delayed",
+    "575 abs 3 satz 1 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__575.html"
+  },
+  "fixed_term_lease_reason_dropped_open_ended": {
+   "area": "housing",
+   "law": "§ 575 Abs. 3 Satz 2 BGB",
+   "title": "The landlord's reason for the time limit disappears: you can demand an open-ended lease",
+   "summary": "If the reason for the fixed term ceases to exist, you can demand that the tenancy be continued for an indefinite period.",
+   "keywords": [
+    "befristungsgrund weggefallen",
+    "reason for fixed term no longer applies",
+    "landlord no longer wants to move in",
+    "unbefristete verlängerung zeitmietvertrag",
+    "convert to indefinite lease",
+    "575 abs 3 satz 2 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__575.html"
+  },
+  "fixed_term_lease_landlord_must_prove_reason": {
+   "area": "housing",
+   "law": "§ 575 Abs. 3 Satz 3 BGB",
+   "title": "Disputed fixed-term reason: the landlord has to prove it arose and how long any delay is",
+   "summary": "The burden of proof that the reason for the fixed term has materialised, and for how long any delay lasts, is on the landlord.",
+   "keywords": [
+    "beweislast befristungsgrund vermieter",
+    "who has to prove fixed term reason",
+    "landlord must prove planned renovation",
+    "nachweis eigenbedarf zeitmietvertrag",
+    "proof of delay time limited lease",
+    "575 abs 3 satz 3 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__575.html"
+  },
+  "fixed_term_lease_worse_clauses_void": {
+   "area": "housing",
+   "law": "§ 575 Abs. 4 BGB",
+   "title": "Lease clauses that weaken your fixed-term protection are void",
+   "summary": "Any agreement in a residential lease that departs from the fixed-term rules of § 575 to the tenant's disadvantage is invalid.",
+   "keywords": [
+    "klausel zeitmietvertrag unwirksam",
+    "waive right to ask about fixed term reason",
+    "contract excludes extension of fixed lease",
+    "nachteilige vereinbarung befristung",
+    "invalid time limit clause tenant",
+    "575 abs 4 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__575.html"
+  },
+  "fixed_term_lease_early_statutory_termination_landlord_needs_interest": {
+   "area": "housing",
+   "law": "§ 575a Abs. 1 BGB",
+   "title": "Fixed-term lease ended early with statutory notice: the legitimate-interest rules apply accordingly",
+   "summary": "Where a fixed-term residential lease can be ended early by extraordinary termination with the statutory period, §§ 573 and 573a apply accordingly: the landlord generally needs a legitimate interest, except in the cases where § 573a allows notice without one (for example for a live-in landlord). This does not apply to termination against the tenant's heirs under § 564, and these rules do not apply to student dormitories or the other housing excluded by § 549.",
+   "keywords": [
+    "zeitmietvertrag sonderkündigung mit gesetzlicher frist vermieter",
+    "zeitmietvertrag vorzeitig beenden vermieter",
+    "befristeter mietvertrag außerordentlich berechtigtes interesse",
+    "time limited lease ended before agreed date",
+    "special termination right before fixed end",
+    "justified reason despite fixed end",
+    "575a abs 1 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__575a.html"
+  },
+  "fixed_term_lease_hardship_only_until_end_date": {
+   "area": "housing",
+   "law": "§ 575a Abs. 2 BGB",
+   "title": "Fixed-term lease ended early: a hardship objection can keep you there only until the agreed end date",
+   "summary": "If a fixed-term lease is ended early with the statutory period, the hardship rules (§§ 574 to 574c) apply, but the tenant can ask for continuation at most until the contractually agreed end.",
+   "keywords": [
+    "härtefallwiderspruch befristeter mietvertrag",
+    "hardship continuation limited to contract end",
+    "objection to early termination of fixed lease",
+    "fortsetzung bis vertragsende",
+    "how long can hardship keep me in time limited flat",
+    "575a abs 2 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__575a.html"
+  },
+  "fixed_term_lease_early_termination_notice_timing": {
+   "area": "housing",
+   "law": "§ 575a Abs. 3 BGB",
+   "title": "Early statutory termination of a fixed lease: by the third working day, to the end of the month after next",
+   "summary": "Such a termination must be given by the third working day of a calendar month and takes effect at the end of the month after next. For a furnished room in the landlord's own flat under § 549 Abs. 2 Nr. 2 the date is the 15th, to the end of that month.",
+   "keywords": [
+    "sonderkündigungsfrist zeitmietvertrag",
+    "notice period early exit from fixed term lease statutory",
+    "dritter werktag befristeter mietvertrag sonderkündigung",
+    "special termination timing time limited lease",
+    "575a abs 3 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__575a.html"
+  },
+  "two_flat_house_room_in_flat_easy_notice": {
+   "area": "housing",
+   "law": "§ 573a Abs. 2 BGB",
+   "title": "Unfurnished room inside your landlord's own flat: landlord can give notice without a reason",
+   "summary": "Living space inside the flat where the landlord lives can be terminated without a legitimate interest, with the notice period extended by three months. Furnished rooms excluded from tenant protection under § 549 Abs. 2 Nr. 2 follow their own rules.",
+   "keywords": [
+    "unmöbliertes zimmer in vermieterwohnung kündigung",
+    "unfurnished room landlord lives there notice",
+    "landlord flatshare no reason needed",
+    "untervermietetes zimmer drei monate länger",
+    "live-in landlord unfurnished lodger",
+    "573a abs 2 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__573a.html"
+  },
+  "easy_termination_letter_must_state_basis": {
+   "area": "housing",
+   "law": "§ 573a Abs. 3 BGB",
+   "title": "No-reason notice by a live-in landlord must say it relies on that special rule",
+   "summary": "If the landlord uses the easier termination right of § 573a, the termination letter must state that it is based on the conditions of that provision.",
+   "keywords": [
+    "kündigungsschreiben 573a angabe",
+    "live-in landlord notice must cite special rule",
+    "einliegerwohnung kündigung begründung fehlt",
+    "live-in landlord letter gives no basis",
+    "erleichterte kündigung 573a hinweis",
+    "573a abs 3 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__573a.html"
+  },
+  "partial_termination_cellar_for_new_housing": {
+   "area": "housing",
+   "law": "§ 573b Abs. 1 BGB",
+   "title": "Landlord takes back your cellar, attic or other side room to create housing",
+   "summary": "A landlord may terminate only non-residential side rooms or parts of the property, without a legitimate interest under § 573, if they will be used to create rental housing or to equip new or existing rental flats with them.",
+   "keywords": [
+    "teilkündigung keller dachboden",
+    "landlord takes back my basement storage",
+    "teilkündigung nebenräume wohnraum schaffen",
+    "can landlord cancel just the attic",
+    "remove storage room from lease",
+    "573b abs 1 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__573b.html"
+  },
+  "partial_termination_notice_timing": {
+   "area": "housing",
+   "law": "§ 573b Abs. 2 und 3 BGB",
+   "title": "Partial termination of side rooms: notice to the end of the month after next, longer if building is delayed",
+   "summary": "The partial termination must be given by the third working day of a month and takes effect at the end of the month after next. If the start of construction is delayed, you can demand a corresponding extension.",
+   "keywords": [
+    "teilkündigung frist",
+    "partial lease termination notice period",
+    "bau verzögert sich nebenraum",
+    "cellar termination when do I have to clear it",
+    "building works delayed keep storage room",
+    "573b abs 2 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__573b.html"
+  },
+  "partial_termination_rent_reduction": {
+   "area": "housing",
+   "law": "§ 573b Abs. 4 BGB",
+   "title": "Lost a side room through partial termination: you can ask for a lower rent",
+   "summary": "When the landlord ends part of the lease for side rooms under § 573b, the tenant can demand an appropriate reduction of the rent.",
+   "keywords": [
+    "teilkündigung mietsenkung",
+    "lower rent after losing storage room",
+    "miete herabsetzen keller weg",
+    "rent reduction landlord took back garage room",
+    "partial termination compensation rent",
+    "573b abs 4 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__573b.html"
+  },
+  "taking_over_lease_after_death_liable_for_old_debts": {
+   "area": "housing",
+   "law": "§ 563b Abs. 1 BGB",
+   "title": "Staying in the flat after the tenant died: you are also liable for earlier lease debts",
+   "summary": "People who enter the lease under § 563, or with whom it continues under § 563a, are jointly liable with the heir for debts that arose before the death. Between them and the heir, the heir alone bears these debts unless something else is provided.",
+   "keywords": [
+    "schulden verstorbener mieter mitbewohner haftung",
+    "flatmate died rent arrears do I pay",
+    "eintritt mietvertrag todesfall altschulden",
+    "inherit lease old rent debts",
+    "partner died unpaid rent liability",
+    "563b abs 1 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__563b.html"
+  },
+  "deceased_tenant_prepaid_rent_owed_to_heir": {
+   "area": "housing",
+   "law": "§ 563b Abs. 2 BGB",
+   "title": "Rent the deceased had paid in advance: what you save must go to the heir",
+   "summary": "If the deceased tenant paid rent in advance for the time after their death, those who take over or continue the lease must hand the heir what they save or gain from this.",
+   "keywords": [
+    "vorausbezahlte miete verstorben erben",
+    "prepaid rent after tenant death",
+    "erstattung an erben mietvorauszahlung",
+    "rent paid ahead by deceased flatmate",
+    "heir wants prepaid rent back from me",
+    "563b abs 2 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__563b.html"
+  },
+  "landlord_may_demand_deposit_from_successor": {
+   "area": "housing",
+   "law": "§ 563b Abs. 3 BGB",
+   "title": "Taking over a lease after a death: the landlord may ask for a deposit if none was given",
+   "summary": "If the deceased tenant had not provided a security deposit, the landlord can demand one from the people who enter or continue the lease, following the normal deposit rules of § 551.",
+   "keywords": [
+    "kaution nachfordern nach tod des mieters",
+    "new deposit after death of tenant",
+    "vermieter verlangt kaution eintritt mietverhältnis",
+    "no deposit paid successor",
+    "landlord asks deposit after flatmate died",
+    "563b abs 3 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__563b.html"
+  },
+  "commercial_sublet_owner_takes_over_your_lease": {
+   "area": "housing",
+   "law": "§ 565 Abs. 1 BGB",
+   "title": "Renting through a company that sublets commercially: the owner takes over if the main lease ends",
+   "summary": "If a tenant was to sublet housing commercially to you as a third party, the owner steps into the rights and duties of your sublease when the main lease ends. If the owner signs a new commercial subletting contract, the new intermediary takes that place.",
+   "keywords": [
+    "gewerbliche zwischenvermietung mietvertrag ende",
+    "rented via housing company main lease ends",
+    "intermediary landlord contract expires do I have to leave",
+    "weitervermietung gewerblich eigentümer tritt ein",
+    "company sublets to students owner",
+    "565 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__565.html"
+  },
+  "rent_to_old_landlord_after_sale_still_counts": {
+   "area": "housing",
+   "law": "§ 566c BGB",
+   "title": "Flat sold and you did not know yet: rent paid to the old landlord still counts",
+   "summary": "Rent paid to the old landlord counts against the new owner if you did not yet know of the transfer of ownership. Such a payment covers rent up to the month in which you learn of the transfer, and also the next month if you learn after the 15th. A payment made after the transfer when you already know of it does not count.",
+   "keywords": [
+    "miete an alten vermieter gezahlt nach verkauf",
+    "paid rent to previous owner by mistake",
+    "eigentümerwechsel miete falsches konto",
+    "flat sold who gets this month's rent",
+    "new owner demands rent again",
+    "566c bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__566c.html"
+  },
+  "landlord_notice_of_sale_can_be_relied_on": {
+   "area": "housing",
+   "law": "§ 566e Abs. 1 BGB",
+   "title": "Your landlord tells you the flat was transferred: you can rely on that for rent",
+   "summary": "If your landlord notifies you that they transferred ownership to a third party, the notice counts in your favour for the rent claim even if the transfer did not happen or is invalid.",
+   "keywords": [
+    "mitteilung eigentumsübergang vermieter",
+    "landlord said new owner but sale failed",
+    "anzeige verkauf miete zahlen an neuen",
+    "letter from landlord to pay someone else rent",
+    "sale fell through rent already paid",
+    "566e abs 1 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__566e.html"
+  },
+  "landlord_notice_of_sale_withdrawal_needs_consent": {
+   "area": "housing",
+   "law": "§ 566e Abs. 2 BGB",
+   "title": "Notice of a new owner can only be withdrawn if the named new owner agrees",
+   "summary": "Once the landlord has told you about a transfer of ownership, they can take the notice back only with the consent of the person named as new owner.",
+   "keywords": [
+    "vermieter nimmt verkaufsmitteilung zurück",
+    "landlord retracts new owner letter",
+    "zustimmung neuer eigentümer rücknahme anzeige",
+    "which landlord do I pay after retraction",
+    "cancel notification of transfer",
+    "566e abs 2 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__566e.html"
+  },
+  "hardship_continuation_can_be_extended_again": {
+   "area": "housing",
+   "law": "§ 574c Abs. 1 BGB",
+   "title": "Hardship extension running out: you can ask for another one if circumstances changed",
+   "summary": "If a lease was continued for a set time under the hardship rules, you can demand a further continuation only if a material change in circumstances justifies it, or if the expected circumstances that decided the length did not occur.",
+   "keywords": [
+    "weitere fortsetzung mietverhältnis härtefall",
+    "second hardship extension",
+    "umstände geändert verlängerung nach widerspruch",
+    "extension after hardship period ends",
+    "hardship stay running out",
+    "court let me stay for hardship",
+    "things changed still cannot move",
+    "574c abs 1 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__574c.html"
+  },
+  "hardship_indefinite_continuation_new_notice": {
+   "area": "housing",
+   "law": "§ 574c Abs. 2 BGB",
+   "title": "New notice after a court continued your lease indefinitely: you can object again",
+   "summary": "If a judgment continued the tenancy indefinitely for hardship and the landlord gives notice again, you can object and demand continuation. If the decisive circumstances have changed, only the general hardship rule of § 574 applies; minor changes are ignored.",
+   "keywords": [
+    "erneute kündigung nach härtefallurteil",
+    "landlord terminates again after hardship judgment",
+    "fortsetzung auf unbestimmte zeit widerspruch",
+    "second notice after winning hardship case",
+    "unbestimmte fortsetzung urteil",
+    "574c abs 2 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__574c.html"
+  },
+  "service_flat_tenancy_rules_apply_if_own_furniture_or_household": {
+   "area": "housing",
+   "law": "§ 576b Abs. 1 BGB",
+   "title": "Job-linked service flat: tenancy rules apply to ending it in some cases",
+   "summary": "If housing is provided as part of the employment itself (Werkdienstwohnung), tenancy law applies by analogy to ending that housing use if you furnished it mostly yourself or live there with your family or a long-term shared household.",
+   "keywords": [
+    "werkdienstwohnung kündigung",
+    "flat is part of my job contract",
+    "dienstwohnung arbeitsvertrag mietrecht",
+    "accommodation included in employment eviction protection",
+    "hausmeister wohnung job ends",
+    "576b bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__576b.html"
+  },
+  "preemption_not_if_sold_to_family_member": {
+   "area": "housing",
+   "law": "§ 577 Abs. 1 Satz 2 BGB",
+   "title": "No right of first refusal if the landlord sells your flat to family or a household member",
+   "summary": "The tenant's right of first refusal on a converted flat does not apply if the landlord sells it to a family member or a member of their household.",
+   "keywords": [
+    "vorkaufsrecht verkauf an familienangehörige",
+    "landlord sells flat to their child",
+    "sold to relative right of first refusal",
+    "verkauf an tochter mieter vorkauf",
+    "first refusal excluded household member",
+    "577 abs 1 satz 2 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__577.html"
+  },
+  "preemption_tenant_must_be_informed": {
+   "area": "housing",
+   "law": "§ 577 Abs. 2 BGB",
+   "title": "Sale of a flat converted after you moved in: you must be told about your right of first refusal",
+   "summary": "If your flat was or is to be converted into a condominium after you moved in and is sold to a third party (not a family or household member of the landlord), the notice from the seller or buyer about the content of the purchase contract must be combined with information about your right of first refusal.",
+   "keywords": [
+    "unterrichtung vorkaufsrecht mieter",
+    "was nobody supposed to tell me about first refusal",
+    "notification of purchase contract tenant",
+    "kaufvertrag mitteilung mieter vorkauf",
+    "informed about right to buy flat",
+    "577 abs 2 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__577.html"
+  },
+  "preemption_exercise_written_to_seller": {
+   "area": "housing",
+   "law": "§ 577 Abs. 3 BGB",
+   "title": "Using your right to buy the flat first: declare it in writing to the seller",
+   "summary": "The tenant exercises the right of first refusal by a written declaration to the seller. Written form means signed by hand (or a qualified electronic signature), so a plain email is not enough. It must reach the seller within two months after you receive notice of the purchase contract together with the information about your right.",
+   "keywords": [
+    "vorkaufsrecht ausüben schriftlich",
+    "how to exercise right of first refusal",
+    "vorkaufsrecht erklärung mieter",
+    "tenant wants to buy flat declaration",
+    "email enough for vorkaufsrecht",
+    "577 abs 3 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__577.html"
+  },
+  "preemption_passes_on_after_tenant_death": {
+   "area": "housing",
+   "law": "§ 577 Abs. 4 BGB",
+   "title": "Tenant dies: the right of first refusal passes to those who take over the lease",
+   "summary": "If the tenant dies, the right of first refusal goes to the persons who step into the tenancy under § 563 Abs. 1 or 2.",
+   "keywords": [
+    "vorkaufsrecht nach tod des mieters",
+    "right to buy flat after partner dies",
+    "eintrittsberechtigte vorkaufsrecht",
+    "inherit tenant first refusal",
+    "mitbewohner vorkaufsrecht todesfall",
+    "577 abs 4 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__577.html"
+  },
+  "converted_flat_sold_three_year_own_use_block": {
+   "area": "housing",
+   "law": "§ 577a Abs. 1 BGB",
+   "title": "Flat converted to condo and sold after you moved in: three years before own-use notice",
+   "summary": "If your rented home was turned into a condominium after you moved in and then sold, the buyer can rely on own use or economic exploitation (§ 573 Abs. 2 Nr. 2 or 3) only after three years from the sale. In designated tight housing areas the period can be up to ten years.",
+   "keywords": [
+    "sperrfrist eigenbedarf umwandlung drei jahre",
+    "condo conversion three year protection",
+    "kündigungssperrfrist eigentumswohnung",
+    "new owner wants to move in after conversion",
+    "how long protected after flat sold as condo",
+    "577a abs 1 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__577a.html"
+  },
+  "house_sold_to_group_of_buyers_own_use_block": {
+   "area": "housing",
+   "law": "§ 577a Abs. 1a BGB",
+   "title": "Home sold to a partnership or several buyers: the own-use waiting period applies too",
+   "summary": "The waiting period for own-use notices also applies if rented housing is sold to a partnership or several buyers after you moved in. It does not apply if they belong to the same family or household, or if the condominium existed before you moved in.",
+   "keywords": [
+    "haus an gbr verkauft eigenbedarf sperrfrist",
+    "building bought by several people own use",
+    "mehrere erwerber kündigungssperrfrist",
+    "partnership bought my flat eviction",
+    "group of investors gbr bought house",
+    "one of them terminate for own use",
+    "577a abs 1a bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__577a.html"
+  },
+  "landlord_lien_self_help_when_moving_out": {
+   "area": "housing",
+   "law": "§ 562b Abs. 1 BGB",
+   "title": "Moving out with rent owed: the landlord may stop or take items covered by the lien",
+   "summary": "A landlord who is entitled to object to removal may, even without going to court, prevent the removal of items under the landlord's lien, and may take them into possession if the tenant moves out. The lien covers only certain belongings (not those exempt from seizure).",
+   "keywords": [
+    "vermieterpfandrecht möbel beim auszug",
+    "self-help removal of items unpaid rent",
+    "selbsthilferecht vermieterpfandrecht",
+    "can landlord stop me taking furniture",
+    "auszug möbel mietschulden blockiert",
+    "blocks me from carrying out furniture",
+    "still owe rent furniture",
+    "562b abs 1 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__562b.html"
+  },
+  "landlord_lien_expires_one_month_after_removal": {
+   "area": "housing",
+   "law": "§ 562b Abs. 2 BGB",
+   "title": "Items removed without the landlord's consent: the lien expires after one month unless claimed in court",
+   "summary": "If belongings under the landlord's lien were removed without the landlord's knowledge or against objection, the landlord can demand their return. The lien lapses one month after the landlord learns of the removal unless the claim has been taken to court before then.",
+   "keywords": [
+    "vermieterpfandrecht erlischt nach einem monat",
+    "landlord claims items back after I moved",
+    "pfandrecht frist gerichtlich geltend machen",
+    "removed furniture without telling landlord",
+    "rückschaffung der sachen",
+    "562b abs 2 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__562b.html"
+  },
+  "landlord_lien_avert_with_security": {
+   "area": "housing",
+   "law": "§ 562c BGB",
+   "title": "You can stop the landlord's lien on your belongings by giving security",
+   "summary": "The tenant can prevent the landlord from asserting the lien by providing security, and can free any single item by giving security equal to its value.",
+   "keywords": [
+    "vermieterpfandrecht abwenden sicherheitsleistung",
+    "get my laptop back from landlord lien",
+    "free an item from lien with money",
+    "pfandrecht abwenden hinterlegung",
+    "provide security landlord lien",
+    "562c bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__562c.html"
+  },
+  "arrears_termination_excluded_if_paid_before_notice": {
+   "area": "housing",
+   "law": "§ 543 Abs. 2 Satz 2 BGB",
+   "title": "Paid all rent arrears before the notice arrives: no termination without notice for them",
+   "summary": "Immediate termination for rent arrears is excluded if the landlord is satisfied before the termination takes place. A separate ordinary notice is judged by its own rules.",
+   "keywords": [
+    "mietrückstand vor kündigung bezahlt",
+    "paid arrears before termination letter arrived",
+    "fristlose kündigung ausgeschlossen nachzahlung",
+    "caught up rent before notice",
+    "rückstand ausgeglichen bevor vermieter kündigt",
+    "543 abs 2 satz 2 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__543.html"
+  },
+  "schonfrist_public_body_commitment_counts": {
+   "area": "housing",
+   "law": "§ 569 Abs. 3 Nr. 2 BGB",
+   "title": "Job centre or social office commits to pay your arrears in time: the termination without notice becomes void",
+   "summary": "A termination without notice for rent arrears becomes void if, no later than two months after the eviction claim becomes pending, a public body commits to pay the overdue rent and compensation (or the landlord is paid). This is not available if a termination was already cured this way within the previous two years. Under current law it does not cure an additional ordinary notice; a reform passed by the Bundestag on 17 December 2026 that would change this is not yet in force.",
+   "keywords": [
+    "jobcenter verpflichtungserklärung mietschulden räumungsklage",
+    "social office takes over rent arrears",
+    "sozialamt übernimmt miete schonfrist",
+    "public authority promises to pay eviction",
+    "mietschuldenübernahme amt",
+    "569 abs 3 nr 2 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__569.html"
+  },
+  "temporary_use_arrears_one_month_threshold_not_applicable": {
+   "area": "housing",
+   "law": "§ 569 Abs. 3 Nr. 1 BGB",
+   "title": "Temporary-use rental: the one-month minimum for rent arrears does not apply",
+   "summary": "For normal housing, arrears from two consecutive due dates justify immediate termination only if they exceed one month's rent. That minimum does not apply to housing let only for temporary use, where a not insignificant part is enough. 'Temporary use' is narrow: it needs a short-term need for a particular reason, and renting a room or flat for your studies usually does not count. A reform passed by the Bundestag on 17 December 2026, not yet in force, will cap this exception at six months (up to ten months if extended) for new contracts.",
+   "keywords": [
+    "mietrückstand kurzzeitmiete fristlose kündigung",
+    "arrears in temporary accommodation termination",
+    "vorübergehender gebrauch rückstand eine monatsmiete",
+    "short stay rental missed rent",
+    "interim sublet late rent terminate",
+    "569 abs 3 nr 1 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__569.html"
+  },
+  "deposit_arrears_termination_needs_no_warning": {
+   "area": "housing",
+   "law": "§ 569 Abs. 2a Satz 3 BGB",
+   "title": "Unpaid deposit worth two months' rent: the landlord can terminate without warning you first",
+   "summary": "For immediate termination because the deposit is in arrears by two months' rent, no prior deadline to remedy and no warning (Abmahnung) is required.",
+   "keywords": [
+    "kaution nicht gezahlt ohne abmahnung",
+    "termination for missing deposit without warning",
+    "kaution rückstand fristlos ohne frist",
+    "no reminder before eviction over deposit",
+    "deposit unpaid warning required",
+    "warn me before ending lease over deposit",
+    "have not paid the deposit warning",
+    "569 abs 2a satz 3 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__569.html"
+  },
+  "deposit_arrears_two_months_rent_without_utilities": {
+   "area": "housing",
+   "law": "§ 569 Abs. 2a Satz 2 BGB",
+   "title": "Deposit termination threshold: two months' rent is counted without utility charges",
+   "summary": "When checking whether deposit arrears reach two months' rent, operating costs paid as a flat rate or as advance payments are not included in the monthly rent.",
+   "keywords": [
+    "kaution zwei monatsmieten ohne nebenkosten",
+    "cold rent used for deposit arrears threshold",
+    "betriebskostenvorauszahlung nicht mitgerechnet",
+    "is utilities part of deposit threshold",
+    "warmmiete oder kaltmiete kaution rückstand",
+    "deposit two months rent warm or cold",
+    "termination unpaid deposit warm cold",
+    "569 abs 2a satz 2 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__569.html"
+  },
+  "deposit_arrears_termination_can_be_cured": {
+   "area": "housing",
+   "law": "§ 569 Abs. 2a Satz 4 BGB",
+   "title": "Terminated without notice over an unpaid deposit: paying within the grace period can still undo it",
+   "summary": "For termination without notice over deposit arrears, the termination is excluded if the landlord is paid before it takes place, and becomes void if, no later than two months after the eviction claim becomes pending, the landlord is paid or a public body commits to pay. The two-year block that applies to rent arrears is not carried over. This does not by itself undo an additional ordinary notice.",
+   "keywords": [
+    "schonfrist kaution nachzahlen",
+    "pay deposit after eviction lawsuit",
+    "kündigung wegen kaution unwirksam werden",
+    "cure termination for unpaid deposit",
+    "deposit paid late can I stay",
+    "terminated for not paying kaution eviction suit",
+    "paying kaution now save lease",
+    "569 abs 2a satz 4 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__569.html"
+  },
+  "converted_flat_block_starts_at_earlier_group_sale": {
+   "area": "housing",
+   "law": "§ 577a Abs. 2a BGB",
+   "title": "House bought by several people and converted later: the waiting period already runs from that sale",
+   "summary": "If a condominium is created after rented housing was sold to, or encumbered for, a partnership or several buyers, the own-use waiting period starts with that earlier sale or encumbrance.",
+   "keywords": [
+    "beginn sperrfrist eigenbedarf erwerbermehrheit",
+    "when does the conversion waiting period start",
+    "sperrfrist läuft ab verkauf an gbr",
+    "converted after group purchase protection start",
+    "fristbeginn umwandlung nach veräußerung",
+    "sold to several owners later split into condos",
+    "from which date sperrfrist counts",
+    "577a abs 2a bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__577a.html"
+  },
+  "commercial_sublet_clauses_against_end_tenant_void": {
+   "area": "housing",
+   "law": "§ 565 Abs. 3 BGB",
+   "title": "Commercially sublet flat: agreements that weaken your protection as the end tenant are void",
+   "summary": "In commercial subletting of housing, any agreement that departs from § 565 to the disadvantage of the third party who lives in the flat is invalid.",
+   "keywords": [
+    "klausel zwischenvermieter endmieter unwirksam",
+    "sublease says I must leave when company lease ends",
+    "gewerbliche weitervermietung nachteilige vereinbarung",
+    "housing company contract waives owner takeover",
+    "end tenant protection clause void",
+    "565 abs 3 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__565.html"
+  },
+  "intern_definition_label_does_not_matter": {
+   "area": "work",
+   "law": "§ 22 Abs. 1 Satz 3 MiLoG",
+   "title": "Who legally counts as a 'Praktikant' under the minimum wage law",
+   "summary": "Under the Minimum Wage Act an intern is someone who, however the arrangement is named, actually gets time-limited practical experience in a particular line of work to prepare for a job, outside apprenticeship or comparable training.",
+   "keywords": [
+    "legal definition of an intern",
+    "wer ist praktikant",
+    "definition praktikant mindestlohn",
+    "scheinpraktikum",
+    "22 abs 1 satz 3 milog"
+   ],
+   "source": "https://www.gesetze-im-internet.de/milog/__22.html"
+  },
+  "intern_einstiegsqualifizierung_no_minimum_wage": {
+   "area": "work",
+   "law": "§ 22 Abs. 1 Satz 2 Nr. 4 MiLoG",
+   "title": "No minimum wage during an Einstiegsqualifizierung or vocational training preparation",
+   "summary": "Participants in an Einstiegsqualifizierung (§ 54a SGB III) or in a vocational training preparation scheme (§§ 68-70 BBiG) do not get the statutory minimum wage through the internship rules of the Minimum Wage Act.",
+   "keywords": [
+    "einstiegsqualifizierung minimum wage",
+    "eq praktikum mindestlohn",
+    "berufsausbildungsvorbereitung pay",
+    "training preparation scheme wage",
+    "22 abs 1 nr 4 milog"
+   ],
+   "source": "https://www.gesetze-im-internet.de/milog/__22.html"
+  },
+  "intern_written_terms_before_internship_starts": {
+   "area": "work",
+   "law": "§ 2 Abs. 1a NachwG",
+   "title": "Internship terms must be written down and signed before you start",
+   "summary": "An employer taking on an intern must write down the essential contract terms immediately after the contract is agreed, at the latest before the internship begins, sign the document and hand it to you. This applies to interns who count as employees under the Minimum Wage Act (§ 1 NachwG).",
+   "keywords": [
+    "praktikumsvertrag before start date",
+    "internship written terms deadline",
+    "niederschrift praktikant vor beginn",
+    "signed internship terms",
+    "2 abs 1a nachwg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/nachwg/__2.html"
+  },
+  "intern_written_terms_required_contents": {
+   "area": "work",
+   "law": "§ 2 Abs. 1a Satz 2 NachwG",
+   "title": "What an internship's written terms must contain, from learning goals to holiday",
+   "summary": "For interns covered by the Nachweisgesetz the written record must include at least: names and addresses, the learning and training goals, start and duration, regular daily hours, whether and how much pay, the length of holiday, and a general reference to applicable collective or works agreements.",
+   "keywords": [
+    "what must a praktikumsvertrag include",
+    "what has to be in internship agreement",
+    "learning goals in internship contract",
+    "inhalt praktikumsvertrag",
+    "lernziele praktikum niederschrift",
+    "2 abs 1a satz 2 nachwg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/nachwg/__2.html"
+  },
+  "intern_written_terms_not_electronic": {
+   "area": "work",
+   "law": "§ 2 Abs. 1a i.V.m. Abs. 1 Satz 8 NachwG",
+   "title": "An electronic signature is not enough for the written internship terms",
+   "summary": "For the written record of internship terms under the Nachweisgesetz, proof in electronic form is expressly excluded. This concerns interns who count as employees under the Minimum Wage Act.",
+   "keywords": [
+    "internship terms electronic signature",
+    "praktikumsvertrag elektronische form",
+    "docusign internship terms",
+    "digital signature praktikant nachweis",
+    "2 abs 1 satz 8 nachwg praktikant"
+   ],
+   "source": "https://www.gesetze-im-internet.de/nachwg/__2.html"
+  },
+  "nachwg_covers_only_interns_counted_by_minimum_wage_law": {
+   "area": "work",
+   "law": "§ 1 NachwG",
+   "title": "Not every intern is covered by the Nachweisgesetz: it follows the minimum wage rules",
+   "summary": "The Nachweisgesetz (duty to document contract terms) applies to all employees, and to those interns who count as employees under § 22 Abs. 1 MiLoG. Interns in a compulsory internship or another exception listed there are not brought in by that intern clause.",
+   "keywords": [
+    "nachweisgesetz pflichtpraktikum",
+    "does nachwg apply to compulsory internship",
+    "which interns get written terms",
+    "nachweisgesetz praktikanten anwendungsbereich",
+    "1 nachwg praktikant"
+   ],
+   "source": "https://www.gesetze-im-internet.de/nachwg/BJNR094610995.html"
+  },
+  "voluntary_intern_no_written_contract_required_bbig": {
+   "area": "work",
+   "law": "§ 26 BBiG",
+   "title": "The vocational training law does not require a written internship contract",
+   "summary": "§ 26 BBiG applies most apprentice rules to other trainees such as interns, but drops the requirement to draw up the contract in writing under that law. A separate duty to document the terms can follow from the Nachweisgesetz. This covers internships outside your studies or schooling where no employment contract was agreed (§ 26 BBiG).",
+   "keywords": [
+    "oral internship agreement valid",
+    "verbal praktikum agreement",
+    "mündlicher praktikumsvertrag",
+    "no written internship contract bbig",
+    "26 bbig vertragsabfassung"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bbig_2005/__26.html"
+  },
+  "voluntary_intern_probation_may_be_shortened": {
+   "area": "work",
+   "law": "§ 26 BBiG; § 20 BBiG",
+   "title": "Probation in a voluntary internship may be shorter than an apprentice's minimum",
+   "summary": "Apprentices have a probation period of one to four months (§ 20 BBiG). For interns and other trainees under § 26 BBiG the statutory probation period may be shortened. This covers internships outside your studies or schooling where no employment contract was agreed (§ 26 BBiG).",
+   "keywords": [
+    "internship probation period length",
+    "probezeit praktikum verkürzt",
+    "how long is probation as an intern",
+    "praktikum probezeit",
+    "26 bbig probezeit"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bbig_2005/__26.html"
+  },
+  "voluntary_intern_quit_during_probation_anytime": {
+   "area": "work",
+   "law": "§ 26, § 22 Abs. 1 BBiG",
+   "title": "During an internship's probation period either side can end it at once",
+   "summary": "While the probation period of a voluntary internship is running, you or the company can terminate at any time without a notice period, in writing. Special protection against dismissal, for example during pregnancy, still applies to the company's side. This covers internships outside your studies or schooling where no employment contract was agreed (§ 26 BBiG).",
+   "keywords": [
+    "quit internship during probation",
+    "praktikum kündigen in der probezeit",
+    "fired from internship in probation",
+    "leave praktikum immediately probezeit",
+    "26 22 abs 1 bbig intern"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bbig_2005/__26.html"
+  },
+  "voluntary_intern_dismissal_after_probation_only_important_reason": {
+   "area": "work",
+   "law": "§ 26, § 22 Abs. 2 Nr. 1 BBiG",
+   "title": "After probation, a company can only end your voluntary internship early for serious cause",
+   "summary": "Once the probation period is over, a company cannot simply give ordinary notice to a trainee covered by § 26 BBiG: ending the contract early needs an important reason. This covers internships outside your studies or schooling where no employment contract was agreed (§ 26 BBiG).",
+   "keywords": [
+    "company ends internship early after probation",
+    "praktikum kündigung nach probezeit wichtiger grund",
+    "can they fire an intern without reason",
+    "ordinary notice internship",
+    "26 22 abs 2 bbig praktikant"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bbig_2005/__26.html"
+  },
+  "voluntary_intern_termination_must_be_written": {
+   "area": "work",
+   "law": "§ 26, § 22 Abs. 3 BBiG",
+   "title": "Ending a voluntary internship must be done in writing, not by email",
+   "summary": "A termination of a trainee contract under § 26 BBiG, including a voluntary internship, must be in writing. Electronic form is excluded. After the probation period it must also state the reasons. This covers internships outside your studies or schooling where no employment contract was agreed (§ 26 BBiG).",
+   "keywords": [
+    "internship ended by email",
+    "praktikum kündigung schriftform",
+    "cancel praktikum by whatsapp",
+    "written notice to end internship",
+    "26 22 abs 3 bbig"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bbig_2005/__26.html"
+  },
+  "voluntary_intern_no_damages_after_early_end": {
+   "area": "work",
+   "law": "§ 26, § 23 Abs. 1 BBiG",
+   "title": "Breaking off a voluntary internship early: no compensation under the BBiG trainee rule",
+   "summary": "Apprentices and training companies can owe compensation if they cause an early end after probation (§ 23 BBiG). For interns under § 26 BBiG this cannot be claimed. This covers internships outside your studies or schooling where no employment contract was agreed (§ 26 BBiG).",
+   "keywords": [
+    "compensation for leaving internship early",
+    "schadensersatz praktikum abbrechen",
+    "company wants money because i quit internship",
+    "praktikum vorzeitig abbrechen",
+    "26 23 bbig"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bbig_2005/__26.html"
+  },
+  "voluntary_intern_in_kind_benefits_max_75_percent": {
+   "area": "work",
+   "law": "§ 26, § 17 Abs. 6 BBiG",
+   "title": "Intern pay in free meals or housing: at most 75% of gross pay",
+   "summary": "In a voluntary internship under § 26 BBiG, benefits in kind such as meals or accommodation may be counted against your pay only up to 75% of the gross amount. This covers internships outside your studies or schooling where no employment contract was agreed (§ 26 BBiG).",
+   "keywords": [
+    "internship paid with food and accommodation",
+    "praktikum sachbezüge anrechnen",
+    "free housing instead of intern salary",
+    "kost und logis praktikant",
+    "26 17 abs 6 bbig"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bbig_2005/BJNR093110005.html"
+  },
+  "voluntary_intern_overtime_paid_or_time_off": {
+   "area": "work",
+   "law": "§ 26, § 17 Abs. 7 BBiG",
+   "title": "Intern overtime must be paid or compensated with time off",
+   "summary": "Hours beyond the agreed daily training time in a voluntary internship under § 26 BBiG must be paid extra or balanced with matching time off. This covers internships outside your studies or schooling where no employment contract was agreed (§ 26 BBiG).",
+   "keywords": [
+    "internship overtime",
+    "praktikum überstunden",
+    "intern stays late unpaid",
+    "extra hours as praktikant",
+    "26 17 abs 7 bbig"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bbig_2005/BJNR093110005.html"
+  },
+  "voluntary_intern_pay_due_end_of_month": {
+   "area": "work",
+   "law": "§ 26, § 18 Abs. 2 BBiG",
+   "title": "Praktikum pay under the BBiG: due by the last working day of the month",
+   "summary": "Where a voluntary internship under § 26 BBiG is paid, the internship pay is due at the latest on the last working day of the month. This covers internships outside your studies or schooling where no employment contract was agreed (§ 26 BBiG).",
+   "keywords": [
+    "when is praktikum pay due",
+    "praktikumsvergütung fälligkeit",
+    "praktikum pay is late",
+    "internship stipend not paid this month",
+    "26 18 bbig"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bbig_2005/BJNR093110005.html"
+  },
+  "voluntary_intern_pay_continues_cancelled_training": {
+   "area": "work",
+   "law": "§ 26, § 19 Abs. 1 Nr. 2 BBiG",
+   "title": "Internship pay continues up to 6 weeks if training is cancelled or you cannot attend without fault",
+   "summary": "A paid trainee under § 26 BBiG keeps the pay for up to six weeks if ready to train but the training is cancelled, or if prevented for a personal reason without own fault. This covers internships outside your studies or schooling where no employment contract was agreed (§ 26 BBiG).",
+   "keywords": [
+    "company sends intern home without pay",
+    "praktikum fällt aus vergütung",
+    "paid if internship days cancelled",
+    "fortzahlung praktikant ausfall",
+    "26 19 bbig"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bbig_2005/BJNR093110005.html"
+  },
+  "voluntary_intern_no_training_fees_or_penalties": {
+   "area": "work",
+   "law": "§ 26, § 12 Abs. 2 BBiG",
+   "title": "You cannot be made to pay for a voluntary internship or owe a contractual penalty",
+   "summary": "Agreements in a trainee contract under § 26 BBiG that make you pay for the training, set a contractual penalty, or limit or lump-sum damages claims are void. This covers internships outside your studies or schooling where no employment contract was agreed (§ 26 BBiG).",
+   "keywords": [
+    "pay a fee for internship",
+    "vertragsstrafe praktikum",
+    "penalty clause internship contract",
+    "praktikum gebühr bezahlen",
+    "26 12 abs 2 bbig"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bbig_2005/BJNR093110005.html"
+  },
+  "voluntary_intern_no_tie_to_company_after": {
+   "area": "work",
+   "law": "§ 26, § 12 Abs. 1 BBiG",
+   "title": "An internship contract generally cannot restrict where you work afterwards",
+   "summary": "In a trainee contract under § 26 BBiG, a clause limiting your work after the training is void. An exception: during the last six months of the training relationship, you may commit to taking a job with the company afterwards. This covers internships outside your studies or schooling where no employment contract was agreed (§ 26 BBiG).",
+   "keywords": [
+    "non compete clause for interns",
+    "wettbewerbsverbot praktikum",
+    "must i work for company after internship",
+    "bindungsklausel praktikant",
+    "26 12 abs 1 bbig"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bbig_2005/BJNR093110005.html"
+  },
+  "voluntary_intern_tools_and_materials_free": {
+   "area": "work",
+   "law": "§ 26, § 14 Abs. 1 Nr. 3 BBiG",
+   "title": "The company must provide the tools and materials for your voluntary internship free",
+   "summary": "A company training you under § 26 BBiG, for example in a voluntary internship, has to provide the tools and materials needed for the training at no cost to you. This covers internships outside your studies or schooling where no employment contract was agreed (§ 26 BBiG).",
+   "keywords": [
+    "intern has to buy own equipment",
+    "praktikum arbeitsmittel selbst kaufen",
+    "do i need my own laptop for internship",
+    "arbeitsmaterial praktikant kostenlos",
+    "26 14 abs 1 nr 3 bbig"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bbig_2005/BJNR093110005.html"
+  },
+  "voluntary_intern_only_tasks_serving_training": {
+   "area": "work",
+   "law": "§ 26, § 14 Abs. 3 BBiG",
+   "title": "Voluntary interns may only be given tasks that serve their training",
+   "summary": "Under § 26 BBiG a company may give a trainee such as a voluntary intern only tasks that serve the training purpose and suit the person's physical strength. This covers internships outside your studies or schooling where no employment contract was agreed (§ 26 BBiG).",
+   "keywords": [
+    "intern only making coffee",
+    "praktikant kaffee kochen kopieren",
+    "internship just errands",
+    "ausbildungsfremde tätigkeiten praktikum",
+    "26 14 abs 3 bbig"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bbig_2005/BJNR093110005.html"
+  },
+  "voluntary_intern_company_must_train_in_planned_way": {
+   "area": "work",
+   "law": "§ 26, § 14 Abs. 1 BBiG",
+   "title": "In a voluntary internship the company must actually train you, with a responsible trainer",
+   "summary": "For trainees under § 26 BBiG the company must teach the skills needed to reach the training goal in a planned way, and either train you itself or expressly appoint someone to do it. This covers internships outside your studies or schooling where no employment contract was agreed (§ 26 BBiG).",
+   "keywords": [
+    "no supervisor during internship",
+    "praktikum keine betreuung",
+    "company gives no training to intern",
+    "ausbilder praktikant",
+    "26 14 abs 1 bbig"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bbig_2005/BJNR093110005.html"
+  },
+  "voluntary_intern_certificate_contents": {
+   "area": "work",
+   "law": "§ 26, § 16 BBiG",
+   "title": "Praktikumszeugnis: what it states, performance comments only on request",
+   "summary": "At the end of a voluntary internship under § 26 BBiG the written internship certificate must state type, length and aim of the placement and what you learned. Comments on behaviour and performance are added if you ask. This covers internships outside your studies or schooling where no employment contract was agreed (§ 26 BBiG).",
+   "keywords": [
+    "qualified praktikumszeugnis",
+    "internship certificate include performance",
+    "qualifiziertes praktikumszeugnis",
+    "what should internship certificate say",
+    "26 16 bbig"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bbig_2005/BJNR093110005.html"
+  },
+  "voluntary_intern_duties_care_confidentiality": {
+   "area": "work",
+   "law": "§ 26, § 13 BBiG",
+   "title": "Your duties as a voluntary intern: care, following instructions and keeping trade secrets",
+   "summary": "A trainee under § 26 BBiG has to make an effort to learn, do assigned tasks carefully, follow instructions and workplace rules, treat equipment with care and keep business and trade secrets. This covers internships outside your studies or schooling where no employment contract was agreed (§ 26 BBiG).",
+   "keywords": [
+    "intern confidentiality duty",
+    "praktikant schweigepflicht",
+    "duties of an intern",
+    "pflichten als praktikant",
+    "26 13 bbig"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bbig_2005/BJNR093110005.html"
+  },
+  "voluntary_intern_ends_automatically_at_agreed_date": {
+   "area": "work",
+   "law": "§ 26, § 21 Abs. 1 BBiG",
+   "title": "A fixed-length voluntary internship ends on its own, no notice needed",
+   "summary": "A trainee relationship under § 26 BBiG ends when the agreed training period expires. No termination notice is needed for that. This covers internships outside your studies or schooling where no employment contract was agreed (§ 26 BBiG).",
+   "keywords": [
+    "do i need to resign when internship ends",
+    "praktikum endet automatisch",
+    "fixed term internship end notice",
+    "kündigung am ende des praktikums nötig",
+    "26 21 bbig"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bbig_2005/BJNR093110005.html"
+  },
+  "voluntary_intern_unfavourable_clauses_void": {
+   "area": "work",
+   "law": "§ 26, § 25 BBiG",
+   "title": "Internship clauses that undercut the BBiG trainee protections are void",
+   "summary": "Any agreement that departs from the applicable BBiG rules to the disadvantage of a trainee under § 26, such as a voluntary intern, is void. This covers internships outside your studies or schooling where no employment contract was agreed (§ 26 BBiG).",
+   "keywords": [
+    "unfair clause in internship contract",
+    "praktikumsvertrag klausel unwirksam",
+    "waive intern rights",
+    "nachteilige vereinbarung praktikant",
+    "26 25 bbig"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bbig_2005/BJNR093110005.html"
+  },
+  "voluntary_intern_employment_law_applies": {
+   "area": "work",
+   "law": "§ 26, § 10 Abs. 2 BBiG",
+   "title": "Employment law rules apply to voluntary internships unless the BBiG says otherwise",
+   "summary": "Through § 26 and § 10 Abs. 2 BBiG, the legal rules for employment contracts also apply to voluntary internship contracts, unless the nature of the training relationship or the BBiG itself requires something else. This covers internships outside your studies or schooling where no employment contract was agreed (§ 26 BBiG).",
+   "keywords": [
+    "does labour law apply to interns",
+    "arbeitsrecht für praktikanten",
+    "are voluntary interns protected like employees",
+    "arbeitsgesetze im freiwilligen praktikum",
+    "26 10 abs 2 bbig"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bbig_2005/BJNR093110005.html"
+  },
+  "internship_during_studies_part_of_programme_not_under_bbig": {
+   "area": "work",
+   "law": "§ 3 Abs. 2 Nr. 1 BBiG",
+   "title": "Training that is part of a degree programme is not covered by the Vocational Training Act",
+   "summary": "The BBiG does not apply to vocational training carried out within degree-qualifying university programmes. Its trainee rules therefore do not govern practical phases that belong to your studies in that sense.",
+   "keywords": [
+    "does bbig apply to university internship",
+    "berufsbildungsgesetz studium praktikum",
+    "praxisphase studium bbig",
+    "training inside degree programme",
+    "3 abs 2 nr 1 bbig"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bbig_2005/BJNR093110005.html"
+  },
+  "pregnant_voluntary_intern_maternity_protection": {
+   "area": "work",
+   "law": "§ 1 Abs. 2 Satz 2 Nr. 1 MuSchG",
+   "title": "Pregnant voluntary interns are protected by the Maternity Protection Act",
+   "summary": "The Maternity Protection Act also covers interns within the meaning of § 26 BBiG, whether or not there is an employment relationship.",
+   "keywords": [
+    "pregnant during internship",
+    "mutterschutz praktikantin",
+    "schwanger im praktikum",
+    "maternity protection for interns",
+    "1 abs 2 nr 1 muschg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/muschg_2018/__1.html"
+  },
+  "school_work_experience_allowed_despite_child_labour_ban": {
+   "area": "work",
+   "law": "§ 5 Abs. 2 Nr. 2 JArbSchG",
+   "title": "School work placements are allowed even though child labour is generally banned",
+   "summary": "Employing children is generally prohibited, but not during a Betriebspraktikum that takes place during full-time compulsory schooling. Youth protection rules then apply to the placement accordingly.",
+   "keywords": [
+    "school work experience placement under 15",
+    "schülerpraktikum erlaubt alter",
+    "betriebspraktikum kinder",
+    "14 year old internship allowed",
+    "5 abs 2 nr 2 jarbschg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/jarbschg/__5.html"
+  },
+  "practical_training_in_company_counts_as_employment_social_insurance": {
+   "area": "work",
+   "law": "§ 7 Abs. 2 SGB IV",
+   "title": "Learning on the job in a company can count as 'employment' for social insurance",
+   "summary": "For social insurance, acquiring job knowledge, skills or experience as part of in-company vocational training also counts as employment. Specific exemptions, for example for compulsory internships during studies, can still apply.",
+   "keywords": [
+    "is an internship employment for social security",
+    "praktikum als beschäftigung sozialversicherung",
+    "betriebliche berufsbildung beschäftigung",
+    "training counts as employment insurance",
+    "7 abs 2 sgb 4"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_4/BJNR138450976.html"
+  },
+  "compulsory_internship_during_studies_pension_free": {
+   "area": "work",
+   "law": "§ 5 Abs. 3 SGB VI",
+   "title": "Pflichtpraktikum during your studies: no pension contributions",
+   "summary": "If you are an enrolled student and do a Praktikum during your studies because your study or examination regulations require it, you are exempt from compulsory pension insurance for it. This rule does not exempt voluntary placements.",
+   "keywords": [
+    "pflichtpraktikum rentenversicherung",
+    "pension contributions pflichtpraktikum",
+    "zwischenpraktikum rentenversicherungsfrei",
+    "do i pay rv in compulsory internship",
+    "5 abs 3 sgb 6"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_6/__5.html"
+  },
+  "vocational_trainees_marginal_pay_still_pension_insured": {
+   "area": "work",
+   "law": "§ 6 Abs. 1b SGB VI",
+   "title": "In company training you cannot opt out of pension insurance like a Minijobber",
+   "summary": "Minijobbers can apply to be exempted from compulsory pension insurance. This option does not exist for people in in-company vocational training, even if their pay is at Minijob level.",
+   "keywords": [
+    "minijob exemption for trainees",
+    "ausbildung geringfügig rentenversicherungspflichtig",
+    "low paid training pension contributions",
+    "betriebliche berufsbildung minijob",
+    "5 abs 2 satz 4 sgb 6"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_6/__6.html"
+  },
+  "apprentices_compulsorily_pension_insured": {
+   "area": "work",
+   "law": "§ 1 Satz 1 Nr. 1 SGB VI",
+   "title": "Vocational trainees are compulsorily insured in the state pension scheme",
+   "summary": "People employed for pay or for their vocational training are compulsorily insured in statutory pension insurance. Some exemptions exist under § 5 SGB VI.",
+   "keywords": [
+    "apprentice pension insurance mandatory",
+    "azubi rentenversicherungspflicht",
+    "do apprentices pay pension",
+    "ausbildung rentenbeiträge",
+    "1 sgb 6 auszubildende"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_6/BJNR122610989.html"
+  },
+  "trainees_compulsorily_unemployment_insured": {
+   "area": "work",
+   "law": "§ 25 Abs. 1 SGB III",
+   "title": "Vocational trainees are covered by unemployment insurance",
+   "summary": "Unemployment insurance is compulsory for people employed for pay or for their vocational training. Exemptions in § 27 SGB III, such as for enrolled students working alongside their degree, remain.",
+   "keywords": [
+    "apprentice unemployment insurance",
+    "azubi arbeitslosenversicherung",
+    "am i unemployment insured during ausbildung",
+    "versicherungspflicht berufsausbildung sgb 3",
+    "25 abs 1 sgb 3"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_3/__25.html"
+  },
+  "dual_study_social_insurance_like_trainee": {
+   "area": "work",
+   "law": "§ 25 Abs. 1 Satz 2 SGB III; § 5 Abs. 4a SGB V",
+   "title": "Dual study students are treated like apprentices for social insurance",
+   "summary": "Participants in dual study programmes are deemed to be employed vocational trainees for statutory health insurance, and likewise for unemployment insurance (and pension insurance).",
+   "keywords": [
+    "duales studium sozialversicherung",
+    "dual student social security contributions",
+    "dual study werkstudent exemption",
+    "dualstudent krankenversicherungspflicht",
+    "5 abs 4a sgb 5"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_5/__5.html"
+  },
+  "pupil_job_unemployment_insurance_free": {
+   "area": "work",
+   "law": "§ 27 Abs. 4 Satz 1 Nr. 1 SGB III",
+   "title": "School pupils pay no unemployment insurance on a job during their school years",
+   "summary": "Work done while attending a general-education school is free of unemployment insurance. This does not apply to people attending further-education school classes outside normal working hours.",
+   "keywords": [
+    "schüler arbeitslosenversicherung job",
+    "pupil part time job unemployment contributions",
+    "schülerjob versicherungsfrei",
+    "abendschule arbeitslosenversicherung",
+    "27 abs 4 nr 1 sgb 3"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_3/__27.html"
+  },
+  "werkstudent_exemption_does_not_block_other_health_insurance": {
+   "area": "health",
+   "law": "§ 6 Abs. 3 Satz 2 SGB V",
+   "title": "Werkstudent exemption only concerns the job: you can still be compulsorily insured otherwise",
+   "summary": "Exempt persons are usually also kept out of other kinds of compulsory health insurance, but not working students: their exemption applies only to the student employment, so for example student health insurance can still apply.",
+   "keywords": [
+    "werkstudent still need health insurance law",
+    "werkstudentenprivileg krankenversicherung der studenten",
+    "does working student exemption cover student insurance",
+    "versicherungsfreiheit werkstudent nur beschäftigung",
+    "6 abs 3 sgb 5"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_5/__6.html"
+  },
+  "unpaid_compulsory_intern_insurance_age_limit_30": {
+   "area": "health",
+   "law": "§ 5 Abs. 1 Nr. 10 SGB V",
+   "title": "Compulsory health insurance for unpaid compulsory interns applies only up to age 30",
+   "summary": "People doing an unpaid internship required by study or exam regulations are compulsorily insured in statutory health insurance as interns only until age 30. Other insurance, such as family insurance, takes priority.",
+   "keywords": [
+    "over 30 unpaid compulsory internship health insurance",
+    "praktikantenversicherung altersgrenze 30",
+    "pflichtpraktikum ohne entgelt über 30 krankenkasse",
+    "intern insurance age limit",
+    "5 abs 1 nr 10 sgb 5 alter"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_5/__5.html"
+  },
+  "student_insurance_takes_priority_over_intern_insurance": {
+   "area": "health",
+   "law": "§ 5 Abs. 7 SGB V",
+   "title": "Enrolled and doing an unpaid internship: student insurance comes before intern insurance",
+   "summary": "If you meet the conditions for both compulsory student health insurance and compulsory intern insurance, the student insurance takes priority.",
+   "keywords": [
+    "student or intern health insurance which applies",
+    "krankenversicherung der studenten vorrang praktikanten",
+    "enrolled during unpaid internship which insurance",
+    "kvds vor praktikantenversicherung",
+    "5 abs 7 sgb 5 vorrang"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_5/__5.html"
+  },
+  "unpaid_intern_health_contribution_based_on_bafoeg_need": {
+   "area": "health",
+   "law": "§ 236 Abs. 1 SGB V",
+   "title": "Unpaid intern's health contributions are calculated from the BAföG need rate",
+   "summary": "For people compulsorily insured as interns, health contributions are calculated like students' contributions: from the BAföG need rate for a student not living with their parents, not from any salary.",
+   "keywords": [
+    "how much is praktikantenversicherung",
+    "health contribution unpaid intern amount",
+    "beitragsbemessung praktikanten krankenversicherung",
+    "praktikantenbeitrag bafög bedarf",
+    "236 sgb 5 praktikanten"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_5/__236.html"
+  },
+  "apprentices_no_reduced_contributions_transition_zone": {
+   "area": "money",
+   "law": "§ 20 Abs. 2a SGB IV",
+   "title": "Apprentices do not get the reduced Midijob contributions",
+   "summary": "The reduced social insurance contribution base in the transition zone (Übergangsbereich, pay above the Minijob limit up to 2,000 euros a month) does not apply to people employed for their vocational training.",
+   "keywords": [
+    "midijob apprentice",
+    "azubi übergangsbereich",
+    "reduced contributions during ausbildung",
+    "gleitzone auszubildende",
+    "20 abs 2a sgb 4"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_4/BJNR138450976.html"
+  },
+  "apprentice_low_pay_employer_pays_all_contributions_325": {
+   "area": "money",
+   "law": "§ 20 Abs. 3 SGB IV",
+   "title": "Apprentice pay up to 325 euros: the employer pays all social insurance contributions",
+   "summary": "If a vocational trainee earns no more than 325 euros a month, the employer bears the whole social insurance contribution. If a one-off payment pushes pay above that, the contribution on the excess is shared.",
+   "keywords": [
+    "325 euro apprentice contributions",
+    "geringverdienergrenze azubi",
+    "employer pays all social security trainee",
+    "ausbildungsvergütung 325 euro beiträge",
+    "20 abs 3 sgb 4"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_4/BJNR138450976.html"
+  },
+  "labour_court_covers_apprentices_and_trainees": {
+   "area": "work",
+   "law": "§ 5 Abs. 1 ArbGG",
+   "title": "Apprentices count as employees for the labour courts",
+   "summary": "For the Labour Courts Act, people employed for their vocational training count as employees, alongside workers and salaried staff.",
+   "keywords": [
+    "apprentice sue in labour court",
+    "azubi arbeitsgericht",
+    "are trainees employees under arbeitsgerichtsgesetz",
+    "berufsausbildung arbeitnehmer arbgg",
+    "5 abs 1 arbgg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/arbgg/__5.html"
+  },
+  "working_time_act_covers_vocational_trainees": {
+   "area": "work",
+   "law": "§ 2 Abs. 2 ArbZG",
+   "title": "The Working Hours Act also protects people in vocational training",
+   "summary": "Employees under the Working Hours Act include people who are being trained for an occupation, so its limits on working time apply to them. Under-18s are covered by youth protection law.",
+   "keywords": [
+    "working hours act apprentices",
+    "arbeitszeitgesetz auszubildende",
+    "do working time limits apply to trainees",
+    "adult azubi max hours law",
+    "2 abs 2 arbzg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/arbzg/__2.html"
+  },
+  "eu_internship_permit_requirements_agreement": {
+   "area": "international",
+   "law": "§ 16e Abs. 1 AufenthG",
+   "title": "EU internship residence permit: you need a written training agreement with the host",
+   "summary": "For the study-related internship permit (§ 16e) you must present an agreement with the host that provides theoretical and practical training and covers the programme and learning goals, duration, conditions and supervision, working hours and the legal relationship.",
+   "keywords": [
+    "16e internship visa agreement",
+    "studienbezogenes praktikum eu vereinbarung",
+    "non eu intern visa documents host agreement",
+    "praktikumsvisum ausbildungsvereinbarung",
+    "16e aufenthg vereinbarung"
+   ],
+   "source": "https://www.gesetze-im-internet.de/aufenthg_2004/__16e.html"
+  },
+  "eu_internship_permit_degree_within_two_years_or_enrolled": {
+   "area": "international",
+   "law": "§ 16e Abs. 1 Nr. 3 und 4 AufenthG",
+   "title": "EU internship permit: enrolled, or graduated within the last two years, in a matching field",
+   "summary": "The study-related internship permit requires proof that you are enrolled in a degree programme, or obtained a university degree within the two years before applying. The internship must match that study or degree in subject and level.",
+   "keywords": [
+    "internship visa after graduation two years",
+    "16e graduate eligibility",
+    "praktikum visum absolventen",
+    "come to germany for internship as recent graduate",
+    "16e abs 1 nr 3 aufenthg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/aufenthg_2004/__16e.html"
+  },
+  "eu_internship_permit_max_six_months": {
+   "area": "international",
+   "law": "§ 16e Abs. 2 AufenthG",
+   "title": "The EU study-related internship permit lasts at most six months",
+   "summary": "A residence permit under § 16e is issued for the agreed length of the internship, but for no longer than six months.",
+   "keywords": [
+    "how long internship visa germany",
+    "16e maximum duration",
+    "praktikumsvisum höchstens sechs monate",
+    "internship residence permit six months",
+    "16e abs 2 aufenthg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/aufenthg_2004/__16e.html"
+  },
+  "eu_internship_permit_host_cost_commitment": {
+   "area": "international",
+   "law": "§ 16e Abs. 1 Nr. 5 AufenthG",
+   "title": "EU internship permit: the host must promise to cover certain public costs",
+   "summary": "The host of a study-related internship must commit in writing to pay public costs for your subsistence during an unlawful stay and for a deportation, incurred up to six months after the internship agreement ends.",
+   "keywords": [
+    "host company cost guarantee internship visa",
+    "kostenübernahme praktikumsbetrieb aufenthg",
+    "why must the employer sign cost declaration intern",
+    "16e host commitment",
+    "16e abs 1 nr 5 aufenthg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/aufenthg_2004/__16e.html"
+  },
+  "internship_eu_funded_programme_no_ba_approval": {
+   "area": "international",
+   "law": "§ 15 Nr. 3 BeschV",
+   "title": "Internships in EU-funded programmes need no Federal Employment Agency approval",
+   "summary": "An internship that is part of a programme financially supported by the EU or by bilateral development cooperation does not need approval from the Bundesagentur für Arbeit.",
+   "keywords": [
+    "eu funded internship work approval",
+    "erasmus style programme internship non eu approval",
+    "praktikum eu gefördertes programm zustimmung",
+    "development cooperation internship permit",
+    "15 nr 3 beschv"
+   ],
+   "source": "https://www.gesetze-im-internet.de/beschv_2013/__15.html"
+  },
+  "internship_international_exchange_up_to_one_year": {
+   "area": "international",
+   "law": "§ 15 Nr. 4 BeschV",
+   "title": "Internship via an exchange organisation: foreign students and graduates, up to one year",
+   "summary": "Internships of up to one year for students or graduates of foreign universities, arranged through an international exchange programme of an association, public body or student organisation, need no approval, provided it is agreed with the Federal Employment Agency.",
+   "keywords": [
+    "aiesec iaeste internship permit",
+    "austauschprogramm praktikum ausländische absolventen",
+    "student organisation internship visa",
+    "internship exchange organisation work approval",
+    "15 nr 4 beschv"
+   ],
+   "source": "https://www.gesetze-im-internet.de/beschv_2013/__15.html"
+  },
+  "bafoeg_compulsory_internship_still_funded": {
+   "area": "money",
+   "law": "§ 2 Abs. 4 BAföG",
+   "title": "BAföG covers a Pflichtpraktikum whose content is set in the training rules",
+   "summary": "BAföG also covers an internship that must be completed in connection with attending your school or university, if its content is laid down in training regulations. For certain secondary schools this only applies if you do not live with your parents.",
+   "keywords": [
+    "keep bafög during pflichtpraktikum",
+    "bafög während praktikum",
+    "förderung praktikum ausbildungsbestimmungen",
+    "bafög praxissemester",
+    "2 abs 4 bafög"
+   ],
+   "source": "https://www.gesetze-im-internet.de/baf_g/__2.html"
+  },
+  "bafoeg_training_pay_counted_in_full": {
+   "area": "money",
+   "law": "§ 23 Abs. 3 BAföG",
+   "title": "BAföG: pay from a training relationship is counted in full, without the usual allowance",
+   "summary": "Pay from a training relationship (Ausbildungsverhältnis) counts in full against BAföG: the normal allowances for the student's own income do not apply to it. Income is still calculated under the BAföG income rules, which deduct items such as taxes and a social insurance lump sum first.",
+   "keywords": [
+    "bafög ausbildungsvergütung anrechnung",
+    "is training pay deducted from bafög",
+    "vergütung aus ausbildungsverhältnis bafög",
+    "training salary bafög allowance",
+    "23 abs 3 bafög"
+   ],
+   "source": "https://www.gesetze-im-internet.de/baf_g/__23.html"
   }
  },
  "free_help": {
