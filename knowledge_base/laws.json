@@ -22827,7 +22827,8 @@
     "best tariff information once a year",
     "bester tarif mitteilung jährlich",
     "provider must tell cheapest tariff",
-    "57 abs 3 tkg"
+    "57 abs 3 tkg",
+    "provider have to tell"
    ],
    "source": "https://www.gesetze-im-internet.de/tkg_2021/__57.html"
   },
@@ -79944,7 +79945,8 @@
     "source of my data access request",
     "Herkunft meiner Daten Auskunft",
     "how did this company get my contact details",
-    "15 abs 1 g dsgvo"
+    "15 abs 1 g dsgvo",
+    "company has my details"
    ],
    "source": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02016R0679-20160504"
   },
@@ -108664,6 +108666,2804 @@
     "vo eu 2023 1670 preise"
    ],
    "source": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:32023R1670"
+  },
+  "payment_order_after_cutoff_counts_next_business_day": {
+   "area": "consumer",
+   "law": "§ 675n Abs. 1 BGB",
+   "title": "Transfer arriving on a non-business day or after the bank's cut-off time counts as received the next business day",
+   "summary": "A payment order takes effect when it reaches your bank. If that is not a business day, it counts as received on the next business day. The bank may also set a cut-off time, after which orders are treated as received on the following business day.",
+   "keywords": [
+    "überweisung nach annahmeschluss",
+    "bank cut-off time for transfers",
+    "transfer sent on sunday when received",
+    "überweisung am wochenende zugang",
+    "675n abs 1 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__675n.html"
+  },
+  "payment_order_agreed_execution_date_counts_as_receipt": {
+   "area": "consumer",
+   "law": "§ 675n Abs. 2 BGB",
+   "title": "Agreed a later execution date for a payment: that date counts as the day the bank received your order",
+   "summary": "If you and your bank agree that execution starts on a certain day, at the end of a period or once you have provided the money, that date counts as the receipt date for the execution deadlines. If it is not a business day, the next business day counts.",
+   "keywords": [
+    "terminüberweisung ausführungstag",
+    "agreed execution date payment order",
+    "execution starts when funds are available",
+    "vereinbarter ausführungstermin bank",
+    "675n abs 2 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__675n.html"
+  },
+  "bank_refusing_transfer_must_inform_you_with_reasons": {
+   "area": "consumer",
+   "law": "§ 675o Abs. 1 BGB",
+   "title": "Bank refuses to carry out your payment: it must tell you quickly, with reasons where possible",
+   "summary": "If your bank refuses to execute or initiate a payment order, it must tell you without undue delay, at the latest within the execution deadline, and where possible give the reasons and how to fix errors. Reasons may be withheld if the law forbids giving them. A fee for a justified refusal is possible if the framework contract provides for it.",
+   "keywords": [
+    "bank rejected my transfer no reason",
+    "überweisung abgelehnt begründung",
+    "refused payment order notification",
+    "fee for rejected payment",
+    "675o abs 1 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__675o.html"
+  },
+  "bank_may_not_refuse_authorised_payment_if_conditions_met": {
+   "area": "consumer",
+   "law": "§ 675o Abs. 2 BGB",
+   "title": "Your bank may not refuse an authorised payment if the contract conditions are met and nothing unlawful",
+   "summary": "The bank of the payer may not refuse to execute an authorised payment order if the execution conditions in the account framework contract are fulfilled and executing it would not break other legal rules.",
+   "keywords": [
+    "can my bank block a legal transfer",
+    "bank darf überweisung nicht verweigern",
+    "refuse authorised payment order",
+    "ausführungsbedingungen erfüllt ablehnung",
+    "675o abs 2 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__675o.html"
+  },
+  "card_payment_value_date_debit_not_before_actual_debit": {
+   "area": "consumer",
+   "law": "§ 675t Abs. 3 BGB",
+   "title": "Your account may not be value-dated or debited early for a payment",
+   "summary": "The value date of a debit on your account may be no earlier than the moment the account is actually debited, and your account may not be debited before your payment order has reached your bank.",
+   "keywords": [
+    "wertstellung belastung zu früh",
+    "bank backdated a debit interest",
+    "debit value date payer account",
+    "konto vor eingang des auftrags belastet",
+    "675t abs 3 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__675t.html"
+  },
+  "incoming_transfer_must_be_available_without_delay": {
+   "area": "consumer",
+   "law": "§ 675t Abs. 1 BGB",
+   "title": "Incoming money must be made available to you without delay, value-dated to the day the bank got it",
+   "summary": "The recipient's bank must make an incoming payment available without undue delay once it receives it. If you have a payment account, the value date may be no later than the business day the bank received the money. This applies where no currency conversion is needed, or only one between the euro and an EEA currency or between two EEA currencies.",
+   "keywords": [
+    "incoming transfer not yet available",
+    "geldeingang sofort verfügbar",
+    "salary arrived at bank but not credited",
+    "wertstellung geldeingang",
+    "675t abs 1 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__675t.html"
+  },
+  "late_transfer_recipient_credited_with_correct_value_date": {
+   "area": "consumer",
+   "law": "§ 675y Abs. 3 BGB",
+   "title": "Your transfer arrived late: you can ask your bank to have it booked as if it had been on time",
+   "summary": "If a payment you ordered was executed late, you can require your bank to claim from the recipient's bank that the recipient is credited as if it had been on time. This does not apply if your bank proves the money reached the recipient's bank in time.",
+   "keywords": [
+    "late rent transfer value date correction",
+    "verspätete überweisung wertstellung",
+    "transfer arrived late what can i demand",
+    "überweisung zu spät angekommen bank",
+    "675y abs 3 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__675y.html"
+  },
+  "refund_of_fees_and_interest_after_failed_payment": {
+   "area": "consumer",
+   "law": "§ 675y Abs. 6 BGB",
+   "title": "Fees and interest caused by a failed transfer can be claimed back from your bank",
+   "summary": "You can demand that your bank reimburses the charges and interest it billed or debited to you because a payment was not executed or was executed defectively. This comes on top of your claim for the payment itself.",
+   "keywords": [
+    "overdraft interest because transfer failed",
+    "entgelte und zinsen erstattung fehlüberweisung",
+    "bank fees after failed transfer refund",
+    "zinsen wegen nicht ausgeführter zahlung",
+    "675y abs 6 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__675y.html"
+  },
+  "wrong_iban_bank_must_give_information_to_claim_money": {
+   "area": "consumer",
+   "law": "§ 675y Abs. 5 Satz 4 BGB",
+   "title": "Wrong IBAN and the money cannot be recovered: on written request your bank must give you the details to claim it",
+   "summary": "If you gave a wrong account identifier and the bank cannot get the money back, it must on your written request give you all available information so that you can claim the refund yourself. The bank may charge a fee if the framework contract provides for one.",
+   "keywords": [
+    "sent money to wrong account get recipient name",
+    "falsche iban empfängerdaten herausgeben",
+    "recovery failed information about recipient",
+    "fehlüberweisung name des empfängers",
+    "675y abs 5 satz 4 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__675y.html"
+  },
+  "payment_by_iban_counts_as_properly_executed": {
+   "area": "consumer",
+   "law": "§ 675r Abs. 1 BGB",
+   "title": "Banks may execute a transfer using only the IBAN, even if the recipient's name does not match",
+   "summary": "Payment service providers may carry out a payment solely on the basis of the account identifier you entered (the IBAN). If it is executed in line with that identifier, it counts as properly executed towards the recipient it designates. Separate EU rules on checking the recipient's name can also apply to euro transfers.",
+   "keywords": [
+    "does the bank check the recipient name",
+    "empfängername stimmt nicht mit iban überein",
+    "executed based on iban only",
+    "kundenkennung überweisung",
+    "675r abs 1 bgb",
+    "by iban alone",
+    "match the recipient name"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__675r.html"
+  },
+  "bank_must_warn_if_iban_matches_no_account": {
+   "area": "consumer",
+   "law": "§ 675r Abs. 3 BGB",
+   "title": "IBAN that obviously matches no account: your bank must tell you at once",
+   "summary": "If your bank can recognise that the account identifier you gave does not belong to any recipient or payment account, it must inform you without undue delay and, where applicable, give you the money back.",
+   "keywords": [
+    "invalid iban money returned",
+    "iban gehört zu keinem konto",
+    "typed an iban that does not exist",
+    "ungültige kundenkennung bank information",
+    "675r abs 3 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__675r.html"
+  },
+  "direct_debit_refund_right_can_be_excluded_with_direct_consent": {
+   "area": "consumer",
+   "law": "§ 675x Abs. 3 BGB",
+   "title": "A contract can remove your refund right for a payment if you consented directly to your own bank",
+   "summary": "You and your bank may agree that there is no refund right for a payment collected by the payee if you gave your consent directly to your bank and, if so agreed, were told about the coming payment at least four weeks before it was due.",
+   "keywords": [
+    "waive direct debit refund right",
+    "ausschluss erstattungsanspruch lastschrift",
+    "consent given directly to my bank no refund",
+    "zustimmung unmittelbar gegenüber bank",
+    "675x abs 3 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__675x.html"
+  },
+  "account_switch_old_bank_stops_standing_orders_and_sends_balance": {
+   "area": "consumer",
+   "law": "§ 23 Abs. 1 Nr. 3 bis 5 ZKG",
+   "title": "Account switch: the old bank stops standing orders, sends your balance across and closes the account as authorised",
+   "summary": "If your switching authorisation says so, the old bank stops carrying out standing orders from the date you set, transfers the remaining credit balance to your new account and closes the old account on the set date. Closing only happens after the listed information has been sent and the balance moved.",
+   "keywords": [
+    "old account closed automatically when switching",
+    "restguthaben übertragen kontowechsel",
+    "old bank closes account switching service",
+    "daueraufträge alte bank einstellen",
+    "23 abs 1 zkg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/zkg/BJNR072010016.html"
+  },
+  "account_switch_old_bank_rejects_payments_must_say_why": {
+   "area": "consumer",
+   "law": "§ 23 Abs. 1 Nr. 2 ZKG",
+   "title": "Payments to your old account are rejected during a switch: the old bank must tell senders and collectors why",
+   "summary": "If the old bank cannot automatically redirect incoming transfers and direct debits to your new account, it stops accepting them from the date in your authorisation and must tell the payers and payees why the payment was rejected.",
+   "keywords": [
+    "payments to old account after switching",
+    "eingehende überweisungen altes konto abgelehnt",
+    "redirect incoming transfers new bank",
+    "lastschriften nach kontowechsel zurückgewiesen",
+    "23 abs 1 nr 2 zkg",
+    "cannot be redirected",
+    "money sent to my old account"
+   ],
+   "source": "https://www.gesetze-im-internet.de/zkg/BJNR072010016.html"
+  },
+  "payment_law_protections_cannot_be_contracted_away_for_users": {
+   "area": "consumer",
+   "law": "§ 675e Abs. 1 BGB",
+   "title": "Banks cannot use their terms to give you weaker payment rights than the law provides",
+   "summary": "Unless the law says otherwise, the statutory rules on payment services may not be changed by agreement to the disadvantage of the payment service user. Exceptions exist, for example for certain payments with non-EEA elements or for business users.",
+   "keywords": [
+    "bank terms worse than the law",
+    "abweichende vereinbarung zahlungsdienste nachteil",
+    "agb bank schlechter als gesetz",
+    "small print removes my payment rights",
+    "675e abs 1 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__675e.html"
+  },
+  "bank_liable_for_intermediary_bank_mistakes": {
+   "area": "consumer",
+   "law": "§ 675z Satz 3 BGB",
+   "title": "Failed or late payment: an intermediary bank's fault generally counts as your own bank's fault",
+   "summary": "For damage claims from a payment order that was not executed, wrongly executed or late, your bank is responsible for the fault of an intermediary as if it were its own. The exception is where the main cause lies with an intermediary that you specified yourself; then that intermediary is liable instead.",
+   "keywords": [
+    "intermediary bank lost my transfer",
+    "zwischengeschaltete bank verschulden",
+    "correspondent bank mistake who is liable",
+    "haftung für zwischenbank",
+    "675z satz 3 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__675z.html"
+  },
+  "bank_must_answer_payment_complaint_within_15_business_days": {
+   "area": "consumer",
+   "law": "§ 62 Abs. 3 ZAG",
+   "title": "Complaint about a payment service: the provider must answer within 15 business days, 35 at most",
+   "summary": "Payment service providers must answer complaints about payment rights within a reasonable time, at the latest 15 business days after receipt. If they cannot for reasons outside their control, they must send an interim reply with reasons and a date, and the final answer is due within 35 business days.",
+   "keywords": [
+    "how long can a bank take to answer a complaint",
+    "beschwerde bank antwortfrist 15 geschäftstage",
+    "no reply to my payment complaint",
+    "interim reply bank complaint 35 days",
+    "62 abs 3 zag"
+   ],
+   "source": "https://www.gesetze-im-internet.de/zag_2018/__62.html"
+  },
+  "payment_provider_must_tell_you_the_arbitration_body": {
+   "area": "consumer",
+   "law": "§ 62 Abs. 4 ZAG",
+   "title": "Your payment provider must inform you which consumer arbitration body is responsible",
+   "summary": "Payment service providers have to tell users about the competent consumer dispute resolution body and where to find more information about it and about how to apply. Without a website or general terms, this belongs in the payment contract.",
+   "keywords": [
+    "which arbitration body is responsible for my bank",
+    "zuständige verbraucherschlichtungsstelle zahlungsdienstleister",
+    "provider must name dispute resolution entity",
+    "hinweis schlichtungsstelle vertrag",
+    "62 abs 4 zag"
+   ],
+   "source": "https://www.gesetze-im-internet.de/zag_2018/__62.html"
+  },
+  "complain_to_bafin_about_payment_service_provider": {
+   "area": "consumer",
+   "law": "§ 60 Abs. 1, 2 ZAG",
+   "title": "You can complain to BaFin at any time if a payment provider breaks the payment rules",
+   "summary": "Payment service users can at any time complain to BaFin that a provider has breached the Payment Services Supervision Act, the BGB payment rules or the related information duties. The complaint can be made in writing, electronically or orally for the record and should state the facts and grounds.",
+   "keywords": [
+    "complain about my bank to bafin",
+    "bafin beschwerde zahlungsdienstleister",
+    "report a payment app to the supervisor",
+    "beschwerde bei der finanzaufsicht einreichen",
+    "60 zag"
+   ],
+   "source": "https://www.gesetze-im-internet.de/zag_2018/__60.html"
+  },
+  "consumer_arbitration_for_payment_disputes_free_at_bundesbank": {
+   "area": "consumer",
+   "law": "§ 14 Abs. 1, 2 UKlaG",
+   "title": "Dispute with a bank over payments: arbitration is free for consumers and you can still sue",
+   "summary": "For disputes about payment services you can turn to a recognised private consumer arbitration body or, if none is competent, to the one at the Deutsche Bundesbank. Consumers pay no fee for the procedure, and the right to go to court remains.",
+   "keywords": [
+    "free banking arbitration germany",
+    "schlichtungsstelle deutsche bundesbank zahlungsdienste",
+    "dispute with bank without lawyer",
+    "schlichtung bank kostenlos verbraucher",
+    "14 uklag"
+   ],
+   "source": "https://www.gesetze-im-internet.de/uklag/__14.html"
+  },
+  "fund_confirmation_to_card_issuer_only_with_your_consent": {
+   "area": "consumer",
+   "law": "§ 45 Abs. 1-3 ZAG",
+   "title": "A card issuer can ask your bank if funds are there only with your consent, and gets just yes or no",
+   "summary": "Your bank confirms to another card issuer whether enough money is available only if your account is accessible online and you gave the bank explicit consent beforehand. The answer is only yes or no, never your balance, and it does not let the bank block money.",
+   "keywords": [
+    "does another card company see my balance",
+    "deckungsabfrage drittkartenemittent zustimmung",
+    "funds confirmation yes or no",
+    "kontostand an kartenaussteller weitergeben",
+    "45 zag"
+   ],
+   "source": "https://www.gesetze-im-internet.de/zag_2018/__45.html"
+  },
+  "card_issuer_may_not_store_funds_confirmation_answer": {
+   "area": "consumer",
+   "law": "§ 46 ZAG",
+   "title": "A card issuer may not save your bank's funds confirmation or use it for anything else",
+   "summary": "A card issuer may only ask your bank whether funds are available if you consented beforehand and you started a card payment of that amount with its card. It may not store the yes or no answer or use it for any purpose other than carrying out that payment.",
+   "keywords": [
+    "card issuer stores bank answer",
+    "kartenemittent antwort speichern verboten",
+    "use of funds check data for marketing",
+    "deckungsbestätigung zweckbindung",
+    "46 zag"
+   ],
+   "source": "https://www.gesetze-im-internet.de/zag_2018/__46.html"
+  },
+  "bank_may_refuse_fintech_access_only_for_fraud_reasons": {
+   "area": "consumer",
+   "law": "§ 52 ZAG",
+   "title": "A bank may shut out a finance app only for documented fraud or unauthorised access reasons",
+   "summary": "An account-holding bank may refuse an account information or payment initiation service access to your account only for objective, documented reasons connected with unauthorised or fraudulent access. It must report this to BaFin and restore access once the reasons no longer apply.",
+   "keywords": [
+    "my bank blocks a budgeting app",
+    "bank verweigert drittanbieter zugriff konto",
+    "bank refuses open banking access",
+    "kontoinformationsdienst zugang gesperrt",
+    "52 zag",
+    "blocking a budgeting app",
+    "from reading my account"
+   ],
+   "source": "https://www.gesetze-im-internet.de/zag_2018/__52.html"
+  },
+  "bank_must_treat_payments_via_initiation_service_equally": {
+   "area": "consumer",
+   "law": "§ 48 Abs. 1, 2 ZAG",
+   "title": "Payments started through a pay-by-bank service must be treated like your own transfers",
+   "summary": "If you consent to a payment through a payment initiation service, your bank must treat it, including timing, priority and fees, like an order you send directly, unless there are objective reasons. It does not matter whether the bank and the service have a contract.",
+   "keywords": [
+    "pay by bank service slower than transfer",
+    "zahlungsauslösedienst gleichbehandlung entgelte",
+    "extra bank fee for payment initiation",
+    "klarna überweisung über drittdienst gebühr bank",
+    "48 zag"
+   ],
+   "source": "https://www.gesetze-im-internet.de/zag_2018/__48.html"
+  },
+  "instant_transfer_money_arrives_within_ten_seconds": {
+   "area": "consumer",
+   "law": "Art. 5a Abs. 4 VO (EU) 260/2012",
+   "title": "Instant euro transfers must reach the recipient within 10 seconds, around the clock",
+   "summary": "Under the EU instant payments rules, the recipient's provider must make the money available within 10 seconds, 24 hours a day on every day of the year. If no confirmation arrives in time, your provider must restore your account. For euro-area banks sending has been required since 9 October 2025.",
+   "keywords": [
+    "instant transfer how many seconds",
+    "echtzeitüberweisung 10 sekunden",
+    "instant payment not confirmed money back",
+    "sofortüberweisung rund um die uhr eu",
+    "art 5a vo eu 260 2012"
+   ],
+   "source": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02012R0260-20240408"
+  },
+  "instant_transfer_may_not_cost_more_than_normal_transfer": {
+   "area": "consumer",
+   "law": "Art. 5b Abs. 1 VO (EU) 260/2012",
+   "title": "An instant transfer may not cost more than a normal transfer",
+   "summary": "Charges for sending or receiving an instant euro transfer may not be higher than the charges the same provider applies to comparable non-instant transfers. This has applied to euro-area providers since 9 January 2025.",
+   "keywords": [
+    "extra fee for instant transfer",
+    "gebühr für echtzeitüberweisung erlaubt",
+    "bank charges more for instant payment",
+    "echtzeitüberweisung entgelt nicht höher",
+    "art 5b vo eu 260 2012"
+   ],
+   "source": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02012R0260-20240408"
+  },
+  "instant_transfer_you_can_set_your_own_maximum_limit": {
+   "area": "consumer",
+   "law": "Art. 5a Abs. 6 VO (EU) 260/2012",
+   "title": "You can set your own maximum amount for instant transfers and change it at any time",
+   "summary": "Your provider must let you set a maximum amount for instant euro transfers, per day or per transaction, and change it at any time before placing an order.",
+   "keywords": [
+    "set limit for instant transfers",
+    "limit echtzeitüberweisung selbst festlegen",
+    "lower daily instant payment limit",
+    "höchstbetrag sofortzahlung ändern",
+    "art 5a abs 6 vo eu 260 2012"
+   ],
+   "source": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02012R0260-20240408"
+  },
+  "bank_must_check_recipient_name_against_iban_free": {
+   "area": "consumer",
+   "law": "Art. 5c Abs. 1 VO (EU) 260/2012",
+   "title": "Before a euro transfer your bank must check whether the name matches the IBAN, free of charge",
+   "summary": "Since 9 October 2025 euro-area providers must offer a free check of the recipient's name against the IBAN before you authorise a euro credit transfer. If they do not match you are warned, and for a near match you are shown the name belonging to the IBAN.",
+   "keywords": [
+    "verification of payee name check",
+    "empfängerüberprüfung iban name abgleich",
+    "warning name does not match iban",
+    "namensabgleich vor überweisung kostenlos",
+    "art 5c vo eu 260 2012",
+    "name doesn't fit",
+    "warn me if the recipient name"
+   ],
+   "source": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02012R0260-20240408"
+  },
+  "bank_must_refund_if_it_skips_the_name_check": {
+   "area": "consumer",
+   "law": "Art. 5c Abs. 8 VO (EU) 260/2012",
+   "title": "Bank fails to do the required name check and money goes astray: it must refund you",
+   "summary": "A provider that follows the payee verification rules is not liable for a transfer to the wrong recipient caused by an incorrect identifier. If your own provider fails to comply and this leads to a wrongly executed payment, it must refund you the amount without delay and restore your account.",
+   "keywords": [
+    "bank skipped recipient name check",
+    "empfängerüberprüfung nicht durchgeführt haftung",
+    "wrong recipient because no verification",
+    "erstattung fehlender namensabgleich",
+    "art 5c vo eu 260 2012"
+   ],
+   "source": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02012R0260-20240408"
+  },
+  "iban_discrimination_foreign_eu_account_must_be_accepted": {
+   "area": "consumer",
+   "law": "Art. 9 VO (EU) 260/2012",
+   "title": "A company may not refuse your IBAN just because the account is in another EU country",
+   "summary": "Payers making euro transfers and payees collecting by direct debit may not require that the other account be located in a particular Member State, if that account is reachable. So an employer or provider cannot insist on a German IBAN.",
+   "keywords": [
+    "company refuses my foreign iban",
+    "iban diskriminierung lastschrift ausland",
+    "employer wants german iban only",
+    "ausländische iban abgelehnt",
+    "art 9 vo eu 260 2012"
+   ],
+   "source": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02012R0260-20240408"
+  },
+  "euro_payment_to_other_eu_country_same_fee_as_domestic": {
+   "area": "consumer",
+   "law": "Art. 3 Abs. 1 VO (EU) 2021/1230",
+   "title": "A euro payment to another EU country may not cost more than a comparable domestic one",
+   "summary": "A provider may not charge more for a cross-border payment in euros than for a corresponding national payment of the same value in the national currency. Currency conversion charges are not covered by this rule.",
+   "keywords": [
+    "fee for sepa transfer to another eu country",
+    "auslandsüberweisung in euro gleiche gebühren",
+    "cross border euro payment charges",
+    "grenzüberschreitende zahlung entgelt wie inland",
+    "art 3 vo eu 2021 1230",
+    "sending euros to france",
+    "than for a transfer within germany"
+   ],
+   "source": "https://eur-lex.europa.eu/eli/reg/2021/1230/oj/eng"
+  },
+  "card_currency_conversion_markup_must_be_shown_before_paying": {
+   "area": "consumer",
+   "law": "Art. 4 Abs. 3, 4 VO (EU) 2021/1230",
+   "title": "ATM or card terminal abroad offering conversion must show you both amounts before you pay",
+   "summary": "When a cash machine or shop terminal offers to convert the currency, you must first see the amount the recipient gets and the amount debited from your account, and be told you can pay in the recipient's currency and let your own provider convert.",
+   "keywords": [
+    "atm abroad offers conversion to euro",
+    "dynamic currency conversion terminal",
+    "sofortumrechnung am geldautomaten anzeige",
+    "pay in local currency or euro card abroad",
+    "art 4 vo eu 2021 1230"
+   ],
+   "source": "https://eur-lex.europa.eu/eli/reg/2021/1230/oj/eng"
+  },
+  "bank_must_message_you_conversion_markup_after_foreign_card_payment": {
+   "area": "consumer",
+   "law": "Art. 4 Abs. 5, 6 VO (EU) 2021/1230",
+   "title": "Card payment in another EU currency: your bank must send you the conversion mark-up",
+   "summary": "After a card payment order in a different EU currency, your provider must without delay send you an electronic message with the currency conversion mark-up, then monthly while you keep paying in that currency. You can opt out, and the message is free.",
+   "keywords": [
+    "message with exchange rate markup after card payment",
+    "währungsumrechnungsentgelt nachricht kartenzahlung",
+    "sms about conversion fee abroad",
+    "aufschlag wechselkurs mitteilung bank",
+    "art 4 abs 5 vo eu 2021 1230"
+   ],
+   "source": "https://eur-lex.europa.eu/eli/reg/2021/1230/oj/eng"
+  },
+  "online_transfer_in_foreign_currency_total_cost_shown_first": {
+   "area": "consumer",
+   "law": "Art. 5 VO (EU) 2021/1230",
+   "title": "Online transfer with currency conversion: estimated charges and totals must be shown first",
+   "summary": "If your provider offers currency conversion for an online transfer on its website or app, it must tell you beforehand the estimated conversion charges, the estimated total debit in your account currency and the estimated amount the recipient gets.",
+   "keywords": [
+    "online transfer foreign currency costs shown",
+    "überweisung in fremdwährung kosten vorab",
+    "estimated recipient amount before sending",
+    "online banking währungsumrechnung gesamtbetrag",
+    "art 5 vo eu 2021 1230"
+   ],
+   "source": "https://eur-lex.europa.eu/eli/reg/2021/1230/oj/eng"
+  },
+  "cross_border_account_opening_old_bank_gives_free_payment_list": {
+   "area": "consumer",
+   "law": "§ 29 ZKG",
+   "title": "Opening an account elsewhere in the EU: your German bank can list your standing orders for free",
+   "summary": "If you tell your bank you want to open an account with a provider elsewhere in the EU and ask for help under §§ 28 and 29, it must give you free of charge a list of standing orders, direct debit mandates and incoming payments of the past 13 months, move or pay out a positive balance and close the account.",
+   "keywords": [
+    "moving abroad switch bank account help",
+    "konto im eu ausland eröffnen unterstützung",
+    "list of payments last 13 months free",
+    "grenzüberschreitende kontoeröffnung bank",
+    "29 zkg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/zkg/BJNR072010016.html"
+  },
+  "cross_border_account_request_date_six_business_days": {
+   "area": "consumer",
+   "law": "§ 28 ZKG",
+   "title": "Cross-border account help: give a date at least six business days ahead and the foreign IBAN",
+   "summary": "Your request for help with opening an account elsewhere in the EU must name a date at least six business days after the bank receives it, unless you agree otherwise. If the date is missing or too early, the seventh business day applies. To have your balance transferred you have to provide the foreign IBAN or an equivalent identifier.",
+   "keywords": [
+    "request date for closing account moving abroad",
+    "auftrag kontoeröffnung ausland frist sechs geschäftstage",
+    "transfer balance to foreign iban when leaving germany",
+    "guthaben ins ausland überweisen kontoschließung",
+    "28 zkg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/zkg/BJNR072010016.html"
+  },
+  "basic_account_application_can_request_garnishment_protection": {
+   "area": "consumer",
+   "law": "§ 33 Abs. 1 ZKG",
+   "title": "Applying for a basic account: you can ask for it to be run as a garnishment protection account at once",
+   "summary": "The application for a basic account must contain the information needed to conclude it, including any existing accounts. You may ask in the application for the account to be run as a garnishment protection account (P-Konto, § 850k ZPO).",
+   "keywords": [
+    "apply basic account as p-konto",
+    "basiskonto antrag pfändungsschutzkonto",
+    "basic account with debts garnishment protection",
+    "angaben im basiskontoantrag",
+    "33 zkg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/zkg/BJNR072010016.html"
+  },
+  "basic_account_refusal_after_crime_against_the_bank": {
+   "area": "consumer",
+   "law": "§ 36 ZKG",
+   "title": "A basic account can be refused if you were convicted of a crime against that bank in the last three years",
+   "summary": "A bank may refuse a basic account if you were convicted within the last three years of an intentional offence against the bank, its staff or customers in connection with their relationship to the bank. It may also refuse if within the past year it lawfully ended your basic account there without notice because you intentionally used it for unlawful purposes, or if it could not meet anti-money-laundering duties.",
+   "keywords": [
+    "basic account refused criminal record",
+    "straftat gegen die bank basiskonto",
+    "can a criminal conviction block a basic account",
+    "basiskonto geldwäschepflichten hinderungsgrund",
+    "36 zkg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/zkg/BJNR072010016.html"
+  },
+  "basic_account_refusal_after_termination_for_arrears_one_year": {
+   "area": "consumer",
+   "law": "§ 37 ZKG",
+   "title": "Basic account ended for unpaid fees: the same bank may refuse a new one for one year",
+   "summary": "A bank may refuse your application for a basic account if it terminated your earlier basic account with it for payment arrears within the last year.",
+   "keywords": [
+    "new basic account after termination for unpaid fees",
+    "neues basiskonto zahlungsverzug ein jahr",
+    "reapply after bank closed account for arrears",
+    "gekündigtes basiskonto neu beantragen",
+    "37 zkg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/zkg/BJNR072010016.html"
+  },
+  "basic_account_termination_must_be_in_text_form_with_reason": {
+   "area": "consumer",
+   "law": "§ 43 ZKG",
+   "title": "Bank ends your basic account: it must do so in text form and normally give the reason",
+   "summary": "The bank's termination of a basic account must be in text form, clearly worded and in German unless agreed otherwise. It must state the reason unless security or a disclosure ban prevents this, and point to the complaint to the supervisory authority and to consumer arbitration.",
+   "keywords": [
+    "basic account termination letter reason",
+    "kündigung basiskonto textform begründung",
+    "bank closed my basic account without explanation",
+    "hinweis beschwerde kündigung basiskonto",
+    "43 zkg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/zkg/BJNR072010016.html"
+  },
+  "bafin_procedure_if_basic_account_refused_or_delayed": {
+   "area": "consumer",
+   "law": "§§ 48, 49 ZKG",
+   "title": "Basic account refused or not opened in time: you can ask BaFin to order it",
+   "summary": "You can apply to BaFin if your request for a basic account is turned down, if nothing is decided within ten business days, or if the account is not opened within ten business days after the contract is concluded (this period is adjusted for offer and acceptance times). If no legal ground for refusal exists, BaFin orders the bank to provide the contract and account. The procedure is not available if you have sued on the same grounds (pending or finally decided) or an arbitration on them is pending.",
+   "keywords": [
+    "basic account refused bafin application",
+    "basiskonto abgelehnt bafin verwaltungsverfahren",
+    "force bank to open basic account",
+    "antrag bafin kontoeröffnung untätigkeit",
+    "48 zkg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/zkg/BJNR072010016.html"
+  },
+  "bank_must_help_free_with_basic_account_questions": {
+   "area": "consumer",
+   "law": "§ 45 ZKG",
+   "title": "Free support from banks on the basic account: features, fees, costs and terms",
+   "summary": "Banks offering consumer accounts must give free support at any time on the features, fees, costs and terms of the basic account.",
+   "keywords": [
+    "free explanation of basic account fees",
+    "unterstützungsleistungen basiskonto kostenlos",
+    "bank advice on basic account terms",
+    "auskunft basiskonto entgelte bedingungen",
+    "45 zkg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/zkg/BJNR072010016.html"
+  },
+  "data_volume_usage_shown_daily": {
+   "area": "consumer",
+   "law": "§ 9 Abs. 1 Nr. 1, Abs. 2 TKTransparenzV",
+   "title": "Capped data plan: your provider must show how much you have used, updated at least daily",
+   "summary": "If your internet access has a limited data volume, the provider must show you the share already used in the current billing period, updated at least once a day, in the online customer centre or in its own app.",
+   "keywords": [
+    "check how much mobile data used",
+    "gigabyte counter in provider app",
+    "datenvolumen verbrauch anzeigen",
+    "verbrauchtes datenvolumen täglich",
+    "9 abs 1 tktransparenzv",
+    "gigabytes of my data plan",
+    "have already used"
+   ],
+   "source": "https://www.gesetze-im-internet.de/tktransparenzv/__9.html"
+  },
+  "data_volume_warning_at_80_percent": {
+   "area": "consumer",
+   "law": "§ 9 Abs. 3 TKTransparenzV",
+   "title": "Data plan: you must be warned when you have used 80% of your data volume",
+   "summary": "When you reach 80% of the contractually agreed data volume, your provider must tell you, at the latest once the current data connection has ended and the usage records have been evaluated. You can switch this notice off and on again free of charge.",
+   "keywords": [
+    "80 percent data warning",
+    "data almost used up notification",
+    "datenvolumen zu 80 prozent verbraucht",
+    "warnung datenvolumen sms",
+    "9 abs 3 tktransparenzv"
+   ],
+   "source": "https://www.gesetze-im-internet.de/tktransparenzv/__9.html"
+  },
+  "data_volume_total_on_phone_bill": {
+   "area": "consumer",
+   "law": "§ 9 Abs. 1 Nr. 2, Abs. 2 TKTransparenzV",
+   "title": "Your mobile bill must show how much data you used and how much your plan includes",
+   "summary": "After each billing period, providers of capped internet access must tell you the total data used and the contractually agreed volume. This must also appear on the bill or the itemised connection record.",
+   "keywords": [
+    "total data used on bill",
+    "mobile bill gigabytes used",
+    "datenverbrauch auf der rechnung",
+    "verbrauchtes volumen abrechnungszeitraum",
+    "9 abs 2 tktransparenzv"
+   ],
+   "source": "https://www.gesetze-im-internet.de/tktransparenzv/__9.html"
+  },
+  "phone_bill_must_show_notice_deadline": {
+   "area": "consumer",
+   "law": "§ 4 TKTransparenzV",
+   "title": "Your phone or internet bill must show when the minimum term ends and your last day to cancel",
+   "summary": "Bills (and the yearly best-tariff information) must state the contract start date, the current end of the minimum term, the notice period and the last day your cancellation can arrive to stop renewal, plus a reference to the Bundesnetzagentur's switching information. This does not apply to contracts of one month or less.",
+   "keywords": [
+    "last day to cancel on phone bill",
+    "end of minimum term on invoice",
+    "kündigungsfrist auf der rechnung",
+    "letzter kalendertag kündigung mobilfunk",
+    "mindestvertragslaufzeit ende",
+    "4 tktransparenzv",
+    "last date to cancel",
+    "is it on the invoice",
+    "cancel my mobile contract so"
+   ],
+   "source": "https://www.gesetze-im-internet.de/tktransparenzv/__4.html"
+  },
+  "product_information_sheet_for_tariffs": {
+   "area": "consumer",
+   "law": "§ 1 Abs. 1-2, § 2 Abs. 1-2 TKTransparenzV",
+   "title": "Every phone or internet tariff needs a product information sheet, and you must be pointed to it",
+   "summary": "Providers must offer an easily accessible product information sheet for each tariff marketed to consumers, covering for example term, cancellation conditions, speeds, any data cap and prices. You must be pointed to it before signing, and again before a renewal that changes what it states.",
+   "keywords": [
+    "product information sheet tariff",
+    "tariff key facts before signing",
+    "produktinformationsblatt",
+    "tarif infoblatt internet",
+    "1 tktransparenzv"
+   ],
+   "source": "https://www.gesetze-im-internet.de/tktransparenzv/__1.html"
+  },
+  "minimum_internet_speed_15_down_5_up": {
+   "area": "consumer",
+   "law": "§ 2 TKMV",
+   "title": "Legal minimum internet in Germany: at least 15 Mbit/s down, 5 Mbit/s up and 150 ms latency",
+   "summary": "The basic internet service you can claim under the right to telecommunications supply must regularly reach at least 15 Mbit/s download, at least 5 Mbit/s upload and latency of no more than 150 ms.",
+   "keywords": [
+    "legal minimum internet speed germany",
+    "right to internet 15 mbit",
+    "mindestbandbreite internet deutschland",
+    "mindestversorgung 15 mbit upload 5",
+    "2 tkmv"
+   ],
+   "source": "https://www.gesetze-im-internet.de/tkmv/__2.html"
+  },
+  "basic_telecom_service_must_be_affordable": {
+   "area": "consumer",
+   "law": "§ 158 Abs. 1-2 TKG",
+   "title": "Basic internet and phone service at your home must be offered at an affordable price",
+   "summary": "The minimum telecom services (voice and fast enough internet, including the fixed-location connection) must be offered to consumers at an affordable price. The Bundesnetzagentur publishes principles for working out what is affordable and monitors prices.",
+   "keywords": [
+    "affordable basic internet price",
+    "too expensive only internet provider rural",
+    "erschwinglicher preis grundversorgung internet",
+    "internet grundversorgung preis bundesnetzagentur",
+    "158 tkg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/tkg_2021/__158.html"
+  },
+  "underserved_address_bnetza_must_publish_within_two_months": {
+   "area": "consumer",
+   "law": "§ 160 Abs. 1-2 TKG",
+   "title": "No basic internet at your address: the regulator must officially record the gap within two months",
+   "summary": "If the Bundesnetzagentur finds that the minimum telecom services are not adequately or affordably provided and this is not foreseeably going to change, it must publish that finding within two months of learning of the circumstances (exceptionally up to one month longer, with reasons). Companies then have one month to promise to supply without compensation.",
+   "keywords": [
+    "underserved area complaint regulator",
+    "address has no basic internet",
+    "unterversorgung melden bundesnetzagentur",
+    "unterversorgung feststellung internet",
+    "160 tkg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/tkg_2021/__160.html"
+  },
+  "regulator_can_oblige_provider_to_connect_you": {
+   "area": "consumer",
+   "law": "§ 161 Abs. 2 TKG",
+   "title": "If no company volunteers, the regulator can order a provider to supply basic internet",
+   "summary": "Without a suitable voluntary commitment, the Bundesnetzagentur can oblige one or more companies to provide the minimum services and connection. This must generally happen within three months after the commitment deadline; the company must start preparations within three months and then deliver within a set period that normally is not more than three months.",
+   "keywords": [
+    "force provider to connect my house",
+    "supply obligation internet provider",
+    "versorgungsverpflichtung internetanbieter",
+    "anbieter zum anschluss verpflichten",
+    "161 abs 2 tkg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/tkg_2021/__161.html"
+  },
+  "outage_compensation_offset_and_further_damages": {
+   "area": "consumer",
+   "law": "§ 58 Abs. 3 Satz 3-5 TKG",
+   "title": "Internet outage compensation: further damages stay possible, but amounts are offset against each other",
+   "summary": "Fixed compensation for a complete outage does not stop you claiming higher actual damages, but the compensation and damages are set off against each other. A fee reduction you claim under § 57 Abs. 4 for the same fault is also deducted from the compensation.",
+   "keywords": [
+    "claim higher damages internet outage",
+    "compensation and fee reduction both",
+    "schadensersatz internetausfall homeoffice",
+    "entschädigung anrechnung minderung",
+    "58 abs 3 satz 4 tkg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/tkg_2021/__58.html"
+  },
+  "fibre_provision_fee_cap_60_per_year_540_total": {
+   "area": "housing",
+   "law": "§ 72 Abs. 2 TKG",
+   "title": "Building fibre fee: at most 60 euros a year and 540 euros in total per flat",
+   "summary": "The fibre provision fee that a network operator may charge the property owner is capped at 60 euros per year and 540 euros in total per residential unit, usually over at most five years, extendable to nine years if the costs are not yet covered. It applies to fibre built by the end of 2027.",
+   "keywords": [
+    "fibre provision fee cap per flat",
+    "glasfaser fee maximum per year",
+    "glasfaserbereitstellungsentgelt höhe",
+    "glasfaser 60 euro pro jahr 540 euro",
+    "72 abs 2 tkg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/tkg_2021/__72.html"
+  },
+  "building_fibre_open_to_other_providers_free": {
+   "area": "housing",
+   "law": "§ 72 Abs. 6 TKG",
+   "title": "Fibre paid through the building fee must be open to other providers, free of access charge",
+   "summary": "An operator charging the fibre provision fee must, on request, give other telecom providers permanent access to the in-building fibre at the handover point, on transparent, non-discriminatory terms and free of charge. After the fee period this duty passes to the owner.",
+   "keywords": [
+    "other provider use building fibre",
+    "open access fibre in apartment house",
+    "glasfaser im haus anderer anbieter",
+    "gebäudenetz zugang unentgeltlich",
+    "72 abs 6 tkg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/tkg_2021/__72.html"
+  },
+  "slow_internet_cancel_compensation_for_devices": {
+   "area": "consumer",
+   "law": "§ 57 Abs. 4 Satz 6 TKG",
+   "title": "Cancelling over poor internet: the provider's claim is limited like other early exits",
+   "summary": "If you end a contract without notice because of major performance shortfalls, the rules of § 56 Abs. 4 on compensation apply: the provider can only ask for limited payment for devices you keep that came with the contract.",
+   "keywords": [
+    "cancel slow internet keep router pay",
+    "early termination slow speed device cost",
+    "sonderkündigung langsames internet router bezahlen",
+    "57 abs 4 wertersatz endgerät",
+    "57 abs 4 satz 6 tkg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/tkg_2021/__57.html"
+  },
+  "slow_internet_termination_needs_deadline_or_warning": {
+   "area": "consumer",
+   "law": "§ 57 Abs. 4 Satz 5 TKG; § 314 Abs. 2 BGB",
+   "title": "Before cancelling over slow internet you usually have to give the provider a chance to fix it",
+   "summary": "For extraordinary termination because of performance shortfalls, § 314 Abs. 2 BGB applies: as a rule you first need to set a deadline for a remedy or send a warning, unless an exception applies, for example when the provider seriously and finally refuses.",
+   "keywords": [
+    "warn provider before cancelling slow speed",
+    "set deadline before special cancellation internet",
+    "abhilfefrist internet sonderkündigung",
+    "abmahnung anbieter langsames internet kündigen",
+    "57 abs 4 satz 5 tkg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/tkg_2021/__57.html"
+  },
+  "right_to_check_your_actual_internet_speed": {
+   "area": "consumer",
+   "law": "§ 6 TKTransparenzV",
+   "title": "You must be given a way to check your line's actual download, upload and latency",
+   "summary": "After your connection is set up, the provider must let you check its current quality, through a measurement the provider starts, a provider tool you run yourself, or a Bundesnetzagentur measurement. It must cover at least download speed, upload speed and packet latency.",
+   "keywords": [
+    "check actual line speed right",
+    "provider speed test tool",
+    "datenübertragungsrate überprüfen anbieter",
+    "messtool internetgeschwindigkeit anspruch",
+    "6 tktransparenzv"
+   ],
+   "source": "https://www.gesetze-im-internet.de/tktransparenzv/__6.html"
+  },
+  "provider_speed_test_results_kept_six_months": {
+   "area": "consumer",
+   "law": "§ 8 TKTransparenzV",
+   "title": "Speed tests run with your provider's tool must be saved for you for at least six months",
+   "summary": "Where the provider's own measurement or tool is used, the result must be shown immediately afterwards and kept available in your online customer centre to view and print, for at least six months.",
+   "keywords": [
+    "old speed test results provider portal",
+    "save measurement results six months",
+    "messergebnisse speichern kundencenter",
+    "speedtest ergebnisse anbieter sechs monate",
+    "8 tktransparenzv"
+   ],
+   "source": "https://www.gesetze-im-internet.de/tktransparenzv/__8.html"
+  },
+  "warning_about_unusually_high_phone_usage": {
+   "area": "consumer",
+   "law": "§ 10 TKTransparenzV",
+   "title": "Unusual or excessive phone or data costs: providers must offer a cost control with free warnings",
+   "summary": "Providers of voice, internet and number-based messaging services must offer a suitable cost-control feature, including free warnings about abnormal or excessive use. The duty drops away if the provider has notified the Bundesnetzagentur that it only charges proportionate costs when such unusually high costs first occur.",
+   "keywords": [
+    "warning abnormal phone consumption",
+    "unexpected huge phone bill alert",
+    "kostenkontrolle warnung mobilfunk",
+    "ungewöhnlich hohe kosten hinweis",
+    "10 tktransparenzv",
+    "when my costs suddenly explode",
+    "phone company warn me"
+   ],
+   "source": "https://www.gesetze-im-internet.de/tktransparenzv/__10.html"
+  },
+  "discontinued_tariff_fact_sheets_archived": {
+   "area": "consumer",
+   "law": "§ 2 Abs. 3 TKTransparenzV",
+   "title": "Old tariff no longer sold: its product information sheet must still be in an online archive",
+   "summary": "Product information sheets for offers that are no longer marketed must be kept available in an archive on the provider's website, so existing customers can look up the facts of their old tariff.",
+   "keywords": [
+    "fact sheet of old tariff",
+    "discontinued plan conditions lookup",
+    "produktinformationsblatt alter tarif",
+    "archiv alte tarife anbieter",
+    "2 abs 3 tktransparenzv"
+   ],
+   "source": "https://www.gesetze-im-internet.de/tktransparenzv/__2.html"
+  },
+  "free_independent_tariff_comparison_tool": {
+   "area": "consumer",
+   "law": "§ 53 Abs. 1-2 TKG",
+   "title": "You are entitled to at least one free, independent tool comparing phone and internet offers",
+   "summary": "The Bundesnetzagentur must ensure consumers have free access to at least one independent comparison tool for internet access and number-based communication services, covering prices and, where published, quality. It must treat providers equally, show who runs it and say when data was last updated.",
+   "keywords": [
+    "independent telecom price comparison tool",
+    "neutral internet tariff comparison",
+    "unabhängiges vergleichsinstrument mobilfunk",
+    "zertifiziertes vergleichsportal telekommunikation",
+    "53 tkg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/tkg_2021/__53.html"
+  },
+  "open_internet_right_to_use_apps_and_devices_of_choice": {
+   "area": "consumer",
+   "law": "Art. 3 Abs. 1 VO (EU) 2015/2120",
+   "title": "Open internet: you may use the apps, services and devices you choose over your internet connection",
+   "summary": "End users have the right to access and share information and content, use and offer applications and services, and use terminal equipment of their choice via their internet access, regardless of location. Laws on whether content is lawful still apply.",
+   "keywords": [
+    "may i use voip on mobile data",
+    "use any app over my connection",
+    "endnutzer rechte offenes internet",
+    "anwendungen und dienste eigener wahl",
+    "art 3 abs 1 vo 2015 2120",
+    "internet calling apps",
+    "forbid me from using"
+   ],
+   "source": "https://eur-lex.europa.eu/eli/reg/2015/2120/2020-12-21"
+  },
+  "tariff_terms_may_not_limit_open_internet_rights": {
+   "area": "consumer",
+   "law": "Art. 3 Abs. 2 VO (EU) 2015/2120",
+   "title": "Contract terms on price, data or speed may not take away your open internet rights",
+   "summary": "Providers and users may agree on price, data volume and speed, but such agreements and the provider's commercial practices must not limit your right to access content and use applications, services and devices of your choice.",
+   "keywords": [
+    "contract clause bans tethering or apps",
+    "contract restricts which apps i can use",
+    "vertragsklausel tethering verboten",
+    "tarif schränkt apps ein",
+    "art 3 abs 2 vo 2015 2120"
+   ],
+   "source": "https://eur-lex.europa.eu/eli/reg/2015/2120/2020-12-21"
+  },
+  "specialised_services_must_not_degrade_normal_internet": {
+   "area": "consumer",
+   "law": "Art. 3 Abs. 5 VO (EU) 2015/2120",
+   "title": "Premium services like IPTV must not make your normal internet access worse",
+   "summary": "Providers may offer specialised services optimised for particular content only if the network has enough extra capacity. They must not be usable as a replacement for internet access or reduce the availability or general quality of internet access.",
+   "keywords": [
+    "provider tv stream slows my internet",
+    "specialised services fast lane",
+    "spezialdienste internetzugang qualität",
+    "iptv bremst internet",
+    "art 3 abs 5 vo 2015 2120"
+   ],
+   "source": "https://eur-lex.europa.eu/eli/reg/2015/2120/2020-12-21"
+  },
+  "telecom_data_breach_must_be_told_to_you": {
+   "area": "data",
+   "law": "§ 169 Abs. 1-2 TKG",
+   "title": "Data leak at your phone or internet provider: you must be told without delay if serious harm is likely",
+   "summary": "If a personal data breach at a telecom provider is likely to cause serious harm to users or others, those affected must be informed without delay, with the type of breach, a contact point and advice on limiting harm. This can be unnecessary if the data was protected, for example by recognised strong encryption.",
+   "keywords": [
+    "phone provider data leak inform me",
+    "telecom company hacked my data",
+    "datenleck mobilfunkanbieter benachrichtigung",
+    "datenpanne telefonanbieter informieren",
+    "169 tkg",
+    "carrier was hacked",
+    "customer data stolen"
+   ],
+   "source": "https://www.gesetze-im-internet.de/tkg_2021/__169.html"
+  },
+  "provider_must_tell_you_about_infected_devices_bsi_warning": {
+   "area": "data",
+   "law": "§ 169 Abs. 4-5 TKG",
+   "title": "Provider learns your computer or device is causing faults or is under serious threat: it must tell you",
+   "summary": "If a telecom provider learns of disruptions coming from your data system, or the BSI tells it about concrete serious threats affecting it, the provider must inform you without delay if it knows who you are. Where possible it must point you to tools to detect and fix the problem.",
+   "keywords": [
+    "provider says my computer has malware",
+    "letter from internet provider botnet",
+    "provider warnung schadsoftware rechner",
+    "bsi warnung internetanbieter kunde",
+    "169 abs 4 tkg",
+    "device in my flat is infected",
+    "supposed to notify me"
+   ],
+   "source": "https://www.gesetze-im-internet.de/tkg_2021/__169.html"
+  },
+  "provider_may_block_your_connection_for_security_disruption": {
+   "area": "data",
+   "law": "§ 169 Abs. 6 TKG",
+   "title": "Your connection may be restricted or blocked if your device disrupts the network and you do not fix it",
+   "summary": "In case of a disruption, a provider may restrict, redirect or block your use of the service until it is resolved, if this is needed to protect its own, your or other users' systems, and you do not fix the problem promptly or are not expected to.",
+   "keywords": [
+    "internet blocked because of infected device",
+    "anschluss gesperrt botnetz",
+    "sperre wegen schadsoftware anbieter",
+    "provider quarantine my line malware",
+    "169 abs 6 tkg",
+    "access was quarantined",
+    "virus on my laptop"
+   ],
+   "source": "https://www.gesetze-im-internet.de/tkg_2021/__169.html"
+  },
+  "provider_must_inform_users_of_significant_security_threat": {
+   "area": "data",
+   "law": "§ 168 Abs. 7 TKG",
+   "title": "Significant security threat at your provider: potentially affected users must be told how to protect themselves",
+   "summary": "If there is a special and significant threat of a security incident, providers must inform potentially affected users about all possible protective or remedial steps they can take and, where appropriate, about the threat itself.",
+   "keywords": [
+    "security threat telecom users informed",
+    "significant cyber threat provider advice",
+    "erhebliche sicherheitsbedrohung nutzer informieren",
+    "anbieter schutzmaßnahmen bedrohung mitteilen",
+    "168 abs 7 tkg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/tkg_2021/__168.html"
+  },
+  "authorities_can_request_your_telecom_contract_data": {
+   "area": "data",
+   "law": "§ 174 Abs. 1-3 TKG",
+   "title": "Police and other listed authorities can ask your provider for your contract data, with a legal basis",
+   "summary": "Telecom providers may answer requests from the authorities listed in the law (for example for prosecution or averting dangers) about your registration data, but only if the authority names a legal provision that allows it to collect this data in the specific case, normally in writing or electronically.",
+   "keywords": [
+    "police ask provider who owns number",
+    "police request for subscriber details",
+    "bestandsdatenauskunft polizei",
+    "anschlussinhaber auskunft behörden",
+    "174 tkg",
+    "police simply ask my phone company",
+    "number is registered to"
+   ],
+   "source": "https://www.gesetze-im-internet.de/tkg_2021/__174.html"
+  },
+  "provider_will_not_tell_you_about_authority_data_request": {
+   "area": "data",
+   "law": "§ 174 Abs. 6 TKG",
+   "title": "Your provider may not tell you that an authority asked for your subscriber data",
+   "summary": "Providers must answer lawful subscriber data requests promptly and completely, and must keep silent about the request and the disclosure towards the people concerned and third parties.",
+   "keywords": [
+    "provider secret data request told",
+    "did police request my subscriber data",
+    "verschwiegenheit bestandsdatenauskunft",
+    "anbieter darf anfrage nicht mitteilen",
+    "174 abs 6 tkg",
+    "authority requested information about me",
+    "provider inform me if an authority"
+   ],
+   "source": "https://www.gesetze-im-internet.de/tkg_2021/__174.html"
+  },
+  "short_code_data_service_price_confirmation_from_one_euro": {
+   "area": "consumer",
+   "law": "§ 111 TKG",
+   "title": "SMS-style paid services from 1 euro per use: price shown first and you must confirm it",
+   "summary": "For short-code data services costing 1 euro or more per use, the price including VAT must be shown clearly before charging starts and you must confirm that you received it. This can be waived for services in the public interest or where you identify yourself to the provider beforehand in a suitable procedure.",
+   "keywords": [
+    "premium sms price confirmation",
+    "paid short code charged without confirm",
+    "kurzwahl sms preisanzeige bestätigen",
+    "premium sms ab 1 euro",
+    "111 tkg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/tkg_2021/__111.html"
+  },
+  "free_name_and_address_behind_premium_short_code": {
+   "area": "consumer",
+   "law": "§ 117 Abs. 2 TKG",
+   "title": "Charged by a short code or 0137 number? You can ask free of charge who is behind it",
+   "summary": "Anyone with a legitimate interest can ask, free of charge, for the name and serviceable address of the company offering services via a 0137 number or a short code. You ask the holder to whom the Bundesnetzagentur allocated the number; for short codes it did not allocate, the company in whose network the code is set up. The answer should come within ten working days of a written or electronic request.",
+   "keywords": [
+    "who is behind short code on bill",
+    "unknown premium sms sender address",
+    "kurzwahl anbieter auskunft kostenlos",
+    "0137 nummer wer steckt dahinter",
+    "117 abs 2 tkg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/tkg_2021/__117.html"
+  },
+  "international_freephone_00800_must_be_free": {
+   "area": "consumer",
+   "law": "§ 121 TKG",
+   "title": "Calls to 00800 international freephone numbers must be free for the caller",
+   "summary": "Calls to (00)800 international toll-free numbers must be free of charge for the caller. A charge for using the terminal device itself is still permitted.",
+   "keywords": [
+    "00800 number charged",
+    "international freephone free call",
+    "00800 kostenlos anrufen",
+    "internationale gebührenfreie rufnummer",
+    "121 tkg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/tkg_2021/__121.html"
+  },
+  "price_ads_must_say_if_number_creates_subscription": {
+   "area": "consumer",
+   "law": "§ 109 Abs. 2 Satz 4 TKG",
+   "title": "Adverts for paid numbers or short codes must say if calling or texting starts a subscription",
+   "summary": "When premium, service or short-code numbers are offered or advertised, users must also be told if using the service creates a continuing contract such as a subscription.",
+   "keywords": [
+    "sms started a subscription without saying",
+    "short code abo advert",
+    "abo falle kurzwahl hinweis",
+    "dauerschuldverhältnis hinweis werbung nummer",
+    "109 abs 2 tkg abo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/tkg_2021/__109.html"
+  },
+  "emergency_calls_work_despite_blocked_line_or_empty_prepaid": {
+   "area": "consumer",
+   "law": "§ 4 Abs. 3 NotrufV",
+   "title": "112 and 110 still work when your phone is blocked for unpaid bills or your prepaid credit is empty",
+   "summary": "As far as technically possible, emergency calls must be connected at all times, even if your service is blocked for non-payment or your prepaid credit is used up. This no longer applies once the line or access has been finally ended.",
+   "keywords": [
+    "emergency call with no prepaid credit",
+    "blocked sim can i call 112",
+    "notruf ohne guthaben",
+    "notruf trotz sperre",
+    "4 abs 3 notrufv"
+   ],
+   "source": "https://www.gesetze-im-internet.de/notrufv/__4.html"
+  },
+  "emergency_call_without_sim_card_not_possible_in_germany": {
+   "area": "consumer",
+   "law": "§ 4 Abs. 8 Nr. 1-2 NotrufV",
+   "title": "A mobile without a SIM card cannot make emergency calls in Germany",
+   "summary": "Emergency calls from mobile phones without a SIM card are not permitted. With a SIM, every mobile network must accept 112 calls from a technically usable phone even if you are not its customer, unless the card is found to be invalid when registering.",
+   "keywords": [
+    "phone without sim emergency call",
+    "call 112 no sim card germany",
+    "notruf ohne sim karte",
+    "112 ohne mobilfunkkarte",
+    "4 abs 8 notrufv"
+   ],
+   "source": "https://www.gesetze-im-internet.de/notrufv/__4.html"
+  },
+  "emergency_call_sends_number_and_location_even_if_hidden": {
+   "area": "data",
+   "law": "§ 4 Abs. 4 NotrufV",
+   "title": "Emergency calls pass on your number and location, even if you normally suppress them",
+   "summary": "For emergency calls, the provider must pass your phone number and the location of your device to the emergency control centre, even if you have suppressed their transmission.",
+   "keywords": [
+    "hidden number emergency call location",
+    "suppressed number still sent to emergency services",
+    "rufnummernunterdrückung notruf",
+    "standort beim notruf übermittelt",
+    "4 abs 4 notrufv",
+    "hide my caller id",
+    "emergency centre still see"
+   ],
+   "source": "https://www.gesetze-im-internet.de/notrufv/__4.html"
+  },
+  "legal_minimum_for_voice_service_64_kbit": {
+   "area": "consumer",
+   "law": "§ 3 TKMV",
+   "title": "Legal minimum for basic phone service: 64 kbit/s each way and at most 150 ms latency",
+   "summary": "A voice service under the right to telecommunications supply counts as adequate if it regularly reaches at least 64 kbit/s download and upload and latency of no more than 150 ms.",
+   "keywords": [
+    "minimum voice call service quality",
+    "basic landline voice requirement",
+    "mindestversorgung sprachkommunikation",
+    "64 kbit sprachdienst",
+    "3 tkmv"
+   ],
+   "source": "https://www.gesetze-im-internet.de/tkmv/__3.html"
+  },
+  "basic_internet_must_be_enough_for_home_office": {
+   "area": "consumer",
+   "law": "§ 157 Abs. 3 TKG",
+   "title": "Basic internet supply must be good enough for working from home, including encryption",
+   "summary": "The requirements for the basic internet service must always allow the services listed in the EU Telecommunications Code, telework from home including encryption in the usual scope, and the market-usual use of online content services.",
+   "keywords": [
+    "home office minimum internet right",
+    "remote work basic connection",
+    "grundversorgung homeoffice internet",
+    "teleheimarbeit verschlüsselung versorgung",
+    "157 abs 3 tkg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/tkg_2021/__157.html"
+  },
+  "who_owns_a_phone_number_ask_bundesnetzagentur": {
+   "area": "consumer",
+   "law": "§ 117 Abs. 1 TKG",
+   "title": "Legitimate interest: you can ask the Bundesnetzagentur who was assigned a number",
+   "summary": "Anyone with a legitimate interest can ask the Bundesnetzagentur, in writing or electronically, for the name and serviceable address of the person or company to which it assigned a number. This covers numbers the agency itself assigned.",
+   "keywords": [
+    "find company behind a number to sue",
+    "address of number holder regulator",
+    "wem gehört die rufnummer bundesnetzagentur",
+    "ladungsfähige anschrift nummerninhaber",
+    "117 abs 1 tkg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/tkg_2021/__117.html"
+  },
+  "traffic_management_may_process_personal_data_only_if_necessary": {
+   "area": "data",
+   "law": "Art. 3 Abs. 4 VO (EU) 2015/2120",
+   "title": "Managing internet traffic: your provider may process personal data only as far as necessary",
+   "summary": "Traffic management may involve processing personal data only if it is necessary and proportionate for the permitted traffic management aims, and it must follow EU data protection rules. Reasonable traffic management may not monitor specific content.",
+   "keywords": [
+    "provider inspects what i browse throttling",
+    "deep packet inspection internet provider",
+    "verkehrsmanagement personenbezogene daten",
+    "provider überwacht inhalte datenverkehr",
+    "art 3 abs 4 vo 2015 2120",
+    "look into my traffic content",
+    "prioritise or throttle"
+   ],
+   "source": "https://eur-lex.europa.eu/eli/reg/2015/2120/2020-12-21"
+  },
+  "ifg_anyone_may_request_federal_official_information": {
+   "area": "data",
+   "law": "§ 1 Abs. 1 IFG",
+   "title": "Federal authorities: anyone can request official information, without being German or affected",
+   "summary": "Under the federal Freedom of Information Act (IFG) everyone has a claim to access official information held by federal authorities. It also covers other federal bodies when they carry out public-law administrative tasks. Exceptions in the Act can limit access. State and municipal bodies fall under state rules, not this Act.",
+   "keywords": [
+    "freedom of information request germany",
+    "informationsfreiheitsgesetz antrag",
+    "request documents from federal ministry",
+    "zugang zu amtlichen informationen",
+    "1 abs 1 ifg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ifg/__1.html"
+  },
+  "ifg_requested_access_form_only_changed_for_important_reason": {
+   "area": "data",
+   "law": "§ 1 Abs. 2 IFG",
+   "title": "IFG request: you can ask for a certain form of access, such as copies or inspecting files",
+   "summary": "A federal authority may give information, allow file inspection or provide the information in another way. If you ask for a particular type of access, it may only choose a different one for an important reason, for example considerably higher administrative effort.",
+   "keywords": [
+    "ifg akteneinsicht statt auskunft",
+    "choose copies or file inspection freedom of information",
+    "art des informationszugangs",
+    "authority offers summary instead of documents",
+    "1 abs 2 ifg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ifg/__1.html"
+  },
+  "ifg_drafts_and_pending_decisions_can_be_withheld": {
+   "area": "data",
+   "law": "§ 4 Abs. 1 IFG",
+   "title": "IFG: drafts for a pending decision should be refused if early release would defeat its success",
+   "summary": "A request should be refused for draft decisions and directly preparatory work and resolutions, as long as early disclosure would defeat the success of the decision or of upcoming official measures. Results of evidence taking and expert or third-party opinions generally do not count as such preparatory work.",
+   "keywords": [
+    "ifg entwürfe zu entscheidungen",
+    "draft documents refused freedom of information",
+    "schutz des behördlichen entscheidungsprozesses",
+    "expert report before ministry decides",
+    "4 abs 1 ifg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ifg/__4.html"
+  },
+  "ifg_personal_data_needs_overriding_interest_or_consent": {
+   "area": "data",
+   "law": "§ 5 Abs. 1 IFG",
+   "title": "IFG: other people's personal data is released only if your interest outweighs theirs or they consent",
+   "summary": "Under the IFG, access to personal data is granted only where your interest in the information outweighs the third party's interest in keeping it closed, or the person has consented. Special categories of data, such as health or religion, may be released only with the person's express consent.",
+   "keywords": [
+    "ifg personenbezogene daten dritter",
+    "names of other people redacted freedom of information",
+    "informationsinteresse überwiegt",
+    "third party personal data ifg request",
+    "5 abs 1 ifg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ifg/__5.html"
+  },
+  "ifg_company_trade_secrets_only_with_consent": {
+   "area": "data",
+   "law": "§ 6 IFG",
+   "title": "IFG: company trade secrets are only disclosed if the company agrees",
+   "summary": "There is no claim to information under the IFG where the protection of intellectual property stands against it. Business or trade secrets may only be made accessible if the affected party has consented.",
+   "keywords": [
+    "ifg betriebs und geschäftsgeheimnisse",
+    "trade secrets freedom of information",
+    "company contract with government request",
+    "geistiges eigentum informationszugang",
+    "6 ifg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ifg/__6.html"
+  },
+  "ifg_answer_should_come_within_one_month": {
+   "area": "data",
+   "law": "§ 7 Abs. 5 IFG",
+   "title": "IFG request: you should get access without delay, normally within one month",
+   "summary": "A federal authority has to make the information accessible without delay, taking your interests into account, and access should happen within one month. The procedure for hearing affected third parties can make it take longer.",
+   "keywords": [
+    "ifg frist ein monat",
+    "how long does a freedom of information request take",
+    "informationszugang unverzüglich",
+    "authority not answering my ifg request",
+    "7 abs 5 ifg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ifg/__7.html"
+  },
+  "ifg_partial_access_with_redactions": {
+   "area": "data",
+   "law": "§ 7 Abs. 2 IFG",
+   "title": "IFG: if only part of a file is protected, you should still get the rest",
+   "summary": "If your claim to information exists only in part, the request is granted to the extent possible without revealing protected information and without disproportionate effort. The same applies if you agree to third-party information being blacked out.",
+   "keywords": [
+    "ifg teilweiser informationszugang",
+    "redacted documents freedom of information",
+    "schwärzung einverstanden",
+    "partial access to government file",
+    "7 abs 2 ifg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ifg/__7.html"
+  },
+  "ifg_refusal_must_say_if_access_possible_later": {
+   "area": "data",
+   "law": "§ 9 Abs. 1 und 2 IFG",
+   "title": "IFG refusal: you must be told within a month, and whether access is likely to be possible later",
+   "summary": "The authority must announce a full or partial refusal within the one-month period. It also has to tell you whether and when access to all or part of the information is likely to be possible at a later time.",
+   "keywords": [
+    "ifg ablehnung mitteilung",
+    "freedom of information request refused can i get it later",
+    "späterer informationszugang",
+    "ablehnungsbescheid informationsfreiheit",
+    "9 abs 2 ifg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ifg/__9.html"
+  },
+  "ifg_objection_and_lawsuit_against_refusal": {
+   "area": "data",
+   "law": "§ 9 Abs. 4 IFG",
+   "title": "IFG request refused: you can file an objection (Widerspruch) and then sue",
+   "summary": "Against a refusal under the IFG you can file a Widerspruch and bring an action to compel access (Verpflichtungsklage). The Widerspruch step has to be carried out even if the decision was made by a supreme federal body such as a ministry.",
+   "keywords": [
+    "ifg widerspruch gegen ablehnung",
+    "appeal freedom of information refusal",
+    "verpflichtungsklage informationszugang",
+    "ministry refused my information request appeal",
+    "9 abs 4 ifg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ifg/__9.html"
+  },
+  "ifg_complain_to_federal_freedom_of_information_commissioner": {
+   "area": "data",
+   "law": "§ 12 Abs. 1 IFG",
+   "title": "IFG rights violated: you can turn to the Federal Commissioner for Freedom of Information",
+   "summary": "Anyone who considers their right to information access under the IFG violated can call on the Federal Commissioner for Freedom of Information. The role is held by the Federal Commissioner for Data Protection.",
+   "keywords": [
+    "bundesbeauftragter für informationsfreiheit anrufen",
+    "complain about freedom of information authority",
+    "ifg beschwerde",
+    "information commissioner germany",
+    "12 abs 1 ifg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ifg/__12.html"
+  },
+  "ifg_simple_information_is_free_of_charge": {
+   "area": "money",
+   "law": "§ 10 Abs. 1 IFG; Teil A Nr. 1.1 IFGGebV",
+   "title": "IFG: oral and simple written information costs nothing",
+   "summary": "Fees are charged for official services under the IFG, but not for simple information. The fee schedule lists oral and simple written answers, even with a few copies handed over, as free of charge.",
+   "keywords": [
+    "ifg einfache auskunft gebührenfrei",
+    "is a freedom of information request free",
+    "informationsgebührenverordnung kostenlos",
+    "cost of simple ifg question",
+    "10 abs 1 ifg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ifg/__10.html"
+  },
+  "ifg_fees_for_written_information_and_file_inspection": {
+   "area": "money",
+   "law": "§ 1 Abs. 1, Anlage Teil A IFGGebV",
+   "title": "IFG fees: written information costs 30-500 euros, file inspection 15-500 euros",
+   "summary": "The federal fee schedule sets 30-250 euros for written information and 60-500 euros where considerably more work is needed, for example to black out data. Copies handed out cost 15-125 euros (30-500 with much extra work), and inspecting files at the authority 15-500 euros. Expenses such as copying come on top.",
+   "keywords": [
+    "ifg gebühren akteneinsicht",
+    "how much does a freedom of information request cost",
+    "informationsgebührenverordnung höhe",
+    "fee for documents from federal authority",
+    "ifggebv anlage"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ifggebv/anlage.html"
+  },
+  "ifg_fee_reduction_for_equity_or_public_interest": {
+   "area": "money",
+   "law": "§ 2 IFGGebV",
+   "title": "IFG fees can be cut by up to half, or in special cases waived",
+   "summary": "For reasons of fairness or public interest, the fee for a service under the IFG can be reduced by up to 50 percent. In special cases it can be dropped entirely.",
+   "keywords": [
+    "ifg gebührenermäßigung",
+    "reduce freedom of information fee student",
+    "gebührenbefreiung aus billigkeit informationszugang",
+    "cannot afford ifg fee",
+    "2 ifggebv"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ifggebv/__2.html"
+  },
+  "uig_anyone_may_access_environmental_information": {
+   "area": "data",
+   "law": "§ 3 Abs. 1 UIG",
+   "title": "Environmental information: anyone can request it from federal bodies without giving a legal interest",
+   "summary": "Under the Environmental Information Act (UIG) everyone has a right to free access to environmental information held by the bodies it covers, without having to show a legal interest. It applies to federal bodies; the states have their own laws. Exceptions can apply.",
+   "keywords": [
+    "umweltinformationsgesetz antrag",
+    "request environmental data from authority",
+    "uig ohne rechtliches interesse",
+    "air water soil pollution records access",
+    "3 abs 1 uig"
+   ],
+   "source": "https://www.gesetze-im-internet.de/uig_2005/__3.html"
+  },
+  "uig_answer_deadline_one_or_two_months": {
+   "area": "data",
+   "law": "§ 3 Abs. 3 UIG",
+   "title": "Environmental information request: answer within one month, two months if very complex",
+   "summary": "Environmental information must be made available within a reasonable time, at the latest one month after the request reaches the body holding it. If the information is so extensive and complex that one month is not possible, the limit is two months.",
+   "keywords": [
+    "uig frist ein monat zwei monate",
+    "deadline environmental information request",
+    "umweltinformationen frist",
+    "how long for environmental data request",
+    "3 abs 3 uig"
+   ],
+   "source": "https://www.gesetze-im-internet.de/uig_2005/__3.html"
+  },
+  "uig_wrong_authority_must_forward_request": {
+   "area": "data",
+   "law": "§ 4 Abs. 3 UIG",
+   "title": "Environmental request sent to the wrong body: it must forward it or tell you who has the data",
+   "summary": "If a body receives a request for environmental information it does not hold, and it knows which body does, it has to forward the request and tell you. Instead of forwarding, it can point you to other bodies that hold the information.",
+   "keywords": [
+    "uig weiterleitung an zuständige stelle",
+    "sent environmental request to wrong authority",
+    "umweltinformation falsche behörde",
+    "forward my environmental information request",
+    "4 abs 3 uig"
+   ],
+   "source": "https://www.gesetze-im-internet.de/uig_2005/__4.html"
+  },
+  "uig_refusal_must_name_legal_remedies": {
+   "area": "data",
+   "law": "§ 5 Abs. 4 UIG",
+   "title": "Refused environmental information: the refusal must tell you the remedy, where and by when",
+   "summary": "When an environmental information request is refused, you must be informed which legal protection is available against the decision, where you can seek it and what deadline applies.",
+   "keywords": [
+    "uig ablehnung rechtsschutz belehrung",
+    "environmental information refused what can i do",
+    "umweltinformationen abgelehnt frist",
+    "refusal notice environmental data appeal",
+    "5 abs 4 uig"
+   ],
+   "source": "https://www.gesetze-im-internet.de/uig_2005/__5.html"
+  },
+  "uig_emissions_information_cannot_be_withheld_as_trade_secret": {
+   "area": "data",
+   "law": "§ 9 Abs. 1 Satz 2 UIG",
+   "title": "Emissions data cannot be refused by pointing to trade secrets or personal data",
+   "summary": "Environmental information requests can be refused to protect personal data, intellectual property or trade secrets, but the law says access to information about emissions may not be refused on grounds of personal data or of trade, tax or statistical secrecy.",
+   "keywords": [
+    "uig emissionen geschäftsgeheimnis",
+    "company emissions data trade secret refusal",
+    "informationen über emissionen",
+    "factory emission values access",
+    "9 abs 1 uig"
+   ],
+   "source": "https://www.gesetze-im-internet.de/uig_2005/__9.html"
+  },
+  "uig_oral_answers_and_onsite_inspection_free": {
+   "area": "money",
+   "law": "§ 12 Abs. 1 UIG",
+   "title": "Environmental information: oral and simple written answers and viewing on site are free",
+   "summary": "Fees can be charged for providing environmental information, but not for oral or simple written answers, for inspecting the information on the spot, or for the authority's general measures to ease access and publish information.",
+   "keywords": [
+    "uig gebühren kostenfrei einsichtnahme vor ort",
+    "cost of environmental information request",
+    "umweltinformationen kosten",
+    "view environmental records on site free",
+    "12 abs 1 uig"
+   ],
+   "source": "https://www.gesetze-im-internet.de/uig_2005/__12.html"
+  },
+  "vig_consumers_can_request_food_and_product_information": {
+   "area": "consumer",
+   "law": "§ 2 Abs. 1 VIG",
+   "title": "Food and product checks: anyone can ask authorities about violations and health risks (VIG)",
+   "summary": "The Consumer Information Act (VIG) gives everyone a right to access information held by the competent bodies, for example on non-permitted deviations from food and product safety rules, health risks from products, and how products are composed, labelled and made. Exceptions apply.",
+   "keywords": [
+    "verbraucherinformationsgesetz antrag",
+    "hygiene inspection results restaurant request",
+    "lebensmittelkontrolle ergebnisse anfragen",
+    "information about food safety violations",
+    "2 abs 1 vig"
+   ],
+   "source": "https://www.gesetze-im-internet.de/vig/__2.html"
+  },
+  "vig_recent_violations_older_than_five_years_usually_excluded": {
+   "area": "consumer",
+   "law": "§ 3 Satz 1 Nr. 1 Buchst. e VIG",
+   "title": "Consumer information: violation data older than five years is usually not released",
+   "summary": "Under the Consumer Information Act, a claim generally does not exist for information on non-permitted deviations from food and product rules that arose more than five years before your application.",
+   "keywords": [
+    "vig älter als fünf jahre",
+    "old food safety violations request",
+    "verbraucherinformation fünf jahre ausschluss",
+    "five year old hygiene inspection",
+    "3 satz 1 nr 1 e vig"
+   ],
+   "source": "https://www.gesetze-im-internet.de/vig/__3.html"
+  },
+  "vig_company_name_cannot_be_hidden_as_secret": {
+   "area": "consumer",
+   "law": "§ 3 Satz 5 VIG",
+   "title": "Consumer information: trader and product names cannot be withheld as trade secrets",
+   "summary": "Under the Consumer Information Act, protection of trade secrets or personal data cannot be used to withhold the name of the trader selling to consumers, the product's trade name, a meaningful description or a picture of it. For information on non-permitted deviations from food and product rules, this also covers names and addresses of manufacturers, importers, traders and every link in the supply chain. Other exclusion grounds can still apply.",
+   "keywords": [
+    "vig name des händlers offenlegen",
+    "which company broke food rules disclosed",
+    "handelsbezeichnung produkt verbraucherinformation",
+    "brand name in food violation report",
+    "3 vig lieferkette"
+   ],
+   "source": "https://www.gesetze-im-internet.de/vig/__3.html"
+  },
+  "vig_application_should_give_name_and_address": {
+   "area": "consumer",
+   "law": "§ 4 Abs. 1 VIG",
+   "title": "Consumer information request: describe what you want and give your name and address",
+   "summary": "Access under the Consumer Information Act is granted on application. The application has to be specific enough to show which information you want, and it should contain your name and address.",
+   "keywords": [
+    "vig antrag name und anschrift",
+    "how to file consumer information act request",
+    "verbraucherinformation antrag bestimmt genug",
+    "anonymous food inspection request",
+    "4 abs 1 vig"
+   ],
+   "source": "https://www.gesetze-im-internet.de/vig/__4.html"
+  },
+  "vig_decision_within_one_month_two_with_third_party": {
+   "area": "consumer",
+   "law": "§ 5 Abs. 2 VIG",
+   "title": "Consumer information request: decision normally within one month, two if a company is heard",
+   "summary": "The application is normally to be decided within one month. If third parties are involved, the period extends to two months, and you have to be informed of this.",
+   "keywords": [
+    "vig entscheidungsfrist ein monat",
+    "verbraucherinformationsgesetz wie lange",
+    "consumer information request response time",
+    "food authority not replying to vig request",
+    "5 abs 2 vig"
+   ],
+   "source": "https://www.gesetze-im-internet.de/vig/__5.html"
+  },
+  "vig_free_up_to_1000_or_250_euro_effort": {
+   "area": "money",
+   "law": "§ 7 Abs. 1 VIG",
+   "title": "Consumer information: violation data is free up to 1,000 euros of effort, other data up to 250",
+   "summary": "Requests about non-permitted deviations from food and product rules are free of fees and expenses up to an administrative effort of 1,000 euros, other information up to 250 euros. If costs arise, you must be told the expected amount in advance and be able to withdraw or narrow the request.",
+   "keywords": [
+    "vig kostenfrei bis 1000 euro",
+    "is a consumer information act request free",
+    "verbraucherinformation gebühren 250 euro",
+    "cost estimate food information request",
+    "7 abs 1 vig"
+   ],
+   "source": "https://www.gesetze-im-internet.de/vig/__7.html"
+  },
+  "vwvfg_parties_may_inspect_federal_authority_file": {
+   "area": "consumer",
+   "law": "§ 29 Abs. 1 VwVfG",
+   "title": "Federal authority proceeding: you can inspect the file needed to defend your interests",
+   "summary": "A federal authority has to let parties to a proceeding inspect the files where knowing them is necessary to assert or defend their legal interests. Draft decisions and the work directly preparing them are excluded until the proceeding ends.",
+   "keywords": [
+    "akteneinsicht bundesbehörde beteiligte",
+    "see my file at a federal office",
+    "verwaltungsverfahren akte einsehen",
+    "inspect authority file about my application",
+    "29 abs 1 vwvfg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/vwvfg/__29.html"
+  },
+  "vwvfg_file_inspection_can_be_refused_for_secrecy": {
+   "area": "consumer",
+   "law": "§ 29 Abs. 2 VwVfG",
+   "title": "Federal authority: file inspection can be refused to protect secrets or other people",
+   "summary": "A federal authority does not have to allow file inspection where it would impair its proper work, harm the welfare of the federation or a state, or where the matters have to be kept secret by law or by their nature, especially to protect the legitimate interests of others.",
+   "keywords": [
+    "akteneinsicht verweigert bundesbehörde",
+    "authority refuses to show me the file",
+    "geheimhaltung akteneinsicht dritte",
+    "why can a federal office deny file access",
+    "29 abs 2 vwvfg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/vwvfg/__29.html"
+  },
+  "vwvfg_file_inspection_place_is_the_authority": {
+   "area": "consumer",
+   "law": "§ 29 Abs. 3 VwVfG",
+   "title": "Federal authority file inspection normally happens at the office that keeps the file",
+   "summary": "File inspection takes place at the authority that holds the files. In individual cases it can also be done elsewhere, including at a German mission abroad, and the file-holding authority can allow further exceptions.",
+   "keywords": [
+    "akteneinsicht ort behörde",
+    "file inspection at german embassy",
+    "akte bei auslandsvertretung einsehen",
+    "do i have to travel to see my file",
+    "29 abs 3 vwvfg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/vwvfg/__29.html"
+  },
+  "vwvfg_authority_must_guard_your_secrets": {
+   "area": "data",
+   "law": "§ 30 VwVfG",
+   "title": "Federal authorities may not reveal your personal or business secrets without authority",
+   "summary": "Parties to an administrative proceeding have a right that the authority does not disclose their secrets without authorisation, especially secrets of their private life and business and trade secrets.",
+   "keywords": [
+    "geheimhaltung verwaltungsverfahren beteiligte",
+    "authority disclosed my private information to others",
+    "persönlicher lebensbereich geheimnis behörde",
+    "confidentiality of my application at federal office",
+    "30 vwvfg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/vwvfg/__30.html"
+  },
+  "vwvfg_bring_companion_to_federal_authority_talks": {
+   "area": "consumer",
+   "law": "§ 14 Abs. 4 VwVfG",
+   "title": "Federal authority appointment: you can bring a companion (Beistand) along",
+   "summary": "You may appear at negotiations and discussions with a companion. What the companion says counts as said by you unless you contradict it immediately.",
+   "keywords": [
+    "beistand zum behördentermin",
+    "bring a friend to federal office appointment",
+    "begleitperson verhandlung bundesbehörde",
+    "someone to speak for me at meeting with authority",
+    "14 abs 4 vwvfg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/vwvfg/__14.html"
+  },
+  "vwvfg_with_representative_authority_writes_to_them": {
+   "area": "consumer",
+   "law": "§ 14 Abs. 3 VwVfG",
+   "title": "If you have a representative, a federal authority should deal with them",
+   "summary": "Once you have appointed a representative for a federal proceeding, the authority should turn to that person. It can approach you directly where you have to cooperate, and should then inform the representative.",
+   "keywords": [
+    "bevollmächtigter bundesbehörde schriftverkehr",
+    "federal office writes to me instead of my representative",
+    "appointed a representative federal proceeding",
+    "authority should contact my authorised agent",
+    "14 abs 3 vwvfg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/vwvfg/__14.html"
+  },
+  "vwvfg_certification_of_signature_in_presence": {
+   "area": "consumer",
+   "law": "§ 34 Abs. 1 und 2 VwVfG",
+   "title": "Official certification of your signature: sign or acknowledge it in front of the official",
+   "summary": "Designated authorities can certify a signature if the signed document is needed for submission to an authority or another body. This does not cover signatures without any accompanying text, or signatures that require public notarisation under § 129 BGB. The signature should only be certified if you make or acknowledge it in the presence of the certifying official.",
+   "keywords": [
+    "amtliche beglaubigung unterschrift",
+    "get my signature officially certified",
+    "unterschrift in gegenwart beglaubigen",
+    "signature certification in front of official",
+    "34 vwvfg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/vwvfg/__34.html"
+  },
+  "vwvfg_discretion_must_follow_purpose_and_limits": {
+   "area": "consumer",
+   "law": "§ 40 VwVfG",
+   "title": "Discretionary decisions: the authority must use its discretion for the law's purpose and within limits",
+   "summary": "Where a federal authority is allowed to act at its discretion, it has to exercise that discretion according to the purpose of the authorisation and keep within the legal limits of the discretion.",
+   "keywords": [
+    "ermessen behörde grenzen",
+    "authority has discretion can it decide however it wants",
+    "ermessensfehler bundesbehörde",
+    "discretionary decision limits germany",
+    "40 vwvfg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/vwvfg/__40.html"
+  },
+  "sgbx_health_file_contents_may_be_explained_by_doctor": {
+   "area": "health",
+   "law": "§ 25 Abs. 2 SGB X",
+   "title": "Social authority file with health data: the content may be explained to you through a doctor",
+   "summary": "Where a social authority file contains information on a party's health, the authority may have the content conveyed by a doctor instead, and should do so if it fears a disproportionate disadvantage, especially to health. The right to inspect the file is not restricted by this.",
+   "keywords": [
+    "akteneinsicht gesundheitsdaten arzt vermitteln",
+    "medical report in social authority file",
+    "ärztliches gutachten akte sozialbehörde einsehen",
+    "doctor explains my file",
+    "25 abs 2 sgb x"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_10/__25.html"
+  },
+  "sgbx_authority_investigates_facts_in_your_favour_too": {
+   "area": "money",
+   "law": "§ 20 Abs. 1 und 2 SGB X",
+   "title": "Social law: the social office must establish the facts itself, including favourable ones",
+   "summary": "A social office has to establish the facts on its own initiative and decide what investigation is needed; it is not bound by the submissions or evidence requests of those involved. It must consider all circumstances relevant to the individual case, including favourable ones.",
+   "keywords": [
+    "untersuchungsgrundsatz sozialbehörde",
+    "jobcenter ignores favourable circumstances",
+    "amtsermittlung günstige umstände sozialrecht",
+    "social office investigation duty",
+    "20 sgb x"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_10/__20.html"
+  },
+  "sgbx_authority_cannot_refuse_to_accept_your_application": {
+   "area": "money",
+   "law": "§ 20 Abs. 3 SGB X",
+   "title": "A social office may not refuse to accept a filing just because it thinks it will fail",
+   "summary": "A social office may not refuse to accept declarations or applications that fall within its responsibility on the ground that it considers them inadmissible or unfounded.",
+   "keywords": [
+    "antrag annahme verweigert sozialamt",
+    "social office refuses to accept my claim",
+    "entgegennahme von anträgen unbegründet",
+    "clerk says claim pointless and will not take it",
+    "20 abs 3 sgb x"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_10/__20.html"
+  },
+  "sgbx_affidavit_only_if_law_provides": {
+   "area": "money",
+   "law": "§ 23 Abs. 2 SGB X",
+   "title": "Social authority wants a sworn statement: only if a law provides for it",
+   "summary": "A social authority may demand and take a statement in lieu of an oath only if a law or ordinance provides for such a statement about that matter by that authority, and a legal provision declares the authority competent. It should only be demanded if other ways of finding out the truth are lacking, have failed or would be disproportionately costly.",
+   "keywords": [
+    "eidesstattliche versicherung sozialbehörde verlangen",
+    "jobcenter demands affidavit",
+    "sworn statement social office germany",
+    "versicherung an eides statt sgb",
+    "23 abs 2 sgb x"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_10/__23.html"
+  },
+  "sgbx_credible_showing_means_predominantly_likely": {
+   "area": "money",
+   "law": "§ 23 Abs. 1 SGB X",
+   "title": "Glaubhaftmachung in social law: a fact counts if it is more likely than not",
+   "summary": "Where a law lets a fact be established by credible showing (Glaubhaftmachung), it is enough that, after investigation of all reachable evidence, the fact is predominantly probable. A statement in lieu of an oath may be allowed for this.",
+   "keywords": [
+    "glaubhaftmachung sozialrecht überwiegend wahrscheinlich",
+    "what does glaubhaft machen mean",
+    "proof standard social authority",
+    "tatsache glaubhaft machen sgb",
+    "23 abs 1 sgb x"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_10/__23.html"
+  },
+  "sgbx_you_should_disclose_facts_you_know": {
+   "area": "money",
+   "law": "§ 21 Abs. 2 SGB X",
+   "title": "Social law procedure: you should help clarify facts, but further duties need a legal basis",
+   "summary": "In a social office procedure, parties should assist in establishing the facts and in particular state the facts and evidence known to them. A further duty, especially to appear in person or testify, exists only where a law expressly provides it; separate cooperation duties can apply when you claim benefits.",
+   "keywords": [
+    "mitwirkung sachverhalt sozialverfahren",
+    "do i have to appear in person at social office",
+    "persönliches erscheinen pflicht sgb x",
+    "social office procedure state known facts",
+    "21 abs 2 sgb x"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_10/__21.html"
+  },
+  "sgbx_living_abroad_name_domestic_recipient_or_seventh_day": {
+   "area": "money",
+   "law": "§ 14 SGB X",
+   "title": "No residence in Germany: a social authority can require a local address for service",
+   "summary": "If you have no residence in Germany, a social authority can ask you to name a recipient in Germany within a reasonable time. If you do not, a letter sent by post counts as received on the seventh day after posting, unless it did not arrive or arrived later. You must be told about this consequence.",
+   "keywords": [
+    "empfangsbevollmächtigter im inland benennen",
+    "moved abroad social authority letters",
+    "no address in germany social office post",
+    "siebter tag zugang ausland",
+    "14 sgb x"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_10/__14.html"
+  },
+  "sgbx_authority_deadline_starts_next_day": {
+   "area": "money",
+   "law": "§ 26 Abs. 2 SGB X",
+   "title": "Social law: a time limit set by a social office starts the day after you are told about it",
+   "summary": "A time limit set by a social office begins on the day after it is announced to you, unless you are told something different.",
+   "keywords": [
+    "fristbeginn sozialbehörde gesetzte frist",
+    "when does the jobcenter time limit start counting",
+    "frist ab bekanntgabe folgetag sozialrecht",
+    "social office gave me two weeks from when",
+    "26 abs 2 sgb x"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_10/__26.html"
+  },
+  "sgbx_deadline_on_weekend_moves_to_next_working_day": {
+   "area": "money",
+   "law": "§ 26 Abs. 3 SGB X",
+   "title": "Social law deadline ending on a weekend or holiday runs to the next working day",
+   "summary": "If a time limit ends on a Saturday, Sunday or public holiday, it ends on the following working day. This does not apply if you were told that a particular day is the end of the period and were referred to this rule.",
+   "keywords": [
+    "sozialrecht frist endet am wochenende",
+    "jobcenter deadline falls on sunday",
+    "fristende feiertag sgb x",
+    "social authority due date on saturday",
+    "26 abs 3 sgb x"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_10/__26.html"
+  },
+  "sgbx_authority_deadline_can_be_extended_even_after_expiry": {
+   "area": "money",
+   "law": "§ 26 Abs. 7 SGB X",
+   "title": "Social law: a time limit set by a social office can be extended, even after it has passed",
+   "summary": "A social office can extend time limits that it set itself. If such a period is already over, it can be extended retroactively, especially where the consequences would otherwise be unfair. This is the office's choice, and it does not apply to periods fixed by law.",
+   "keywords": [
+    "fristverlängerung sozialbehörde beantragen",
+    "social office time limit extension after it passed",
+    "rückwirkende fristverlängerung sgb x",
+    "more time from social office",
+    "26 abs 7 sgb x"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_10/__26.html"
+  },
+  "sgbx_repeat_application_backdates_up_to_one_year": {
+   "area": "money",
+   "law": "§ 28 Abs. 1 SGB X",
+   "title": "Applied for the wrong social benefit first? A later application can reach back up to a year",
+   "summary": "If you did not apply for a social benefit because you claimed a different one, and that other benefit is refused or has to be repaid, the application made afterwards takes effect up to one year back. It has to be filed within six months after the month in which that decision became final.",
+   "keywords": [
+    "wiederholte antragstellung rückwirkung ein jahr",
+    "applied for wrong benefit backdate",
+    "nachträglicher antrag sozialleistung nach ablehnung",
+    "backdated application after refusal of other benefit",
+    "28 sgb x"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_10/__28.html"
+  },
+  "sgbx_conditions_on_entitlement_benefit_only_if_law_allows": {
+   "area": "money",
+   "law": "§ 32 Abs. 1 SGB X",
+   "title": "Social benefit you are legally entitled to: strings can only be attached in limited cases",
+   "summary": "Where you have a legal right to a social benefit, the social office may attach an ancillary clause to the decision only if a legal provision allows it or if the clause is meant to make sure that the legal requirements are fulfilled.",
+   "keywords": [
+    "nebenbestimmung sozialleistung anspruch",
+    "social office added condition to my benefit",
+    "befristung auflage bescheid sozialbehörde",
+    "social benefit approval with strings attached",
+    "32 abs 1 sgb x"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_10/__32.html"
+  },
+  "sgbx_unfavourable_unlawful_decision_can_be_withdrawn_for_future": {
+   "area": "money",
+   "law": "§ 44 Abs. 2 SGB X",
+   "title": "Unlawful social decision against you (beyond refused benefits or contributions): correctable even when final",
+   "summary": "Outside the special rule for wrongly refused benefits or wrongly charged contributions, an unlawful decision that does not favour you is to be withdrawn for the future, even after it has become final. The authority may also withdraw it for the past.",
+   "keywords": [
+    "rücknahme rechtswidriger nicht begünstigender verwaltungsakt zukunft",
+    "final unfavourable social decision correct it",
+    "überprüfung für die zukunft sgb x",
+    "unlawful social decision not about payments",
+    "44 abs 2 sgb x"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_10/__44.html"
+  },
+  "sgbx_biased_official_must_report_and_step_back": {
+   "area": "money",
+   "law": "§ 17 Abs. 1 SGB X",
+   "title": "Social authority officer who seems biased: they must report it to management",
+   "summary": "If there is a reason to doubt that a person acting for a social authority is impartial, or a party claims such a reason, that person has to inform the head of the authority and, on the head's order, stay out of the proceeding.",
+   "keywords": [
+    "befangenheit sachbearbeiter jobcenter",
+    "biased case worker social office",
+    "besorgnis der befangenheit sozialbehörde",
+    "caseworker has a grudge against me",
+    "17 sgb x"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_10/__17.html"
+  },
+  "sgbi_information_offices_must_answer_social_law_questions": {
+   "area": "money",
+   "law": "§ 15 Abs. 1 und 2 SGB I",
+   "title": "Social law questions: designated offices and health insurers must give you information",
+   "summary": "The offices designated under state law and the statutory health and long-term care insurers have to give information on all social matters under the Social Code. This includes naming the responsible benefit provider and answering factual and legal questions they are able to answer.",
+   "keywords": [
+    "auskunftsstelle sozialrecht",
+    "which agency is responsible for my social benefit",
+    "krankenkasse auskunftspflicht soziale angelegenheiten",
+    "where to ask which office pays",
+    "15 sgb i"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_1/__15.html"
+  },
+  "sgbi_application_at_wrong_agency_counts_as_filed": {
+   "area": "money",
+   "law": "§ 16 Abs. 2 SGB I",
+   "title": "Social benefit application at a non-responsible agency: it counts as filed on the day it got there",
+   "summary": "Applications made to a social benefit provider that is not responsible, to a municipality or to a German mission abroad must be passed on without delay. Where a benefit depends on an application, it counts as filed at the time it reached one of these bodies.",
+   "keywords": [
+    "antrag bei unzuständigem leistungsträger zeitpunkt",
+    "which filing date counts wrong social agency",
+    "weiterleitung antrag sozialleistung zeitpunkt",
+    "applied at city hall instead of agency",
+    "16 abs 2 sgb i"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_1/__16.html"
+  },
+  "sgbi_sign_language_at_social_agencies_paid_by_agency": {
+   "area": "discrimination",
+   "law": "§ 17 Abs. 2 SGB I",
+   "title": "Using German Sign Language with social benefit providers: the provider pays",
+   "summary": "People with hearing or speech impairments have the right to communicate with social benefit providers in German Sign Language, sign-supported speech or with other suitable aids. The provider has to bear the costs.",
+   "keywords": [
+    "gebärdensprache bei sozialbehörde kostenübernahme",
+    "use sign language with jobcenter or sozialamt",
+    "gehörlos jobcenter dolmetscher",
+    "social benefit provider bears sign language cost",
+    "17 abs 2 sgb i"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_1/__17.html"
+  },
+  "sgbi_social_secrecy_protects_your_data": {
+   "area": "data",
+   "law": "§ 35 Abs. 1 SGB I",
+   "title": "Social data secrecy: agencies and health insurers may not process your data without permission",
+   "summary": "Everyone has a claim that benefit providers do not process the social data concerning them without authorisation (Sozialgeheimnis). Within the organisation, only authorised staff may get access, and employees' data must not be accessible to people who make personnel decisions about them.",
+   "keywords": [
+    "sozialgeheimnis sozialdaten",
+    "health insurer passed on my data",
+    "jobcenter datenschutz unbefugt",
+    "who inside the agency may see my social data",
+    "35 sgb i"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_1/__35.html"
+  },
+  "sgbi_discretionary_benefits_right_to_proper_discretion": {
+   "area": "money",
+   "law": "§ 39 Abs. 1 SGB I",
+   "title": "Discretionary social benefit: you have a right that discretion is properly exercised",
+   "summary": "Where a benefit provider decides at its discretion, it must use that discretion according to the purpose of the authorisation and within legal limits. There is a claim to a properly exercised discretion, not automatically to the benefit itself.",
+   "keywords": [
+    "ermessensleistung anspruch ermessensausübung",
+    "social benefit is discretionary do i have any rights",
+    "pflichtgemäßes ermessen sozialleistungsträger",
+    "kann leistung abgelehnt",
+    "39 sgb i"
+   ],
+   "source": "https://www.gesetze-im-internet.de/sgb_1/__39.html"
+  },
+  "vwzg_registered_mail_deemed_delivered_fourth_day": {
+   "area": "consumer",
+   "law": "§ 4 Abs. 2 VwZG",
+   "title": "Formal service by registered post without return receipt: counts as served on the fourth day",
+   "summary": "For formal service by a federal body by registered post, the return receipt proves delivery. Otherwise the document counts as served on the fourth day after it was posted, unless it did not arrive or arrived later; in case of doubt the sending body has to prove receipt and its date.",
+   "keywords": [
+    "zustellung per einschreiben vierter tag",
+    "registered post without return receipt when served",
+    "verwaltungszustellungsgesetz einschreiben",
+    "übergabe einschreiben zustellfiktion",
+    "4 abs 2 vwzg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/vwzg_2005/__4.html"
+  },
+  "vwzg_defective_service_cured_by_actual_receipt": {
+   "area": "consumer",
+   "law": "§ 8 VwZG",
+   "title": "Faulty formal service by a federal authority is cured once you actually receive the document",
+   "summary": "If proper service of a document cannot be proven, or mandatory service rules were broken, the document counts as served at the time it actually reached the person entitled to receive it.",
+   "keywords": [
+    "heilung von zustellungsmängeln",
+    "authority delivered the letter wrongly but i got it",
+    "zustellfehler behörde tatsächlicher zugang",
+    "improper service still valid germany",
+    "8 vwzg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/vwzg_2005/__8.html"
+  },
+  "vwzg_public_delivery_deemed_after_two_weeks": {
+   "area": "consumer",
+   "law": "§ 10 Abs. 2 VwZG",
+   "title": "Public service by notice: a document counts as served two weeks after the notice",
+   "summary": "Where a federal authority may serve a document publicly, for example because your whereabouts are unknown, it posts a notice or publishes it in the Federal Gazette. The document counts as served once two weeks have passed since the notice, and this can start deadlines.",
+   "keywords": [
+    "öffentliche zustellung behörde zwei wochen",
+    "authority does not know my address public notice",
+    "bundesanzeiger benachrichtigung zustellung",
+    "served by public posting moved away",
+    "10 vwzg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/vwzg_2005/__10.html"
+  },
+  "vwzg_service_must_go_to_representative_with_written_authority": {
+   "area": "consumer",
+   "law": "§ 7 Abs. 1 VwZG",
+   "title": "If your representative has filed a written power of attorney, formal service goes to them",
+   "summary": "Service by a federal authority may be addressed to a general representative or one appointed for the matter. It has to be addressed to them once they have submitted a written power of attorney.",
+   "keywords": [
+    "zustellung an bevollmächtigten schriftliche vollmacht",
+    "authority served me not my lawyer",
+    "zustellung an anwalt behörde pflicht",
+    "formal delivery to my representative",
+    "7 abs 1 vwzg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/vwzg_2005/__7.html"
+  },
+  "baydsg_general_right_of_information_with_legitimate_interest": {
+   "area": "data",
+   "law": "Art. 39 Abs. 1 Satz 1 BayDSG",
+   "title": "Bavaria: you can ask a public body about the content of files if you have a legitimate interest",
+   "summary": "In Bavaria everyone has a right to information about the content of files and records of public bodies if they credibly show a legitimate interest that is not aimed at commercial reuse. Personal data may only be involved if disclosure to private parties is permitted, and public security must not be impaired. Exceptions apply.",
+   "keywords": [
+    "bayern allgemeines auskunftsrecht akten",
+    "bavarian authority information request legitimate interest",
+    "berechtigtes interesse auskunft bayern",
+    "bavaria freedom of information equivalent",
+    "39 baydsg"
+   ],
+   "source": "https://www.gesetze-bayern.de/Content/Document/BayDSG-39",
+   "region": "Bayern"
+  },
+  "baydsg_information_right_not_for_university_teaching_and_exams": {
+   "area": "data",
+   "law": "Art. 39 Abs. 4 Satz 1 Nr. 6 BayDSG",
+   "title": "Bavaria: the general file information right does not apply to universities in teaching and exams",
+   "summary": "The general right to information under the Bavarian Data Protection Act does not apply to universities, schools, research institutions and other public bodies in the area of research, teaching, assessments and examinations. Other rights, such as exam inspection or data access under the GDPR, are separate.",
+   "keywords": [
+    "baydsg auskunft hochschule prüfungen ausgenommen",
+    "bavaria university information request exams excluded",
+    "art 39 baydsg universitäten lehre",
+    "request university files bavaria general right",
+    "39 abs 4 baydsg"
+   ],
+   "source": "https://www.gesetze-bayern.de/Content/Document/BayDSG-39",
+   "region": "Bayern"
+  },
+  "baypetg_anyone_may_petition_bavarian_parliament": {
+   "area": "discrimination",
+   "law": "Art. 1 Abs. 1 BayPetG",
+   "title": "Bavaria: anyone can petition the state parliament, regardless of nationality or residence",
+   "summary": "Everyone may turn to the Bavarian Landtag in writing with a petition to have a matter reviewed, regardless of where they live or their nationality. Minors can generally do so on their own.",
+   "keywords": [
+    "petition bayerischer landtag einreichen",
+    "bavarian parliament petition foreigner",
+    "petition bavarian landtag not german",
+    "petition without german citizenship bavaria",
+    "art 1 baypetg"
+   ],
+   "source": "https://www.gesetze-bayern.de/Content/Document/BayPetG-1",
+   "region": "Bayern"
+  },
+  "baypetg_online_petition_possible_with_address": {
+   "area": "discrimination",
+   "law": "Art. 2 Abs. 1 BayPetG",
+   "title": "Bavarian Landtag: file in writing, or electronically using the online form with your address",
+   "summary": "A Landtag Eingabe must be in writing and name the sender. Electronic filing is allowed if the author and postal address are shown and the online form is used.",
+   "keywords": [
+    "landtag petition online formular",
+    "bavarian landtag online petition form",
+    "petition schriftform elektronisch bayern",
+    "eingabe per e-mail landtag",
+    "art 2 baypetg"
+   ],
+   "source": "https://www.gesetze-bayern.de/Content/Document/BayPetG-2",
+   "region": "Bayern"
+  },
+  "baypetg_right_to_substantive_handling_and_decision": {
+   "area": "discrimination",
+   "law": "Art. 3 BayPetG",
+   "title": "Bavarian petition: you have a right that it is examined and decided",
+   "summary": "A petitioner is entitled to substantive handling of the petition and a decision by the Landtag or its committees, unless the petition is inadmissible under the Petition Act or the rules of procedure.",
+   "keywords": [
+    "petition anspruch auf verbescheidung landtag",
+    "does the bavarian parliament have to answer my petition",
+    "sachbehandlung petition bayern",
+    "response to landtag petition",
+    "art 3 baypetg"
+   ],
+   "source": "https://www.gesetze-bayern.de/Content/Document/BayPetG-3",
+   "region": "Bayern"
+  },
+  "baypetg_exhaust_authority_route_first": {
+   "area": "discrimination",
+   "law": "Art. 4 Abs. 1 BayPetG",
+   "title": "Bavarian petition about an authority: first start the procedure with the competent body",
+   "summary": "Petitions asking for action by state or other public authorities are not dealt with until the necessary proceedings have been started with the responsible bodies.",
+   "keywords": [
+    "petition erst verfahren bei behörde einleiten",
+    "petition before applying to the authority",
+    "landtag petition nicht behandelt behörde zuerst",
+    "can i skip the agency and petition parliament",
+    "art 4 baypetg"
+   ],
+   "source": "https://www.gesetze-bayern.de/Content/Document/BayPetG-4",
+   "region": "Bayern"
+  },
+  "duty_free_tobacco_200_cigarettes_non_eu": {
+   "area": "consumer",
+   "law": "§ 2 Abs. 1 Nr. 1 EF-VO",
+   "title": "Duty-free tobacco from outside the EU: 200 cigarettes or 250 g of tobacco",
+   "summary": "Entering Germany from a non-EU country, each traveller aged 17 or older may bring duty-free in personal luggage 200 cigarettes, or 100 cigarillos, or 50 cigars, or 250 g of smoking tobacco, or a proportional mix of these. The goods must not be for commercial use.",
+   "keywords": [
+    "duty free cigarettes into germany",
+    "how many cigarettes from turkey",
+    "zigaretten freimenge drittland",
+    "zoll tabak einreise",
+    "duty free tobacco allowance",
+    "2 abs 1 nr 1 ef vo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ef-vo_2008/__2.html"
+  },
+  "duty_free_alcohol_non_eu_limits": {
+   "area": "consumer",
+   "law": "§ 2 Abs. 1 Nr. 2 EF-VO",
+   "title": "Duty-free alcohol from outside the EU: 1 litre spirits, 4 litres wine and 16 litres beer",
+   "summary": "From a non-EU country, travellers aged 17 or older may bring duty-free: 1 litre of alcohol above 22 % vol. (or 2 litres up to 22 % vol., or a proportional mix), plus 4 litres of still wine and 16 litres of beer.",
+   "keywords": [
+    "duty free alcohol allowance germany",
+    "alkohol freimenge zoll",
+    "how much wine from non eu country",
+    "spirits customs limit",
+    "whisky duty free litres",
+    "2 abs 1 nr 2 ef vo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ef-vo_2008/__2.html"
+  },
+  "duty_free_goods_value_300_430_euro": {
+   "area": "consumer",
+   "law": "§ 2 Abs. 1 Nr. 5 EF-VO",
+   "title": "Gifts and purchases from outside the EU: duty-free up to 300 euros, 430 euros by air or sea",
+   "summary": "Other goods you bring from a non-EU country for yourself, your family or as gifts are free of import duties up to a total value of 300 euros per traveller, or 430 euros for air and sea travellers. The value of a single item cannot be split.",
+   "keywords": [
+    "customs allowance 430 euro",
+    "zollfreigrenze flugreise",
+    "souvenirs from abroad import duty",
+    "reisemitbringsel wertgrenze",
+    "bringing a new phone from the usa",
+    "2 abs 1 nr 5 ef vo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ef-vo_2008/__2.html"
+  },
+  "duty_free_under_15_value_175_euro": {
+   "area": "consumer",
+   "law": "§ 2 Abs. 1 Nr. 5 Buchst. c EF-VO",
+   "title": "Travellers under 15 only get 175 euros of duty-free goods from outside the EU",
+   "summary": "For travellers under 15 the duty-free value limit for other goods from a non-EU country is 175 euros. Tobacco and alcohol are not duty-free for anyone under 17.",
+   "keywords": [
+    "child duty free limit",
+    "zollfreibetrag kinder unter 15",
+    "175 euro customs allowance",
+    "minor bringing alcohol customs",
+    "freimenge jugendliche zoll",
+    "2 ef vo under 15"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ef-vo_2008/__2.html"
+  },
+  "duty_free_fuel_reserve_canister_10_litres": {
+   "area": "consumer",
+   "law": "§ 2 Abs. 1 Nr. 4 EF-VO",
+   "title": "Driving in from a non-EU country: the fuel tank plus a 10 litre canister is duty-free",
+   "summary": "For each motor vehicle entering from a non-EU country, the fuel in the main tank and up to 10 litres in a portable reserve container are free of import duties.",
+   "keywords": [
+    "fuel canister across border",
+    "benzin im reservekanister zoll",
+    "petrol from switzerland duty",
+    "kraftstoff einfuhr freimenge",
+    "jerry can customs germany",
+    "2 abs 1 nr 4 ef vo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ef-vo_2008/__2.html"
+  },
+  "duty_free_border_residents_reduced_limits": {
+   "area": "consumer",
+   "law": "§ 3 Abs. 1 EF-VO",
+   "title": "Border residents and cross-border workers get much smaller duty-free allowances",
+   "summary": "For cross-border workers and for residents of the border area making short local trips (conditions apply), the allowance is only 40 cigarettes (or 20 cigarillos, 10 cigars or 50 g tobacco), no alcohol, and goods up to 90 euros, of which at most 30 euros may be everyday food. It can be used only once a day.",
+   "keywords": [
+    "border resident customs allowance",
+    "grenzgänger zoll freimenge",
+    "living near swiss border shopping duty",
+    "90 euro freigrenze grenzgebiet",
+    "cross border commuter duty free",
+    "3 abs 1 ef vo"
+   ],
+   "source": "https://www.gesetze-im-internet.de/ef-vo_2008/__3.html"
+  },
+  "students_coming_to_eu_belongings_duty_free": {
+   "area": "international",
+   "law": "Art. 21 VO (EG) 1186/2009",
+   "title": "Coming from outside the EU to study: your clothes, study materials and room items are duty-free",
+   "summary": "Pupils and students coming to study full-time in the EU can bring in their outfit (clothing and linen), study materials such as calculators and typewriters, and household effects for furnishing a student room free of customs duty. This relief is granted at least once per school year.",
+   "keywords": [
+    "international student customs belongings",
+    "zollbefreiung studenten drittland",
+    "shipping my things to germany for studies",
+    "übersiedlungsgut studium zoll",
+    "import duty student luggage",
+    "art 21 vo 1186 2009"
+   ],
+   "source": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32009R1186"
+  },
+  "moving_to_eu_household_goods_duty_free_conditions": {
+   "area": "international",
+   "law": "Art. 3-7 VO (EG) 1186/2009",
+   "title": "Moving to Germany from outside the EU: used household goods can come in duty-free",
+   "summary": "Personal property is free of customs duty when you move your normal residence into the EU, if you lived outside the EU for at least 12 months in a row (exceptions possible) and owned and used non-consumable items for at least 6 months before leaving. It must be imported within 12 months of settling here and be meant for the same use. Alcohol, tobacco, commercial means of transport and work equipment (other than portable instruments) are excluded, and for 12 months the goods may not be lent, pledged, hired out or transferred without notifying customs first.",
+   "keywords": [
+    "übersiedlungsgut zollfrei",
+    "relocation household goods customs",
+    "moving back to germany from abroad customs",
+    "used furniture import duty eu",
+    "transfer of residence relief",
+    "art 4 vo 1186 2009"
+   ],
+   "source": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32009R1186"
+  },
+  "gift_parcel_from_private_person_45_euro": {
+   "area": "consumer",
+   "law": "Art. 25-26 VO (EG) 1186/2009",
+   "title": "Gift parcel from a private person outside the EU: no customs duty up to 45 euros",
+   "summary": "A non-commercial consignment sent free of payment by a private person in a non-EU country to a private person in the EU, occasional and for personal use, is free of customs duty up to a value of 45 euros per consignment. Tobacco, alcohol and perfume inside have their own quantity limits.",
+   "keywords": [
+    "gift parcel from family abroad customs",
+    "geschenksendung zollfrei 45 euro",
+    "package from my parents import duty",
+    "päckchen aus nicht eu land",
+    "private shipment customs limit",
+    "art 26 vo 1186 2009"
+   ],
+   "source": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32009R1186"
+  },
+  "cash_10000_declare_entering_leaving_eu": {
+   "area": "consumer",
+   "law": "Art. 3 VO (EU) 2018/1672",
+   "title": "Carrying 10,000 euros or more in or out of the EU: you must declare it unprompted",
+   "summary": "Anyone carrying cash worth 10,000 euros or more when entering or leaving the EU must declare it in writing or electronically to customs and make it available for checks. An incorrect or incomplete declaration counts as not fulfilling the duty.",
+   "keywords": [
+    "declare cash at airport 10000",
+    "bargeld anmelden drittland",
+    "taking money out of the eu",
+    "barmittel anmeldepflicht zoll",
+    "flying with a lot of cash",
+    "art 3 vo 2018 1672"
+   ],
+   "source": "https://eur-lex.europa.eu/eli/reg/2018/1672/oj?locale=en"
+  },
+  "cash_definition_includes_gold_and_cheques": {
+   "area": "consumer",
+   "law": "Art. 2 VO (EU) 2018/1672",
+   "title": "For the 10,000 euro cash rule, gold coins, bullion and bearer cheques count too",
+   "summary": "\"Cash\" under the EU rules covers more than banknotes and coins: it also includes bearer-negotiable instruments such as certain cheques, and commodities used as highly liquid stores of value, namely coins with at least 90 % gold and gold bullion of at least 99.5 %.",
+   "keywords": [
+    "gold coins customs declaration",
+    "goldmünzen einreise anmelden",
+    "bearer cheque border declaration",
+    "does gold count as cash at customs",
+    "barmittel definition gold",
+    "art 2 vo 2018 1672"
+   ],
+   "source": "https://eur-lex.europa.eu/eli/reg/2018/1672/oj?locale=en"
+  },
+  "cash_sent_by_post_10000_disclosure_30_days": {
+   "area": "consumer",
+   "law": "Art. 4 VO (EU) 2018/1672",
+   "title": "Sending 10,000 euros or more in cash by post across the EU border: disclosure on request",
+   "summary": "For unaccompanied cash of 10,000 euros or more sent into or out of the EU, for example by post or freight, the authorities can require the sender, recipient or their representative to file a disclosure declaration within 30 days, and may hold the cash until then.",
+   "keywords": [
+    "sending cash by parcel abroad",
+    "bargeld per post ins ausland",
+    "unaccompanied cash declaration",
+    "cash in a shipment customs",
+    "offenlegungserklärung barmittel",
+    "art 4 vo 2018 1672",
+    "cash in a parcel"
+   ],
+   "source": "https://eur-lex.europa.eu/eli/reg/2018/1672/oj?locale=en"
+  },
+  "cash_seizure_30_days_up_to_90": {
+   "area": "consumer",
+   "law": "Art. 7 VO (EU) 2018/1672",
+   "title": "Undeclared cash at the EU border can be detained for 30 days, extendable to 90",
+   "summary": "Customs may temporarily detain cash if the declaration duty was not met or there are signs of criminal activity. You must get reasons and have an effective remedy. Detention is limited to 30 days and may be extended to at most 90 days; without a decision or grounds the cash must be released.",
+   "keywords": [
+    "customs seized my cash",
+    "zoll bargeld einbehalten",
+    "undeclared money detained at border",
+    "how long can customs keep my money",
+    "barmittel sicherstellung frist",
+    "art 7 vo 2018 1672"
+   ],
+   "source": "https://eur-lex.europa.eu/eli/reg/2018/1672/oj?locale=en"
+  },
+  "cash_10000_within_eu_declare_when_asked": {
+   "area": "consumer",
+   "law": "§ 12a Abs. 1 ZollVG",
+   "title": "Travelling within the EU with 10,000 euros or more: tell customs only when asked, but then fully",
+   "summary": "If customs officers ask, a person carrying cash or equivalent means of payment worth 10,000 euros or more must state the amount, type and value and explain where it comes from, who the beneficial owner is and what it is for.",
+   "keywords": [
+    "cash within eu travel customs question",
+    "bargeld innerhalb der eu anzeigen",
+    "driving to austria with 15000 cash",
+    "zoll fragt nach bargeld",
+    "mittelherkunft nachweisen",
+    "12a abs 1 zollvg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/zollvg/__12a.html"
+  },
+  "passport_invalid_wrong_data_or_unrecognisable_photo": {
+   "area": "international",
+   "law": "§ 11 Abs. 1 PassG",
+   "title": "A German passport becomes invalid if you cannot be identified with it or entries are wrong",
+   "summary": "A German passport is invalid if it no longer allows you to be clearly identified or has been altered, if required entries are missing or wrong (residence and height excepted), or once it has expired. A faulty chip does not make it invalid.",
+   "keywords": [
+    "is my passport still valid damaged",
+    "reisepass ungültig",
+    "passport with old surname invalid",
+    "broken passport chip",
+    "altered passport",
+    "11 abs 1 passg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/pa_g_1986/__11.html"
+  },
+  "passport_lost_not_reported_fine": {
+   "area": "international",
+   "law": "§ 25 Abs. 2 und 4 PassG",
+   "title": "Not reporting a lost or found passport in time can cost a fine of up to 5,000 euros",
+   "summary": "Failing to report the loss or recovery of a German passport to the passport authority, or reporting it late, is an administrative offence that can be fined with up to 5,000 euros.",
+   "keywords": [
+    "fine for unreported passport loss",
+    "verlust reisepass nicht gemeldet bußgeld",
+    "recovered passport report",
+    "passverlust anzeigen strafe",
+    "late loss report passport",
+    "25 abs 2 passg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/pa_g_1986/__25.html"
+  },
+  "german_leaving_without_passport_fine": {
+   "area": "international",
+   "law": "§ 25 Abs. 3 PassG",
+   "title": "Crossing the German border without a passport or substitute can be fined up to 5,000 euros",
+   "summary": "A German who intentionally or negligently does not carry a passport or recognised substitute document when entering or leaving Germany, or does not identify themselves with it or does so late, commits an administrative offence with a fine of up to 5,000 euros.",
+   "keywords": [
+    "travelled without passport fine",
+    "ohne ausweis ausreisen bußgeld",
+    "forgot my id at the border",
+    "passpflicht verstoß",
+    "expired documents at border german",
+    "25 abs 3 passg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/pa_g_1986/__25.html"
+  },
+  "passport_copy_only_with_consent_marked": {
+   "area": "data",
+   "law": "§ 18 Abs. 3 PassG",
+   "title": "Copies of your German passport: only with your consent and clearly marked as a copy",
+   "summary": "A German passport may be copied only by the holder or with the holder's consent, and the copy must be clearly and permanently recognisable as a copy. Others generally may not pass the copy on, and collecting personal data from it needs the holder's consent.",
+   "keywords": [
+    "landlord wants passport copy",
+    "reisepass kopieren erlaubt",
+    "hotel scans my passport",
+    "passkopie weitergeben",
+    "photocopy of german passport consent",
+    "18 abs 3 passg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/pa_g_1986/__18.html"
+  },
+  "passport_serial_number_no_database_linking": {
+   "area": "data",
+   "law": "§ 18 Abs. 2 PassG",
+   "title": "Passport serial numbers may not be used in private dealings to retrieve or link your data",
+   "summary": "A German passport may be used as proof of identity in private dealings, but its serial numbers may not be used to retrieve or link personal data from files.",
+   "keywords": [
+    "company stores passport number",
+    "passnummer speichern datenschutz",
+    "passport serial number storage",
+    "seriennummer reisepass verwenden",
+    "passport as proof of identity",
+    "18 abs 2 passg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/pa_g_1986/__18.html"
+  },
+  "second_german_passport_legitimate_interest": {
+   "area": "international",
+   "law": "§ 1 Abs. 3, § 5 Abs. 1 Satz 2 PassG",
+   "title": "A second German passport is possible only if you show a legitimate interest",
+   "summary": "Nobody may have several German passports unless they show a legitimate interest in it. Such an additional passport is valid for only six years.",
+   "keywords": [
+    "second german passport",
+    "zweitpass beantragen",
+    "two passports frequent traveller",
+    "zweiter reisepass berechtigtes interesse",
+    "extra passport while visa pending",
+    "1 abs 3 passg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/pa_g_1986/__1.html"
+  },
+  "provisional_passport_max_one_year": {
+   "area": "international",
+   "law": "§ 5 Abs. 3 und 4 PassG",
+   "title": "A provisional German passport lasts one year at most, and passports cannot be extended",
+   "summary": "A provisional (vorläufiger) German passport is valid for no more than one year. The validity of a passport cannot be extended, so you have to apply for a new one.",
+   "keywords": [
+    "vorläufiger reisepass gültigkeit",
+    "extend german passport",
+    "reisepass verlängern",
+    "emergency passport how long valid",
+    "temporary passport validity",
+    "5 abs 3 passg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/pa_g_1986/__5.html"
+  },
+  "passport_apply_other_office_important_reason": {
+   "area": "international",
+   "law": "§ 19 Abs. 3 und 4 PassG",
+   "title": "Passport application away from home: another office must accept it if you have an important reason",
+   "summary": "The passport office responsible is normally the one for the place of your main residence. Another passport authority must still process your application if you show an important reason, and may issue the passport only with the authorisation of the responsible one.",
+   "keywords": [
+    "apply for passport where i study",
+    "reisepass beantragen nicht am wohnort",
+    "unzuständige passbehörde",
+    "different passport office",
+    "second residence passport application",
+    "19 abs 4 passg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/pa_g_1986/__19.html"
+  },
+  "leaving_despite_passport_refusal_crime": {
+   "area": "international",
+   "law": "§ 24 Abs. 1 PassG",
+   "title": "Leaving Germany although your passport was refused or withdrawn is a criminal offence",
+   "summary": "A German who leaves Germany across a foreign border although a passport was refused or enforceably withdrawn, an enforceable order restricts leaving, or the border authority has prohibited the departure, can be punished with up to one year in prison or a fine. Attempts are punishable too.",
+   "keywords": [
+    "passport withdrawn can i still travel",
+    "passentzug ausreise strafbar",
+    "travel ban german citizen",
+    "ausreiseverbot verstoß",
+    "leave despite passport seized",
+    "24 abs 1 passg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/pa_g_1986/__24.html"
+  },
+  "german_in_distress_abroad_consular_help_repay": {
+   "area": "consumer",
+   "law": "§ 5 Abs. 1 und 5 KonsG",
+   "title": "Stranded abroad without means: the German consulate can help, but you must repay the costs",
+   "summary": "German consular officers should help Germans in their district who are in need if the emergency cannot be resolved any other way. The person helped has to repay the expenses; relatives and spouses can also be liable within their maintenance duties. Exceptions apply to some dual nationals living abroad.",
+   "keywords": [
+    "robbed abroad no money embassy",
+    "konsularische hilfe geld zurückzahlen",
+    "german embassy lend money",
+    "notlage im ausland botschaft",
+    "stranded without funds consulate",
+    "5 konsg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/konsg/__5.html"
+  },
+  "consular_help_war_or_disaster": {
+   "area": "consumer",
+   "law": "§ 6 KonsG",
+   "title": "War or natural disaster abroad: German consulates should take measures to help Germans",
+   "summary": "If natural disasters, war, revolutionary events or similar harm or threaten people in a country, consular officers should take the necessary measures to help and protect affected Germans, including family members in their household. Costs are repayable but can be waived.",
+   "keywords": [
+    "evacuation from war zone germany",
+    "katastrophenfall ausland botschaft",
+    "earthquake abroad german embassy help",
+    "krisenvorsorgeliste deutsche",
+    "repayment evacuation flight",
+    "6 konsg",
+    "war in the country",
+    "evacuate or protect"
+   ],
+   "source": "https://www.gesetze-im-internet.de/konsg/__6.html"
+  },
+  "german_prisoner_abroad_consular_care": {
+   "area": "consumer",
+   "law": "§ 7 KonsG",
+   "title": "Arrested or jailed abroad? The German consulate looks after you if you ask",
+   "summary": "Consular officers should, if the prisoner wishes it, look after German remand and convicted prisoners in their district and in particular help to arrange legal protection for them.",
+   "keywords": [
+    "arrested on holiday german embassy",
+    "haft im ausland konsulat",
+    "detained abroad consular assistance",
+    "untersuchungshaft ausland botschaft",
+    "lawyer help prison abroad",
+    "7 konsg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/konsg/__7.html"
+  },
+  "eu_citizen_without_own_embassy_german_help": {
+   "area": "international",
+   "law": "§ 9a Abs. 1 KonsG",
+   "title": "EU citizen with no own embassy in a non-EU country? German consulates help you like a German",
+   "summary": "The rules on consular help for Germans in need, in disasters and in detention apply accordingly to EU citizens whose own member state is not represented in a non-EU country.",
+   "keywords": [
+    "eu citizen no embassy help german consulate",
+    "unionsbürger konsularischer schutz",
+    "student from small eu country abroad emergency",
+    "no consulate of my country",
+    "eu consular protection germany",
+    "9a konsg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/konsg/__9a.html"
+  },
+  "checked_bag_missing_21_days_treated_as_lost": {
+   "area": "consumer",
+   "law": "Art. 17 Abs. 3 Montrealer Übereinkommen",
+   "title": "Suitcase still not there after 21 days: you can claim your rights as for lost baggage",
+   "summary": "Under the Montreal Convention, if checked baggage has not arrived 21 days after the date it should have arrived (or the airline admits it is lost), you may enforce your contractual rights against the airline as for lost baggage.",
+   "keywords": [
+    "suitcase never arrived after three weeks",
+    "koffer nach 21 tagen nicht angekommen",
+    "when is luggage officially lost",
+    "gepäckverlust airline frist",
+    "bag still missing airline",
+    "art 17 montreal convention"
+   ],
+   "source": "https://eur-lex.europa.eu/eli/convention/2001/539/oj/eng"
+  },
+  "air_baggage_claim_court_two_years": {
+   "area": "consumer",
+   "law": "Art. 35 Montrealer Übereinkommen",
+   "title": "Claims against an airline under the Montreal Convention expire after two years",
+   "summary": "The right to damages under the Montreal Convention, for example for damaged or lost baggage or delay damage, is lost if no court action is brought within two years, counted from arrival, from when the aircraft should have arrived, or from when the carriage stopped. A written complaint alone does not replace the action.",
+   "keywords": [
+    "deadline to sue airline for baggage",
+    "klagefrist gepäckschaden zwei jahre",
+    "two year limit montreal claim",
+    "airline never paid my luggage claim",
+    "ausschlussfrist luftbeförderung",
+    "art 35 montreal convention"
+   ],
+   "source": "https://eur-lex.europa.eu/eli/convention/2001/539/oj/eng"
+  },
+  "hand_luggage_airline_liable_only_if_at_fault": {
+   "area": "consumer",
+   "law": "Art. 17 Abs. 2 Montrealer Übereinkommen",
+   "title": "Damaged hand luggage: the airline is liable only if it or its staff were at fault",
+   "summary": "For checked baggage the airline is liable for loss or damage on board or while in its charge, but for unchecked items such as hand luggage it is liable only if the damage resulted from its fault or that of its staff or agents.",
+   "keywords": [
+    "cabin bag damaged by crew",
+    "handgepäck beschädigt airline haftung",
+    "laptop broken in carry on",
+    "unchecked baggage liability",
+    "items in the cabin damaged",
+    "art 17 abs 2 montreal convention"
+   ],
+   "source": "https://eur-lex.europa.eu/eli/convention/2001/539/oj/eng"
+  },
+  "flight_delay_extra_losses_airline_liable_montreal": {
+   "area": "consumer",
+   "law": "Art. 19 Montrealer Übereinkommen",
+   "title": "Extra costs caused by a flight delay: the airline is liable unless it did all it reasonably could",
+   "summary": "Under the Montreal Convention an airline is liable for damage caused by delay in carrying passengers, baggage or cargo. It is not liable if it proves that it took all reasonable measures to avoid the damage or that this was impossible. Liability is capped.",
+   "keywords": [
+    "missed connection extra hotel costs airline",
+    "verspätungsschaden flug",
+    "consequential loss from late flight",
+    "damages caused by delay air carrier",
+    "schadensersatz flugverspätung kosten",
+    "art 19 montreal convention"
+   ],
+   "source": "https://eur-lex.europa.eu/eli/convention/2001/539/oj/eng"
+  },
+  "airfare_final_price_must_include_all_charges": {
+   "area": "consumer",
+   "law": "Art. 23 Abs. 1 VO (EG) 1008/2008",
+   "title": "Flight offers from EU airports must always show the final price with taxes and fees",
+   "summary": "Air fares offered to the public for flights from an EU airport, also online, must state their conditions and always show the final price including all unavoidable and foreseeable taxes, charges, surcharges and fees. Taxes and airport charges must be itemised.",
+   "keywords": [
+    "hidden fees flight booking",
+    "flugpreis endpreis anzeigen",
+    "airline price jumps at checkout",
+    "preisangabe flugtickets steuern gebühren",
+    "advertised airfare without taxes",
+    "art 23 vo 1008 2008"
+   ],
+   "source": "https://eur-lex.europa.eu/eli/reg/2008/1008/oj/eng"
+  },
+  "airfare_optional_extras_opt_in_only": {
+   "area": "consumer",
+   "law": "Art. 23 Abs. 1 Satz 4 VO (EG) 1008/2008",
+   "title": "Optional extras on a flight ticket must be opt-in, not pre-selected",
+   "summary": "When you book a flight, optional price supplements must be communicated clearly at the start of the booking process and may only be accepted on an opt-in basis.",
+   "keywords": [
+    "pre ticked flight add on",
+    "voreingestellte zusatzleistung flugbuchung",
+    "optional supplement added automatically airline",
+    "opt in extras ticket booking",
+    "häkchen bereits gesetzt flug",
+    "art 23 opt in 1008 2008"
+   ],
+   "source": "https://eur-lex.europa.eu/eli/reg/2008/1008/oj/eng"
+  },
+  "airfare_no_different_price_by_nationality_residence": {
+   "area": "consumer",
+   "law": "Art. 23 Abs. 2 VO (EG) 1008/2008",
+   "title": "Airlines may not restrict fares by your nationality or place of residence",
+   "summary": "Access to air fares offered to the public must be open without discrimination based on the customer's nationality or place of residence, or on where the ticket seller is established within the EU.",
+   "keywords": [
+    "cheaper fare only for locals",
+    "flugpreis nach wohnsitz diskriminierung",
+    "airfare different for foreigners",
+    "nationality based ticket price",
+    "flight price depends on country of residence",
+    "art 23 abs 2 1008 2008",
+    "fare because of my nationality"
+   ],
+   "source": "https://eur-lex.europa.eu/eli/reg/2008/1008/oj/eng"
+  },
+  "bring_medicines_into_germany_personal_need": {
+   "area": "health",
+   "law": "§ 73 Abs. 2 Nr. 6 AMG",
+   "title": "Entering Germany with medicines: allowed in the amount you normally need for yourself",
+   "summary": "Medicines that are not approved in Germany may still be brought in when you enter the country, as long as the amount matches the usual personal need. Separate rules apply to narcotics and cannabis.",
+   "keywords": [
+    "bringing my prescription pills to germany",
+    "medikamente bei einreise mitbringen",
+    "medicine from home country in suitcase",
+    "arzneimittel reisebedarf",
+    "how much medication through customs",
+    "73 abs 2 nr 6 amg",
+    "bring my medicine",
+    "when i enter germany"
+   ],
+   "source": "https://www.gesetze-im-internet.de/amg_1976/__73.html"
+  },
+  "buy_medicines_in_eu_bring_back_personal_need": {
+   "area": "health",
+   "law": "§ 73 Abs. 2 Nr. 6a AMG",
+   "title": "Medicines bought on a trip in the EU may be brought back for your personal need",
+   "summary": "You may bring into Germany medicines from an EU or EEA state that may lawfully be marketed there and that you obtained without commercial or professional middlemen, in an amount corresponding to your usual personal need.",
+   "keywords": [
+    "buy medicine in austria bring to germany",
+    "apotheke im urlaub eu medikamente mitbringen",
+    "drugs bought in another eu country",
+    "arzneimittel aus frankreich einführen",
+    "pharmacy purchase abroad personal use",
+    "73 abs 2 nr 6a amg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/amg_1976/__73.html"
+  },
+  "cannabis_import_from_abroad_is_criminal": {
+   "area": "consumer",
+   "law": "§ 34 Abs. 1 Nr. 5 KCanG",
+   "title": "Bringing cannabis across the German border is a crime, despite legalisation at home",
+   "summary": "Importing or exporting cannabis contrary to the KCanG ban is a criminal offence, punishable with up to three years in prison or a fine. This applies to travellers, also when coming back from a country where cannabis is sold.",
+   "keywords": [
+    "bring weed from amsterdam",
+    "cannabis über die grenze mitnehmen",
+    "import cannabis from netherlands",
+    "einfuhr cannabis strafbar",
+    "flying into germany with marijuana",
+    "34 abs 1 nr 5 kcang"
+   ],
+   "source": "https://www.gesetze-im-internet.de/kcang/__34.html"
+  },
+  "flight_disability_no_refusal_of_booking": {
+   "area": "discrimination",
+   "law": "Art. 3 und 4 VO (EG) 1107/2006",
+   "title": "An airline may not refuse your booking or boarding because of disability or reduced mobility",
+   "summary": "Airlines, their agents and tour operators may not refuse a reservation or boarding on grounds of disability or reduced mobility. Exceptions exist only for safety requirements or if aircraft or door size makes boarding physically impossible; reasons must be given, in writing within five working days on request.",
+   "keywords": [
+    "airline refuses wheelchair user",
+    "fluggesellschaft verweigert behinderte",
+    "denied flight because of my disability",
+    "reduced mobility booking rejected",
+    "mitflug abgelehnt behinderung",
+    "art 3 vo 1107 2006"
+   ],
+   "source": "https://eur-lex.europa.eu/eli/reg/2006/1107"
+  },
+  "flight_disability_airport_help_notify_48_hours": {
+   "area": "discrimination",
+   "law": "Art. 7 VO (EG) 1107/2006",
+   "title": "Free airport help for passengers with reduced mobility: give notice 48 hours ahead",
+   "summary": "The airport operator must provide assistance so a disabled person or person with reduced mobility can take the booked flight if the need was notified at least 48 hours before departure and the person arrives on time: at check-in by the time stated in writing (otherwise at least one hour before departure), or at a designated point at the airport by the stated time (otherwise at least two hours before). Without notice the operator must still make all reasonable efforts.",
+   "keywords": [
+    "wheelchair assistance airport notice",
+    "rollstuhlservice flughafen anmelden",
+    "special assistance 48 hours before flight",
+    "hilfe am flughafen eingeschränkte mobilität",
+    "disabled passenger help to the gate",
+    "art 7 vo 1107 2006"
+   ],
+   "source": "https://eur-lex.europa.eu/eli/reg/2006/1107"
+  },
+  "schengen_visa_apply_6_months_to_15_days_before": {
+   "area": "international",
+   "law": "Art. 9 Abs. 1 VO (EG) 810/2009",
+   "title": "Schengen visa: apply at most 6 months and normally at least 15 days before your trip",
+   "summary": "An application for a short-stay Schengen visa may be lodged no more than six months before the intended visit and as a rule no later than 15 calendar days before it. Later applications are possible in justified urgent cases.",
+   "keywords": [
+    "when to apply for schengen visa",
+    "visa application how early",
+    "schengen visum frist antrag",
+    "invite family visit visa timing",
+    "15 days before travel visa",
+    "art 9 visa code 810 2009"
+   ],
+   "source": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A02009R0810-20240628"
+  },
+  "schengen_visa_passport_requirements_3_months_2_pages": {
+   "area": "international",
+   "law": "Art. 12 VO (EG) 810/2009",
+   "title": "Schengen visa passport: valid 3 months beyond your stay, 2 blank pages, under 10 years old",
+   "summary": "For a Schengen visa the travel document must be valid at least three months after you intend to leave, have at least two blank pages and have been issued within the previous ten years. The validity rule can be waived in a justified emergency.",
+   "keywords": [
+    "passport validity for schengen visa",
+    "reisepass gültigkeit visum drei monate",
+    "blank pages visa application",
+    "passport older than 10 years visa",
+    "how long must passport be valid for visitor visa",
+    "art 12 visa code"
+   ],
+   "source": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A02009R0810-20240628"
+  },
+  "schengen_visa_travel_insurance_30000_euro": {
+   "area": "international",
+   "law": "Art. 15 VO (EG) 810/2009",
+   "title": "Schengen visa needs travel medical insurance covering at least 30,000 euros",
+   "summary": "Applicants for a Schengen visa for one or two entries need travel medical insurance covering repatriation, urgent medical care, emergency hospital treatment or death, valid in all member states for the whole stay, with minimum cover of 30,000 euros. Special rules apply to multiple-entry visas and some groups.",
+   "keywords": [
+    "travel health insurance visa 30000",
+    "reisekrankenversicherung besuchsvisum",
+    "insurance for visiting parents visa",
+    "schengen insurance minimum cover",
+    "krankenversicherung schengen visum",
+    "art 15 visa code"
+   ],
+   "source": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A02009R0810-20240628"
+  },
+  "schengen_visa_fee_90_children_45": {
+   "area": "international",
+   "law": "Art. 16 Abs. 1-2 VO (EG) 810/2009",
+   "title": "Schengen visa fee: 90 euros, 45 euros for children from 6 to under 12",
+   "summary": "The standard Schengen visa fee is 90 euros, and 45 euros for children aged six to under twelve; children under six pay nothing. A higher fee can apply to nationals of certain countries by EU decision, and the fee is generally not refunded.",
+   "keywords": [
+    "schengen visa fee 2026",
+    "visumgebühr schengen 90 euro",
+    "how much does a visitor visa cost",
+    "child visa fee europe",
+    "refund of refused visa fee",
+    "art 16 visa code"
+   ],
+   "source": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A02009R0810-20240628"
+  },
+  "schengen_visa_fee_free_for_students_study_trips": {
+   "area": "international",
+   "law": "Art. 16 Abs. 4 VO (EG) 810/2009",
+   "title": "Students travelling for study or training pay no Schengen visa fee",
+   "summary": "No visa fee is charged to school pupils, students, postgraduate students and accompanying teachers who travel for study or educational training, to researchers travelling for research, to representatives of non-profit organisations aged 25 or under at non-profit events, and to children under six.",
+   "keywords": [
+    "free schengen visa for students",
+    "visa fee waiver study visit",
+    "gebührenfreies visum studierende",
+    "summer school visa fee",
+    "conference research visa no fee",
+    "art 16 abs 4 visa code"
+   ],
+   "source": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A02009R0810-20240628"
+  },
+  "schengen_visa_decision_15_days_up_to_45": {
+   "area": "international",
+   "law": "Art. 23 VO (EG) 810/2009",
+   "title": "Schengen visa decision: normally within 15 days, up to 45 days if more checks are needed",
+   "summary": "The consulate decides on an admissible Schengen visa application within 15 calendar days. In individual cases, when further scrutiny is needed, this may be extended to a maximum of 45 calendar days.",
+   "keywords": [
+    "how long does schengen visa processing take",
+    "bearbeitungszeit schengen visum",
+    "visa decision 45 days",
+    "waiting for visitor visa answer",
+    "consulate takes too long",
+    "art 23 visa code"
+   ],
+   "source": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A02009R0810-20240628"
+  },
+  "schengen_visa_refusal_reasons_and_appeal": {
+   "area": "international",
+   "law": "Art. 32 Abs. 2-3 VO (EG) 810/2009",
+   "title": "Refused Schengen visa: you must be given the reasons and can appeal",
+   "summary": "A refusal of a Schengen visa and its reasons are communicated on a standard form. The applicant has a right to appeal against the member state that decided, under that state's national law.",
+   "keywords": [
+    "schengen visa rejected what now",
+    "visum abgelehnt remonstration klage",
+    "appeal visitor visa refusal",
+    "reasons for visa denial",
+    "my parents visa was refused",
+    "art 32 visa code"
+   ],
+   "source": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A02009R0810-20240628"
+  },
+  "customs_small_tax_evasion_250_euro_surcharge": {
+   "area": "consumer",
+   "law": "§ 32 Abs. 1 und 3 ZollVG",
+   "title": "Caught with slightly too much at customs: up to 250 euros evaded duty is usually not prosecuted",
+   "summary": "Tax offences with evaded or attempted import duties or excise of no more than 250 euros should normally not be prosecuted (exceptions for aggravated cases). Customs may then add a surcharge of up to the assessed duties, at most 250 euros.",
+   "keywords": [
+    "exceeded duty free allowance penalty",
+    "zollzuschlag freimenge überschritten",
+    "did not declare goods at airport fine",
+    "schmuggel kleine menge strafe",
+    "green channel caught with goods",
+    "32 zollvg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/zollvg/BJNR121250992.html"
+  },
+  "customs_border_zone_stop_and_search_luggage": {
+   "area": "consumer",
+   "law": "§ 10 Abs. 1 und 3 ZollVG",
+   "title": "In the border zone, customs may stop you and inspect your luggage",
+   "summary": "In the customs border zone, customs officers may stop people and vehicles and inspect luggage and cargo; you must give information on where goods come from. A physical search needs sufficient factual grounds and is carried out by officers of the same sex, except in urgent danger.",
+   "keywords": [
+    "customs checks my bags near border",
+    "zoll darf mich durchsuchen",
+    "stopped by customs on the motorway",
+    "gepäckkontrolle grenzgebiet",
+    "body search customs officer",
+    "10 zollvg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/zollvg/BJNR121250992.html"
+  },
+  "private_parcel_tobacco_alcohol_perfume_limits": {
+   "area": "consumer",
+   "law": "Art. 27 VO (EG) 1186/2009",
+   "title": "Private gift parcel from outside the EU: only 50 cigarettes, 1 litre spirits or 50 g perfume",
+   "summary": "Within the relief for private-to-private consignments from non-EU countries, quantity limits per parcel apply: 50 cigarettes (or 25 cigarillos, 10 cigars, 50 g tobacco), 1 litre of spirits or 1 litre of weaker or sparkling drinks, 2 litres of still wine, and 50 g of perfume or 0.25 litre of toilet water.",
+   "keywords": [
+    "cigarettes in a parcel from abroad",
+    "perfume sent as gift customs limit",
+    "tabak im paket aus dem ausland",
+    "alcohol in gift package duty",
+    "parfüm geschenksendung zoll",
+    "art 27 vo 1186 2009"
+   ],
+   "source": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32009R1186"
+  },
+  "passport_abroad_german_mission_responsible": {
+   "area": "international",
+   "law": "§ 19 Abs. 2 PassG",
+   "title": "Living or studying abroad? German embassies and consulates handle your passport",
+   "summary": "For German passport matters abroad, the Federal Foreign Office with its missions is responsible. Local competence follows the place where you habitually live, or otherwise where you are temporarily staying.",
+   "keywords": [
+    "renew german passport abroad",
+    "reisepass im ausland beantragen botschaft",
+    "german consulate passport while studying abroad",
+    "passport expired during exchange year",
+    "passbehörde im ausland",
+    "19 abs 2 passg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/pa_g_1986/__19.html"
   }
  },
  "free_help": {
