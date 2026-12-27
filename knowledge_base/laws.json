@@ -14218,9 +14218,9 @@
   },
   "found_in_public_office_half_reward": {
    "area": "consumer",
-   "law": "BGB § 978",
-   "title": "Found in a public office or transport facility",
-   "summary": "If you find something in a public authority or transport facility and hand it in, the reward is half of the normal amount. Employees of that office get no reward.",
+   "law": "§ 978 Abs. 2 BGB",
+   "title": "Found in a public office or transport facility: half reward, only for items worth at least 50 euro",
+   "summary": "If you find something in a public authority or a public transport facility and hand it in, you can claim half of the normal finder's reward, but only if the item is worth at least 50 euro. Employees of that authority or transport company, and finders who did not hand the item in as required, get no reward.",
    "keywords": [
     "lost property office",
     "fundbüro",
@@ -146407,6 +146407,483 @@
    ],
    "source": "https://recht.nrw.de/lrgv/gesetz/04082026-hochschulgesetz-hg",
    "region": "Nordrhein-Westfalen"
+  },
+  "finder_reward_lost_if_concealed": {
+   "area": "consumer",
+   "law": "§ 971 Abs. 2 BGB",
+   "title": "No finder's reward if you fail to report the find or deny it when asked",
+   "summary": "A finder loses the claim to a finder's reward if they breach the duty to report the find, or if they conceal the find when asked about it.",
+   "keywords": [
+    "lose finder's reward",
+    "finderlohn verlieren",
+    "did not report found item no reward",
+    "fund verheimlicht",
+    "kept quiet about something i found",
+    "971 abs 2 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__971.html"
+  },
+  "find_on_public_transport_hand_in": {
+   "area": "consumer",
+   "law": "§ 978 Abs. 1 BGB",
+   "title": "Found something in a train, bus or public office: hand it in there without delay",
+   "summary": "If you find an item in the premises or vehicles of a public authority or a public transport company and take it, you must hand it in without delay to the authority or company or one of its employees. The ordinary finder rules on reporting, keeping and becoming owner do not apply to such finds.",
+   "keywords": [
+    "found something on the train",
+    "fund im bus abgeben",
+    "fund in verkehrsmittel",
+    "found item at university office public authority",
+    "left item in tram what finder must do",
+    "978 bgb",
+    "found a laptop on board",
+    "lost property office or keep it"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__978.html"
+  },
+  "treasure_find_split_half_half": {
+   "area": "consumer",
+   "law": "§ 984 BGB",
+   "title": "Treasure find: if the owner can no longer be traced, finder and property owner each get half",
+   "summary": "If something has been hidden so long that its owner can no longer be identified, and someone discovers it and takes possession of it, ownership goes half to the discoverer and half to the owner of the thing (for example land or a building) in which it was hidden. State heritage laws can override this: in Bavaria, movable archaeological finds made since 1 July 2023 become property of the Free State on discovery and must be handed to the State Office for Monument Protection without delay (Art. 9 BayDSchG).",
+   "keywords": [
+    "treasure trove germany",
+    "schatzfund wem gehört",
+    "found old coins in the wall",
+    "old money hidden in attic of rented house",
+    "schatz im garten gefunden",
+    "984 bgb"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__984.html"
+  },
+  "lost_property_auction_public_notice_first": {
+   "area": "consumer",
+   "law": "§ 980 Abs. 1, 2 BGB",
+   "title": "Items lost in a train or office are normally auctioned only after a public call to claim them",
+   "summary": "A public authority or transport company may auction a found item only after it has publicly announced the find, invited entitled persons to register their claims within a set deadline, and that deadline has passed. No auction is allowed if a claim was registered in time. No announcement is needed for items that would spoil or be disproportionately costly to keep.",
+   "keywords": [
+    "lost property auction deadline",
+    "fundsachenversteigerung frist",
+    "will lost and found sell my stuff",
+    "öffentliche bekanntmachung des fundes",
+    "unclaimed luggage auction railway",
+    "980 bgb",
+    "auction it off right away",
+    "left my backpack on a train"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__980.html"
+  },
+  "vet_fee_one_to_three_times_rate": {
+   "area": "consumer",
+   "law": "§ 2 Abs. 1 GOT",
+   "title": "Vet bills: fees are normally between one and three times the base rate in the fee schedule",
+   "summary": "Vets charge from the official fee schedule, normally between one and three times the base rate. Within this range they decide by reasonable discretion, considering the difficulty, time needed, timing of the service, the animal's value and local conditions.",
+   "keywords": [
+    "why is my vet bill so high",
+    "tierarzt gebührenordnung satz",
+    "vet fee multiplier germany",
+    "dreifacher satz tierarzt",
+    "got gebührenrahmen",
+    "2 got",
+    "how many times the base rate",
+    "vet in germany charge"
+   ],
+   "source": "https://www.gesetze-im-internet.de/got_2022/__2.html"
+  },
+  "vet_emergency_service_double_to_fourfold_50_euro": {
+   "area": "consumer",
+   "law": "§ 4 Abs. 1-3 GOT",
+   "title": "Vet emergency service at night or weekend: at least double to fourfold fees plus a 50 euro charge",
+   "summary": "For treatment in the veterinary emergency service at night, on weekends or public holidays, fees are charged at two to four times the base rate, and the vet may add a 50 euro emergency service fee. The fee is charged only once per matter, even with several animals of one owner, and may be waived in justified cases.",
+   "keywords": [
+    "emergency vet cost night",
+    "tierarzt notdienst gebühr 50 euro",
+    "weekend vet surcharge",
+    "notdienstgebühr tierarzt",
+    "vet on a sunday price",
+    "4 got"
+   ],
+   "source": "https://www.gesetze-im-internet.de/got_2022/__4.html"
+  },
+  "vet_above_triple_rate_text_form_before": {
+   "area": "consumer",
+   "law": "§ 5 Abs. 1 GOT",
+   "title": "A vet wants more than three times the rate: this must be agreed in text form before treatment",
+   "summary": "Charging more than three times the base rate, or less than the base rate, must be agreed in a justified individual case before the service is performed. The agreement needs text form and you must be given a copy. Emergency service fees have their own, higher range of up to four times.",
+   "keywords": [
+    "vet charges more than three times",
+    "abweichende gebührenvereinbarung tierarzt",
+    "higher vet fee agreement in writing",
+    "textform honorarvereinbarung tierarzt",
+    "vet price above legal maximum",
+    "5 got",
+    "five times the rate",
+    "without asking me first"
+   ],
+   "source": "https://www.gesetze-im-internet.de/got_2022/__5.html"
+  },
+  "vet_invoice_contents_due_after_bill": {
+   "area": "consumer",
+   "law": "§ 7 GOT",
+   "title": "Your vet bill is only due once you get an invoice listing date, animal, diagnosis and each item",
+   "summary": "Payment to a vet falls due when you have been given an invoice. It must show at least the date of the service, the animal species, the diagnosis or reason for the visit, each service with its number in the fee schedule, the total and the VAT. Other costs such as medicines are listed separately where not included, and on request the bill must be itemised further.",
+   "keywords": [
+    "vet invoice requirements",
+    "tierarztrechnung aufschlüsselung",
+    "itemized vet bill",
+    "when do i have to pay the vet",
+    "rechnung tierarzt fälligkeit",
+    "7 got"
+   ],
+   "source": "https://www.gesetze-im-internet.de/got_2022/__7.html"
+  },
+  "vet_home_visit_travel_fee": {
+   "area": "consumer",
+   "law": "§ 10 Abs. 2 GOT",
+   "title": "Vet home visit: a travel fee of 3.50 euros per double kilometre, at least 13 euros",
+   "summary": "For home visits a vet may charge travel costs. When using their own vehicle it is 3.50 euros per double kilometre (there and back), at least 13 euros, split proportionally if several owners are visited on one trip. For travel on foot, or especially costly trips because of difficult traffic conditions, one to three times these amounts can be charged.",
+   "keywords": [
+    "driving to my flat to see my rabbit",
+    "vet charge for driving",
+    "hausbesuch tierarzt kosten anfahrt",
+    "how much does a vet charge to come to my home",
+    "doppelkilometer 3,50 euro",
+    "10 got"
+   ],
+   "source": "https://www.gesetze-im-internet.de/got_2022/__10.html"
+  },
+  "death_report_standesamt_third_working_day": {
+   "area": "consumer",
+   "law": "§ 28 PStG",
+   "title": "A death must be reported to the registry office by the third working day after it",
+   "summary": "A death must be reported to the registry office (Standesamt) of the district where the person died, at the latest on the third working day following the death.",
+   "keywords": [
+    "report a death deadline germany",
+    "sterbefall anzeigen frist",
+    "death certificate registry office",
+    "todesfall standesamt melden",
+    "how soon register someone's death",
+    "28 pstg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/pstg/__28.html"
+  },
+  "death_report_who_must_flatmate": {
+   "area": "consumer",
+   "law": "§ 29 PStG",
+   "title": "Who has to report a death: first those who shared the household, then the owner of the home",
+   "summary": "The duty to report a death lies, in this order, with anyone who lived in the same household as the deceased, then the person in whose home the death occurred, then anyone else present at the death or knowing of it from their own knowledge. A later person only has to report if no earlier one exists or can do so. For deaths in hospitals, care homes and similar institutions different rules apply and the institution reports the death (§ 30 PStG).",
+   "keywords": [
+    "who must report a death",
+    "anzeigepflicht sterbefall mitbewohner",
+    "flatmate died who informs registry",
+    "wg roommate death duty",
+    "wer muss den tod melden",
+    "29 pstg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/pstg/__29.html"
+  },
+  "bavaria_leichenschau_arrange_immediately": {
+   "area": "consumer",
+   "law": "§ 1 BestV (Bayern)",
+   "title": "A death at home in Bavaria: relatives must arrange a doctor's examination of the body without delay",
+   "summary": "In Bavaria the post-mortem examination (Leichenschau) must be arranged without delay; at night only if there are signs of an unnatural death. Relatives with legal capacity are obliged, listed as spouse or partner, children, parents, grandparents, grandchildren, siblings and their children. Custodians, carers and heads of institutions can also be obliged.",
+   "keywords": [
+    "someone died at home bavaria what first",
+    "leichenschau veranlassen",
+    "doctor to certify death",
+    "todesfall zu hause bayern arzt",
+    "post mortem examination relatives duty",
+    "1 bestv"
+   ],
+   "source": "https://www.gesetze-bayern.de/Content/Document/BayBestV-1",
+   "region": "Bayern"
+  },
+  "bavaria_burial_duty_relatives": {
+   "area": "consumer",
+   "law": "§ 15 BestV (Bayern)",
+   "title": "In Bavaria close relatives must arrange the burial, including siblings and their children",
+   "summary": "Bavarian law obliges close relatives to arrange the burial and the necessary preparations: spouse or partner, children, parents, grandparents, grandchildren, siblings and siblings' children. If the municipality chooses which relative must act, it should consider how closely they are related. Who finally bears the cost is a separate question.",
+   "keywords": [
+    "who has to arrange the funeral bavaria",
+    "bestattungspflicht angehörige",
+    "do i have to bury my estranged father",
+    "bestattungspflichtige geschwister",
+    "obligation to organise burial",
+    "15 bestv"
+   ],
+   "source": "https://www.gesetze-bayern.de/Content/Document/BayBestV-15",
+   "region": "Bayern"
+  },
+  "bavaria_burial_within_eight_days": {
+   "area": "consumer",
+   "law": "§ 19 Abs. 1, 2 BestV (Bayern)",
+   "title": "Burial or cremation in Bavaria must take place within eight days, not counting weekends and holidays",
+   "summary": "In Bavaria a body must be buried or cremated, or sent off for transport, within eight days after death has been established. Saturdays, Sundays and public holidays do not count. If necessary documents cannot be obtained in time, it must happen right after they arrive, and the municipality can allow exceptions if there is no health risk.",
+   "keywords": [
+    "how long until funeral bavaria",
+    "bestattungsfrist bayern acht tage",
+    "deadline for cremation",
+    "frist beerdigung nach tod",
+    "repatriation of body time limit",
+    "19 bestv",
+    "how many days to hold the burial",
+    "days do we have to hold the burial"
+   ],
+   "source": "https://www.gesetze-bayern.de/Content/Document/BayBestV-19",
+   "region": "Bayern"
+  },
+  "bavaria_urn_interment_three_months": {
+   "area": "consumer",
+   "law": "§ 19 Abs. 4 BestV (Bayern)",
+   "title": "Ashes in Bavaria must be interred within three months of cremation",
+   "summary": "In Bavaria urns with ashes must be interred within three months after cremation. The municipality where the burial takes place can allow exceptions.",
+   "keywords": [
+    "urn burial deadline",
+    "urne beisetzen frist",
+    "keeping ashes at home bavaria",
+    "asche zu hause aufbewahren",
+    "how long can the urn wait",
+    "19 abs 4 bestv"
+   ],
+   "source": "https://www.gesetze-bayern.de/Content/Document/BayBestV-19",
+   "region": "Bayern"
+  },
+  "chimney_sweep_owner_duty_and_access": {
+   "area": "housing",
+   "law": "§ 1 Abs. 1, 3, 4 SchfHwG",
+   "title": "Chimney sweep visits: tenants, as occupants, have to let the district chimney sweep in",
+   "summary": "Owners must have required chimney and heating checks and cleaning done on time. Both owners and possessors, which includes tenants, must allow the district chimney sweep access for the legally required work. If access is refused, the authority issues an order to tolerate it.",
+   "keywords": [
+    "do i have to let the chimney sweep in",
+    "schornsteinfeger zutritt mieter",
+    "chimney sweep access to my flat",
+    "kaminkehrer in wohnung lassen",
+    "refuse chimney sweep",
+    "1 abs 3 schfhwg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/schfhwg/__1.html"
+  },
+  "chimney_sweep_free_choice_qualified_business": {
+   "area": "housing",
+   "law": "§ 2 Abs. 1 SchfHwG",
+   "title": "Routine chimney sweeping may be done by any qualified chimney sweep business",
+   "summary": "The routine cleaning and measurement work that the law requires may be done by any business registered for the chimney sweep trade (or entitled to provide the service across borders), not only the district chimney sweep. The inspection of all systems (Feuerstättenschau) remains the district chimney sweep's job.",
+   "keywords": [
+    "can we choose another chimney sweep",
+    "freie schornsteinfegerwahl",
+    "switch chimney sweep company",
+    "anderen kaminkehrer beauftragen",
+    "chimney sweep monopoly",
+    "2 schfhwg",
+    "stuck with one chimney sweep",
+    "hire a different company"
+   ],
+   "source": "https://www.gesetze-im-internet.de/schfhwg/__2.html"
+  },
+  "chimney_work_proof_14_days": {
+   "area": "housing",
+   "law": "§ 4 Abs. 2 SchfHwG",
+   "title": "House owner used another chimney sweep: proof must reach the district sweep within 14 days",
+   "summary": "If the work listed in the fire-installation notice (Feuerstättenbescheid) is done by another business, the owner has to prove it with the official form and certificates. The owner must send them no later than 14 days after the work is done, and they must reach the district chimney sweep no later than 14 days after the deadline set in that notice.",
+   "keywords": [
+    "proof of chimney work form",
+    "formblatt schornsteinfeger 14 tage",
+    "feuerstättenbescheid nachweis",
+    "send certificate to district chimney sweep",
+    "frist formblatt kaminkehrer",
+    "4 schfhwg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/schfhwg/__4.html"
+  },
+  "chimney_inspection_every_three_to_five_years": {
+   "area": "housing",
+   "law": "§ 14 Abs. 1 SchfHwG",
+   "title": "The full chimney inspection (Feuerstättenschau) happens at most every three years, usually within five",
+   "summary": "The district chimney sweep inspects all relevant systems for operational and fire safety twice during their appointment period. This Feuerstättenschau may not take place earlier than three years after the previous one and should be done no later than five years after it.",
+   "keywords": [
+    "how often chimney inspection germany",
+    "feuerstättenschau intervall",
+    "district chimney sweep check frequency",
+    "wie oft feuerstättenschau",
+    "fire safety check of boiler",
+    "14 schfhwg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/schfhwg/__14.html"
+  },
+  "vet_fees_exclude_vat": {
+   "area": "consumer",
+   "law": "§ 1 Abs. 3 GOT",
+   "title": "Vet price list: the rates in the fee schedule do not include VAT",
+   "summary": "The fee rates in the veterinary fee schedule are net amounts. VAT comes on top, so a bill is higher than the listed rate even at the single rate.",
+   "keywords": [
+    "vet fees vat",
+    "tierarzt mehrwertsteuer",
+    "is vat added to vet bill",
+    "got netto gebühren",
+    "vet fee schedule net price",
+    "1 abs 3 got"
+   ],
+   "source": "https://www.gesetze-im-internet.de/got_2022/__1.html"
+  },
+  "vet_no_double_charging": {
+   "area": "consumer",
+   "law": "§ 6 GOT",
+   "title": "A vet may not bill a step separately if it is already part of another billed service",
+   "summary": "A fee may not be charged for a service that, under the fee schedule, is part of another service for which a fee is already charged.",
+   "keywords": [
+    "vet charged twice for the same thing",
+    "doppelberechnung tierarzt",
+    "verbot von doppelbewertungen",
+    "duplicate items on vet bill",
+    "double billing veterinarian",
+    "6 got",
+    "sub-step on top of the operation",
+    "vet bill lists a sub-step"
+   ],
+   "source": "https://www.gesetze-im-internet.de/got_2022/__6.html"
+  },
+  "vet_cannot_offer_below_single_rate": {
+   "area": "consumer",
+   "law": "§ 1 Abs. 2 GOT",
+   "title": "A vet generally may not go below the base rate, so a cheaper price can only be agreed in set cases",
+   "summary": "The rates in the fee schedule are the single rate. Agreeing or demanding lower fees is only allowed in the cases the regulation provides for, such as a justified individual agreement in text form made before the service.",
+   "keywords": [
+    "can the vet give me a discount",
+    "tierarzt rabatt verboten",
+    "below single rate vet",
+    "einfacher satz unterschreiten",
+    "cheaper vet price for students",
+    "1 abs 2 got",
+    "charge me less than the base rate",
+    "short of money vet"
+   ],
+   "source": "https://www.gesetze-im-internet.de/got_2022/__1.html"
+  },
+  "vet_regular_evening_hours_no_night_surcharge": {
+   "area": "consumer",
+   "law": "§ 2 Abs. 2 GOT",
+   "title": "Evening or Saturday appointment in normal consultation hours: the night or weekend timing rule does not apply",
+   "summary": "The timing of a service weighs especially heavily for the fee at night (6 pm to 8 am), at weekends (Friday 6 pm to Monday 8 am) and on public holidays. This does not apply to services during regular consultation hours, including by appointment.",
+   "keywords": [
+    "evening vet appointment surcharge",
+    "sprechstunde samstag tierarzt zuschlag",
+    "vet after 6pm costs more",
+    "tierarzt abends teurer",
+    "regular consultation hours weekend vet",
+    "2 abs 2 got"
+   ],
+   "source": "https://www.gesetze-im-internet.de/got_2022/__2.html"
+  },
+  "bavaria_burial_not_before_48_hours": {
+   "area": "consumer",
+   "law": "§ 18 Abs. 1 BestV (Bayern)",
+   "title": "In Bavaria a burial is allowed at the earliest 48 hours after death",
+   "summary": "In Bavaria burial is permitted no earlier than 48 hours after death. The municipality can allow or order an earlier burial under certain conditions.",
+   "keywords": [
+    "earliest funeral after death bavaria",
+    "bestattung frühestens 48 stunden",
+    "quick burial religious reasons bavaria",
+    "burial within 24 hours germany",
+    "frühester bestattungszeitpunkt",
+    "18 bestv"
+   ],
+   "source": "https://www.gesetze-bayern.de/Content/Document/BayBestV-18",
+   "region": "Bayern"
+  },
+  "chimney_new_owner_and_changes_notify": {
+   "area": "housing",
+   "law": "§ 1 Abs. 2 SchfHwG",
+   "title": "New stove or new owner of a house: the district chimney sweep has to be told",
+   "summary": "Property owners must promptly tell the district chimney sweep, in writing or electronically, about changes to systems that are subject to inspection, new installations, restarting a shut-down system and permanent shutdowns. After a change of ownership the new owner must report this with name and address.",
+   "keywords": [
+    "installed a new fireplace who to notify",
+    "schornsteinfeger meldepflicht",
+    "new wood stove notify chimney sweep",
+    "eigentümerwechsel kaminkehrer",
+    "kaminofen anmelden",
+    "1 abs 2 schfhwg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/schfhwg/__1.html"
+  },
+  "chimney_defects_proof_six_weeks": {
+   "area": "housing",
+   "law": "§ 5 Abs. 1 SchfHwG",
+   "title": "Chimney defects from the fire-installation notice: proof of repair is due within six weeks",
+   "summary": "If defects are not fixed within the period set in the Feuerstättenbescheid they are noted on the official form, and proof that they were fixed must reach the district chimney sweep within six weeks after the day the work was due. Without proof the sweep reports it to the authority.",
+   "keywords": [
+    "chimney defect repair deadline",
+    "mängel feuerstätte frist sechs wochen",
+    "schornsteinfeger found a defect",
+    "proof of repair chimney",
+    "mängel nicht behoben kaminkehrer",
+    "5 schfhwg",
+    "prove it was repaired",
+    "fault on our heating"
+   ],
+   "source": "https://www.gesetze-im-internet.de/schfhwg/__5.html"
+  },
+  "chimney_sweep_may_shut_down_dangerous_system": {
+   "area": "housing",
+   "law": "§ 14 Abs. 2 SchfHwG",
+   "title": "Imminent danger: the district chimney sweep may provisionally shut down your heating system",
+   "summary": "If during the Feuerstättenschau the district chimney sweep finds a system is not safe and there is imminent danger, they must take the necessary provisional safety measures, which can include provisionally shutting it down. They inform the authority, which confirms or lifts the measure.",
+   "keywords": [
+    "chimney sweep shut off my heating",
+    "stilllegung feuerstätte gefahr im verzug",
+    "can a chimney sweep turn off the gas boiler",
+    "heizung vom schornsteinfeger stillgelegt",
+    "unsafe stove shut down",
+    "14 abs 2 schfhwg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/schfhwg/__14.html"
+  },
+  "chimney_sweep_fees_paid_by_property_owner": {
+   "area": "housing",
+   "law": "§ 20 Abs. 1, 2 SchfHwG",
+   "title": "District chimney sweep fees are owed by the property owner, not directly by the tenant",
+   "summary": "Fees for the district chimney sweep's official work, such as the Feuerstättenschau, are owed by the property owner or, for condominiums, the owners' community or unit owner. The claim expires after three years. Private agreements, for example on operating costs in a lease, are not affected.",
+   "keywords": [
+    "who pays the chimney sweep tenant or landlord",
+    "kehrgebühren eigentümer",
+    "chimney sweep invoice sent to tenant",
+    "schornsteinfeger gebühren verjährung",
+    "feuerstättenschau fee owner",
+    "20 schfhwg",
+    "fee bill came to me as a renter",
+    "who legally owes it"
+   ],
+   "source": "https://www.gesetze-im-internet.de/schfhwg/__20.html"
+  },
+  "chimney_missing_proof_second_notice": {
+   "area": "housing",
+   "law": "§ 25 SchfHwG",
+   "title": "Missed chimney work deadline: the authority issues a second notice and can have it done at your cost",
+   "summary": "If the proof form does not arrive within 14 days after the deadline in the Feuerstättenbescheid and the work is not shown otherwise, the district chimney sweep reports it. The authority then sets a new deadline and threatens to have the work done at the owner's expense. Objecting does not suspend this notice.",
+   "keywords": [
+    "missed chimney sweep deadline",
+    "zweitbescheid schornsteinfeger",
+    "ersatzvornahme kehrarbeiten",
+    "forgot chimney cleaning consequences",
+    "authority letter chimney work",
+    "25 schfhwg"
+   ],
+   "source": "https://www.gesetze-im-internet.de/schfhwg/__25.html"
+  },
+  "lost_property_online_auction_allowed": {
+   "area": "consumer",
+   "law": "§ 979 Abs. 1a BGB",
+   "title": "Unclaimed lost property may also be sold in a public online auction",
+   "summary": "A public authority or transport company may have found items auctioned, and this can also be done as a generally accessible online auction on an auction platform. The proceeds take the place of the item.",
+   "keywords": [
+    "online auction lost property",
+    "fundsachen versteigerung im internet",
+    "e-fund auktion",
+    "buying unclaimed lost items online",
+    "zoll fundbüro online versteigern",
+    "979 bgb",
+    "internet auction",
+    "sell unclaimed things"
+   ],
+   "source": "https://www.gesetze-im-internet.de/bgb/__979.html"
   }
  },
  "free_help": {
