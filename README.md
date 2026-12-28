@@ -190,6 +190,7 @@ pytest                                                              # run the te
 - [x] v0.4: AI agent mode with tool calling and a code-enforced grounding check
 - [x] Grew the knowledge base to 1,200 rules in batches (each rule checked against its official source, each with a test question)
 - [x] Grew it to 1,832 rules in December 2026. Every new rule was checked twice against the official law text, once when it was written and once in a separate review; the review corrected 122 rules and dropped one before anything was merged
+- [x] Grew it to 10,017 rules by the end of December 2026, with the same two-step check: one review per batch against the official law text, then a full test run that has to pass before anything is pushed
 - [ ] OCR so students can upload a photo of a letter
 - [ ] n8n workflow: upload → check → deadline into Google Calendar → reminder e-mail
 - [ ] Zapier version: forward a letter by e-mail, get the explanation back
