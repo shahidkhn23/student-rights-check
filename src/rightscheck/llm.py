@@ -18,7 +18,7 @@ import os
 import urllib.request
 
 SYSTEM_PROMPT = """You help international students in Germany understand documents.
-You receive (1) a document and (2) a list of findings that were checked against German law by hand.
+You receive (1) a document and (2) a list of findings that were checked against the official German law text.
 
 Rules you must follow:
 - Explain each finding in simple, friendly English (B1 level). Short sentences.

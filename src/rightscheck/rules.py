@@ -3,7 +3,7 @@
 Why rules and not only an LLM? Because a student who relies on this needs the
 legal facts to be right every time. The rules find the clause and the number;
 each finding points to an entry in knowledge_base/laws.json that was checked
-by hand. The LLM layer (llm.py) only explains these findings in plain words.
+against the official source. The LLM layer (llm.py) only explains these findings in plain words.
 """
 
 from __future__ import annotations

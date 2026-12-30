@@ -9,7 +9,7 @@ You can try it in your browser: [shahidkhn23.github.io/student-rights-check](htt
 It does two things:
 
 1. Checks a document. You give it a contract or letter (WG lease, Werkstudent or Minijob contract, internship contract, gym contract, Abmahnung) and it points out clauses that often trip students up.
-2. Answers a question. For example *"I was sick on my exam day, what now?"* or *"My landlord came into my room without asking"*. The answer comes from a knowledge base that I checked by hand.
+2. Answers a question. For example *"I was sick on my exam day, what now?"* or *"My landlord came into my room without asking"*. The answer comes from a knowledge base in which every rule was checked against the official source.
 
 ![Demo: checking a WG lease, asking a question, and a question the tool refuses to guess on](docs/demo.gif)
 
@@ -101,7 +101,7 @@ The main design decision is that the AI never makes up the law.
 
 A wrong answer here can cost a student real money or an exam attempt, so I split the work like this:
 
-1. Knowledge base (`knowledge_base/laws.json`). Every legal statement the tool can make is in here. I checked each one by hand against the law text or an official source, and each has a link and a verification date. Values that change, like the minimum wage or the Minijob limit, are stored per year and switch automatically.
+1. Knowledge base (`knowledge_base/laws.json`). Every legal statement the tool can make is in here. Each one was checked against the official law text or another official source, and has a link and a verification date. Values that change, like the minimum wage or the Minijob limit, are stored per year and switch automatically.
 2. Rule engine (`rules.py`). This part is deterministic. It finds the clause, pulls out the numbers (rent, deposit, wage, hours, days) and does the maths.
 3. Retrieval (`ask.py`). A small BM25 search over the rules with English and German keywords, so you can ask in either language. If the best match is below a confidence threshold, it refuses to answer and points to free advice.
 4. LLM layer (`llm.py`). Optional. The model only gets the verified rules and rewrites them in plain language, in the student's own language. The system prompt forbids new laws, new numbers and advice on the specific case.
@@ -150,7 +150,7 @@ More detail in [docs/LEGAL.md](docs/LEGAL.md).
 
 ## How the rules are verified
 
-Every rule in `knowledge_base/laws.json` has a source link: the law text, a court or ministry page, a consumer or tenant association, or a university or city page. I only add a rule after I've read that source and written the summary from it, and each rule gets a test question that has to find it. If a source didn't back up a detail, I took the detail out or softened it. In a recent review of 15 new rules I changed the wording of 11 of them, for example a fee cap that the page never stated and a court ruling that was only first instance. The file header has the date of the last review.
+Every rule in `knowledge_base/laws.json` has a source link: the law text, a court or ministry page, a consumer or tenant association, or a university or city page. A rule is only added once its summary has been checked against that source, and each rule gets a test question that has to find it. If a source didn't back up a detail, I took the detail out or softened it. In a recent review of 15 new rules I changed the wording of 11 of them, for example a fee cap that the page never stated and a court ruling that was only first instance. The file header has the date of the last review.
 
 ## Limits
 
